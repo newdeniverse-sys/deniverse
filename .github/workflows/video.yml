@@ -1,0 +1,36 @@
+name: gunluk-video
+on:
+  schedule:               # saatler UTC; Türkiye saatiyle 09:07, 14:07, 19:07
+    - cron: '7 6 * * *'
+    - cron: '7 11 * * *'
+    - cron: '7 16 * * *'
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: {group: video, cancel-in-progress: false}
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "${{ github.ref_name }}"}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install -r requirements.txt && playwright install --with-deps chromium
+      - run: python otomatik.py
+        env:
+          GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ github.run_number }}
+          path: |
+            cikti/*.mp4
+            cikti/*.txt
+          if-no-files-found: error
+          retention-days: 7
+      - run: |
+          git config user.name video-bot; git config user.email bot@users.noreply.github.com
+          git add kuyruk.txt konular
+          git diff --cached --quiet || (git commit -m "video uretildi" && git pull --rebase && git push)
