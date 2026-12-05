@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Son üretilen videoyu başlık, açıklama, etiket ve hashtag ile YouTube'a yükler.
 Ortam: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN ; isteğe bağlı YT_GIZLILIK (private|unlisted|public)"""
-import os, re, sys, json, pathlib, requests
-import otomatik, kapak
+import os, re, sys, json, time, pathlib, requests
+import otomatik, kapak, medya
 KOK=pathlib.Path(__file__).resolve().parent
 def temiz(s): return ' '.join(str(s).replace('<','').replace('>','').split())
 def kirp(s,n):
@@ -29,7 +29,11 @@ Metinde olmayan bilgi ekleme.''')
     for e in etiket:
         toplam+=len(e)+3
         if e and toplam<=450: sec.append(e)
-    aciklama=aciklama[:3500]+'\n\n'+' '.join(hs)+'\n\nSeslendirme yapay zekâ ile üretilmiştir.'
+    kuyruk='\n\n'+' '.join(hs)+'\n\nSeslendirme yapay zekâ ile üretilmiştir.'
+    kn=medya.kunye(k)
+    if kn: kuyruk+='\n\n'+kn
+    # YouTube sınırı 5000 bayt: kaynak listesi korunur, gerekirse açıklama metni kısalır
+    aciklama=aciklama.encode()[:max(200,4950-len(kuyruk.encode()))].decode('utf-8','ignore')+kuyruk
     return {'kapak':kp,'title':kirp(baslik,100),'description':aciklama,'tags':sec,'categoryId':'27','defaultLanguage':'tr','defaultAudioLanguage':'tr'}
 def paketle(k,ad):
     """Videonun yanına başlık/açıklama (.txt, .yt.json) ve küçük resim (.jpg) koyar."""
@@ -58,8 +62,11 @@ def yukle(video,snippet,gizlilik,resim=None):
     if not r.ok: sys.exit(f'Yükleme hatası ({r.status_code}): {r.text[:500]}')
     v=r.json()
     if resim and resim.exists():
-        try: kucuk_resim(v['id'],resim,h['Authorization'].split()[1])
-        except requests.RequestException as e: print('::warning::Küçük resim yüklenemedi:',type(e).__name__)
+        # Shorts'ta kapak, video işlenmeden gönderilirse uygulanmayabiliyor: bekleyip iki kez gönder.
+        for dakika in (6,8):
+            print(f'Video işlenmesi için {dakika} dakika bekleniyor...',flush=True); time.sleep(dakika*60)
+            try: kucuk_resim(v['id'],resim,h['Authorization'].split()[1])
+            except requests.RequestException as e: print('::warning::Küçük resim yüklenemedi:',type(e).__name__)
     return v
 def main():
     if not os.getenv('YT_REFRESH_TOKEN'): print('YouTube anahtarları yok, yükleme atlandı.'); return
