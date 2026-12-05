@@ -89,8 +89,15 @@ void main(){vec3 V=normalize(vec3(0,.85,camz)-w),N=normalize(n);if(dot(N,V)<0.)N
 float d=max(dot(N,L),0.);float h=.5+.5*N.y;vec3 r=c*(mix(vec3(.12,.1,.16),vec3(.45,.52,.62),h)+d*vec3(1.05,.96,.86));
 r+=pow(max(dot(N,normalize(L+V)),0.),48.)*(.18+gloss);r+=col*pow(1.-max(dot(N,V),0.),2.6)*.85;
 r+=col*c*max(dot(N,normalize(vec3(-.8,.1,-.5))),0.)*.8;r+=max(c-1.,0.);o=vec4(pow(r/(1.+r*.22)*1.12,vec3(.95)),1);}`);
+// konuya özel model: senaryodaki parça listesinden kurulur
+function ozel(L){L.forEach((q,i)=>{const c=hex(q.renk),d=Math.min(1.3,i*1.3/L.length);
+ if(q.tip=='kure'){part(q.p,d,0);ball(q.p,q.r,c,q.olcek,20)}
+ else if(q.tip=='tup'){part(q.noktalar[0],d,0);tube(q.noktalar,q.r0,q.r1,c);ball(q.noktalar[0],q.r0,c,[1,1,1],8);ball(q.noktalar.at(-1),q.r1,c,[1,1,1],8)}
+ else if(q.tip=='kutu'){part(q.p,d,0);const h=q.boyut.map(v=>v/2);for(let a=0;a<3;a++)for(const z of[-1,1])surf(1,1,(u,v)=>{const o=[0,0,0];o[a]=z*h[a];o[(a+1)%3]=(u*2-1)*h[(a+1)%3];o[(a+2)%3]=(v*2-1)*h[(a+2)%3];return add(q.p,o)},c)}
+ else if(q.tip=='halka'){part(q.p,d,0);const e=q.egim;surf(64,10,(u,v)=>{const a=u*6.2832,b=v*6.2832,r=q.r+q.kalinlik*Math.cos(b),x=Math.cos(a)*r,y=q.kalinlik*Math.sin(b),z=Math.sin(a)*r;return add(q.p,[x,y*Math.cos(e)-z*Math.sin(e),y*Math.sin(e)+z*Math.cos(e)])},c)}
+ else if(q.tip=='yaprak'){part(q.p,d,0);leaf(q.p,q.yon,q.boy,q.en,c,.15,.25)}})}
 const cache={};
-function mesh(name,color){const key=name+color;if(cache[key])return cache[key];V=[];seed=name.length*7919+13;pedestal(hex(color));(M[name]||M.kristal)();
+function mesh(name,color,parts){const key=name+color+JSON.stringify(parts||0);if(cache[key])return cache[key];V=[];seed=name.length*7919+13;pedestal(hex(color));parts?ozel(parts):(M[name]||M.kristal)();
  const vao=gl.createVertexArray();gl.bindVertexArray(vao);const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(V),gl.STATIC_DRAW);
  [[0,3,0],[1,3,3],[2,3,6],[3,3,9],[4,2,12]].forEach(([i,n,o])=>{gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,n,gl.FLOAT,false,56,o*4)});return cache[key]={vao,n:V.length/14}}
 // ---------- 2D motion graphics ----------
@@ -105,7 +112,7 @@ function captions(s,t){const ws=s.words;if(!ws.length)return;let groups=[],g=[];
  const up=cur.map(w=>w.w.toLocaleUpperCase('tr-TR')),sp=22;let wd=up.map(w=>out.measureText(w).width),tot=wd.reduce((a,b)=>a+b)+sp*(up.length-1),k=Math.min(1,900/tot);out.scale(k,k);let x=-tot/2;
  cur.forEach((w,i)=>{const on=t>=w.s&&(i==cur.length-1||t<cur[i+1].s);if(on)pill(x-12,-52,wd[i]+24,104,20,s.renk);txt(up[i],x,3,72,{al:'left',st:on?0:16,max:2000});x+=wd[i]+sp});out.restore()}
 window.draw=function(i,t,total,gt){const s=window.data.scenes[i],col=hex(s.renk),p=t/s.dur;
- const m=mesh(s.model,s.renk);gl.viewport(0,0,GW,GH);gl.disable(gl.DEPTH_TEST);gl.useProgram(bg);gl.uniform3fv(gl.getUniformLocation(bg,'col'),col);gl.uniform1f(gl.getUniformLocation(bg,'t'),gt);gl.bindVertexArray(null);gl.drawArrays(gl.TRIANGLES,0,3);
+ const m=mesh(s.model,s.renk,s.parcalar);gl.viewport(0,0,GW,GH);gl.disable(gl.DEPTH_TEST);gl.useProgram(bg);gl.uniform3fv(gl.getUniformLocation(bg,'col'),col);gl.uniform1f(gl.getUniformLocation(bg,'t'),gt);gl.bindVertexArray(null);gl.drawArrays(gl.TRIANGLES,0,3);
  gl.enable(gl.DEPTH_TEST);gl.clear(gl.DEPTH_BUFFER_BIT);gl.useProgram(pr);const u=n=>gl.getUniformLocation(pr,n);
  const camz=8.3-1.0*eo(t/1.1)-.55*p+(s.sira==1?.15*Math.sin(t*9)*Math.exp(-t*3):0);
  gl.uniform3fv(u('col'),col);gl.uniform1f(u('t'),t+(i==0?.7:.12));gl.uniform1f(u('rot'),-.55+t*.24+(1-eo(t/.8))*-1.9);gl.uniform1f(u('scale'),.98);gl.uniform1f(u('camz'),camz);gl.bindVertexArray(m.vao);gl.drawArrays(gl.TRIANGLES,0,m.n);
