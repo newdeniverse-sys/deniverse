@@ -31,7 +31,7 @@ def main():
     sahneler,sesler=hazirla(k,sessiz,KOK/'cikti'/'_tts')
     for s in sahneler:
         if s.get('gorsel'):
-            veri=(KOK/s['gorsel']).read_bytes(); tur='png' if veri[:4]==b'\x89PNG' else 'jpeg'
+            veri=(KOK/s['gorsel']).read_bytes(); tur='svg+xml' if s['gorsel'].endswith('.svg') else 'png' if veri[:4]==b'\x89PNG' else 'jpeg'
             s['foto']=f'data:image/{tur};base64,'+base64.b64encode(veri).decode()
     toplam=sum(s['dur'] for s in sahneler); print(f'süre: {toplam:.1f} sn, sahne: {len(sahneler)}',flush=True)
     with sync_playwright() as p:

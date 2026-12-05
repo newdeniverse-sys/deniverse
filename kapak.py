@@ -26,8 +26,8 @@ def ciz(k,y,hedef):
     s=next((s for s in sahneler if s['model']!='kristal'),sahneler[0])
     varsayilan={'rozet':'DİKKAT!','ust':k['kanca']['ust'],'vurgu':k['kanca']['buyuk'],'alt':'10 İLGİNÇ GERÇEK','serit':'SONUNA KADAR İZLE'}
     t={a:buyut((y or {}).get(a) or v) for a,v in varsayilan.items()}
-    foto=next((KOK/x['gorsel'] for x in sahneler if x.get('gorsel') and (KOK/x['gorsel']).exists()),None)
-    o=dict(foto=('data:image/jpeg;base64,'+base64.b64encode(foto.read_bytes()).decode()) if foto else None,model=s['model'],parcalar=s.get('parcalar'),renk=s['renk'],rot=-.35,olcek=1.1,camz=7.1,dy=110,yazilar=[
+    foto=next((KOK/x['gorsel'] for x in sorted(sahneler,key=lambda x:bool(x.get('cizim'))) if x.get('gorsel') and (KOK/x['gorsel']).exists()),None)
+    o=dict(foto=('data:image/'+('svg+xml' if foto and foto.suffix=='.svg' else 'jpeg')+';base64,'+base64.b64encode(foto.read_bytes()).decode()) if foto else None,model=s['model'],parcalar=s.get('parcalar'),renk=s['renk'],rot=-.35,olcek=1.1,camz=7.1,dy=110,yazilar=[
         [t['rozet'],215,100,'#fff',-.04,'#e5142a'],[t['ust'],440,150,'#ffffff'],[t['vurgu'],620,170,'#ffe21f',-.025],
         [t['alt'],1520,78,'#fff'],[t['serit'],1655,56,'#05060d',.02,'#ffe21f']])
     with sync_playwright() as p:
