@@ -7,7 +7,14 @@
   "buyuk": "HAYAT KURTARAN",
   "metin": "Sadece fizik ve deha ile çalışan 10 harika tasarım!",
   "model": "kristal",
-  "renk": "#ff3d6e"
+  "renk": "#ff3d6e",
+  "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/09.jpg",
+  "kolaj": [
+   "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/09.jpg",
+   "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/08.jpg",
+   "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/05.jpg",
+   "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/04.jpg"
+  ]
  },
  "sahneler": [
   {
@@ -22,7 +29,9 @@
    "ara": [
     "pot-in-pot refrigerator",
     "zeer pot cooling"
-   ]
+   ],
+   "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/01.svg",
+   "cizim": true
   },
   {
    "sira": 9,
@@ -32,7 +41,15 @@
    "tehlike": 9,
    "model": "kristal",
    "renk": "#c86bff",
-   "metin": "Dokuz, pipet filtre. Pil olmadan sudaki bakteri ve parazitlerin çoğunu süzer."
+   "metin": "Dokuz, pipet filtre. Pil olmadan sudaki bakteri ve parazitlerin çoğunu süzer.",
+   "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/02.jpg",
+   "kaynak": {
+    "ad": "Lifestraw - safe drinking water (2722820246)",
+    "yazar": "Badri Seshadri from Chennai, India",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=120982101"
+   }
   },
   {
    "sira": 8,
@@ -42,7 +59,15 @@
    "tehlike": 7,
    "model": "kristal",
    "renk": "#8f6bff",
-   "metin": "Sekiz, roket soba. Az odunla yüksek ısı üretir ve dumanı azaltır."
+   "metin": "Sekiz, roket soba. Az odunla yüksek ısı üretir ve dumanı azaltır.",
+   "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/03.jpg",
+   "kaynak": {
+    "ad": "Rocket stove",
+    "yazar": "khym54",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=6508918"
+   }
   },
   {
    "sira": 7,
@@ -52,7 +77,15 @@
    "tehlike": 6,
    "model": "kristal",
    "renk": "#4f7dff",
-   "metin": "Yedi, güneş torbası. Suyu yalnızca güneşle ısıtır, kampta işe yarar."
+   "metin": "Yedi, güneş torbası. Suyu yalnızca güneşle ısıtır, kampta işe yarar.",
+   "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/04.jpg",
+   "kaynak": {
+    "ad": "Douche solaire",
+    "yazar": "Medjaï",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=7703655"
+   }
   },
   {
    "sira": 6,
@@ -62,7 +95,15 @@
    "tehlike": 8,
    "model": "kristal",
    "renk": "#2fd68a",
-   "metin": "Altı, ipli pompa. Kol gücüyle dönen ip, kuyudaki suyu yukarı taşır."
+   "metin": "Altı, ipli pompa. Kol gücüyle dönen ip, kuyudaki suyu yukarı taşır.",
+   "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/05.jpg",
+   "kaynak": {
+    "ad": "Manual pump in Somalia",
+    "yazar": "SGT G. Robinson",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=10211588"
+   }
   },
   {
    "sira": 5,
@@ -73,7 +114,9 @@
    "model": "kristal",
    "renk": "#b8e04a",
    "metin": "Beş, kum filtresi. Sudaki mikropları büyük ölçüde azaltır; yine de dezenfekte edin.",
-   "ciz": "kum filtresinin kesit görünümü: üstte bulanık kirli su, altında sırayla belirgin ince kum, iri kum ve çakıl katmanları, en altta musluktan akan berrak su"
+   "ciz": "kum filtresinin kesit görünümü: üstte bulanık kirli su, altında sırayla belirgin ince kum, iri kum ve çakıl katmanları, en altta musluktan akan berrak su",
+   "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/06.svg",
+   "cizim": true
   },
   {
    "sira": 4,
@@ -83,7 +126,8 @@
    "tehlike": 7,
    "model": "kristal",
    "renk": "#35d6c8",
-   "metin": "Dört, sis toplayıcı. Ağına takılan sis damlalarını biriktirip su toplar."
+   "metin": "Dört, sis toplayıcı. Ağına takılan sis damlalarını biriktirip su toplar.",
+   "gorsel": ""
   },
   {
    "sira": 3,
@@ -97,7 +141,15 @@
    "ara": [
     "person wrapped in emergency blanket",
     "runner space blanket"
-   ]
+   ],
+   "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/08.jpg",
+   "kaynak": {
+    "ad": "Combined Resolve V 151029-A-IR813-012",
+    "yazar": "Sgt. Ian Schell",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=49892208"
+   }
   },
   {
    "sira": 2,
@@ -107,7 +159,15 @@
    "tehlike": 7,
    "model": "kristal",
    "renk": "#ff7a3d",
-   "metin": "İki, güneş ocağı. Güneş ışığını odaklar ve ateşsiz yemek pişirir."
+   "metin": "İki, güneş ocağı. Güneş ışığını odaklar ve ateşsiz yemek pişirir.",
+   "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/09.jpg",
+   "kaynak": {
+    "ad": "SM70 portable evacuated tube solar cooker at Porthtowan Beach, Cornwall, UK, in 2015",
+    "yazar": "OxfordDave",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=163287760"
+   }
   },
   {
    "sira": 1,
@@ -118,7 +178,9 @@
    "model": "kristal",
    "renk": "#ff2f3f",
    "metin": "Ve bir numara, odun gazı ocağı! Dumanı ikinci kez yakar, havadar yerde kullanılmalı.",
-   "ciz": "ikincil yanmalı odun gazı ocağının kesit görünümü: iç içe iki metal silindir, altta yanan odunlar, aradan yükselen sıcak hava okları, üstteki deliklerden çıkan ikinci halka alevler"
+   "ciz": "ikincil yanmalı odun gazı ocağının kesit görünümü: iç içe iki metal silindir, altta yanan odunlar, aradan yükselen sıcak hava okları, üstteki deliklerden çıkan ikinci halka alevler",
+   "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/10.svg",
+   "cizim": true
   }
  ],
  "kapanis": {
@@ -126,7 +188,14 @@
   "buyuk": "BEĞENDİN?",
   "metin": "Sen en çok hangi tasarımı beğendin? Yorumlara yaz!",
   "model": "kristal",
-  "renk": "#ffd23f"
+  "renk": "#ffd23f",
+  "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/03.jpg",
+  "kolaj": [
+   "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/03.jpg",
+   "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/02.jpg",
+   "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/10.svg",
+   "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/06.svg"
+  ]
  },
  "aciklama": "Elektriksiz çalışan hayat kurtarıcı 10 tasarım 💡🌿 Hangisini biliyordun? #teknoloji #icatlar #bilgi #shorts"
 }
