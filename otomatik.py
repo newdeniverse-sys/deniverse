@@ -124,6 +124,8 @@ def main():
             yol.write_text(json.dumps(k,ensure_ascii=False,indent=1),encoding='utf-8')
         subprocess.run([sys.executable,str(KOK/'uret.py'),str(yol)],check=True)
         (KOK/'cikti').mkdir(exist_ok=True); (KOK/'cikti'/'son.txt').write_text(ad,encoding='utf-8')
+        import yukle  # her video için başlık, açıklama ve küçük resim zorunlu
+        yukle.paketle(json.loads(yol.read_text(encoding='utf-8')),ad)
         satirlar[i]='# yapıldı: '+konu
         kuyruk.write_text('\n'.join(satirlar)+'\n',encoding='utf-8'); return
 if __name__=='__main__': main()
