@@ -43,6 +43,8 @@ Yalnızca güvenilir kaynaklarla doğrulanabilen bilgiler kullan; abartma, zarar
 Şimdilik 3D model üretme; "model" alanlarını örnekteki gibi bırak.
 Örnek:\n{ornek}"""
     k=gemini(istem)
+    for x in [k['kanca'],*k['sahneler'],k['kapanis']]:   # modeller sonraki adımda gelir
+        x['model']='kristal'; x.pop('parcalar',None)
     dogrula(json.loads(json.dumps(k)))      # önce metni denetle
     modelle(k)
     return dogrula(k)
@@ -71,7 +73,7 @@ def modelle(k):
 def gemini(istem,hafif=False):
     """Zaman aşımı, yoğunluk (429/5xx) ve bozuk yanıtta bekleyip yeniden dener; yedek modele geçer."""
     ana=os.getenv('GEMINI_MODEL') or 'gemini-flash-latest'; yedek='gemini-flash-lite-latest'
-    sira=[yedek,ana,yedek,ana,yedek] if hafif else [ana,ana,yedek,ana,yedek]
+    sira=([yedek,ana] if hafif else [ana,yedek])*4
     son=''
     for i,m in enumerate(sira):
         try:
@@ -83,7 +85,7 @@ def gemini(istem,hafif=False):
             return json.loads(''.join(p.get('text','') for p in r.json()['candidates'][0]['content']['parts'] if not p.get('thought')))
         except (requests.RequestException,ValueError,KeyError,IndexError) as e:
             son=f'{type(e).__name__}: {str(e)[:200]}'; print(f'Gemini denemesi {i+1}/{len(sira)} ({m}) başarısız: {son}',flush=True)
-            if i+1<len(sira): time.sleep(15*(i+1))
+            if i+1<len(sira): time.sleep(min(15*(i+1),90))
     sys.exit('Gemini yanıt vermedi. Son hata: '+son)
 ALANLAR=['uzay','derin deniz','hayvanlar','tarihin gizemleri','insan vücudu','icatlar ve teknoloji','coğrafya','mimari','arkeoloji','doğa olayları','bitkiler','bilim']
 def kokler(b):
