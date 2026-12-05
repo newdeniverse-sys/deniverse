@@ -29,10 +29,13 @@ def main():
     sessiz=a.sessiz or a.kare
     if not sessiz and not os.getenv('GOOGLE_TTS_API_KEY'): raise SystemExit('GOOGLE_TTS_API_KEY tanımlı değil. Seslendirmesiz deneme için --sessiz kullanın.')
     sahneler,sesler=hazirla(k,sessiz,KOK/'cikti'/'_tts')
+    def veri_url(g):
+        veri=(KOK/g).read_bytes(); tur='svg+xml' if g.endswith('.svg') else 'png' if veri[:4]==b'\x89PNG' else 'jpeg'
+        return f'data:image/{tur};base64,'+base64.b64encode(veri).decode()
     for s in sahneler:
+        if s.get('kolaj'): s['kolajfoto']=[veri_url(g) for g in s['kolaj']]
         if s.get('gorsel'):
-            veri=(KOK/s['gorsel']).read_bytes(); tur='svg+xml' if s['gorsel'].endswith('.svg') else 'png' if veri[:4]==b'\x89PNG' else 'jpeg'
-            s['foto']=f'data:image/{tur};base64,'+base64.b64encode(veri).decode()
+            s['foto']=veri_url(s['gorsel'])
     toplam=sum(s['dur'] for s in sahneler); print(f'süre: {toplam:.1f} sn, sahne: {len(sahneler)}',flush=True)
     with sync_playwright() as p:
         b=p.chromium.launch(args=['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'])

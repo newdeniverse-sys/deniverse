@@ -60,6 +60,15 @@ Yalnızca {{"secim":numara_veya_-1,"emin":0-100}} JSON döndür; "emin" görseli
     n=int(c['secim'])
     if int(c.get('emin',0))<85: return None
     return var[n] if 0<=n<len(var) else None
+def dogrula_gorsel(sahne,konu,a):
+    """İkinci, bağımsız kontrol: dosya adı verilmez, yalnızca resme bakılır (ör. 'zeer' = Hollandaca 'çok' tuzağı)."""
+    time.sleep(4); r=al(re.sub(r'/\d+px-',"/500px-",a['url']))
+    c=otomatik.gemini(f'''Önce ekteki görselde gerçekte ne olduğunu tarafsızca belirle. Sonra karar ver:
+Video konusu: {konu}\nSahne: {sahne.get('ad','')} ({sahne.get('latin','')}) — {sahne['metin']}
+Bir izleyici bu resme bakınca sahnede anlatılan şeyin kendisini açıkça görür mü? Yakın ama farklı bir şeyse, nesne seçilmiyorsa ya da emin değilsen hayır.
+Yalnızca {{"gorulen":"...","uygun":true|false}} JSON döndür.''',resimler=[(r.headers.get('content-type','image/jpeg').split(';')[0],r.content)])
+    if c.get('uygun') is not True: print('ikinci kontrol reddetti:',a['ad'][:60],'| görülen:',str(c.get('gorulen'))[:80],flush=True); return False
+    return True
 def sorgular(k):
     liste=otomatik.metinler(k)
     anlat='\n'.join(f"{i}: {s.get('ad',k['baslik'])} | {s.get('latin','')} | {s['metin']}" for i,s in enumerate(liste))
@@ -79,10 +88,11 @@ def temiz_svg(s):
     assert sum(1 for _ in kok.iter())>=15,'çizimde ayrıntı az'
     return ET.tostring(kok,encoding='unicode')
 def ciz(s,konu):
+    ek=f"\nÇizimde özellikle şu olsun: {s['ciz']}" if s.get('ciz') else ''
     istem=f'''Konu: {konu}\nSahne: {s.get('ad',konu)} ({s.get('latin','')}) — {s['metin']}
 Sahnede adı geçen şeyi anlatan AYRINTILI, bilimsel ansiklopedi tarzında bir SVG illüstrasyon çiz. viewBox="0 0 1000 820", koyu zemin tüm alanı kaplasın, vurgu rengi {s['renk']}.
 Nesne ortada ve büyük olsun; degrade, gölge, parlama ve ayırt edici parçalar kullan (en az 40 şekil). Yazı, logo, marka, telifli karakter ve gerçek kişi çizme.
-Script, dış bağlantı, image ve foreignObject kullanma. Yalnızca {{"svg":"<svg ...>...</svg>"}} JSON döndür.'''
+Script, dış bağlantı, image ve foreignObject kullanma.{ek} Yalnızca {{"svg":"<svg ...>...</svg>"}} JSON döndür.'''
     for deneme in range(2):
         try: return temiz_svg(otomatik.gemini(istem)['svg'])
         except (AssertionError,KeyError,ValueError,TypeError,ET.ParseError,SystemExit) as e: print('çizim reddedildi:',str(e)[:150],flush=True)
@@ -95,13 +105,15 @@ def hazirla(k,ad):
         print('arama ifadeleri alınamadı:',e); ar=[[s.get('latin') or s.get('ad') or k['baslik'], s.get('ad') or k['baslik']] for s in otomatik.metinler(k)]
     kullanilan=set(); liste=otomatik.metinler(k)
     for i,s in enumerate(liste):
-        s['gorsel']=''; s.pop('kaynak',None); s.pop('cizim',None); s.pop('parcalar',None); s['model']='kristal'
-        for q in ar[i]:
+        s['gorsel']=''; s.pop('kolaj',None); s.pop('kaynak',None); s.pop('cizim',None); s.pop('parcalar',None); s['model']='kristal'
+        if s is k['kanca'] or s is k['kapanis'] or s.get('ciz'): continue   # giriş/kapanış kolaj olur; 'ciz' sahnesi çizilir
+        ozel=s.get('ara')
+        for q in (ozel or ar[i]):
             try:
-                bulunanlar=(madde_gorseli(q) if q==ar[i][0] else [])+ara(q)
+                bulunanlar=(madde_gorseli(q) if not ozel and q==ar[i][0] else [])+ara(q)
                 adaylar=list({a['sayfa']:a for a in bulunanlar if a['sayfa'] not in kullanilan}.values())[:5]
                 a=sec(s,k['baslik'],adaylar) if adaylar else None
-                if not a: continue
+                if not a or not dogrula_gorsel(s,k['baslik'],a): continue
                 veri=al(a['url']).content; dosya=klasor/f'{i:02}.jpg'; dosya.write_bytes(veri)
                 s['gorsel']=dosya.relative_to(KOK).as_posix(); s['kaynak']={x:a[x] for x in ('ad','yazar','lisans','lisans_url','sayfa')}
                 kullanilan.add(a['sayfa']); break
@@ -115,12 +127,11 @@ def hazirla(k,ad):
             if svg:
                 dosya=klasor/f'{i:02}.svg'; dosya.write_text(svg,encoding='utf-8')
                 s['gorsel']=dosya.relative_to(KOK).as_posix(); s['cizim']=True; print(f'sahne {i+1}: çizim hazır',flush=True)
-    # giriş ve kapanış boş kaldıysa videodaki en güçlü görselleri kullan
+    # giriş (hook) ve kapanış: videodaki en iyi dört görselden hareketli kolaj
     dolu=sorted((s for s in k['sahneler'] if s['gorsel']),key=lambda s:(bool(s.get('cizim')),s['sira']))
-    for s,y in ((k['kanca'],dolu[:1]),(k['kapanis'],dolu[1:2] or dolu[:1])):
-        if not s['gorsel'] and y:
-            s['gorsel']=y[0]['gorsel']
-            if y[0].get('cizim'): s['cizim']=True
+    for s,parca in ((k['kanca'],dolu[:4]),(k['kapanis'],dolu[4:8] if len(dolu)>=8 else dolu[:4])):
+        if parca:
+            s['gorsel']=parca[0]['gorsel']; s['kolaj']=[x['gorsel'] for x in parca]
     print(f"gerçek görsel bulunan sahne: {foto}/10, çizim: {sum(bool(s.get('cizim')) for s in k['sahneler'])}")
     return foto
 def kunye(k,sinir=2200):
