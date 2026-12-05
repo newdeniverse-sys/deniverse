@@ -28,6 +28,7 @@ jobs:
           path: |
             cikti/*.mp4
             cikti/*.txt
+            cikti/*.jpg
           if-no-files-found: error
           retention-days: 7
       - run: |
