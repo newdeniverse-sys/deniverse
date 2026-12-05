@@ -1,7 +1,6 @@
 # Kendi konunuzu alta ekleyebilirsiniz. Bekleyen konu yoksa sistem yenisini bulur.
 # yapıldı: Dünyanın en zehirli 10 bitkisi
 # yapıldı: Bilim: Sadece 1 saniyede insan vücudunda gerçekleşen inanılmaz 10 olay
-Bilim: Su altında alev almanızı sağlayacak şaşırtıcı 10 fizik kuralı
 İcatlar ve Teknoloji: Geleceği değiştiren ama unutulan 10 garip prototip
 İcatlar ve Teknoloji: Hiç elektrik harcamadan çalışan hayat kurtarıcı 10 tasarım
 Uzay: Astronotların uzayda yaşadığı vücut değişimlerini gösteren 10 gerçek
