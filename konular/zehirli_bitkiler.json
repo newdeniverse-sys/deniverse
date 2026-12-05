@@ -1,0 +1,18 @@
+{
+ "baslik": "Dünyanın en zehirli 10 bitkisi",
+ "kanca": {"ust": "DÜNYANIN EN ZEHİRLİ", "buyuk": "10 BİTKİSİ", "metin": "Bu bitkilerden biri şu an bahçende olabilir!", "model": "zakkum", "renk": "#ff3d6e"},
+ "sahneler": [
+  {"sira":10,"ad":"ZAKKUM","latin":"Nerium oleander","toksin":"Kalp glikozitleri","tehlike":6,"model":"zakkum","renk":"#ff5c9d","metin":"On numara, zakkum. Güzel çiçeklerinin ardında, kalbin ritmini bozan zehirler var."},
+  {"sira":9,"ad":"YÜKSÜK OTU","latin":"Digitalis purpurea","toksin":"Digitoksin","tehlike":6,"model":"yuksuk","renk":"#c86bff","metin":"Dokuz, yüksük otu. Kalp ilaçlarına ilham verdi ama yanlış miktarı ölümcül."},
+  {"sira":8,"ad":"GÜZELAVRAT OTU","latin":"Atropa belladonna","toksin":"Atropin","tehlike":7,"model":"belladonna","renk":"#8f6bff","metin":"Sekiz, güzelavrat otu. Parlak siyah meyveleri tatlıdır; birkaç tanesi bile öldürebilir."},
+  {"sira":7,"ad":"KURTBOĞAN","latin":"Aconitum napellus","toksin":"Akonitin","tehlike":8,"model":"kurtbogan","renk":"#4f7dff","metin":"Yedi, kurtboğan. Zehri deriden bile emilebilir. Sakın çıplak elle dokunma."},
+  {"sira":6,"ad":"PORSUK AĞACI","latin":"Taxus baccata","toksin":"Taksin","tehlike":8,"model":"porsuk","renk":"#2fd68a","metin":"Altı, porsuk ağacı. Tohumları ve yaprakları, kalbi aniden durdurabilir."},
+  {"sira":5,"ad":"BALDIRAN","latin":"Conium maculatum","toksin":"Koniin","tehlike":8,"model":"baldiran","renk":"#b8e04a","metin":"Beş, baldıran. Sokrates'i öldüren bu zehir, bilinç açıkken bedeni felç eder."},
+  {"sira":4,"ad":"MANŞİNEL","latin":"Hippomane mancinella","toksin":"Forbol esterleri","tehlike":9,"model":"mansinel","renk":"#35d6c8","metin":"Dört, manşinel ağacı. Yağmurda altında durursan, damlalar bile derini yakar."},
+  {"sira":3,"ad":"SU BALDIRANI","latin":"Cicuta virosa","toksin":"Sikutoksin","tehlike":9,"model":"subaldirani","renk":"#37b6ff","metin":"Üç, su baldıranı. Yenilebilir köklere benzer, ama şiddetli nöbetlere yol açar."},
+  {"sira":2,"ad":"HİNT YAĞI BİTKİSİ","latin":"Ricinus communis","toksin":"Risin","tehlike":10,"model":"hintyagi","renk":"#ff7a3d","metin":"İki, hint yağı bitkisi. Tohumlarındaki risin, hücrelerin protein üretimini durdurur."},
+  {"sira":1,"ad":"BONCUK OTU","latin":"Abrus precatorius","toksin":"Abrin","tehlike":10,"model":"boncuk","renk":"#ff2f3f","metin":"Ve bir numara, boncuk otu! Abrin, risinden bile güçlü. Çiğnenen tek tohum öldürebilir."}
+ ],
+ "kapanis": {"ust":"HANGİSİNİ","buyuk":"GÖRDÜN?","metin":"Sen hangisini gördün? Yorumlara yaz, takipte kal!","model":"boncuk","renk":"#ffd23f"},
+ "aciklama": "Dünyanın en zehirli 10 bitkisi 🌿☠️ Hangisini daha önce gördün? #bilgi #doğa #keşfet #shorts"
+}
