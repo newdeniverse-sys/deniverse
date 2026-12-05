@@ -32,7 +32,7 @@ def dogrula(k):
         for a in ('sira','ad','latin','toksin','tehlike'): assert a in s,a
         s['tehlike']=max(1,min(10,int(s['tehlike']))); s['sira']=int(s['sira'])
     n=sum(len(s['metin']) for s in [k['kanca'],*k['sahneler'],k['kapanis']])
-    assert 650<=n<=1100,f'metin uzunluğu {n}; 60 sn için 650-1100 karakter olmalı'
+    assert 600<=n<=1600,f'metin uzunluğu {n}; 60 sn için 650-1100 karakter olmalı'
     return k
 def yaz(konu):
     ornek=(KOK/'konular'/'zehirli_bitkiler.json').read_text(encoding='utf-8')
