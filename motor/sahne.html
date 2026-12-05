@@ -111,12 +111,31 @@ function captions(s,t){const ws=s.words;if(!ws.length)return;let groups=[],g=[];
  const pop=back((t-cur[0].s)/.18);out.save();out.translate(540,1390);out.scale(.82+.18*pop,.82+.18*pop);out.font='900 72px MontY';
  const up=cur.map(w=>w.w.toLocaleUpperCase('tr-TR')),sp=22;let wd=up.map(w=>out.measureText(w).width),tot=wd.reduce((a,b)=>a+b)+sp*(up.length-1),k=Math.min(1,900/tot);out.scale(k,k);let x=-tot/2;
  cur.forEach((w,i)=>{const on=t>=w.s&&(i==cur.length-1||t<cur[i+1].s);if(on)pill(x-12,-52,wd[i]+24,104,20,s.renk);txt(up[i],x,3,72,{al:'left',st:on?0:16,max:2000});x+=wd[i]+sp});out.restore()}
+const FOTO={};
+window.fotoYukle=()=>Promise.all(window.data.scenes.map(async s=>{if(s.foto&&!FOTO[s.foto]){const im=new Image();im.src=s.foto;await im.decode();FOTO[s.foto]=im}}));
+function kapla(im,x,y,w,h,z=1,px=0,py=0){const k=Math.max(w/im.width,h/im.height)*z,iw=im.width*k,ih=im.height*k;out.drawImage(im,x+(w-iw)*(.5+px),y+(h-ih)*(.5+py),iw,ih)}
+const BULANIK=new Map();   // bulanık zemin bir kez hazırlanır (her karede bulanıklaştırmak çok yavaş)
+function bulanik(im){let c=BULANIK.get(im);if(!c){c=document.createElement('canvas');c.width=360;c.height=640;const x=c.getContext('2d'),k=Math.max(360/im.width,640/im.height)*1.2;x.filter='blur(13px) brightness(.42) saturate(1.25)';x.drawImage(im,180-im.width*k/2,320-im.height*k/2,im.width*k,im.height*k);BULANIK.set(im,c)}return c}
+// gerçek görsel sahnesi: bulanık dolgu zemin + hareketli çerçeve; görsel yoksa büyük bilgi kartı
+function fotoSahne(s,i,t){const im=FOTO[s.foto],p=cl(t/s.dur),yon=i%2?1:-1;
+ if(!im){const a=back((t-.2)/.5);out.save();out.translate(540,900);out.scale(a,a);pill(-440,-270,880,540,48,'rgba(8,10,20,.62)',s.renk);
+  if(s.sira){txt('#'+s.sira,0,-130,150,{c:s.renk,max:800});txt(String(s.toksin).toLocaleUpperCase('tr-TR'),0,70,92,{max:800});txt(s.latin,0,180,40,{w:600,c:'#cfd6e6',max:780})}else txt('?',0,0,330,{c:s.renk});out.restore();return}
+ const bz=bulanik(im);kapla(bz,0,0,W,H,1.02+.05*p);
+ const giris=back((t-.05)/.5),oran=im.width/im.height;let w=1000,h=Math.max(620,Math.min(820,w/oran));const x=540-w/2,y=915-h/2;
+ out.save();out.translate(540,915);out.scale(.9+.1*giris,.9+.1*giris);out.rotate((1-giris)*.05*yon);out.translate(-540,-915);
+ out.shadowColor=s.renk;out.shadowBlur=60;pill(x,y,w,h,40,'#0a0c16');out.shadowBlur=0;
+ out.beginPath();out.roundRect(x,y,w,h,40);out.clip();
+ const fark=Math.abs(Math.log(oran/(w/h)));
+ if(fark<.45)kapla(im,x,y,w,h,1.04+.14*p,yon*(p-.5)*.5,-(p-.5)*.25);
+ else{kapla(bz,x,y,w,h,1.1);const k=Math.min(w/im.width,h/im.height)*(1+.07*p);out.drawImage(im,540-im.width*k/2+yon*(p-.5)*30,915-im.height*k/2,im.width*k,im.height*k)}
+ const g=out.createLinearGradient(x+w*(p*2.4-.7),y,x+w*(p*2.4-.4),y+h);g.addColorStop(0,'rgba(255,255,255,0)');g.addColorStop(.5,'rgba(255,255,255,.10)');g.addColorStop(1,'rgba(255,255,255,0)');out.fillStyle=g;out.fillRect(x,y,w,h);
+ out.restore();out.save();out.beginPath();out.roundRect(x,y,w,h,40);out.strokeStyle=s.renk;out.lineWidth=6;out.globalAlpha=eo(t/.4);out.stroke();out.restore()}
 window.draw=function(i,t,total,gt){const s=window.data.scenes[i],col=hex(s.renk),p=t/s.dur;
  const m=mesh(s.model,s.renk,s.parcalar);gl.viewport(0,0,GW,GH);gl.disable(gl.DEPTH_TEST);gl.useProgram(bg);gl.uniform3fv(gl.getUniformLocation(bg,'col'),col);gl.uniform1f(gl.getUniformLocation(bg,'t'),gt);gl.bindVertexArray(null);gl.drawArrays(gl.TRIANGLES,0,3);
- gl.enable(gl.DEPTH_TEST);gl.clear(gl.DEPTH_BUFFER_BIT);gl.useProgram(pr);const u=n=>gl.getUniformLocation(pr,n);
+ const gercek=s.gorsel!==undefined;gl.enable(gl.DEPTH_TEST);gl.clear(gl.DEPTH_BUFFER_BIT);gl.useProgram(pr);const u=n=>gl.getUniformLocation(pr,n);
  const camz=8.3-1.0*eo(t/1.1)-.55*p+(s.sira==1?.15*Math.sin(t*9)*Math.exp(-t*3):0);
- gl.uniform3fv(u('col'),col);gl.uniform1f(u('t'),t+(i==0?.7:.12));gl.uniform1f(u('rot'),-.55+t*.24+(1-eo(t/.8))*-1.9);gl.uniform1f(u('scale'),.98);gl.uniform1f(u('camz'),camz);gl.bindVertexArray(m.vao);gl.drawArrays(gl.TRIANGLES,0,m.n);
- out.drawImage(gc,0,0,W,H);
+ gl.uniform3fv(u('col'),col);gl.uniform1f(u('t'),t+(i==0?.7:.12));gl.uniform1f(u('rot'),-.55+t*.24+(1-eo(t/.8))*-1.9);gl.uniform1f(u('scale'),.98);gl.uniform1f(u('camz'),camz);gl.bindVertexArray(m.vao);if(!gercek)gl.drawArrays(gl.TRIANGLES,0,m.n);
+ out.drawImage(gc,0,0,W,H);if(gercek)fotoSahne(s,i,t);
  let g=out.createLinearGradient(0,0,0,620);g.addColorStop(0,'rgba(3,4,10,.85)');g.addColorStop(1,'rgba(3,4,10,0)');out.fillStyle=g;out.fillRect(0,0,W,620);
  g=out.createLinearGradient(0,1230,0,H);g.addColorStop(0,'rgba(3,4,10,0)');g.addColorStop(.5,'rgba(3,4,10,.7)');g.addColorStop(1,'rgba(3,4,10,.92)');out.fillStyle=g;out.fillRect(0,1230,W,690);
  if(s.sira){const a=back((t-.05)/.45);out.save();out.globalAlpha=.16*eo(t/.3);txt(String(s.sira),540,700+20*Math.sin(t),0.1);out.restore();
