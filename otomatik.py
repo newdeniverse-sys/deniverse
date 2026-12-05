@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Kuyruktaki sıradaki konuyu alır, senaryoyu Gemini ile yazdırır, videoyu üretir.
 Ortam: GOOGLE_TTS_API_KEY, GEMINI_API_KEY   (isteğe bağlı: GEMINI_MODEL)"""
-import os, re, sys, json, random, pathlib, subprocess, requests
+import os, re, sys, json, time, random, pathlib, subprocess, requests
 KOK=pathlib.Path(__file__).resolve().parent
 MODELLER='zakkum yuksuk belladonna kurtbogan porsuk baldiran subaldirani mansinel hintyagi boncuk mantar kristal gezegen'.split()
 def sayi(v,a,b): return max(a,min(b,float(v)))
@@ -40,20 +40,51 @@ def yaz(konu):
 Yalnızca JSON döndür; yapı örnekle aynı olsun, ek olarak üst düzeyde "etiket" (bilgi rozetinin başlığı) ve "olcek" (10 üzerinden puanın adı) ver.
 "latin" kısa alt başlık, "toksin" rozetin değeri, "tehlike" 1-10 puan. İlk cümle güçlü bir kanca olsun, 10'dan 1'e say, sonda yorum sorusu sor.
 Yalnızca güvenilir kaynaklarla doğrulanabilen bilgiler kullan; abartma, zarar vermeye yarayacak doz veya hazırlama bilgisi verme.
-3D MODEL: kanca, kapanış ve her sahne için "model" yerine "parcalar" dizisi ver: sahnede anlatılan nesneyi tanınır biçimde canlandıran 15-60 parça.
+Şimdilik 3D model üretme; "model" alanlarını örnekteki gibi bırak.
+Örnek:\n{ornek}"""
+    k=gemini(istem)
+    dogrula(json.loads(json.dumps(k)))      # önce metni denetle
+    modelle(k)
+    return dogrula(k)
+TARIF='''3D MODEL: her sahne için sahnede anlatılan nesneyi tanınır biçimde canlandıran 15-40 parçalık bir dizi ver.
 Koordinatlar: x ve z -1.2..1.2, y yukarı; zemin y=-1.5, tepe y=1.8; model zemine otursun ve alanı doldursun. Her parçada "renk" (#rrggbb).
 Parça tipleri: {{"tip":"kure","p":[x,y,z],"r":0.3,"olcek":[1,1,1]}}, {{"tip":"tup","noktalar":[[x,y,z],[x,y,z],[x,y,z]],"r0":0.1,"r1":0.05}} (r1 küçükse koni/sivri uç),
 {{"tip":"kutu","p":[x,y,z],"boyut":[g,y,d]}}, {{"tip":"halka","p":[x,y,z],"r":0.8,"kalinlik":0.03,"egim":0.3}}, {{"tip":"yaprak","p":[x,y,z],"yon":[1,0.3,0],"boy":0.6,"en":0.15}} (yaprak, kanat, yüzgeç).
-Aşağıdaki örnek yalnızca yapı içindir; konusunu kopyalama.
-Örnek:\n{ornek}"""
-    return dogrula(gemini(istem))
-def gemini(istem):
-    m=os.getenv('GEMINI_MODEL','gemini-flash-latest')
-    r=requests.post(f'https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent',timeout=180,
-        headers={'x-goog-api-key':os.environ['GEMINI_API_KEY']},
-        json={'contents':[{'parts':[{'text':istem}]}],'generationConfig':{'responseMimeType':'application/json'}})
-    r.raise_for_status()
-    return json.loads(r.json()['candidates'][0]['content']['parts'][0]['text'])
+'''.replace('{{','{').replace('}}','}')
+def modelle(k):
+    """Modeller üçerli gruplar hâlinde istenir; bir grup olmazsa o sahneler hazır modelle kalır."""
+    liste=[k['kanca'],*k['sahneler'],k['kapanis']]
+    for i in range(0,len(liste),3):
+        grup=liste[i:i+3]
+        anlat=json.dumps([{'sahne':s.get('ad',k['baslik']),'metin':s['metin']} for s in grup],ensure_ascii=False)
+        for deneme in range(2):
+            try:
+                c=gemini(f'{TARIF}\nKonu: {k["baslik"]}\nSahneler: {anlat}\nYalnızca {{"modeller":[[parça,...],...]}} biçiminde JSON döndür; sahne sayısı kadar dizi, aynı sırada.')['modeller']
+                assert len(c)==len(grup),'model sayısı uyuşmuyor'
+                hazir=[[parca(q) for q in m[:60]] for m in c]
+                assert all(len(m)>=6 for m in hazir),'model çok az parçalı'
+                for s,m in zip(grup,hazir): s['parcalar']=m
+                print(f'3D modeller hazır: {i+len(grup)}/{len(liste)}',flush=True); break
+            except (AssertionError,KeyError,ValueError,TypeError) as e: print('model grubu reddedildi:',e,flush=True)
+        else:
+            for s in grup: s['model']='kristal'; s.pop('parcalar',None)
+def gemini(istem,hafif=False):
+    """Zaman aşımı, yoğunluk (429/5xx) ve bozuk yanıtta bekleyip yeniden dener; yedek modele geçer."""
+    ana=os.getenv('GEMINI_MODEL') or 'gemini-flash-latest'; yedek='gemini-flash-lite-latest'
+    sira=[yedek,ana,yedek,ana,yedek] if hafif else [ana,ana,yedek,ana,yedek]
+    son=''
+    for i,m in enumerate(sira):
+        try:
+            r=requests.post(f'https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent',timeout=(30,300),
+                headers={'x-goog-api-key':os.environ['GEMINI_API_KEY']},
+                json={'contents':[{'parts':[{'text':istem}]}],'generationConfig':{'responseMimeType':'application/json'}})
+            if r.status_code in (400,401,403): sys.exit(f'Gemini isteği reddedildi ({r.status_code}): {r.text[:400]}')
+            if not r.ok: raise ValueError(f'HTTP {r.status_code}: {r.text[:200]}')
+            return json.loads(''.join(p.get('text','') for p in r.json()['candidates'][0]['content']['parts'] if not p.get('thought')))
+        except (requests.RequestException,ValueError,KeyError,IndexError) as e:
+            son=f'{type(e).__name__}: {str(e)[:200]}'; print(f'Gemini denemesi {i+1}/{len(sira)} ({m}) başarısız: {son}',flush=True)
+            if i+1<len(sira): time.sleep(15*(i+1))
+    sys.exit('Gemini yanıt vermedi. Son hata: '+son)
 ALANLAR=['uzay','derin deniz','hayvanlar','tarihin gizemleri','insan vücudu','icatlar ve teknoloji','coğrafya','mimari','arkeoloji','doğa olayları','bitkiler','bilim']
 def kokler(b):
     atla={'dünyanın','dünyadaki','tarihin','tarihteki'}
@@ -68,7 +99,7 @@ def konu_ekle(satirlar):
         alan=random.sample(ALANLAR,6)
         yeni=gemini(f'Türkçe, kısa videoda çok merak uyandıracak, birbirinden tamamen farklı 12 "10 ..." liste başlığı üret. Alanlar: {", ".join(alan)}; her alandan en çok 2 tane. '
             'Somut, şaşırtıcı ve doğrulanabilir olsun; siyaset, din, şiddet ayrıntısı ve tehlikeli tarif olmasın. Şunlara benzeyen konu verme: '
-            +json.dumps((eski+ekle)[-300:],ensure_ascii=False)+' Yalnızca JSON metin dizisi döndür.')
+            +json.dumps((eski+ekle)[-300:],ensure_ascii=False)+' Yalnızca JSON metin dizisi döndür.',hafif=True)
         for y in yeni:
             y=' '.join(str(y).split())
             if y and not any(benzer(y,e) for e in eski+ekle): ekle.append(y)
@@ -86,10 +117,11 @@ def main():
         if not yol.exists():
             for deneme in range(3):
                 try: k=yaz(konu); break
-                except (AssertionError,KeyError,ValueError) as e: print('senaryo reddedildi:',e)
+                except (AssertionError,KeyError,ValueError,TypeError) as e: print('senaryo reddedildi:',e,flush=True)
             else: sys.exit('3 denemede geçerli senaryo üretilemedi')
             yol.write_text(json.dumps(k,ensure_ascii=False,indent=1),encoding='utf-8')
         subprocess.run([sys.executable,str(KOK/'uret.py'),str(yol)],check=True)
+        (KOK/'cikti').mkdir(exist_ok=True); (KOK/'cikti'/'son.txt').write_text(ad,encoding='utf-8')
         satirlar[i]='# yapıldı: '+konu
         kuyruk.write_text('\n'.join(satirlar)+'\n',encoding='utf-8'); return
 if __name__=='__main__': main()
