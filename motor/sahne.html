@@ -129,7 +129,8 @@ function fotoSahne(s,i,t){const im=FOTO[s.foto],p=cl(t/s.dur),yon=i%2?1:-1;
  if(fark<.45)kapla(im,x,y,w,h,1.04+.14*p,yon*(p-.5)*.5,-(p-.5)*.25);
  else{kapla(bz,x,y,w,h,1.1);const k=Math.min(w/im.width,h/im.height)*(1+.07*p);out.drawImage(im,540-im.width*k/2+yon*(p-.5)*30,915-im.height*k/2,im.width*k,im.height*k)}
  const g=out.createLinearGradient(x+w*(p*2.4-.7),y,x+w*(p*2.4-.4),y+h);g.addColorStop(0,'rgba(255,255,255,0)');g.addColorStop(.5,'rgba(255,255,255,.10)');g.addColorStop(1,'rgba(255,255,255,0)');out.fillStyle=g;out.fillRect(x,y,w,h);
- out.restore();out.save();out.beginPath();out.roundRect(x,y,w,h,40);out.strokeStyle=s.renk;out.lineWidth=6;out.globalAlpha=eo(t/.4);out.stroke();out.restore()}
+ out.restore();if(s.cizim){pill(x+w-310,y+h-72,290,52,26,'rgba(5,6,13,.75)');txt('TEMSİLİ ÇİZİM',x+w-165,y+h-45,26,{w:800,max:260})}
+ out.save();out.beginPath();out.roundRect(x,y,w,h,40);out.strokeStyle=s.renk;out.lineWidth=6;out.globalAlpha=eo(t/.4);out.stroke();out.restore()}
 window.draw=function(i,t,total,gt){const s=window.data.scenes[i],col=hex(s.renk),p=t/s.dur;
  const m=mesh(s.model,s.renk,s.parcalar);gl.viewport(0,0,GW,GH);gl.disable(gl.DEPTH_TEST);gl.useProgram(bg);gl.uniform3fv(gl.getUniformLocation(bg,'col'),col);gl.uniform1f(gl.getUniformLocation(bg,'t'),gt);gl.bindVertexArray(null);gl.drawArrays(gl.TRIANGLES,0,3);
  const gercek=s.gorsel!==undefined;gl.enable(gl.DEPTH_TEST);gl.clear(gl.DEPTH_BUFFER_BIT);gl.useProgram(pr);const u=n=>gl.getUniformLocation(pr,n);
