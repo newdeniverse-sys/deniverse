@@ -7,99 +7,58 @@
   "buyuk": "HAYAT KURTARAN",
   "metin": "Sadece fizik ve deha ile çalışan 10 harika tasarım!",
   "model": "kristal",
-  "renk": "#ff3d6e",
-  "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/00.jpg",
-  "kaynak": {
-   "ad": "Coast Guard aviation survival technicians prepare emergency medical gear and supplies for missions at Air Station Kodiak, Alaska 140821-G-FO900-055",
-   "yazar": "Tracey Mertens",
-   "lisans": "Public domain",
-   "lisans_url": "",
-   "sayfa": "https://commons.wikimedia.org/?curid=40622116"
-  }
+  "renk": "#ff3d6e"
  },
  "sahneler": [
   {
    "sira": 10,
-   "ad": "ZEBRA BUZDOLABI",
-   "latin": "Zebra pot",
+   "ad": "ZEER BUZDOLABI",
+   "latin": "Zeer pot",
    "toksin": "Buharlaşma",
    "tehlike": 8,
    "model": "kristal",
    "renk": "#ff5c9d",
-   "metin": "On numara, iki iç içe toprak kap. Su buharlaşır, elektrik olmadan sebzeyi soğutur.",
-   "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/01.jpg",
-   "kaynak": {
-    "ad": "Pot van rood aardewerk, zeer gebarsten, BK-14620",
-    "yazar": "Rijksmuseum",
-    "lisans": "CC0",
-    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "sayfa": "https://commons.wikimedia.org/?curid=83290466"
-   }
+   "metin": "On numara, Zeer buzdolabı. İç içe iki toprak kapta su buharlaşır, sebzeler serin kalır."
   },
   {
    "sira": 9,
-   "ad": "QDRUIN SU FİLTRESİ",
-   "latin": "LifeStraw",
+   "ad": "PİPET SU FİLTRESİ",
+   "latin": "Filter straw",
    "toksin": "Mikrofiltrasyon",
    "tehlike": 9,
    "model": "kristal",
    "renk": "#c86bff",
-   "metin": "Dokuz, pipet filtre. Kirli suyu anında içilebilir hale getirir, pil gerektirmez.",
-   "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/02.jpg",
-   "kaynak": {
-    "ad": "LifeStraw personal water filter - DPLA - 374dc5584ddc70a738ffbc414260a3bd",
-    "yazar": "Vestergaard Frandsen",
-    "lisans": "Public domain",
-    "lisans_url": "",
-    "sayfa": "https://commons.wikimedia.org/?curid=123785555"
-   }
+   "metin": "Dokuz, pipet filtre. Pil olmadan sudaki bakteri ve parazitlerin çoğunu süzer."
   },
   {
    "sira": 8,
-   "ad": "KIRMIZI ÇÖMLEK FIRINI",
+   "ad": "ROKET SOBA",
    "latin": "Rocket stove",
    "toksin": "Isı yalıtımı",
    "tehlike": 7,
    "model": "kristal",
    "renk": "#8f6bff",
-   "metin": "Sekiz, roket soba. Az odunla yüksek ısı üretir, dumanı en aza indirir.",
-   "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/03.jpg",
-   "kaynak": {
-    "ad": "Rocket stove (5268651780)",
-    "yazar": "SuSanA Secretariat",
-    "lisans": "CC BY 2.0",
-    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
-    "sayfa": "https://commons.wikimedia.org/?curid=36531638"
-   }
+   "metin": "Sekiz, roket soba. Az odunla yüksek ısı üretir ve dumanı azaltır."
   },
   {
    "sira": 7,
-   "ad": "GÜNEŞ SU ISITICISI",
+   "ad": "GÜNEŞ SU TORBASI",
    "latin": "Solar water bag",
    "toksin": "Sera etkisi",
    "tehlike": 6,
    "model": "kristal",
    "renk": "#4f7dff",
-   "metin": "Yedi, güneş torbası. Suyu sadece güneşle ısıtır, kampta hayat kurtarır.",
-   "gorsel": ""
+   "metin": "Yedi, güneş torbası. Suyu yalnızca güneşle ısıtır, kampta işe yarar."
   },
   {
    "sira": 6,
-   "ad": "İP KONTROLLÜ POMPA",
+   "ad": "İPLİ SU POMPASI",
    "latin": "Rope pump",
-   "toksin": "Basınç farkı",
+   "toksin": "Mekanik taşıma",
    "tehlike": 8,
    "model": "kristal",
    "renk": "#2fd68a",
-   "metin": "Altı, ip pompa. Kuyudan kol gücüyle su çeker, mekanizması çok basittir.",
-   "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/05.jpg",
-   "kaynak": {
-    "ad": "Pompe à main à chapelet fabr Frères Sauzay Fraiture Tinlot (B)",
-    "yazar": "Eebie",
-    "lisans": "CC BY 4.0",
-    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-    "sayfa": "https://commons.wikimedia.org/?curid=149789662"
-   }
+   "metin": "Altı, ipli pompa. Kol gücüyle dönen ip, kuyudaki suyu yukarı taşır."
   },
   {
    "sira": 5,
@@ -109,26 +68,17 @@
    "tehlike": 8,
    "model": "kristal",
    "renk": "#b8e04a",
-   "metin": "Beş, kum filtresi. Bakterileri kum tabakasıyla tutar, temiz su sağlar.",
-   "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/06.jpg",
-   "kaynak": {
-    "ad": "Pacific Partnership 2013 130723-N-HA376-069",
-    "yazar": "Petty Officer 1st Class Lowell Whitman",
-    "lisans": "Public domain",
-    "lisans_url": "",
-    "sayfa": "https://commons.wikimedia.org/?curid=39865342"
-   }
+   "metin": "Beş, kum filtresi. Sudaki mikropları büyük ölçüde azaltır; yine de dezenfekte edin."
   },
   {
    "sira": 4,
-   "ad": "HAVA SUYUKU",
-   "latin": "Atmospheric trap",
-   "toksin": "Yoğunlaşma",
+   "ad": "SİS TOPLAYICI",
+   "latin": "Fog collector",
+   "toksin": "Damla toplama",
    "tehlike": 7,
    "model": "kristal",
    "renk": "#35d6c8",
-   "metin": "Dört, sis toplayıcı. Havadaki nemi damıtarak içme suyuna dönüştürür.",
-   "gorsel": ""
+   "metin": "Dört, sis toplayıcı. Ağına takılan sis damlalarını biriktirip su toplar."
   },
   {
    "sira": 3,
@@ -138,51 +88,27 @@
    "tehlike": 9,
    "model": "kristal",
    "renk": "#37b6ff",
-   "metin": "Üç, uzay battaniyesi. Vücut ısısının yüzde doksanını geri yansıtır.",
-   "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/08.jpg",
-   "kaynak": {
-    "ad": "Discarded thermal blankets",
-    "yazar": "Mark Zastrow from Boston, USA",
-    "lisans": "CC BY 2.0",
-    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
-    "sayfa": "https://commons.wikimedia.org/?curid=25641702"
-   }
+   "metin": "Üç, uzay battaniyesi. Vücudun yaydığı ısının büyük kısmını geri yansıtır."
   },
   {
    "sira": 2,
-   "ad": "AYNALI OCAK",
+   "ad": "AYNALI GÜNEŞ OCAĞI",
    "latin": "Solar cooker",
    "toksin": "Parabolik odak",
    "tehlike": 7,
    "model": "kristal",
    "renk": "#ff7a3d",
-   "metin": "İki, güneş ocağı. Güneş ışığını odaklayarak elektrik olmadan yemek pişirir.",
-   "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/09.jpg",
-   "kaynak": {
-    "ad": "SM70 portable evacuated tube solar cooker at Porthtowan Beach, Cornwall, UK, in 2015",
-    "yazar": "OxfordDave",
-    "lisans": "CC0",
-    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "sayfa": "https://commons.wikimedia.org/?curid=163287760"
-   }
+   "metin": "İki, güneş ocağı. Güneş ışığını odaklar ve ateşsiz yemek pişirir."
   },
   {
    "sira": 1,
-   "ad": "DUMANSIZ OCAK",
+   "ad": "EKOLOJİK OCAK",
    "latin": "Eco stove",
    "toksin": "İkincil yanma",
    "tehlike": 9,
    "model": "kristal",
    "renk": "#ff2f3f",
-   "metin": "Ve bir numara, eksoylu ocak! Gaz salınımını keser, zehirlenmeleri önler.",
-   "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/10.jpg",
-   "kaynak": {
-    "ad": "Biogas cooker at Gachoire Girls High School (3503743373)",
-    "yazar": "SuSanA Secretariat",
-    "lisans": "CC BY 2.0",
-    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
-    "sayfa": "https://commons.wikimedia.org/?curid=36541534"
-   }
+   "metin": "Ve bir numara, ekolojik ocak! Dumanı azaltır ama yine iyi havalandırma ister."
   }
  ],
  "kapanis": {
@@ -190,15 +116,7 @@
   "buyuk": "BEĞENDİN?",
   "metin": "Sen en çok hangi tasarımı beğendin? Yorumlara yaz!",
   "model": "kristal",
-  "renk": "#ffd23f",
-  "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_hic_elektrik_harcamadan_cali/11.jpg",
-  "kaynak": {
-   "ad": "Escape ^ Evasion Survival Kit - Flickr - The Central Intelligence Agency",
-   "yazar": "The Central Intelligence Agency",
-   "lisans": "Public domain",
-   "lisans_url": "",
-   "sayfa": "https://commons.wikimedia.org/?curid=29196063"
-  }
+  "renk": "#ffd23f"
  },
  "aciklama": "Elektriksiz çalışan hayat kurtarıcı 10 tasarım 💡🌿 Hangisini biliyordun? #teknoloji #icatlar #bilgi #shorts"
 }
