@@ -112,12 +112,19 @@ function captions(s,t){const ws=s.words;if(!ws.length)return;let groups=[],g=[];
  const up=cur.map(w=>w.w.toLocaleUpperCase('tr-TR')),sp=22;let wd=up.map(w=>out.measureText(w).width),tot=wd.reduce((a,b)=>a+b)+sp*(up.length-1),k=Math.min(1,900/tot);out.scale(k,k);let x=-tot/2;
  cur.forEach((w,i)=>{const on=t>=w.s&&(i==cur.length-1||t<cur[i+1].s);if(on)pill(x-12,-52,wd[i]+24,104,20,s.renk);txt(up[i],x,3,72,{al:'left',st:on?0:16,max:2000});x+=wd[i]+sp});out.restore()}
 const FOTO={};
-window.fotoYukle=()=>Promise.all(window.data.scenes.map(async s=>{if(s.foto&&!FOTO[s.foto]){const im=new Image();im.src=s.foto;await im.decode();FOTO[s.foto]=im}}));
+window.fotoYukle=()=>Promise.all(window.data.scenes.flatMap(s=>[s.foto,...(s.kolajfoto||[])]).filter(Boolean).map(async u=>{if(!FOTO[u]){const im=new Image();im.src=u;FOTO[u]=im}await FOTO[u].decode()}));
+// giriş/kapanış kancası: görseller hızla, tek tek patlayarak gelir; ortada soru işareti
+function kolaj(s,t){const L=s.kolajfoto.map(u=>FOTO[u]),n=L.length;kapla(bulanik(L[0]),0,0,W,H,1.03);
+ const yer=n>=4?[[40,505,492,402],[548,505,492,402],[40,923,492,402],[548,923,492,402]]:n==3?[[40,505,1000,402],[40,923,492,402],[548,923,492,402]]:n==2?[[40,505,1000,402],[40,923,1000,402]]:[[40,505,1000,820]];
+ L.slice(0,yer.length).forEach((im,j)=>{const a=back((t-.02-j*.16)/.34);if(a<=0)return;const[x,y,w,h]=yer[j];out.save();out.translate(x+w/2,y+h/2);out.scale(a,a);out.rotate((1-a)*(j%2?.25:-.25));out.translate(-x-w/2,-y-h/2);
+  out.shadowColor=s.renk;out.shadowBlur=34;pill(x,y,w,h,32,'#0a0c16');out.shadowBlur=0;out.save();out.beginPath();out.roundRect(x,y,w,h,32);out.clip();kapla(im,x,y,w,h,1.06+.22*cl(t/s.dur));out.restore();
+  out.beginPath();out.roundRect(x,y,w,h,32);out.strokeStyle='#fff';out.lineWidth=6;out.stroke();out.restore()});
+ if(n>=4){const q=back((t-.75)/.35);if(q>0){out.save();out.translate(540,915);const z=q*(1+.07*Math.sin(t*8));out.scale(z,z);pill(-92,-92,184,184,92,s.renk);txt('?',0,8,130);out.restore()}}}
 function kapla(im,x,y,w,h,z=1,px=0,py=0){const k=Math.max(w/im.width,h/im.height)*z,iw=im.width*k,ih=im.height*k;out.drawImage(im,x+(w-iw)*(.5+px),y+(h-ih)*(.5+py),iw,ih)}
 const BULANIK=new Map();   // bulanık zemin bir kez hazırlanır (her karede bulanıklaştırmak çok yavaş)
 function bulanik(im){let c=BULANIK.get(im);if(!c){c=document.createElement('canvas');c.width=360;c.height=640;const x=c.getContext('2d'),k=Math.max(360/im.width,640/im.height)*1.2;x.filter='blur(13px) brightness(.42) saturate(1.25)';x.drawImage(im,180-im.width*k/2,320-im.height*k/2,im.width*k,im.height*k);BULANIK.set(im,c)}return c}
 // gerçek görsel sahnesi: bulanık dolgu zemin + hareketli çerçeve; görsel yoksa büyük bilgi kartı
-function fotoSahne(s,i,t){const im=FOTO[s.foto],p=cl(t/s.dur),yon=i%2?1:-1;
+function fotoSahne(s,i,t){if(s.kolajfoto&&s.kolajfoto.length){kolaj(s,t);return}const im=FOTO[s.foto],p=cl(t/s.dur),yon=i%2?1:-1;
  if(!im){const a=back((t-.2)/.5);out.save();out.translate(540,900);out.scale(a,a);pill(-440,-270,880,540,48,'rgba(8,10,20,.62)',s.renk);
   if(s.sira){txt('#'+s.sira,0,-130,150,{c:s.renk,max:800});txt(String(s.toksin).toLocaleUpperCase('tr-TR'),0,70,92,{max:800});txt(s.latin,0,180,40,{w:600,c:'#cfd6e6',max:780})}else txt('?',0,0,330,{c:s.renk});out.restore();return}
  const bz=bulanik(im);kapla(bz,0,0,W,H,1.02+.05*p);
