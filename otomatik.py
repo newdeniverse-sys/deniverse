@@ -54,7 +54,7 @@ def yaz(konu):
     ornek=(KOK/'konular'/'zehirli_bitkiler.json').read_text(encoding='utf-8')
     istem=f"""Türkçe, merak uyandıran, 60 saniyelik dikey bilgi videosu senaryosu yaz. Konu: {konu}
 Yalnızca JSON döndür; yapı örnekle aynı olsun, ek olarak üst düzeyde "etiket" (bilgi rozetinin başlığı) ve "olcek" (10 üzerinden puanın adı) ver.
-"latin" kısa alt başlık, "toksin" rozetin değeri, "tehlike" 1-10 puan. İlk cümle güçlü bir kanca olsun, 10'dan 1'e say, sonda yorum sorusu sor.
+"latin" kısa alt başlık, "toksin" rozetin değeri, "tehlike" 1-10 puan. İlk cümle güçlü bir kanca olsun, 10'dan 1'e say. Kapanış cümlesi kısa bir yorum sorusu ve ardından doğal bir abone çağrısı içersin (örneğin "Hangisi şaşırttı? Daha fazlası için takip et!"); çağrıyı her videoda biraz farklı kelimelerle yaz, "abone ol" yerine "takip et" tercih et.
 UZUNLUK SINIRI (çok önemli): kanca en çok 60, her sahne "metin"i en çok 80, kapanış en çok 70 karakter; tüm metinlerin toplamı en çok 950 karakter.
 Yalnızca güvenilir kaynaklarla doğrulanabilen bilgiler kullan; abartma, zarar vermeye yarayacak doz veya hazırlama bilgisi verme.
 Şimdilik 3D model üretme; "model" alanlarını örnekteki gibi bırak.
