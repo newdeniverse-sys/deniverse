@@ -106,7 +106,7 @@ def hazirla(k,ad):
     kullanilan=set(); liste=otomatik.metinler(k)
     for i,s in enumerate(liste):
         s['gorsel']=''; s.pop('kolaj',None); s.pop('kaynak',None); s.pop('cizim',None); s.pop('parcalar',None); s['model']='kristal'
-        if s is k['kanca'] or s is k['kapanis'] or s.get('ciz'): continue   # giriş/kapanış kolaj olur; 'ciz' sahnesi çizilir
+        if s is k['kanca'] or s is k['kapanis'] or s.get('ciz') or s.get('hazir'): continue   # giriş/kapanış kolaj olur; 'ciz' sahnesi çizilir
         ozel=s.get('ara')
         for q in (ozel or ar[i]):
             try:
@@ -123,7 +123,8 @@ def hazirla(k,ad):
     if foto>=5:   # konu üretilecekse eksik sahneleri çizimle tamamla
         for i,s in enumerate(liste):
             if s['gorsel'] or s not in k['sahneler']: continue
-            svg=ciz(s,k['baslik'])
+            h=KOK/s['hazir'] if s.get('hazir') else None
+            svg=temiz_svg(h.read_text(encoding='utf-8')) if h and h.exists() else ciz(s,k['baslik'])
             if svg:
                 dosya=klasor/f'{i:02}.svg'; dosya.write_text(svg,encoding='utf-8')
                 s['gorsel']=dosya.relative_to(KOK).as_posix(); s['cizim']=True; print(f'sahne {i+1}: çizim hazır',flush=True)
