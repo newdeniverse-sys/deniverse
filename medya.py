@@ -123,7 +123,11 @@ def hazirla(k,ad):
     if foto>=5:   # konu üretilecekse eksik sahneleri çizimle tamamla
         for i,s in enumerate(liste):
             if s['gorsel'] or s not in k['sahneler']: continue
-            h=KOK/s['hazir'] if s.get('hazir') else None
+            h=None
+            if s.get('hazir'):
+                ad_=pathlib.Path(s['hazir']).name
+                for yol in (KOK/s['hazir'],KOK/'konular'/ad_,KOK/ad_,KOK/'konular'/'cizim'/ad_):
+                    if yol.exists(): h=yol; break
             svg=temiz_svg(h.read_text(encoding='utf-8')) if h and h.exists() else ciz(s,k['baslik'])
             if svg:
                 dosya=klasor/f'{i:02}.svg'; dosya.write_text(svg,encoding='utf-8')
