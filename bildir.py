@@ -4,7 +4,9 @@ tur=sys.argv[1] if len(sys.argv)>1 else 'basari'
 tok=os.environ.get('TELEGRAM_BOT_TOKEN'); sohbet=os.environ.get('TELEGRAM_CHAT_ID')
 if not tok or not sohbet: print('Telegram ayarlı değil, bildirim atlandı'); sys.exit(0)
 run=f"https://github.com/{os.environ.get('GITHUB_REPOSITORY','')}/actions/runs/{os.environ.get('GITHUB_RUN_ID','')}"
-if tur=='hata':
+ozel=sys.argv[2] if len(sys.argv)>2 else None
+if ozel: msg=ozel
+elif tur=='hata':
     msg='❌ Video üretimi/yüklemesi HATA verdi.\nGünlük: '+run
 else:
     baslik=''
