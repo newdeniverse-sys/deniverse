@@ -143,6 +143,6 @@ def kunye(k,sinir=2200):
     """Açıklamaya eklenecek kaynak ve lisans listesi."""
     ks=[s['kaynak'] for s in otomatik.metinler(k) if s.get('kaynak')]
     if not ks: return ''
-    satir=[f"• {x['yazar'][:30]} ({x['lisans']}) {x['sayfa']}" for x in ks]
+    satir=list(dict.fromkeys(f"• {x['yazar'][:30]} ({x['lisans']}) {x['sayfa']}" for x in ks))   # aynı kaynak tekrarlanmaz
     lis=sorted({f"{x['lisans']}: {x['lisans_url']}" for x in ks if x['lisans_url'] and x['lisans'].lower().startswith('cc')})
-    return '\n'.join(['Görseller: Wikimedia Commons (kırpılmış ve hareketlendirilmiştir)',*satir,*lis]).replace('<','').replace('>','')[:sinir]
+    return '\n'.join(['Görseller: Wikimedia Commons (kırpılmış)',*satir,*lis]).replace('<','').replace('>','')[:sinir]
