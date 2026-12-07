@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Her sahne için Wikimedia Commons'tan serbest lisanslı GERÇEK görsel bulur. API anahtarı gerekmez.
 Yalnızca kamu malı, CC0 ve CC BY alınır. Uygunluğu Gemini görseli inceleyerek seçer; uygun yoksa görsel konmaz."""
-import re, html, time, base64, pathlib, requests
+import re, sys, html, time, base64, pathlib, requests
 import xml.etree.ElementTree as ET
 import otomatik
 KOK=pathlib.Path(__file__).resolve().parent
@@ -56,7 +56,7 @@ Sahne: {sahne.get('ad','')} — {sahne['metin']}
 Ekteki görseller sırayla numaralı (0'dan başlar). Dosya adı ve açıklamaları:\n{liste}
 Sahnede ADI GEÇEN şeyin kendisini gösteren görseli seç. Yalnızca benzemesi YETMEZ: aynı türün akrabası, benzer bir cihaz, başka bir yapı veya temsili resim reddedilir.
 Dosya adı ya da açıklaması görselin o şey olduğunu doğrulamalı. Yanlış tür, belge taraması, logo, okunmaz veya rahatsız edici görsel seçilmez.
-Yalnızca {{"secim":numara_veya_-1,"emin":0-100}} JSON döndür; "emin" görselin gerçekten o şey olduğuna güvenin.''',resimler=resimler)
+Yalnızca {{"secim":numara_veya_-1,"emin":0-100}} JSON döndür; "emin" görselin gerçekten o şey olduğuna güvenin.''',resimler=resimler,en_cok=2)
     n=int(c['secim'])
     if int(c.get('emin',0))<85: return None
     return var[n] if 0<=n<len(var) else None
@@ -66,7 +66,7 @@ def dogrula_gorsel(sahne,konu,a):
     c=otomatik.gemini(f'''Önce ekteki görselde gerçekte ne olduğunu tarafsızca belirle. Sonra karar ver:
 Video konusu: {konu}\nSahne: {sahne.get('ad','')} ({sahne.get('latin','')}) — {sahne['metin']}
 Bir izleyici bu resme bakınca sahnede anlatılan şeyin kendisini açıkça görür mü? Yakın ama farklı bir şeyse, nesne seçilmiyorsa ya da emin değilsen hayır.
-Yalnızca {{"gorulen":"...","uygun":true|false}} JSON döndür.''',resimler=[(r.headers.get('content-type','image/jpeg').split(';')[0],r.content)])
+Yalnızca {{"gorulen":"...","uygun":true|false}} JSON döndür.''',resimler=[(r.headers.get('content-type','image/jpeg').split(';')[0],r.content)],en_cok=2)
     if c.get('uygun') is not True: print('ikinci kontrol reddetti:',a['ad'][:60],'| görülen:',str(c.get('gorulen'))[:80],flush=True); return False
     return True
 def sorgular(k):
@@ -103,7 +103,7 @@ def hazirla(k,ad):
     try: ar=sorgular(k)
     except (AssertionError,KeyError,ValueError,TypeError,SystemExit) as e:
         print('arama ifadeleri alınamadı:',e); ar=[[s.get('latin') or s.get('ad') or k['baslik'], s.get('ad') or k['baslik']] for s in otomatik.metinler(k)]
-    kullanilan=set(); liste=otomatik.metinler(k)
+    kullanilan=set(); liste=otomatik.metinler(k); gemini_kesinti=0   # Gemini art arda yanıt vermezse konu atlanmaz, çalışma durur ve sonra yeniden denenir
     for i,s in enumerate(liste):
         s['gorsel']=''; s.pop('kolaj',None); s.pop('kaynak',None); s.pop('cizim',None); s.pop('parcalar',None); s['model']='kristal'
         if s is k['kanca'] or s is k['kapanis'] or s.get('ciz') or s.get('hazir'): continue   # giriş/kapanış kolaj olur; 'ciz' sahnesi çizilir
@@ -117,7 +117,12 @@ def hazirla(k,ad):
                 veri=al(a['url']).content; dosya=klasor/f'{i:02}.jpg'; dosya.write_bytes(veri)
                 s['gorsel']=dosya.relative_to(KOK).as_posix(); s['kaynak']={x:a[x] for x in ('ad','yazar','lisans','lisans_url','sayfa')}
                 kullanilan.add(a['sayfa']); break
-            except (requests.RequestException,AssertionError,KeyError,ValueError,TypeError,SystemExit) as e: print('görsel hatası:',type(e).__name__,str(e)[:150])
+            except (requests.RequestException,AssertionError,KeyError,ValueError,TypeError,SystemExit) as e:
+                print('görsel hatası:',type(e).__name__,str(e)[:150])
+                if isinstance(e,SystemExit) and 'Gemini' in str(e):
+                    gemini_kesinti+=1
+                    if gemini_kesinti>=4: sys.exit('Gemini şu an çok yoğun; konu atlanmadı, çalışma durduruldu. Sonraki kontrolde yeniden denenecek.')
+                else: gemini_kesinti=0
         print(f"görsel {i+1}/{len(liste)}: {s.get('kaynak',{}).get('ad','bulunamadı')}",flush=True)
     foto=sum(bool(s['gorsel']) for s in k['sahneler'])
     if foto>=5:   # konu üretilecekse eksik sahneleri çizimle tamamla

@@ -65,14 +65,15 @@ Yalnızca güvenilir kaynaklarla doğrulanabilen bilgiler kullan; abartma, zarar
     kisalt(k)
     dogrula(json.loads(json.dumps(k)))      # önce metni denetle
     return dogrula(k)
-def gemini(istem,hafif=False,resimler=()):
+def gemini(istem,hafif=False,resimler=(),en_cok=None):
     """Zaman aşımı, yoğunluk (429/5xx) ve bozuk yanıtta bekleyip yeniden dener; yedek modele geçer."""
     ana=os.getenv('GEMINI_MODEL') or 'gemini-flash-latest'; yedek='gemini-flash-lite-latest'
     sira=([yedek,ana] if hafif else [ana,yedek])*4
+    if en_cok: sira=sira[:en_cok]   # görsel kontrolü gibi küçük işlerde uzun beklemeden vazgeç
     son=''
     for i,m in enumerate(sira):
         try:
-            r=requests.post(f'https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent',timeout=(30,300),
+            r=requests.post(f'https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent',timeout=(30,120),
                 headers={'x-goog-api-key':os.environ['GEMINI_API_KEY']},
                 json={'contents':[{'parts':[{'text':istem}]+[{'inline_data':{'mime_type':m,'data':base64.b64encode(b).decode()}} for m,b in resimler]}],'generationConfig':{'responseMimeType':'application/json'}})
             if r.status_code in (400,401,403): sys.exit(f'Gemini isteği reddedildi ({r.status_code}): {r.text[:400]}')
@@ -80,7 +81,7 @@ def gemini(istem,hafif=False,resimler=()):
             return json.loads(''.join(p.get('text','') for p in r.json()['candidates'][0]['content']['parts'] if not p.get('thought')))
         except (requests.RequestException,ValueError,KeyError,IndexError) as e:
             son=f'{type(e).__name__}: {str(e)[:200]}'; print(f'Gemini denemesi {i+1}/{len(sira)} ({m}) başarısız: {son}',flush=True)
-            if i+1<len(sira): time.sleep(min(15*(i+1),90))
+            if i+1<len(sira): time.sleep(min(10*(i+1),45) if not en_cok else 5)
     sys.exit('Gemini yanıt vermedi. Son hata: '+son)
 ALANLAR=['uzay','derin deniz','hayvanlar','tarihin gizemleri','insan vücudu','icatlar ve teknoloji','coğrafya','mimari','arkeoloji','doğa olayları','bitkiler','bilim']
 def kokler(b):
