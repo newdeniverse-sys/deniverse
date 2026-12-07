@@ -6,7 +6,7 @@
 # yapıldı: Uzay: Astronotların uzayda yaşadığı vücut değişimlerini gösteren 10 gerçek
 # atlandı (görsel yok): Uzay: Dünyadan çıplak gözle görülemeyen uzaydaki en büyük 10 yapı
 # yapıldı: Doğa Olayları: Sadece belirli ülkelerde görülen eşsiz 10 hava olayı
-Doğa Olayları: Dünyanın en gürültülü ve en sessiz 10 doğa harikası
+# yapıldı: Doğa Olayları: Dünyanın en gürültülü ve en sessiz 10 doğa harikası
 İnsan Vücudu: Parmak izimiz kadar eşsiz olan vücudumuzdaki 10 farklı detay
 İnsan Vücudu: Beynimizin uyurken bile yaptığı şaşırtıcı 10 yetenek
 Mimari: Tek bir çivi bile kullanılmadan inşa edilen 10 tarihi yapı

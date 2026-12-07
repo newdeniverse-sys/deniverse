@@ -1,0 +1,198 @@
+{
+ "baslik": "Dünyanın en gürültülü ve en sessiz 10 doğa harikası",
+ "etiket": "Ses Seviyesi",
+ "olcek": "Şiddet Skoru",
+ "kanca": {
+  "ust": "EN SESSİZ VE EN GÜRÜLTÜLÜ",
+  "buyuk": "10 DOĞA HARİKASI",
+  "metin": "Dünyanın en sessiz yeriyle en gürültülü anına hazır mısın?",
+  "model": "kristal",
+  "renk": "#38bdf8",
+  "gorsel": "cikti/_gorsel/doga_olaylari_dunyanin_en_gurultulu_ve_en_sessiz_1/10.jpg",
+  "kolaj": [
+   "cikti/_gorsel/doga_olaylari_dunyanin_en_gurultulu_ve_en_sessiz_1/10.jpg",
+   "cikti/_gorsel/doga_olaylari_dunyanin_en_gurultulu_ve_en_sessiz_1/09.jpg",
+   "cikti/_gorsel/doga_olaylari_dunyanin_en_gurultulu_ve_en_sessiz_1/07.jpg",
+   "cikti/_gorsel/doga_olaylari_dunyanin_en_gurultulu_ve_en_sessiz_1/05.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "HOH ORMANI",
+   "latin": "Washington, ABD",
+   "toksin": "10 dB (Sessiz)",
+   "tehlike": 1,
+   "model": "kristal",
+   "renk": "#22c55e",
+   "metin": "On, Hoh Ormanı. Rüzgar durduğunda doğanın en saf sessizliği buradadır.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_dunyanin_en_gurultulu_ve_en_sessiz_1/01.jpg",
+   "kaynak": {
+    "ad": "Hoh Rainforest, mossy log tree NPS Photo (16680304244)",
+    "yazar": "Olympic National Park",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=96580138"
+   }
+  },
+  {
+   "sira": 9,
+   "ad": "HALEAKALA KRATERİ",
+   "latin": "Hawaii, ABD",
+   "toksin": "14 dB (Fısıltı)",
+   "tehlike": 2,
+   "model": "kristal",
+   "renk": "#10b981",
+   "metin": "Dokuz, Haleakala Krateri. Sessizlikten kendi kalp atışını bile duyabilirsin.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_dunyanin_en_gurultulu_ve_en_sessiz_1/02.jpg",
+   "kaynak": {
+    "ad": "Haleakala Crater - 3527607478 (May 2009)",
+    "yazar": "lamoix",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=178175854"
+   }
+  },
+  {
+   "sira": 8,
+   "ad": "ATACAMA ÇÖLÜ",
+   "latin": "Şili",
+   "toksin": "< 10 dB (Durgun)",
+   "tehlike": 2,
+   "model": "kristal",
+   "renk": "#eab308",
+   "metin": "Sekiz, Atacama Çölü. Hayatın olmadığı bu platoda mutlak bir sessizlik hakimdir.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_dunyanin_en_gurultulu_ve_en_sessiz_1/03.svg",
+   "cizim": true
+  },
+  {
+   "sira": 7,
+   "ad": "ANTARKTİKA YAYLASI",
+   "latin": "Güney Kutbu",
+   "toksin": "5 dB (Mutlak)",
+   "tehlike": 3,
+   "model": "kristal",
+   "renk": "#06b6d4",
+   "metin": "Yedi, Antarktika Yaylası. Rüzgarsız günlerde yeryüzünün en sessiz noktasıdır.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_dunyanin_en_gurultulu_ve_en_sessiz_1/04.jpg",
+   "kaynak": {
+    "ad": "AntarcticaDomeCSnow",
+    "yazar": "Stephen Hudson",
+    "lisans": "CC BY 2.5",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.5",
+    "sayfa": "https://commons.wikimedia.org/?curid=1557321"
+   }
+  },
+  {
+   "sira": 6,
+   "ad": "NİAGARA ŞELALESİ",
+   "latin": "Kuzey Amerika",
+   "toksin": "95 dB (Uğultu)",
+   "tehlike": 5,
+   "model": "kristal",
+   "renk": "#3b82f6",
+   "metin": "Altı, Niagara Şelalesi. Tonlarca suyun düşüşü 95 desibellik uğultu yaratır.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_dunyanin_en_gurultulu_ve_en_sessiz_1/05.jpg",
+   "kaynak": {
+    "ad": "Niagara-Falls-Horseshoe-Falls-view",
+    "yazar": "Photo (c)2007 Helen Filatova",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=3237106"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "VİCTORİA ŞELALESİ",
+   "latin": "Zambiya / Zimbabve",
+   "toksin": "105 dB (Gürleme)",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#6366f1",
+   "metin": "Beş, Victoria Şelalesi. Yerliler ona haklı olarak 'gürleyen duman' der.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_dunyanin_en_gurultulu_ve_en_sessiz_1/06.svg",
+   "cizim": true
+  },
+  {
+   "sira": 4,
+   "ad": "ŞİMŞEK PATLAMASI",
+   "latin": "Atmosferik Şok",
+   "toksin": "120 dB (Sağır Edici)",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#a855f7",
+   "metin": "Dört, şimşek çarpması. Havanın ani ısınması 120 desibeli aşan şok yaratır.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_dunyanin_en_gurultulu_ve_en_sessiz_1/07.jpg",
+   "kaynak": {
+    "ad": "Lightning3",
+    "yazar": "U.S. Air Force photo by Edward Aspera Jr.",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=208103"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "PERİTO MORENO",
+   "latin": "Patagonya, Arjantin",
+   "toksin": "135 dB (Kırılma)",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#ec4899",
+   "metin": "Üç, Perito Moreno. Buzul kırılmaları bomba patlamış gibi yankılanır.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_dunyanin_en_gurultulu_ve_en_sessiz_1/08.svg",
+   "cizim": true
+  },
+  {
+   "sira": 2,
+   "ad": "İSPERMEÇET BALINASI",
+   "latin": "Physeter macrocephalus",
+   "toksin": "230 dB (Su Altı)",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#f97316",
+   "metin": "İki, ispermeçet balinası. Sualtında çıkardığı ses 230 desibelle öldürücüdür.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_dunyanin_en_gurultulu_ve_en_sessiz_1/09.jpg",
+   "kaynak": {
+    "ad": "6(3) Sperm whale (Physeter macrocephalus)",
+    "yazar": "Marion & Christoph Aistleitner",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=24298063"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "KRAKATOA YANARDAĞI",
+   "latin": "Sunda Boğazı, 1883",
+   "toksin": "310 dB (Rekor)",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#ef4444",
+   "metin": "Ve bir, Krakatoa! Patlama sesi 4800 kilometre uzaktan bile duyulmuştu.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_dunyanin_en_gurultulu_ve_en_sessiz_1/10.jpg",
+   "kaynak": {
+    "ad": "Krakatoa eruption 2008",
+    "yazar": "Thomas.Schiet",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=4018862"
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "HANGİSİ",
+  "buyuk": "ETKİLEDİ?",
+  "metin": "Sessizlik mi, gürültü mü seni çeker? Keşfetmek için takip et!",
+  "model": "kristal",
+  "renk": "#f59e0b",
+  "gorsel": "cikti/_gorsel/doga_olaylari_dunyanin_en_gurultulu_ve_en_sessiz_1/04.jpg",
+  "kolaj": [
+   "cikti/_gorsel/doga_olaylari_dunyanin_en_gurultulu_ve_en_sessiz_1/04.jpg",
+   "cikti/_gorsel/doga_olaylari_dunyanin_en_gurultulu_ve_en_sessiz_1/02.jpg",
+   "cikti/_gorsel/doga_olaylari_dunyanin_en_gurultulu_ve_en_sessiz_1/01.jpg",
+   "cikti/_gorsel/doga_olaylari_dunyanin_en_gurultulu_ve_en_sessiz_1/08.svg"
+  ]
+ },
+ "aciklama": "Dünyanın en gürültülü ve en sessiz 10 doğa harikası 🌋🤫 Seni hangisi daha çok şaşırttı? #doğa #bilgi #keşfet #shorts"
+}
