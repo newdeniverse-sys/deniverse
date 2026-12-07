@@ -1,0 +1,186 @@
+{
+ "baslik": "Sadece belirli ülkelerde görülen 10 eşsiz hava olayı",
+ "etiket": "Görüldüğü Yer",
+ "olcek": "Eşsizlik Puanı",
+ "kanca": {
+  "ust": "SADECE TEK BİR YERDE",
+  "buyuk": "10 HAVA OLAYI",
+  "metin": "Sadece belirli ülkelerde görebileceğin 10 eşsiz hava olayı!",
+  "model": "kristal",
+  "renk": "#37b6ff",
+  "gorsel": "cikti/_gorsel/doga_olaylari_sadece_belirli_ulkelerde_gorulen_ess/09.jpg",
+  "kolaj": [
+   "cikti/_gorsel/doga_olaylari_sadece_belirli_ulkelerde_gorulen_ess/09.jpg",
+   "cikti/_gorsel/doga_olaylari_sadece_belirli_ulkelerde_gorulen_ess/07.jpg",
+   "cikti/_gorsel/doga_olaylari_sadece_belirli_ulkelerde_gorulen_ess/05.jpg",
+   "cikti/_gorsel/doga_olaylari_sadece_belirli_ulkelerde_gorulen_ess/04.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "CATATUMBO ŞİMŞEKLERİ",
+   "latin": "Sürekli Yıldırım",
+   "toksin": "Venezuela",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#37b6ff",
+   "metin": "On, Catatumbo Şimşekleri. Venezuela'da yılda 260 gece aralıksız çakar.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_sadece_belirli_ulkelerde_gorulen_ess/01.svg",
+   "cizim": true
+  },
+  {
+   "sira": 9,
+   "ad": "MORNING GLORY",
+   "latin": "Silindir Bulutlar",
+   "toksin": "Avustralya",
+   "tehlike": 4,
+   "model": "kristal",
+   "renk": "#4f7dff",
+   "metin": "Dokuz, Morning Glory. Avustralya'da kilometrelerce uzayan silindir bulutlar.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_sadece_belirli_ulkelerde_gorulen_ess/02.jpg",
+   "kaynak": {
+    "ad": "MorningGloryCloud",
+    "yazar": "Ulliver at German Wikipedia",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=4893151"
+   }
+  },
+  {
+   "sira": 8,
+   "ad": "HESSDALEN IŞIKLARI",
+   "latin": "Atmosferik Işıma",
+   "toksin": "Norveç",
+   "tehlike": 3,
+   "model": "kristal",
+   "renk": "#c86bff",
+   "metin": "Sekiz, Hessdalen Işıkları. Norveç vadisinde beliren gizemli parlak küreler.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_sadece_belirli_ulkelerde_gorulen_ess/03.svg",
+   "cizim": true
+  },
+  {
+   "sira": 7,
+   "ad": "HABOOB FIRTINASI",
+   "latin": "Dev Toz Duvarı",
+   "toksin": "Sudan",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#ff7a3d",
+   "metin": "Yedi, Haboob Fırtınası. Sudan'da gökyüzünü kaplayan devasa toz duvarı.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_sadece_belirli_ulkelerde_gorulen_ess/04.jpg",
+   "kaynak": {
+    "ad": "Haboob, Taji, Iraq, 2006",
+    "yazar": "Ahodges7",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=5651732"
+   }
+  },
+  {
+   "sira": 6,
+   "ad": "ATEŞ HORTUMU",
+   "latin": "Alev Kasırgası",
+   "toksin": "Avustralya",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#ff3d6e",
+   "metin": "Altı, Ateş Hortumu. Avustralya yangınlarında oluşan alev kasırgaları.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_sadece_belirli_ulkelerde_gorulen_ess/05.jpg",
+   "kaynak": {
+    "ad": "5-fire whirl tornado devil 2",
+    "yazar": "Jan van Rooyen",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=52181923"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "BUZ ÇİÇEKLERİ",
+   "latin": "Kristal Oluşumu",
+   "toksin": "Kuzey Kutbu",
+   "tehlike": 2,
+   "model": "kristal",
+   "renk": "#35d6c8",
+   "metin": "Beş, Buz Çiçekleri. Arktik okyanus yüzeyinde donan tuz kristalleridir.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_sadece_belirli_ulkelerde_gorulen_ess/06.svg",
+   "cizim": true
+  },
+  {
+   "sira": 4,
+   "ad": "KIZIL CİNLER",
+   "latin": "Sprite Boşalması",
+   "toksin": "ABD",
+   "tehlike": 5,
+   "model": "kristal",
+   "renk": "#ff2f3f",
+   "metin": "Dört, Kızıl Cinler. ABD fırtınalarının üzerinde çakan devasa kırmızı ışıklar.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_sadece_belirli_ulkelerde_gorulen_ess/07.jpg",
+   "kaynak": {
+    "ad": "Sprite over Southeast Asia from ISS",
+    "yazar": "Matthew Dominick",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=151395460"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "FATA MORGANA",
+   "latin": "Üst Atmosfer Serabı",
+   "toksin": "Antarktika",
+   "tehlike": 4,
+   "model": "kristal",
+   "renk": "#2fd68a",
+   "metin": "Üç, Fata Morgana. Antarktika'da gemileri havada yüzüyormuş gibi gösteren serap.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_sadece_belirli_ulkelerde_gorulen_ess/08.svg",
+   "cizim": true
+  },
+  {
+   "sira": 2,
+   "ad": "DENİZ HORTUMU",
+   "latin": "Su Üstü Hortumu",
+   "toksin": "ABD",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#ff5c9d",
+   "metin": "İki, Deniz Hortumu. Florida sahillerinde sudan gökyüzüne uzanan dev hortumlar.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_sadece_belirli_ulkelerde_gorulen_ess/09.jpg",
+   "kaynak": {
+    "ad": "20292-water spout (33100811810)",
+    "yazar": "oliver.dodd",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=107632889"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "VOLKANİK ŞİMŞEK",
+   "latin": "Kirli Yıldırım",
+   "toksin": "İzlanda",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#8f6bff",
+   "metin": "Ve bir numara, Volkanik Şimşek! İzlanda'da kül bulutunda çakan dev yıldırımlar.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_sadece_belirli_ulkelerde_gorulen_ess/10.svg",
+   "cizim": true
+  }
+ ],
+ "kapanis": {
+  "ust": "HANGİSİ DAHA",
+  "buyuk": "BÜYÜLEYİCİ?",
+  "metin": "Hangi doğa olayı seni şaşırttı? Yorumlara yaz, takip etmeyi unutma!",
+  "model": "kristal",
+  "renk": "#ffd23f",
+  "gorsel": "cikti/_gorsel/doga_olaylari_sadece_belirli_ulkelerde_gorulen_ess/02.jpg",
+  "kolaj": [
+   "cikti/_gorsel/doga_olaylari_sadece_belirli_ulkelerde_gorulen_ess/02.jpg",
+   "cikti/_gorsel/doga_olaylari_sadece_belirli_ulkelerde_gorulen_ess/10.svg",
+   "cikti/_gorsel/doga_olaylari_sadece_belirli_ulkelerde_gorulen_ess/08.svg",
+   "cikti/_gorsel/doga_olaylari_sadece_belirli_ulkelerde_gorulen_ess/06.svg"
+  ]
+ },
+ "aciklama": "Dünyanın en büyüleyici 10 nadir hava olayı! 🌪️⚡ Hangisini yerinde görmek isterdin? #doğa #bilgi #keşfet #havaolayları #shorts"
+}

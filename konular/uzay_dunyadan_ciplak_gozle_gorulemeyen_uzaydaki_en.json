@@ -1,0 +1,122 @@
+{
+ "baslik": "Uzaydaki En Büyük 10 Yapı",
+ "etiket": "Boyut",
+ "olcek": "Kozmik Ölçek",
+ "kanca": {
+  "ust": "GÖZLE GÖRÜLEMEYEN",
+  "buyuk": "EN BÜYÜK 10 YAPI",
+  "metin": "Evrenin çıplak gözle görülmeyen en devasa yapıları!",
+  "model": "kristal",
+  "renk": "#3b82f6"
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "IC 1101",
+   "latin": "Süperdev Eliptik Galaksi",
+   "toksin": "6 Milyon Işık Yılı",
+   "tehlike": 1,
+   "model": "kristal",
+   "renk": "#60a5fa",
+   "metin": "On, IC 1101. Samanyolu'ndan çok daha geniş, bilinen en devasa galaksi."
+  },
+  {
+   "sira": 9,
+   "ad": "BOÖTES BOŞLUĞU",
+   "latin": "Kozmik Süperboşluk",
+   "toksin": "330 Milyon Işık Yılı",
+   "tehlike": 2,
+   "model": "kristal",
+   "renk": "#1e293b",
+   "metin": "Dokuz, Boötes Boşluğu. 330 milyon ışık yıllık, neredeyse bomboş bir karanlık."
+  },
+  {
+   "sira": 8,
+   "ad": "LANİAKEA",
+   "latin": "Süperküme Kompleksi",
+   "toksin": "520 Milyon Işık Yılı",
+   "tehlike": 3,
+   "model": "kristal",
+   "renk": "#818cf8",
+   "metin": "Sekiz, Laniakea. İçinde yaşadığımız, yüz bin galaksi barındıran dev süperküme."
+  },
+  {
+   "sira": 7,
+   "ad": "CFA2 BÜYÜK DUVARI",
+   "latin": "Galaktik İplikçik",
+   "toksin": "750 Milyon Işık Yılı",
+   "tehlike": 4,
+   "model": "kristal",
+   "renk": "#a78bfa",
+   "metin": "Yedi, CfA2 Duvarı. Galaksilerin oluşturduğu 750 milyon ışık yıllık bir iplik."
+  },
+  {
+   "sira": 6,
+   "ad": "SLOAN SEDDİ",
+   "latin": "Dev Galaksi Duvarı",
+   "toksin": "1.37 Milyar Işık Yılı",
+   "tehlike": 5,
+   "model": "kristal",
+   "renk": "#c084fc",
+   "metin": "Altı, Sloan Seddi. 1,37 milyar ışık yılı uzunluğunda devasa bir galaksi ağı."
+  },
+  {
+   "sira": 5,
+   "ad": "KBC BOŞLUĞU",
+   "latin": "Yerel Süperboşluk",
+   "toksin": "2 Milyar Işık Yılı",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#0f172a",
+   "metin": "Beş, KBC Boşluğu. İçinde bulunduğumuz 2 milyar ışık yıllık devasa kozmik çukur."
+  },
+  {
+   "sira": 4,
+   "ad": "DEV YAY",
+   "latin": "Galaktik Kavis",
+   "toksin": "3.3 Milyar Işık Yılı",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#f472b6",
+   "metin": "Dört, Dev Yay. 3,3 milyar ışık yılı boyunca uzanan kavisli galaksi zinciri."
+  },
+  {
+   "sira": 3,
+   "ad": "HUGE-LQG",
+   "latin": "Büyük Kuasar Grubu",
+   "toksin": "4 Milyar Işık Yılı",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#fb7185",
+   "metin": "Üç, Huge-LQG. Tam 4 milyar ışık yılına yayılan 73 kuasarlık kozmik bir grup."
+  },
+  {
+   "sira": 2,
+   "ad": "DEV GRB HALKASI",
+   "latin": "Gama Işını Deseni",
+   "toksin": "5.6 Milyar Işık Yılı",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#f97316",
+   "metin": "İki, Dev GRB Halkası. 5,6 milyar ışık yıllık dev gama ışını patlaması halkası."
+  },
+  {
+   "sira": 1,
+   "ad": "HERKÜL BÜYÜK DUVARI",
+   "latin": "Süper Galaksi Seddi",
+   "toksin": "10 Milyar Işık Yılı",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#ef4444",
+   "metin": "Ve bir, Herkül-Kuzeytacı Seddi! 10 milyar ışık yılıyla evrenin en büyük yapısı."
+  }
+ ],
+ "kapanis": {
+  "ust": "HANGİSİ DAHA",
+  "buyuk": "İLGİNÇ?",
+  "metin": "Sence en büyüleyicisi hangisi? Merak ettiysen takip et!",
+  "model": "kristal",
+  "renk": "#f59e0b"
+ },
+ "aciklama": "Uzaydaki çıplak gözle görülemeyen en devasa 10 kozmik yapı 🌌🔭 Büyüklüklerine inanamayacaksınız! #uzay #bilim #evren #astronomi #keşfet"
+}
