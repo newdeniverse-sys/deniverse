@@ -1,0 +1,191 @@
+{
+ "baslik": "Astronotların uzayda yaşadığı 10 değişim",
+ "etiket": "BİYOLOJİK ETKİ",
+ "olcek": "Yerçekimsiz Tehlike",
+ "kanca": {
+  "ust": "YERÇEKİMİ YOKKEN",
+  "buyuk": "10 DEĞİŞİM",
+  "metin": "Yerçekimi olmayınca insan bedeni inanılmaz bir hızla dönüşüyor!",
+  "model": "kristal",
+  "renk": "#37b6ff",
+  "gorsel": "cikti/_gorsel/uzay_astronotlarin_uzayda_yasadigi_vucut_degisimle/09.jpg",
+  "kolaj": [
+   "cikti/_gorsel/uzay_astronotlarin_uzayda_yasadigi_vucut_degisimle/09.jpg",
+   "cikti/_gorsel/uzay_astronotlarin_uzayda_yasadigi_vucut_degisimle/08.jpg",
+   "cikti/_gorsel/uzay_astronotlarin_uzayda_yasadigi_vucut_degisimle/07.jpg",
+   "cikti/_gorsel/uzay_astronotlarin_uzayda_yasadigi_vucut_degisimle/06.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "KEMİK KAYBI",
+   "latin": "Osteopenia",
+   "toksin": "Kalsiyum erimesi",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#c86bff",
+   "metin": "On, kemik yoğunluğu. Her ay kütle kaybederler, tıpkı yaşlılık gibi.",
+   "gorsel": "cikti/_gorsel/uzay_astronotlarin_uzayda_yasadigi_vucut_degisimle/01.svg",
+   "cizim": true
+  },
+  {
+   "sira": 9,
+   "ad": "KAS ERİMESİ",
+   "latin": "Atrophia",
+   "toksin": "Protein kaybı",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#8f6bff",
+   "metin": "Dokuz, kaslar zayıflar. Kullanılmayan bacaklar hızla incelir.",
+   "gorsel": "cikti/_gorsel/uzay_astronotlarin_uzayda_yasadigi_vucut_degisimle/02.jpg",
+   "kaynak": {
+    "ad": "1025 Atrophy",
+    "yazar": "OpenStax",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=30015055"
+   }
+  },
+  {
+   "sira": 8,
+   "ad": "BOY UZAMASI",
+   "latin": "Spina elongatio",
+   "toksin": "Omurga genleşmesi",
+   "tehlike": 5,
+   "model": "kristal",
+   "renk": "#4f7dff",
+   "metin": "Sekiz, omurga rahatlar. Boyları geçici olarak beş santim uzar.",
+   "gorsel": "cikti/_gorsel/uzay_astronotlarin_uzayda_yasadigi_vucut_degisimle/03.jpg",
+   "kaynak": {
+    "ad": "Spine model 6",
+    "yazar": "John Campbell",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=99658068"
+   }
+  },
+  {
+   "sira": 7,
+   "ad": "SIVI KAYMASI",
+   "latin": "Fluid shift",
+   "toksin": "Ödem ve basınç",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#2fd68a",
+   "metin": "Yedi, sıvılar yukarı birikir. Yüzleri şişer, bacakları incelir.",
+   "gorsel": "cikti/_gorsel/uzay_astronotlarin_uzayda_yasadigi_vucut_degisimle/04.svg",
+   "cizim": true
+  },
+  {
+   "sira": 6,
+   "ad": "GÖRME BOZUKLUĞU",
+   "latin": "VIIP sendromu",
+   "toksin": "Optik sinir baskısı",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#b8e04a",
+   "metin": "Altı, kafa içi basıncı artar. Yakınları net göremezler.",
+   "gorsel": "cikti/_gorsel/uzay_astronotlarin_uzayda_yasadigi_vucut_degisimle/05.svg",
+   "cizim": true
+  },
+  {
+   "sira": 5,
+   "ad": "BAĞIŞIKLIK",
+   "latin": "Immunosuppressio",
+   "toksin": "Hücre zayıflaması",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#ff5c9d",
+   "metin": "Beş, bağışıklık düşer. Gizli virüsler uyanabilir.",
+   "gorsel": "cikti/_gorsel/uzay_astronotlarin_uzayda_yasadigi_vucut_degisimle/06.jpg",
+   "kaynak": {
+    "ad": "HIV (human immunodeficiency virus) (NIH BioArt 659)",
+    "yazar": "NIH NIAID Ryan Kissinger",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=179002729"
+   }
+  },
+  {
+   "sira": 4,
+   "ad": "KALP KÜÇÜLMESİ",
+   "latin": "Myocardium",
+   "toksin": "Atrofi riski",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#ff3d6e",
+   "metin": "Dört, kalbin işi kolaylaşır. Çok pompalayamadığı için hacmi küçülür.",
+   "gorsel": "cikti/_gorsel/uzay_astronotlarin_uzayda_yasadigi_vucut_degisimle/07.jpg",
+   "kaynak": {
+    "ad": "Heart anterior exterior view",
+    "yazar": "Jerm",
+    "lisans": "CC BY 2.5",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.5",
+    "sayfa": "https://commons.wikimedia.org/?curid=113606002"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "DENGE KAYBI",
+   "latin": "Vestibular sys",
+   "toksin": "Algı şoku",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#35d6c8",
+   "metin": "Üç, iç kulak şaşırır. Dünyaya dönünce yürümeyi unuturlar.",
+   "gorsel": "cikti/_gorsel/uzay_astronotlarin_uzayda_yasadigi_vucut_degisimle/08.jpg",
+   "kaynak": {
+    "ad": "Maculaorgan bei Kopfbewegung deutsch",
+    "yazar": "OpenStax College",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=176378928"
+   }
+  },
+  {
+   "sira": 2,
+   "ad": "RADYASYON",
+   "latin": "Cosmic rays",
+   "toksin": "DNA hasarı",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#ff7a3d",
+   "metin": "İki, kozmik ışınlar. Hücre DNA'sı risk altındadır.",
+   "gorsel": "cikti/_gorsel/uzay_astronotlarin_uzayda_yasadigi_vucut_degisimle/09.jpg",
+   "kaynak": {
+    "ad": "DNA damage from IR",
+    "yazar": "Huang, RX.",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=175845743"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "TAT KAYBI",
+   "latin": "Nasal congestion",
+   "toksin": "Koku kaybı",
+   "tehlike": 4,
+   "model": "kristal",
+   "renk": "#ff2f3f",
+   "metin": "Ve bir, koku duyusu azalır. Yemekler tatsızlaşır, baharatlı yerler.",
+   "gorsel": ""
+  }
+ ],
+ "kapanis": {
+  "ust": "HANGİSİ",
+  "buyuk": "ŞAŞIRTTI?",
+  "metin": "Hangi değişim seni şaşırttı? Daha fazlası için takip et!",
+  "model": "kristal",
+  "renk": "#ffd23f",
+  "gorsel": "cikti/_gorsel/uzay_astronotlarin_uzayda_yasadigi_vucut_degisimle/03.jpg",
+  "kolaj": [
+   "cikti/_gorsel/uzay_astronotlarin_uzayda_yasadigi_vucut_degisimle/03.jpg",
+   "cikti/_gorsel/uzay_astronotlarin_uzayda_yasadigi_vucut_degisimle/02.jpg",
+   "cikti/_gorsel/uzay_astronotlarin_uzayda_yasadigi_vucut_degisimle/05.svg",
+   "cikti/_gorsel/uzay_astronotlarin_uzayda_yasadigi_vucut_degisimle/04.svg"
+  ]
+ },
+ "aciklama": "Astronotların uzayda yaşadığı 10 çılgın değişim 🚀👨‍🚀 Hangisi en tuhaf geldi? #uzay #bilim #astronot #shorts"
+}

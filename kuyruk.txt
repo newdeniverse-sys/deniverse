@@ -3,7 +3,7 @@
 # yapıldı: Bilim: Sadece 1 saniyede insan vücudunda gerçekleşen inanılmaz 10 olay
 # yapıldı: İcatlar ve Teknoloji: Geleceği değiştiren ama unutulan 10 garip prototip
 # yapıldı: İcatlar ve Teknoloji: Hiç elektrik harcamadan çalışan hayat kurtarıcı 10 tasarım
-Uzay: Astronotların uzayda yaşadığı vücut değişimlerini gösteren 10 gerçek
+# yapıldı: Uzay: Astronotların uzayda yaşadığı vücut değişimlerini gösteren 10 gerçek
 Uzay: Dünyadan çıplak gözle görülemeyen uzaydaki en büyük 10 yapı
 Doğa Olayları: Sadece belirli ülkelerde görülen eşsiz 10 hava olayı
 Doğa Olayları: Dünyanın en gürültülü ve en sessiz 10 doğa harikası
