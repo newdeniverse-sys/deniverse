@@ -13,17 +13,20 @@ def bilgi(k):
         m=otomatik.gemini(f'''Aşağıdaki Türkçe YouTube Shorts videosu için SEO bilgisi yaz. Konu: {k['baslik']}
 Metin: {metin}
 Yalnızca JSON döndür: {{"baslik":"en çok 70 karakter, merak uyandıran, yanıltıcı olmayan, ana arama kelimesi başta",
-"aciklama":"ilk cümlesinde ana arama kelimesi geçen 3-5 cümle, sonda yorum sorusu","etiketler":["10-15 arama ifadesi"],"hashtagler":["#... 3-5 adet"],
+"aciklama":"ilk cümlesinde ana arama kelimesi geçen 3-5 cümle, sonda yorum sorusu",
+"yorum":"kanal sahibinin videonun altına yazacağı ilk yorum: konuya özgü tek bir soru, ardından doğal bir takip çağrısı; 1-3 emoji, en çok 230 karakter, hashtag ve bağlantı yok","etiketler":["10-15 arama ifadesi"],"hashtagler":["#... 3-5 adet"],
 "kapak":{{"rozet":"tek çarpıcı kelime, ünlemli","ust":"küçük resimdeki patlayıcı ifadenin ilk satırı, en çok 12 karakter",
 "vurgu":"ikinci satır, en çok 14 karakter","alt":"içeriği anlatan başlık, en çok 24 karakter","serit":"merak uyandıran kısa not, en çok 28 karakter"}}}}
 Metinde olmayan bilgi ekleme.''')
         baslik=temiz(m['baslik']); aciklama=str(m['aciklama']).replace('<','').replace('>','').strip()
         etiket=[temiz(e).replace(',','') for e in m['etiketler']]; hs=['#'+re.sub(r'\W','',str(h)) for h in m['hashtagler']]
         kp=m.get('kapak') if isinstance(m.get('kapak'),dict) else {}
+        yorum=temiz(m.get('yorum',''))[:300]
         assert baslik and aciklama
     except (Exception,SystemExit) as e:
         print('SEO üretilemedi, varsayılan kullanılıyor:',type(e).__name__)
-        baslik=k['baslik']; aciklama=k.get('aciklama',k['baslik']); etiket=[k['baslik']]; hs=['#bilgi','#keşfet']; kp={}
+        baslik=k['baslik']; aciklama=k.get('aciklama',k['baslik']); etiket=[k['baslik']]; hs=['#bilgi','#keşfet']; kp={}; yorum=''
+    yorum=yorum or 'Sence en şaşırtıcı olanı hangisiydi? 🤔 Yorumlara yaz 👇 Daha fazlası için takip et! 🌍'
     hs=[h for h in dict.fromkeys(['#shorts',*hs]) if len(h)>1][:6]
     sec=[]; toplam=0
     for e in etiket:
@@ -34,10 +37,11 @@ Metinde olmayan bilgi ekleme.''')
     if kn: kuyruk+='\n\n'+kn
     # YouTube sınırı 5000 bayt: kaynak listesi korunur, gerekirse açıklama metni kısalır
     aciklama=aciklama.encode()[:max(200,4950-len(kuyruk.encode()))].decode('utf-8','ignore')+kuyruk
-    return {'kapak':kp,'title':kirp(baslik,100),'description':aciklama,'tags':sec,'categoryId':'27','defaultLanguage':'tr','defaultAudioLanguage':'tr'}
+    return {'kapak':kp,'yorum':yorum,'title':kirp(baslik,100),'description':aciklama,'tags':sec,'categoryId':'27','defaultLanguage':'tr','defaultAudioLanguage':'tr'}
 def paketle(k,ad):
     """Videonun yanına başlık/açıklama (.txt, .yt.json) ve küçük resim (.jpg) koyar."""
-    c=KOK/'cikti'; s=bilgi(k); y=s.pop('kapak')
+    c=KOK/'cikti'; s=bilgi(k); y=s.pop('kapak'); yorum=s.pop('yorum')
+    (c/f'{ad}.yorum.txt').write_text(yorum,encoding='utf-8')
     (c/f'{ad}.yt.json').write_text(json.dumps(s,ensure_ascii=False,indent=1),encoding='utf-8')
     (c/f'{ad}.txt').write_text(f"BAŞLIK:\n{s['title']}\n\nAÇIKLAMA:\n{s['description']}\n\nETİKETLER:\n{', '.join(s['tags'])}\n",encoding='utf-8')
     kapak.uret(k,y,c/f'{ad}.mp4',c/f'{ad}.jpg')
@@ -52,6 +56,14 @@ def jeton():
         'client_secret':os.environ['YT_CLIENT_SECRET'],'refresh_token':os.environ['YT_REFRESH_TOKEN'],'grant_type':'refresh_token'})
     if not r.ok: sys.exit(f'YouTube yetkisi alınamadı ({r.status_code}): {r.json().get("error")}')
     return r.json()['access_token']
+def yorum_yaz(kimlik,metin):
+    """Videonun altına kanal sahibi olarak ilk yorumu yazar. (Sabitleme API ile yapılamaz; elle sabitlenir.) Başarılıysa True."""
+    try:
+        r=requests.post('https://www.googleapis.com/youtube/v3/commentThreads?part=snippet',timeout=60,
+            headers={'Authorization':'Bearer '+jeton()},json={'snippet':{'videoId':kimlik,'topLevelComment':{'snippet':{'textOriginal':metin}}}})
+    except (requests.RequestException,SystemExit) as e: print('::warning::Yorum yazılamadı:',type(e).__name__); return False
+    if r.ok: print('İlk yorum yazıldı.'); return True
+    print(f'::warning::Yorum yazılamadı ({r.status_code}): {r.text[:200]}'); return False
 def yukle(video,snippet,gizlilik,resim=None):
     h={'Authorization':'Bearer '+jeton(),'X-Upload-Content-Type':'video/mp4','X-Upload-Content-Length':str(video.stat().st_size)}
     r=requests.post('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status',headers=h,timeout=60,
@@ -77,4 +89,8 @@ def main():
     s=json.loads(hazir.read_text(encoding='utf-8'))
     v=yukle(video,s,os.getenv('YT_GIZLILIK') or 'private',KOK/'cikti'/(yol.stem+'.jpg'))
     print('Yüklendi:',s['title'],'| durum:',v.get('status',{}).get('privacyStatus'),'| https://youtu.be/'+v['id'])
+    yf=KOK/'cikti'/(yol.stem+'.yorum.txt'); yorum=yf.read_text(encoding='utf-8').strip() if yf.exists() else ''
+    link='https://youtu.be/'+v['id']; ok=yorum_yaz(v['id'],yorum) if yorum else False
+    msg=f"✅ Video yüklendi: {s['title']}\n{link}\n"+("💬 İlk yorum yazıldı. Sabitle: Yorumlar → ⋮ → Sabitle" if ok else f"💬 Yorum otomatik yazılamadı. Şunu yapıştırıp sabitle:\n{yorum}")
+    (KOK/'cikti'/'bildirim.txt').write_text(msg,encoding='utf-8')
 if __name__=='__main__': main()

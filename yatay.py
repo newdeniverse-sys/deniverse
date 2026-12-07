@@ -60,8 +60,9 @@ def main():
     yv=d/'yatay.mp4'; yr=d/'yatay.jpg'; yatay_video(mp4,yv); yatay_resim(jpg,yr)
     v=yukle.yukle(yv,snippet,os.getenv('YT_GIZLILIK') or 'private',yr)
     print('Yatay video yüklendi:',snippet['title'],'| https://youtu.be/'+v['id'])
+    yf=mp4.with_suffix('.yorum.txt'); ok=yukle.yorum_yaz(v['id'],yf.read_text(encoding='utf-8').strip()) if yf.exists() else False
     durum.update(n=n,son=bugun); DURUM.write_text(json.dumps(durum),encoding='utf-8')
-    subprocess.run([sys.executable,str(KOK/'bildir.py'),'basari','🎬 Yatay (normal) video yüklendi: '+snippet['title']])
+    subprocess.run([sys.executable,str(KOK/'bildir.py'),'basari','🎬 Yatay (normal) video yüklendi: '+snippet['title']+'\nhttps://youtu.be/'+v['id']+('\n💬 İlk yorum yazıldı, sabitlemeyi unutma.' if ok else '')])
 if __name__=='__main__':
     try: main()
     except BaseException as e:

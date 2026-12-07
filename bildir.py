@@ -14,7 +14,8 @@ else:
         ad=pathlib.Path('cikti/son.txt').read_text(encoding='utf-8').strip()
         baslik=json.loads(pathlib.Path(f'cikti/{ad}.yt.json').read_text(encoding='utf-8')).get('baslik','')
     except Exception: pass
-    msg='✅ Video yüklendi.'+(f'\n{baslik}' if baslik else '')+'\nKanalı kontrol et: https://studio.youtube.com'
+    bf=pathlib.Path('cikti/bildirim.txt')
+    msg=bf.read_text(encoding='utf-8') if bf.exists() else '✅ Video yüklendi.'+(f'\n{baslik}' if baslik else '')+'\nKanalı kontrol et: https://studio.youtube.com'
 try:
     veri=urllib.parse.urlencode({'chat_id':sohbet,'text':msg,'disable_web_page_preview':'true'}).encode()
     urllib.request.urlopen(urllib.request.Request(f'https://api.telegram.org/bot{tok}/sendMessage',data=veri),timeout=20)
