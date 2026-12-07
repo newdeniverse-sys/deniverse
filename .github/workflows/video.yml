@@ -3,6 +3,10 @@ on:
   schedule:               # UTC 06-20 = TR 09-23; asıl hedef TR 09, 14, 19 (plan.py)
     - cron: '7,37 6-20 * * *'   # yarım saatte bir kontrol; eksik video varsa üretir
   workflow_dispatch:
+    inputs:
+      zamanlayici:
+        description: 'Dış zamanlayıcı kontrolü (elle başlatırken dokunma)'
+        default: 'hayir'
 permissions: {contents: write, actions: read}
 concurrency: {group: video, cancel-in-progress: false}
 jobs:
@@ -14,7 +18,7 @@ jobs:
         with: {fetch-depth: 0}
       - id: p
         run: python3 plan.py
-        env: {EVENT: "${{ github.event_name }}"}
+        env: {EVENT: "${{ github.event_name }}", ZAMANLAYICI: "${{ inputs.zamanlayici }}"}
   uret:
     needs: karar
     if: needs.karar.outputs.calis == 'true'
