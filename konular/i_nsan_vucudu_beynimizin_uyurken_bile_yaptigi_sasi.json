@@ -1,0 +1,122 @@
+{
+ "baslik": "Beynimizin Uykudaki 10 Gizli Yeteneği",
+ "etiket": "BEYİN GÜCÜ",
+ "olcek": "Etki Seviyesi",
+ "kanca": {
+  "ust": "UYURKEN BEYNİNİN",
+  "buyuk": "10 GİZLİ GÜCÜ",
+  "metin": "Sen uyurken beynin aslında hiç dinlenmiyor!",
+  "model": "kristal",
+  "renk": "#3a86ff"
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "DUYUSAL FİLTRELEME",
+   "latin": "Talamik Kapılama",
+   "toksin": "Talamus",
+   "tehlike": 5,
+   "model": "kristal",
+   "renk": "#8338ec",
+   "metin": "On, duyusal filtre. Tik tak sesini eler ama bebeğin ağlamasını hemen duyar."
+  },
+  {
+   "sira": 9,
+   "ad": "BEDENİ KİLİTLEME",
+   "latin": "REM Atonisi",
+   "toksin": "Glisin İnhibisyonu",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#ff006e",
+   "metin": "Dokuz, beden kilidi. Rüyalarını yaşayıp kendine zarar vermeni engeller."
+  },
+  {
+   "sira": 8,
+   "ad": "DİL ÖĞRENİMİ",
+   "latin": "Uykuda Dinleme",
+   "toksin": "Auditory Korteks",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#fb5607",
+   "metin": "Sekiz, yabancı kelime kaydı. Uyurken duyduğun yeni terimleri pekiştirebilir."
+  },
+  {
+   "sira": 7,
+   "ad": "HORMON YÖNETİMİ",
+   "latin": "Somatotropin Salınımı",
+   "toksin": "Hipofiz Bezi",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#ffbe0b",
+   "metin": "Yedi, büyüme hormonu. Bedenini tamir etmek için uykuda yoğun salgı yapar."
+  },
+  {
+   "sira": 6,
+   "ad": "PROBLEM ÇÖZME",
+   "latin": "Bilinçdışı Entegrasyon",
+   "toksin": "Ön Korteks Ağı",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#06d6a0",
+   "metin": "Altı, çözüm üretme. Gün boyu çözemediğin mantık hatalarını rüyada çözer."
+  },
+  {
+   "sira": 5,
+   "ad": "DUYGU TERAPİSİ",
+   "latin": "Amigdala Kalibrasyonu",
+   "toksin": "Nörokimyasal Sıfırlama",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#118ab2",
+   "metin": "Beş, duygu arındırma. Travmatik anıların stres yükünü uykuda hafifletir."
+  },
+  {
+   "sira": 4,
+   "ad": "KAS HAFIZASI",
+   "latin": "Nöral Prova",
+   "toksin": "Motor Korteks",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#073b4c",
+   "metin": "Dört, kas hafızası. Gündüz çalıştığın bir enstrümanı gece zihninde tekrarlar."
+  },
+  {
+   "sira": 3,
+   "ad": "ÇÖP BİLGİ BUDAMA",
+   "latin": "Sinaptik Budama",
+   "toksin": "Homeostaz",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#e63946",
+   "metin": "Üç, gereksizleri silme. Beyin, hafıza dolmasın diye önemsiz detayları eler."
+  },
+  {
+   "sira": 2,
+   "ad": "TOKSİN TEMİZLİĞİ",
+   "latin": "Glimfatik Sistem",
+   "toksin": "BOS Akışı",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#457b9d",
+   "metin": "İki, gece temizliği. Sıvı dalgalarıyla beyni yıkayıp zararlı plakları atar."
+  },
+  {
+   "sira": 1,
+   "ad": "HAFIZA AKTARIMI",
+   "latin": "Uzun Süreli Kodlama",
+   "toksin": "Hipokampus Transferi",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#2a9d8f",
+   "metin": "Ve bir, kalıcı hafıza! Günün verilerini ana arşive kopyalar. Bizi zeki kılar."
+  }
+ ],
+ "kapanis": {
+  "ust": "EN ÇOK",
+  "buyuk": "ŞAŞIRTAN?",
+  "metin": "Seni en çok hangisi şaşırttı? Yeni keşifler için takip et!",
+  "model": "kristal",
+  "renk": "#ffd166"
+ },
+ "aciklama": "Uyurken beynimizin arka planda yaptığı inanılmaz 10 şey! 🧠✨ Seni en çok hangisi şaşırttı? #beyin #insanvücudu #bilgi #keşfet #shorts"
+}

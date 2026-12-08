@@ -1,0 +1,122 @@
+{
+ "baslik": "Vücudumuzdaki En Eşsiz 10 Detay",
+ "etiket": "Biyometrik İz",
+ "olcek": "Eşsizlik Puanı",
+ "kanca": {
+  "ust": "PARMAK İZİ DIŞINDA",
+  "buyuk": "10 EŞSİZ İZ",
+  "metin": "Bedeninde sana özel şifrelenmiş 10 eşsiz parçayı bil!",
+  "model": "kristal",
+  "renk": "#3a86ff"
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "TIRNAK YATAĞI",
+   "latin": "Unguis stria",
+   "toksin": "Damar kanalları",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#8338ec",
+   "metin": "On, tırnak yatağı. Tırnağın altındaki pembe çizgiler tamamen sana özeldir."
+  },
+  {
+   "sira": 9,
+   "ad": "YÜRÜYÜŞ ŞEKLİ",
+   "latin": "Gait biyometrisi",
+   "toksin": "Hareket ritmi",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#3a86ff",
+   "metin": "Dokuz, yürüyüş tarzı. Kemik yapın ve kasların adımlarını eşsiz kılar."
+  },
+  {
+   "sira": 8,
+   "ad": "KALP RİTMİ",
+   "latin": "Elektrokardiyogram",
+   "toksin": "EKG grafiği",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#ff006e",
+   "metin": "Sekiz, kalp ritmin. Kalbinin elektriksel atış grafiği asla kopyalanamaz."
+  },
+  {
+   "sira": 7,
+   "ad": "SES DALGASI",
+   "latin": "Ses frekansı",
+   "toksin": "Vokal tını",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#fb5607",
+   "metin": "Yedi, sesin. Ses tellerin, boğaz ve sinüs boşluğun seni biricik yapar."
+  },
+  {
+   "sira": 6,
+   "ad": "DUDAK İZİ",
+   "latin": "Keiloskopi",
+   "toksin": "Dudak olukları",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#ff4d6d",
+   "metin": "Altı, dudak izin. Dudaktaki girinti ve oluklar parmak izin gibi benzersiz."
+  },
+  {
+   "sira": 5,
+   "ad": "KULAK MORFOLOJİSİ",
+   "latin": "Aurikula",
+   "toksin": "Kıkırdak kıvrımı",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#ffbe0b",
+   "metin": "Beş, kulakların. Doğumdan ölüme şekli değişmeyen kıkırdak eşsiz bir koddur."
+  },
+  {
+   "sira": 4,
+   "ad": "DAMAR AĞI",
+   "latin": "Vasküler örüntü",
+   "toksin": "Deri altı damarı",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#06d6a0",
+   "metin": "Dört, damar ağı. Avuç ve parmak içindeki damar haritan sana özeldir."
+  },
+  {
+   "sira": 3,
+   "ad": "DİL İZİ",
+   "latin": "Lingua yüzeyi",
+   "toksin": "Papilla dokusu",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#ef476f",
+   "metin": "Üç, dil izin. Dilindeki papilla çukurları ve çizgiler tek bir kişiye aittir."
+  },
+  {
+   "sira": 2,
+   "ad": "KOKU İMZASI",
+   "latin": "Uçucu bileşikler",
+   "toksin": "Kimyasal profil",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#118ab2",
+   "metin": "İki, koku imzan. Genlerin ve bakterilerin oluşturduğu kimya tamamen tek."
+  },
+  {
+   "sira": 1,
+   "ad": "GÖZ İRİSİ",
+   "latin": "İris stroması",
+   "toksin": "Doku yapısı",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#073b4c",
+   "metin": "Ve bir numara, iris! Gözündeki 250'den fazla detay seni dünyada tek yapar."
+  }
+ ],
+ "kapanis": {
+  "ust": "SENİN KODUN",
+  "buyuk": "HANGİSİ?",
+  "metin": "En çok hangi özelliğin şaşırttı? Keşfetmek için takip et!",
+  "model": "kristal",
+  "renk": "#ffd166"
+ },
+ "aciklama": "Vücudumuzda parmak izi kadar benzersiz 10 anatomik detay! 🧬👁️ Sen en çok hangisine şaşırdın? #bilgi #insanvücudu #biyoloji #keşfet #shorts"
+}

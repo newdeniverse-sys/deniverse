@@ -1,0 +1,204 @@
+{
+ "baslik": "Çivisiz İnşa Edilen 10 Tarihi Yapı",
+ "etiket": "Mimari Teknik",
+ "olcek": "Mühendislik Dehası",
+ "kanca": {
+  "ust": "TEK BİR ÇİVİ BİLE YOK",
+  "buyuk": "10 EŞSİZ YAPI",
+  "metin": "Tek bir çivi çakılmadan asırlarca nasıl ayakta kaldılar?",
+  "model": "kristal",
+  "renk": "#e0a96d",
+  "gorsel": "cikti/_gorsel/mimari_tek_bir_civi_bile_kullanilmadan_insa_edilen/10.jpg",
+  "kolaj": [
+   "cikti/_gorsel/mimari_tek_bir_civi_bile_kullanilmadan_insa_edilen/10.jpg",
+   "cikti/_gorsel/mimari_tek_bir_civi_bile_kullanilmadan_insa_edilen/08.jpg",
+   "cikti/_gorsel/mimari_tek_bir_civi_bile_kullanilmadan_insa_edilen/07.jpg",
+   "cikti/_gorsel/mimari_tek_bir_civi_bile_kullanilmadan_insa_edilen/06.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "GÖĞCELİ CAMİİ",
+   "latin": "Samsun, Türkiye",
+   "toksin": "Çantı tekniği",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#c19a6b",
+   "metin": "On, Göğceli Camii. Sekiz asırdır kütüklerin birbirine geçmesiyle ayakta.",
+   "gorsel": "cikti/_gorsel/mimari_tek_bir_civi_bile_kullanilmadan_insa_edilen/01.jpg",
+   "kaynak": {
+    "ad": "Göğceli Camii",
+    "yazar": "Cobija",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=33839731"
+   }
+  },
+  {
+   "sira": 9,
+   "ad": "BORGUND KİLİSESİ",
+   "latin": "Sogn, Norveç",
+   "toksin": "Zıvana geçme",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#8b5a2b",
+   "metin": "Dokuz, Borgund Ahşap Kilisesi. Viking ustalığıyla tek çivisiz yükseldi.",
+   "gorsel": "cikti/_gorsel/mimari_tek_bir_civi_bile_kullanilmadan_insa_edilen/02.jpg",
+   "kaynak": {
+    "ad": "Borgund stave church (17162)",
+    "yazar": "KenSwe72",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=192930697"
+   }
+  },
+  {
+   "sira": 8,
+   "ad": "MAHMUT BEY CAMİİ",
+   "latin": "Kastamonu, Türkiye",
+   "toksin": "Bindirme tekniği",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#a0522d",
+   "metin": "Sekiz, Mahmut Bey Camii. Ahşap birbirine öyle kenetlenmiş ki çivi gerekmedi.",
+   "gorsel": "cikti/_gorsel/mimari_tek_bir_civi_bile_kullanilmadan_insa_edilen/03.svg",
+   "cizim": true
+  },
+  {
+   "sira": 7,
+   "ad": "KİZJİ POGOST",
+   "latin": "Onega Gölü, Rusya",
+   "toksin": "Kütük kilitleme",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#cd853f",
+   "metin": "Yedi, Kizji Pogost. Yirmi iki kubbesi tamamen birbirine kilitli kütüklerden.",
+   "gorsel": "cikti/_gorsel/mimari_tek_bir_civi_bile_kullanilmadan_insa_edilen/04.jpg",
+   "kaynak": {
+    "ad": "Kizhi 1999",
+    "yazar": "Boris Semenov",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=125395505"
+   }
+  },
+  {
+   "sira": 6,
+   "ad": "CENNET TAPINAĞI",
+   "latin": "Pekin, Çin",
+   "toksin": "Dougong sistemi",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#d2691e",
+   "metin": "Altı, Cennet Tapınağı. Devasa kubbesi tek çivi olmadan ahşap kilitlerle durur.",
+   "gorsel": "cikti/_gorsel/mimari_tek_bir_civi_bile_kullanilmadan_insa_edilen/05.jpg",
+   "kaynak": {
+    "ad": "Hall of Prayer for Good Harvest",
+    "yazar": "Fong Chen",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=9940972"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "YİNGXİAN PAGODASI",
+   "latin": "Shanxi, Çin",
+   "toksin": "Ahşap kenetleme",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#b8860b",
+   "metin": "Beş, Yingxian Pagodası. Dokuz asırdır depremlere direnen en yüksek ahşap kule.",
+   "gorsel": "cikti/_gorsel/mimari_tek_bir_civi_bile_kullanilmadan_insa_edilen/06.jpg",
+   "kaynak": {
+    "ad": "Fogong Pagoda 1",
+    "yazar": "Patrick Streule",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=7721334"
+   }
+  },
+  {
+   "sira": 4,
+   "ad": "HŌRYŪ-Jİ",
+   "latin": "Nara, Japonya",
+   "toksin": "Kigumi sanatı",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#bc8f8f",
+   "metin": "Dört, Horyuci. Dünyanın en eski ahşap yapısı, çivisiz kigumi tekniği eseri.",
+   "gorsel": "cikti/_gorsel/mimari_tek_bir_civi_bile_kullanilmadan_insa_edilen/07.jpg",
+   "kaynak": {
+    "ad": "Horyu-ji10s3200",
+    "yazar": "663highland",
+    "lisans": "CC BY 2.5",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.5",
+    "sayfa": "https://commons.wikimedia.org/?curid=1299460"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "TŌDAİ-Jİ",
+   "latin": "Nara, Japonya",
+   "toksin": "Kiriş keneti",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#8a3324",
+   "metin": "Üç, Todai-ci. Dünyanın en büyük ahşap binası, çivi olmadan birleşen bir dev.",
+   "gorsel": "cikti/_gorsel/mimari_tek_bir_civi_bile_kullanilmadan_insa_edilen/08.jpg",
+   "kaynak": {
+    "ad": "Nara, Tōdai-ji temple, 東大寺, school kids",
+    "yazar": "Marie-Sophie Mejan",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=120563146"
+   }
+  },
+  {
+   "sira": 2,
+   "ad": "İSE BÜYÜK TAPINAĞI",
+   "latin": "Mie, Japonya",
+   "toksin": "Geçmeli ahşap",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#d97443",
+   "metin": "İki, İse Tapınağı. İki bin yıllık gelenekle çivisiz sökülüp tekrar yapılıyor.",
+   "gorsel": "cikti/_gorsel/mimari_tek_bir_civi_bile_kullanilmadan_insa_edilen/09.svg",
+   "cizim": true
+  },
+  {
+   "sira": 1,
+   "ad": "YASAK ŞEHİR",
+   "latin": "Pekin, Çin",
+   "toksin": "Kilitli dougong",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#c0392b",
+   "metin": "Ve bir numara, Yasak Şehir! Çivisiz esnek mimarisiyle dev depremleri atlattı.",
+   "gorsel": "cikti/_gorsel/mimari_tek_bir_civi_bile_kullanilmadan_insa_edilen/10.jpg",
+   "kaynak": {
+    "ad": "Golden Water River at the Forbidden City 02",
+    "yazar": "xiquinhosilva",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=163901020"
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "HANGİ MİMARİ",
+  "buyuk": "ETKİLEDİ?",
+  "metin": "Sence en büyüleyicisi hangisi? Yanıtını yaz, keşif için takip et!",
+  "model": "kristal",
+  "renk": "#f39c12",
+  "gorsel": "cikti/_gorsel/mimari_tek_bir_civi_bile_kullanilmadan_insa_edilen/05.jpg",
+  "kolaj": [
+   "cikti/_gorsel/mimari_tek_bir_civi_bile_kullanilmadan_insa_edilen/05.jpg",
+   "cikti/_gorsel/mimari_tek_bir_civi_bile_kullanilmadan_insa_edilen/04.jpg",
+   "cikti/_gorsel/mimari_tek_bir_civi_bile_kullanilmadan_insa_edilen/02.jpg",
+   "cikti/_gorsel/mimari_tek_bir_civi_bile_kullanilmadan_insa_edilen/01.jpg"
+  ]
+ },
+ "aciklama": "Tek bir çivi bile kullanılmadan inşa edilen 10 tarihi yapı! 🏛️🪵 Sence en inanılmazı hangisi? #mimari #tarih #ilginçbilgiler #shorts"
+}

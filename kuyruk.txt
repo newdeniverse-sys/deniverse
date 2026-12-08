@@ -7,7 +7,7 @@
 # atlandı (görsel yok): Uzay: Dünyadan çıplak gözle görülemeyen uzaydaki en büyük 10 yapı
 # yapıldı: Doğa Olayları: Sadece belirli ülkelerde görülen eşsiz 10 hava olayı
 # yapıldı: Doğa Olayları: Dünyanın en gürültülü ve en sessiz 10 doğa harikası
-İnsan Vücudu: Parmak izimiz kadar eşsiz olan vücudumuzdaki 10 farklı detay
-İnsan Vücudu: Beynimizin uyurken bile yaptığı şaşırtıcı 10 yetenek
-Mimari: Tek bir çivi bile kullanılmadan inşa edilen 10 tarihi yapı
+# atlandı (görsel yok): İnsan Vücudu: Parmak izimiz kadar eşsiz olan vücudumuzdaki 10 farklı detay
+# atlandı (görsel yok): İnsan Vücudu: Beynimizin uyurken bile yaptığı şaşırtıcı 10 yetenek
+# yapıldı: Mimari: Tek bir çivi bile kullanılmadan inşa edilen 10 tarihi yapı
 Mimari: Dünyanın yer çekimine meydan okuyan en ilginç 10 binası
