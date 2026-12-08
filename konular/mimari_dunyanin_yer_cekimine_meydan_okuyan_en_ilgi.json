@@ -1,0 +1,204 @@
+{
+ "baslik": "Yer Çekimine Meydan Okuyan 10 Çılgın Bina",
+ "etiket": "Mühendislik Özelliği",
+ "olcek": "Yer Çekimi İnadı",
+ "kanca": {
+  "ust": "YER ÇEKİMİNE MEYDAN OKUYAN",
+  "buyuk": "10 ÇILGIN BİNA",
+  "metin": "Bu binalar nasıl yıkılmadan ayakta durabiliyor?",
+  "model": "kristal",
+  "renk": "#3a86ff",
+  "gorsel": "cikti/_gorsel/mimari_dunyanin_yer_cekimine_meydan_okuyan_en_ilgi/10.jpg",
+  "kolaj": [
+   "cikti/_gorsel/mimari_dunyanin_yer_cekimine_meydan_okuyan_en_ilgi/10.jpg",
+   "cikti/_gorsel/mimari_dunyanin_yer_cekimine_meydan_okuyan_en_ilgi/08.jpg",
+   "cikti/_gorsel/mimari_dunyanin_yer_cekimine_meydan_okuyan_en_ilgi/06.jpg",
+   "cikti/_gorsel/mimari_dunyanin_yer_cekimine_meydan_okuyan_en_ilgi/05.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "PİSA KULESİ",
+   "latin": "Pisa, İtalya",
+   "toksin": "3,97 derece eğim",
+   "tehlike": 5,
+   "model": "kristal",
+   "renk": "#ffd166",
+   "metin": "On, Pisa Kulesi. Yumuşak zemin yüzünden yüzyıllardır eğik duruyor.",
+   "gorsel": "cikti/_gorsel/mimari_dunyanin_yer_cekimine_meydan_okuyan_en_ilgi/01.jpg",
+   "kaynak": {
+    "ad": "Exterior of the Leaning Tower (Pisa) in April 2024",
+    "yazar": "PaestumPaestum",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=148204423"
+   }
+  },
+  {
+   "sira": 9,
+   "ad": "DANS EDEN EV",
+   "latin": "Prag, Çekya",
+   "toksin": "Dinamik cam dalga",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#06d6a0",
+   "metin": "Dokuz, Dans Eden Ev. İki dansçıyı andıran cam dalgalı tasarımıyla büyülüyor.",
+   "gorsel": "cikti/_gorsel/mimari_dunyanin_yer_cekimine_meydan_okuyan_en_ilgi/02.jpg",
+   "kaynak": {
+    "ad": "The Dancing House in Prague",
+    "yazar": "LenaSevcikova",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=60549795"
+   }
+  },
+  {
+   "sira": 8,
+   "ad": "HABİTAT 67",
+   "latin": "Montreal, Kanada",
+   "toksin": "Konsol küp bloklar",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#118ab2",
+   "metin": "Sekiz, Habitat 67. Üst üste yığılmış beton küpler havada asılı gibi duruyor.",
+   "gorsel": "cikti/_gorsel/mimari_dunyanin_yer_cekimine_meydan_okuyan_en_ilgi/03.jpg",
+   "kaynak": {
+    "ad": "Habitat 67 in winter",
+    "yazar": "AlainV at English Wikipedia",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=2868616"
+   }
+  },
+  {
+   "sira": 7,
+   "ad": "PUERTA DE EUROPA",
+   "latin": "Madrid, İspanya",
+   "toksin": "15 derece açılı eğim",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#073b4c",
+   "metin": "Yedi, Puerta de Europa. Birbirine bakan kuleler 15 derece açıyla eğilmiş.",
+   "gorsel": "cikti/_gorsel/mimari_dunyanin_yer_cekimine_meydan_okuyan_en_ilgi/04.jpg",
+   "kaynak": {
+    "ad": "Torres KIO (37719354701)",
+    "yazar": "Deensel",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=63937018"
+   }
+  },
+  {
+   "sira": 6,
+   "ad": "CCTV MERKEZİ",
+   "latin": "Pekin, Çin",
+   "toksin": "Sürekli kapalı döngü",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#8338ec",
+   "metin": "Altı, CCTV Binası. Gökyüzünde dev bir halka oluşturan kesintisiz yapı.",
+   "gorsel": "cikti/_gorsel/mimari_dunyanin_yer_cekimine_meydan_okuyan_en_ilgi/05.jpg",
+   "kaynak": {
+    "ad": "Beijing CCTV building",
+    "yazar": "CNHowey",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=144582345"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "WOZOCO DAİRELERİ",
+   "latin": "Amsterdam, Hollanda",
+   "toksin": "Askıda konsol odalar",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#ff006e",
+   "metin": "Beş, WoZoCo. Balkon benzeri kutu daireler binadan dışarı fırlamış gibi.",
+   "gorsel": "cikti/_gorsel/mimari_dunyanin_yer_cekimine_meydan_okuyan_en_ilgi/06.jpg",
+   "kaynak": {
+    "ad": "MVRDV WOZOCOs",
+    "yazar": "User:DrBorka",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=267684"
+   }
+  },
+  {
+   "sira": 4,
+   "ad": "CAPITAL GATE",
+   "latin": "Abu Dabi, BAE",
+   "toksin": "18 derece batı eğimi",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#fb5607",
+   "metin": "Dört, Capital Gate. Pisa'dan 4 kat daha eğik, 18 derecelik mimari harikası.",
+   "gorsel": "cikti/_gorsel/mimari_dunyanin_yer_cekimine_meydan_okuyan_en_ilgi/07.svg",
+   "cizim": true
+  },
+  {
+   "sira": 3,
+   "ad": "MARINA BAY SANDS",
+   "latin": "Singapur",
+   "toksin": "340 metre gök terası",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#3a86ff",
+   "metin": "Üç, Marina Bay Sands. Üç gökdelenin tepesinde yüzen dev bir gemi.",
+   "gorsel": "cikti/_gorsel/mimari_dunyanin_yer_cekimine_meydan_okuyan_en_ilgi/08.jpg",
+   "kaynak": {
+    "ad": "Marina Bay Sands (I)",
+    "yazar": "This Photo was taken by Supanut Arunoprayote . Fee",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=86347540"
+   }
+  },
+  {
+   "sira": 2,
+   "ad": "HAYDAR ALİYEV MERKEZİ",
+   "latin": "Bakü, Azerbaycan",
+   "toksin": "Sıfır keskin köşe",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#4cc9f0",
+   "metin": "İki, Haydar Aliyev Merkezi. Tek bir keskin köşesi olmayan akıcı mimari.",
+   "gorsel": "cikti/_gorsel/mimari_dunyanin_yer_cekimine_meydan_okuyan_en_ilgi/09.svg",
+   "cizim": true
+  },
+  {
+   "sira": 1,
+   "ad": "ASMA MANASTIR",
+   "latin": "Datong, Çin",
+   "toksin": "Uçuruma çakılı kalaslar",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#ef476f",
+   "metin": "Ve bir, Asma Manastır! 1500 yıldır dik uçurumun yüzünde asılı duruyor.",
+   "gorsel": "cikti/_gorsel/mimari_dunyanin_yer_cekimine_meydan_okuyan_en_ilgi/10.jpg",
+   "kaynak": {
+    "ad": "Xuankongsi",
+    "yazar": "BRUNNER Emmanuel ( Manu25 )",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=2575758"
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "SEN OLSAN",
+  "buyuk": "GİRER MİYDİN?",
+  "metin": "Hangisinde yaşamak isterdin? Yorumunu paylaş, bizi takip et!",
+  "model": "kristal",
+  "renk": "#ffd166",
+  "gorsel": "cikti/_gorsel/mimari_dunyanin_yer_cekimine_meydan_okuyan_en_ilgi/04.jpg",
+  "kolaj": [
+   "cikti/_gorsel/mimari_dunyanin_yer_cekimine_meydan_okuyan_en_ilgi/04.jpg",
+   "cikti/_gorsel/mimari_dunyanin_yer_cekimine_meydan_okuyan_en_ilgi/03.jpg",
+   "cikti/_gorsel/mimari_dunyanin_yer_cekimine_meydan_okuyan_en_ilgi/02.jpg",
+   "cikti/_gorsel/mimari_dunyanin_yer_cekimine_meydan_okuyan_en_ilgi/01.jpg"
+  ]
+ },
+ "aciklama": "Dünyanın yer çekimine meydan okuyan 10 mimari harikası! 🏙️📐 En çok hangisi şaşırttı? #mimari #bilgi #ilginçbilgiler #keşfet #shorts"
+}
