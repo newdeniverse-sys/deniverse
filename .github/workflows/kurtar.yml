@@ -1,0 +1,54 @@
+name: kurtar
+# Üretilmiş ama YÜKLENEMEMİŞ videoyu, Telegram'daki hata mesajındaki çalıştırma numarasıyla yeniden yükler.
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: 'Hata veren çalıştırmanın numarası (Telegram bağlantısının sonundaki sayı)'
+        required: true
+permissions: {contents: write, actions: read}
+concurrency: {group: video, cancel-in-progress: false}
+jobs:
+  kurtar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "${{ github.ref_name }}"}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install -r requirements.txt && playwright install --with-deps chromium
+      - name: Videoyu hata veren çalıştırmanın çıktısından al
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ inputs.run_id }}
+        run: |
+          gh run download "$RUN_ID" -R "$GITHUB_REPOSITORY" -D indir
+          mkdir -p cikti
+          find indir -type f -exec cp {} cikti/ \;
+          ls -la cikti
+          test -f cikti/son.txt && cat cikti/son.txt
+      - run: python yukle.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_GIZLILIK: ${{ vars.YT_GIZLILIK }}
+      - name: Yükleme işareti
+        run: |
+          git config user.name video-bot; git config user.email bot@users.noreply.github.com
+          git commit --allow-empty -m "video yuklendi" && git pull --rebase && git push
+      - name: Telegram - başarılı
+        if: success()
+        run: python bildir.py basari
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - name: Telegram - hata
+        if: failure()
+        run: python bildir.py hata
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
