@@ -11,15 +11,25 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
-          AT=$(curl -s -d client_id="$YT_CLIENT_ID" -d client_secret="$YT_CLIENT_SECRET" -d refresh_token="$YT_REFRESH_TOKEN" -d grant_type=refresh_token https://oauth2.googleapis.com/token | python3 -c "import sys,json;print(json.load(sys.stdin).get('access_token',''))")
-          echo "::add-mask::$AT"
-          [ -n "$AT" ] || { echo "HATA: Erişim anahtarı alınamadı (YT_* secret'ları yanlış ya da süresi dolmuş)"; exit 1; }
-          curl -s "https://oauth2.googleapis.com/tokeninfo?access_token=$AT" | python3 -c "
-          import sys,json
-          d=json.load(sys.stdin); s=d.get('scope','').split()
+          python3 - <<'PY'
+          import os, json, urllib.parse, urllib.request, urllib.error
+          cid=os.environ.get('YT_CLIENT_ID',''); cs=os.environ.get('YT_CLIENT_SECRET',''); rt=os.environ.get('YT_REFRESH_TOKEN','')
+          print('Client ID başı:',cid[:16],'| uzunluk:',len(cid),'| boşluk/satır sonu var mı:',cid!=cid.strip())
+          print('Client secret uzunluk:',len(cs),'| boşluk/satır sonu var mı:',cs!=cs.strip(),'| GOCSPX ile başlıyor mu:',cs.startswith('GOCSPX-'))
+          print('Refresh token uzunluk:',len(rt),'| 1// ile başlıyor mu:',rt.startswith('1//'),'| boşluk/satır sonu var mı:',rt!=rt.strip())
+          veri=urllib.parse.urlencode({'client_id':cid.strip(),'client_secret':cs.strip(),'refresh_token':rt.strip(),'grant_type':'refresh_token'}).encode()
+          try:
+              d=json.load(urllib.request.urlopen(urllib.request.Request('https://oauth2.googleapis.com/token',data=veri),timeout=30))
+          except urllib.error.HTTPError as e:
+              g=e.read().decode(errors='ignore')
+              try: d=json.loads(g); print('GOOGLE HATASI:',d.get('error'),'-',d.get('error_description'))
+              except ValueError: print('GOOGLE HATASI (HTTP',e.code,'):',g[:200])
+              raise SystemExit(1)
+          at=d['access_token']; print('::add-mask::'+at)
+          t=json.load(urllib.request.urlopen('https://oauth2.googleapis.com/tokeninfo?access_token='+at,timeout=30))
+          s=t.get('scope','').split()
           print('Anahtarın yetkileri:')
           for x in s: print(' -',x)
-          yorum=any(x.endswith('/youtube.force-ssl') or x.endswith('/auth/youtube') for x in s)
-          print('YORUM YAZMA YETKİSİ:','VAR' if yorum else 'YOK')
+          print('YORUM YAZMA YETKİSİ:','VAR' if any(x.endswith(('/youtube.force-ssl','/auth/youtube')) for x in s) else 'YOK')
           print('Video yükleme yetkisi:','VAR' if any(x.endswith(('/youtube.upload','/youtube.force-ssl','/auth/youtube')) for x in s) else 'YOK')
-          "
+          PY
