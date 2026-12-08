@@ -1,0 +1,25 @@
+name: yetki-testi
+# Elle çalıştırılır: YouTube anahtarının hangi yetkilere sahip olduğunu gösterir (anahtarın kendisini göstermez).
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Yetkileri kontrol et
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          AT=$(curl -s -d client_id="$YT_CLIENT_ID" -d client_secret="$YT_CLIENT_SECRET" -d refresh_token="$YT_REFRESH_TOKEN" -d grant_type=refresh_token https://oauth2.googleapis.com/token | python3 -c "import sys,json;print(json.load(sys.stdin).get('access_token',''))")
+          echo "::add-mask::$AT"
+          [ -n "$AT" ] || { echo "HATA: Erişim anahtarı alınamadı (YT_* secret'ları yanlış ya da süresi dolmuş)"; exit 1; }
+          curl -s "https://oauth2.googleapis.com/tokeninfo?access_token=$AT" | python3 -c "
+          import sys,json
+          d=json.load(sys.stdin); s=d.get('scope','').split()
+          print('Anahtarın yetkileri:')
+          for x in s: print(' -',x)
+          yorum=any(x.endswith('/youtube.force-ssl') or x.endswith('/auth/youtube') for x in s)
+          print('YORUM YAZMA YETKİSİ:','VAR' if yorum else 'YOK')
+          print('Video yükleme yetkisi:','VAR' if any(x.endswith(('/youtube.upload','/youtube.force-ssl','/auth/youtube')) for x in s) else 'YOK')
+          "
