@@ -46,14 +46,27 @@ def paketle(k,ad):
     (c/f'{ad}.txt').write_text(f"BAŞLIK:\n{s['title']}\n\nAÇIKLAMA:\n{s['description']}\n\nETİKETLER:\n{', '.join(s['tags'])}\n",encoding='utf-8')
     kapak.uret(k,y,c/f'{ad}.mp4',c/f'{ad}.jpg')
     print('Paket hazır:',s['title'],flush=True)
+def dene(fonk,deneme=3,bekle=20):
+    """Geçici ağ/sunucu hatalarında (bağlantı kopması, 5xx, 429) yeniden dener."""
+    r=None
+    for i in range(deneme):
+        try:
+            r=fonk()
+            if r.status_code<500 and r.status_code!=429: return r
+            print(f'::warning::Geçici hata ({r.status_code}), yeniden deneniyor {i+1}/{deneme}',flush=True)
+        except requests.RequestException as e:
+            if i==deneme-1: raise
+            print(f'::warning::Ağ hatası ({type(e).__name__}), yeniden deneniyor {i+1}/{deneme}',flush=True)
+        if i<deneme-1: time.sleep(bekle*(i+1))
+    return r
 def kucuk_resim(kimlik,dosya,erisim):
     r=requests.post('https://www.googleapis.com/upload/youtube/v3/thumbnails/set?uploadType=media&videoId='+kimlik,timeout=120,
         headers={'Authorization':'Bearer '+erisim,'Content-Type':'image/jpeg'},data=dosya.read_bytes())
     if r.ok: print('Küçük resim yüklendi.')
     else: print(f'::warning::Küçük resim yüklenemedi ({r.status_code}). Kanal telefonla doğrulanmış olmalı (youtube.com/verify). Dosya çıktılarda: {dosya.name}\n{r.text[:300]}')
 def jeton():
-    r=requests.post('https://oauth2.googleapis.com/token',timeout=60,data={'client_id':os.environ['YT_CLIENT_ID'],
-        'client_secret':os.environ['YT_CLIENT_SECRET'],'refresh_token':os.environ['YT_REFRESH_TOKEN'],'grant_type':'refresh_token'})
+    r=dene(lambda: requests.post('https://oauth2.googleapis.com/token',timeout=60,data={'client_id':os.environ['YT_CLIENT_ID'],
+        'client_secret':os.environ['YT_CLIENT_SECRET'],'refresh_token':os.environ['YT_REFRESH_TOKEN'],'grant_type':'refresh_token'}))
     if not r.ok: sys.exit(f'YouTube yetkisi alınamadı ({r.status_code}): {r.json().get("error")}')
     return r.json()['access_token']
 def yorum_yaz(kimlik,metin):
@@ -66,11 +79,13 @@ def yorum_yaz(kimlik,metin):
     print(f'::warning::Yorum yazılamadı ({r.status_code}): {r.text[:200]}'); return False
 def yukle(video,snippet,gizlilik,resim=None):
     h={'Authorization':'Bearer '+jeton(),'X-Upload-Content-Type':'video/mp4','X-Upload-Content-Length':str(video.stat().st_size)}
-    r=requests.post('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status',headers=h,timeout=60,
-        json={'snippet':snippet,'status':{'privacyStatus':gizlilik,'selfDeclaredMadeForKids':False}})
+    r=dene(lambda: requests.post('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status',headers=h,timeout=60,
+        json={'snippet':snippet,'status':{'privacyStatus':gizlilik,'selfDeclaredMadeForKids':False}}))
     if not r.ok: sys.exit(f'Yükleme başlatılamadı ({r.status_code}): {r.text[:500]}')
-    with video.open('rb') as f:
-        r=requests.put(r.headers['Location'],data=f,headers={'Authorization':h['Authorization'],'Content-Type':'video/mp4'},timeout=900)
+    oturum=r.headers['Location']
+    def koy():
+        with video.open('rb') as f: return requests.put(oturum,data=f,headers={'Authorization':h['Authorization'],'Content-Type':'video/mp4'},timeout=900)
+    r=dene(koy,deneme=2,bekle=30)
     if not r.ok: sys.exit(f'Yükleme hatası ({r.status_code}): {r.text[:500]}')
     v=r.json()
     if resim and resim.exists():

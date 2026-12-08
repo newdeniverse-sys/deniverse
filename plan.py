@@ -13,7 +13,18 @@ def say(grep,since,until=None):
     return len(subprocess.run(a,capture_output=True,text=True).stdout.split())
 yapilan=say('video yuklendi',bas)
 if bas<GECIS: yapilan+=say('video uretildi',bas,GECIS)
+def son_hatalar(saat=3):
+    """Son birkaç saatteki BAŞARISIZ çalıştırma sayısı (art arda hatada Gemini parası yakmamak için). gh çalışmazsa 0 sayar."""
+    try:
+        r=subprocess.run(['gh','api',f"repos/{os.environ['GITHUB_REPOSITORY']}/actions/workflows/video.yml/runs?per_page=30&status=failure",
+            '-q','.workflow_runs[]|.created_at'],capture_output=True,text=True,timeout=40)
+        if r.returncode: return 0
+        sinir=datetime.datetime.now(datetime.timezone.utc)-datetime.timedelta(hours=saat)
+        return sum(1 for z in r.stdout.split() if datetime.datetime.fromisoformat(z.replace('Z','+00:00'))>sinir)
+    except Exception: return 0
 manuel=os.environ.get('EVENT')=='workflow_dispatch' and os.environ.get('ZAMANLAYICI')!='evet'   # dış zamanlayıcı da plana uyar
-calis=manuel or yapilan<gerekli
-print(f'TR {simdi:%H:%M} | bugün yüklenen {yapilan} / şimdiye kadar gereken {gerekli} | manuel={manuel} -> {"ÇALIŞ" if calis else "atla"}')
+hata=son_hatalar() if (yapilan<gerekli and not manuel) else 0
+dinlen=hata>=3   # son 3 saatte 3+ hata: bir süre dur, yeniden deneyip para harcama
+calis=manuel or (yapilan<gerekli and not dinlen)
+print(f'TR {simdi:%H:%M} | bugün yüklenen {yapilan} / şimdiye kadar gereken {gerekli} | son 3 saatte hata {hata} | manuel={manuel} -> {"ÇALIŞ" if calis else ("atla (art arda hata, dinleniyor)" if dinlen and yapilan<gerekli else "atla")}')
 open(os.environ['GITHUB_OUTPUT'],'a').write(f'calis={"true" if calis else "false"}\n')

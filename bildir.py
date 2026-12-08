@@ -7,7 +7,7 @@ run=f"https://github.com/{os.environ.get('GITHUB_REPOSITORY','')}/actions/runs/{
 ozel=sys.argv[2] if len(sys.argv)>2 else None
 if ozel: msg=ozel
 elif tur=='hata':
-    msg='❌ Video üretimi/yüklemesi HATA verdi.\nGünlük: '+run
+    msg='❌ Video üretimi/yüklemesi HATA verdi.\nGünlük: '+run+'\nVideo üretildi ama yüklenemediyse: Actions → kurtar → Run workflow → numara: '+os.environ.get('GITHUB_RUN_ID','')
 else:
     baslik=''
     try:
