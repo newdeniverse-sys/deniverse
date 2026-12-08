@@ -13,7 +13,7 @@
 # yapıldı: Mimari: Dünyanın yer çekimine meydan okuyan en ilginç 10 binası
 # atlandı (görsel yok): Mimari: Sadece rüzgar enerjisiyle şekil değiştiren 10 hareketli bina
 # yapıldı: Mimari: Sualtında inşa edilmiş ve hala kullanılan 10 antik yapı
-Derin Deniz: Güneş ışığının hiç ulaşmadığı yerlerde yaşayan 10 şeffaf canlı
+# yapıldı: Derin Deniz: Güneş ışığının hiç ulaşmadığı yerlerde yaşayan 10 şeffaf canlı
 Derin Deniz: Mariana Çukuru'nun dibinde basınca dayanıklı 10 gizemli oluşum
 Uzay: Elmas yağmurlarının yağdığı bilinen 10 yabancı gezegen
 Uzay: Sadece birkaç gramı dünyada milyonlar değerinde olan 10 göktaşı

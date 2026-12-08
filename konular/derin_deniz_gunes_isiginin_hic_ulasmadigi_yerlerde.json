@@ -1,0 +1,191 @@
+{
+ "baslik": "Derin denizin en büyüleyici 10 şeffaf canlısı",
+ "etiket": "Görünmez Yapı",
+ "olcek": "Görünmezlik Derecesi",
+ "kanca": {
+  "ust": "GÜNEŞİN ULAŞMADIĞI",
+  "buyuk": "10 HAYALET CANLI",
+  "metin": "Okyanusun dibinde tamamen görünmez canlılar yaşıyor!",
+  "model": "kristal",
+  "renk": "#00d2ff",
+  "gorsel": "cikti/_gorsel/derin_deniz_gunes_isiginin_hic_ulasmadigi_yerlerde/10.jpg",
+  "kolaj": [
+   "cikti/_gorsel/derin_deniz_gunes_isiginin_hic_ulasmadigi_yerlerde/10.jpg",
+   "cikti/_gorsel/derin_deniz_gunes_isiginin_hic_ulasmadigi_yerlerde/09.jpg",
+   "cikti/_gorsel/derin_deniz_gunes_isiginin_hic_ulasmadigi_yerlerde/07.jpg",
+   "cikti/_gorsel/derin_deniz_gunes_isiginin_hic_ulasmadigi_yerlerde/04.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "ŞEFFAF SALP",
+   "latin": "Salpa fusiformis",
+   "toksin": "Jelatin kabuk",
+   "tehlike": 5,
+   "model": "kristal",
+   "renk": "#70e1ff",
+   "metin": "On, şeffaf salp. Jelatinimsi gövdesiyle okyanus akıntılarına karışır.",
+   "gorsel": "cikti/_gorsel/derin_deniz_gunes_isiginin_hic_ulasmadigi_yerlerde/01.svg",
+   "cizim": true
+  },
+  {
+   "sira": 9,
+   "ad": "DENİZ MELEĞİ",
+   "latin": "Clione limacina",
+   "toksin": "Saydam kanatlar",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#a0e9ff",
+   "metin": "Dokuz, deniz meleği. Kanat benzeri yüzgeçleriyle bir hayalet gibi yüzer.",
+   "gorsel": "cikti/_gorsel/derin_deniz_gunes_isiginin_hic_ulasmadigi_yerlerde/02.jpg",
+   "kaynak": {
+    "ad": "Clione limacina by NOAA",
+    "yazar": "Kevin Raskoff, Hidden Ocean 2005 Expedition: NOAA ",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=10685103"
+   }
+  },
+  {
+   "sira": 8,
+   "ad": "ŞEFFAF AMFİPOD",
+   "latin": "Phronima sedentaria",
+   "toksin": "Karasal saydamlık",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#6bf0ff",
+   "metin": "Sekiz, şeffaf amfipod. Taramalı gözleri dışında bedeni tamamen saydamdır.",
+   "gorsel": "cikti/_gorsel/derin_deniz_gunes_isiginin_hic_ulasmadigi_yerlerde/03.jpg",
+   "kaynak": {
+    "ad": "Phronima sedentaria eyes",
+    "yazar": "Steve Kerr",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=104242040"
+   }
+  },
+  {
+   "sira": 7,
+   "ad": "TARAKLI MEDÜZ",
+   "latin": "Beroe cucumis",
+   "toksin": "Işık saçan kirpik",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#37b6ff",
+   "metin": "Yedi, taraklı medüz. Işığı kırarak karanlıkta gökkuşağı gibi parlar.",
+   "gorsel": "cikti/_gorsel/derin_deniz_gunes_isiginin_hic_ulasmadigi_yerlerde/04.jpg",
+   "kaynak": {
+    "ad": "Beroe cucumis",
+    "yazar": "Mark Norman / Museum Victoria",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=32021945"
+   }
+  },
+  {
+   "sira": 6,
+   "ad": "CAM KARİDES",
+   "latin": "Benthesicymus",
+   "toksin": "Saydam kabuk",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#2fd6c8",
+   "metin": "Altı, cam karides. Avcılardan saklanmak için iç organlarını bile gizler.",
+   "gorsel": ""
+  },
+  {
+   "sira": 5,
+   "ad": "LEPTOSEFAL",
+   "latin": "Leptocephalus",
+   "toksin": "Yassı ince doku",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#2fc9d6",
+   "metin": "Beş, leptosefal larvası. O kadar saydamdır ki sadece gözleri görülebilir.",
+   "gorsel": "cikti/_gorsel/derin_deniz_gunes_isiginin_hic_ulasmadigi_yerlerde/06.svg",
+   "cizim": true
+  },
+  {
+   "sira": 4,
+   "ad": "CAM KALAMAR",
+   "latin": "Teuthowenia pellucida",
+   "toksin": "Saydam manto",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#4fa3ff",
+   "metin": "Dört, cam kalamar. Tehlike anında içine çekilip küre şekline bürünür.",
+   "gorsel": "cikti/_gorsel/derin_deniz_gunes_isiginin_hic_ulasmadigi_yerlerde/07.jpg",
+   "kaynak": {
+    "ad": "Galiteuthis glacialis 2",
+    "yazar": "Carl Chun",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=18718410"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "CAM AHTAPOT",
+   "latin": "Vitreledonella richardi",
+   "toksin": "Saydam kaslar",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#5f7fff",
+   "metin": "Üç, cam ahtapot. Sadece optik sinirleri ve sindirim sistemi görünür.",
+   "gorsel": "cikti/_gorsel/derin_deniz_gunes_isiginin_hic_ulasmadigi_yerlerde/08.svg",
+   "cizim": true
+  },
+  {
+   "sira": 2,
+   "ad": "DENİZ HIYARI",
+   "latin": "Enypniastes eximia",
+   "toksin": "Yarı saydam deri",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#9d7aff",
+   "metin": "İki, derin deniz hıyarı. Pembe şeffaf gövdesiyle süzülerek beslenir.",
+   "gorsel": "cikti/_gorsel/derin_deniz_gunes_isiginin_hic_ulasmadigi_yerlerde/09.jpg",
+   "kaynak": {
+    "ad": "Enypniastes eximia Puerto Rico (cropped)",
+    "yazar": "NOAA Okeanos Explorer",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=156969783"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "FIÇIGÖZ BALIĞI",
+   "latin": "Macropinna microstoma",
+   "toksin": "Saydam kubbe kafa",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#00ffa6",
+   "metin": "Ve bir, fıçıgöz! Şeffaf kubbe kafası içindeki yeşil gözleri dönebilir.",
+   "gorsel": "cikti/_gorsel/derin_deniz_gunes_isiginin_hic_ulasmadigi_yerlerde/10.jpg",
+   "kaynak": {
+    "ad": "Barreleye-fish GoK",
+    "yazar": "Unknown author Unknown author",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=176644161"
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "EN ÇOK HANGİSİ",
+  "buyuk": "ŞAŞIRTTI?",
+  "metin": "En çok hangisi büyüledi? Yeni sırlar için takip et!",
+  "model": "kristal",
+  "renk": "#00d2ff",
+  "gorsel": "cikti/_gorsel/derin_deniz_gunes_isiginin_hic_ulasmadigi_yerlerde/03.jpg",
+  "kolaj": [
+   "cikti/_gorsel/derin_deniz_gunes_isiginin_hic_ulasmadigi_yerlerde/03.jpg",
+   "cikti/_gorsel/derin_deniz_gunes_isiginin_hic_ulasmadigi_yerlerde/02.jpg",
+   "cikti/_gorsel/derin_deniz_gunes_isiginin_hic_ulasmadigi_yerlerde/08.svg",
+   "cikti/_gorsel/derin_deniz_gunes_isiginin_hic_ulasmadigi_yerlerde/06.svg"
+  ]
+ },
+ "aciklama": "Güneş ışığının hiç ulaşmadığı derinliklerde yaşayan 10 şeffaf canlı! 🌊✨ En çok hangisi ilgini çekti? #okyanus #deniz #keşfet #canlılar #bilgi"
+}
