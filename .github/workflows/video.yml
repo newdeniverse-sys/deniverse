@@ -55,6 +55,10 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           YT_GIZLILIK: ${{ vars.YT_GIZLILIK }}
+      - name: Yükleme işareti (plan.py yalnızca başarılı yüklemeyi sayar)
+        run: |
+          git config user.name video-bot; git config user.email bot@users.noreply.github.com
+          git commit --allow-empty -m "video yuklendi" && git pull --rebase && git push
       - name: Yatay video (günün 3. videosundan sonra)
         continue-on-error: true
         run: python yatay.py
