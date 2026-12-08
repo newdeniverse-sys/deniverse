@@ -15,7 +15,7 @@ jobs:
     outputs: {calis: "${{ steps.p.outputs.calis }}"}
     steps:
       - uses: actions/checkout@v4
-        with: {fetch-depth: 0}
+        with: {fetch-depth: 0, ref: "${{ github.ref_name }}"}   # sırada beklemiş çalıştırma da en güncel kayıtları görsün
       - id: p
         run: python3 plan.py
         env: {EVENT: "${{ github.event_name }}", ZAMANLAYICI: "${{ inputs.zamanlayici }}", GH_TOKEN: "${{ github.token }}"}
