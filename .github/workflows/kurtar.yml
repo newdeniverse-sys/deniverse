@@ -17,8 +17,18 @@ jobs:
         with: {ref: "${{ github.ref_name }}"}
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
-      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
-      - run: pip install -r requirements.txt && playwright install --with-deps chromium
+      - name: ffmpeg kur (zaman aşımı ve yeniden deneme ile)
+        timeout-minutes: 12
+        run: |
+          O="-o Acquire::Retries=3 -o Acquire::http::Timeout=30 -o Acquire::https::Timeout=30"
+          for i in 1 2 3; do
+            sudo apt-get $O update && sudo apt-get $O install -y ffmpeg && break
+            echo "apt denemesi $i başarısız"; sleep 15
+          done
+          ffmpeg -version | head -1
+      - name: Python paketleri ve tarayıcı kur
+        timeout-minutes: 15
+        run: pip install -r requirements.txt && playwright install --with-deps chromium
       - name: Videoyu hata veren çalıştırmanın çıktısından al
         env:
           GH_TOKEN: ${{ github.token }}
@@ -30,6 +40,7 @@ jobs:
           ls -la cikti
           test -f cikti/son.txt && cat cikti/son.txt
       - run: python yukle.py
+        timeout-minutes: 40
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -47,7 +58,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       - name: Telegram - hata
-        if: failure()
+        if: failure() || cancelled()
         run: python bildir.py hata
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
