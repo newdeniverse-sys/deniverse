@@ -1,0 +1,122 @@
+{
+ "baslik": "Sadece Rüzgarla Şekil Değiştiren 10 Hareketli Bina",
+ "etiket": "Kinetik Sistem",
+ "olcek": "Kinetik Etki",
+ "kanca": {
+  "ust": "RÜZGARLA ŞEKİL DEĞİŞTİREN",
+  "buyuk": "10 BİNA",
+  "metin": "Rüzgar estikçe canlı gibi dalgalanan binaları gördün mü?",
+  "model": "kristal",
+  "renk": "#00b4d8"
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "DEBENHAMS LONDRA",
+   "latin": "Archial & Ned Kahn, Londra",
+   "toksin": "185.000 alüminyum plaka",
+   "tehlike": 1,
+   "model": "kristal",
+   "renk": "#48cae4",
+   "metin": "On numara Debenhams. Cephedeki 185 bin metal plaka rüzgarla su gibi akar."
+  },
+  {
+   "sira": 9,
+   "ad": "BRISBANE CEPHE",
+   "latin": "Brisbane Havalimanı, Avustralya",
+   "toksin": "118.000 hareketli panel",
+   "tehlike": 2,
+   "model": "kristal",
+   "renk": "#0096c7",
+   "metin": "Dokuz, Brisbane Otoparkı. 118 bin alüminyum panel rüzgarın resmini çizer."
+  },
+  {
+   "sira": 8,
+   "ad": "TECHNORAMA BİNASI",
+   "latin": "Winterthur, İsviçre",
+   "toksin": "Alüminyum cephe pulları",
+   "tehlike": 3,
+   "model": "kristal",
+   "renk": "#0077b6",
+   "metin": "Sekiz, Technorama. Binlerce alüminyum levha esintiyi dev bir dalgaya çevirir."
+  },
+  {
+   "sira": 7,
+   "ad": "RANDALL MÜZESİ",
+   "latin": "Charles Sowers, San Francisco",
+   "toksin": "684 yönlü ok kanadı",
+   "tehlike": 4,
+   "model": "kristal",
+   "renk": "#023e8a",
+   "metin": "Yedi, Randall Müzesi. 684 bağımsız kanatçık rüzgarın tam yönünü gösterir."
+  },
+  {
+   "sira": 6,
+   "ad": "WIND ARBOR",
+   "latin": "Marina Bay Sands, Singapur",
+   "toksin": "260.000 paslanmaz çelik pul",
+   "tehlike": 5,
+   "model": "kristal",
+   "renk": "#03045e",
+   "metin": "Altı, Wind Arbor. Marina Bay'deki 260 bin çelik pul rüzgarla titreşir."
+  },
+  {
+   "sira": 5,
+   "ad": "GATEWAY MERKEZİ",
+   "latin": "Pittsburgh, ABD",
+   "toksin": "Serbest dönen yelkenler",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#2a9d8f",
+   "metin": "Beş, Gateway Merkezi. Rüzgarla dönen şeffaf paneller binayı canlandırır."
+  },
+  {
+   "sira": 4,
+   "ad": "TARGET FIELD",
+   "latin": "Minneapolis, ABD",
+   "toksin": "Kinetik rüzgar perdesi",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#e76f51",
+   "metin": "Dört, Target Field. Dev stadyum cephesi rüzgar estikçe nefes alıyormuş gibi."
+  },
+  {
+   "sira": 3,
+   "ad": "CHARLOTTE MERKEZİ",
+   "latin": "Kuzey Karolina, ABD",
+   "toksin": "80.000 kavisli yaprak",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#f4a261",
+   "metin": "Üç, Charlotte Binası. 80 bin kavisli pul rüzgarın hızına göre dans eder."
+  },
+  {
+   "sira": 2,
+   "ad": "SAN JOSE OTOPARKI",
+   "latin": "Kaliforniya, ABD",
+   "toksin": "Döner kanatçıklı cephe",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#e63946",
+   "metin": "İki, San Jose Parkı. Rüzgarla hareket eden yüzey, şehre canlı bir yansıma sunar."
+  },
+  {
+   "sira": 1,
+   "ad": "QUEENSLAND BİNASI",
+   "latin": "Brisbane, Avustralya",
+   "toksin": "Akışkan serbest asılı ağ",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#d62828",
+   "metin": "Ve bir, Queensland Binası! Binlerce serbest panel rüzgarla dalga dalga akar."
+  }
+ ],
+ "kapanis": {
+  "ust": "HANGİSİ DAHA",
+  "buyuk": "ETKİLEYİCİ?",
+  "metin": "Sence en büyüleyicisi hangisi? Yorumunu bırak, takip et!",
+  "model": "kristal",
+  "renk": "#ffd166"
+ },
+ "aciklama": "Sadece rüzgar enerjisiyle şekil değiştiren muazzam 10 kinetik bina! 🌬️🏢 Hangisini canlı izlemek isterdin? #mimari #tasarım #teknoloji #keşfet"
+}

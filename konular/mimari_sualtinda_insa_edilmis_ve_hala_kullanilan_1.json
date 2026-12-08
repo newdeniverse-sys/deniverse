@@ -1,0 +1,186 @@
+{
+ "etiket": "Mühendislik",
+ "olcek": "Dayanıklılık",
+ "baslik": "Sualtında İnşa Edilmiş ve Hâlâ Kullanılan 10 Antik Yapı",
+ "kanca": {
+  "ust": "SUALTINDA YAPILAN",
+  "buyuk": "10 ANTİK ESER",
+  "metin": "Yüzyıllar önce suyun altında yapıldılar ve hâlâ ayaktalar!",
+  "model": "kristal",
+  "renk": "#00b4d8",
+  "gorsel": "cikti/_gorsel/mimari_sualtinda_insa_edilmis_ve_hala_kullanilan_1/10.jpg",
+  "kolaj": [
+   "cikti/_gorsel/mimari_sualtinda_insa_edilmis_ve_hala_kullanilan_1/10.jpg",
+   "cikti/_gorsel/mimari_sualtinda_insa_edilmis_ve_hala_kullanilan_1/09.jpg",
+   "cikti/_gorsel/mimari_sualtinda_insa_edilmis_ve_hala_kullanilan_1/08.jpg",
+   "cikti/_gorsel/mimari_sualtinda_insa_edilmis_ve_hala_kullanilan_1/05.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "CAESAREA DALGAKIRANI",
+   "latin": "İsrail - Sebastos Limanı",
+   "toksin": "Hidrolik Roma betonu",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#4a90e2",
+   "metin": "On, Caesarea. Roma betonuyla sualtında döküldü; bugün hâlâ dalgaları kesiyor.",
+   "gorsel": "cikti/_gorsel/mimari_sualtinda_insa_edilmis_ve_hala_kullanilan_1/01.svg",
+   "cizim": true
+  },
+  {
+   "sira": 9,
+   "ad": "VENTOTENE LİMANI",
+   "latin": "İtalya - Roma Dönemi",
+   "toksin": "Oyma tüf havuz",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#35a7df",
+   "metin": "Dokuz, Ventotene. Sualtında oyulan antik limana bugün hâlâ tekneler yanaşıyor.",
+   "gorsel": "cikti/_gorsel/mimari_sualtinda_insa_edilmis_ve_hala_kullanilan_1/02.jpg",
+   "kaynak": {
+    "ad": "Ventotene, veduta dell'insediamento principale dal mare 03",
+    "yazar": "Sailko",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=75064607"
+   }
+  },
+  {
+   "sira": 8,
+   "ad": "CIVITAVECCHIA MENDİREĞİ",
+   "latin": "İtalya - Trajan Limanı",
+   "toksin": "Sualtı keson temeli",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#2bbbad",
+   "metin": "Sekiz, Civitavecchia mendireği. İmparator Trajan yaptırdı, limanda hâlâ görevde.",
+   "gorsel": "cikti/_gorsel/mimari_sualtinda_insa_edilmis_ve_hala_kullanilan_1/03.svg",
+   "cizim": true
+  },
+  {
+   "sira": 7,
+   "ad": "MERIDA KÖPRÜSÜ",
+   "latin": "İspanya - Guadiana Nehri",
+   "toksin": "Nehir içi mahmuzlar",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#00bfa5",
+   "metin": "Yedi, Merida Köprüsü. Nehir yatağındaki antik ayaklarıyla yayalara hâlâ açık.",
+   "gorsel": "cikti/_gorsel/mimari_sualtinda_insa_edilmis_ve_hala_kullanilan_1/04.svg",
+   "cizim": true
+  },
+  {
+   "sira": 6,
+   "ad": "SANT'ANGELO KÖPRÜSÜ",
+   "latin": "Roma - Pons Aelius",
+   "toksin": "Pozolan harçlı temel",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#00c853",
+   "metin": "Altı, Sant'Angelo Köprüsü. Nehir tabanındaki temelleriyle 1900 yıldır ayakta.",
+   "gorsel": "cikti/_gorsel/mimari_sualtinda_insa_edilmis_ve_hala_kullanilan_1/05.jpg",
+   "kaynak": {
+    "ad": "Sant'Angelo bridge, dusk, Rome, Italy",
+    "yazar": "Jebulon",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=30683945"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "POZZUOLI İSKELESİ",
+   "latin": "İtalya - Antik Puteoli",
+   "toksin": "Suya dayanıklı beton",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#ffd600",
+   "metin": "Beş, Pozzuoli İskelesi. Sualtı kemerleri iki bin yıldır yerel tekneleri koruyor.",
+   "gorsel": "cikti/_gorsel/mimari_sualtinda_insa_edilmis_ve_hala_kullanilan_1/06.svg",
+   "cizim": true
+  },
+  {
+   "sira": 4,
+   "ad": "PIRE DALGAKIRANI",
+   "latin": "Yunanistan - Zea Limanı",
+   "toksin": "Su içi taş bloklar",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#ffab00",
+   "metin": "Dört, Pire mendireği. M.Ö. 5. yüzyıldan beri sular altında dalgaları kırıyor.",
+   "gorsel": "cikti/_gorsel/mimari_sualtinda_insa_edilmis_ve_hala_kullanilan_1/07.svg",
+   "cizim": true
+  },
+  {
+   "sira": 3,
+   "ad": "ALCÁNTARA KÖPRÜSÜ",
+   "latin": "İspanya - Tagus Nehri",
+   "toksin": "Keson kuru havuz",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#ff6d00",
+   "metin": "Üç, Alcántara Köprüsü. Derin nehir tabanına kuruldu, üzerinden araçlar geçiyor.",
+   "gorsel": "cikti/_gorsel/mimari_sualtinda_insa_edilmis_ve_hala_kullanilan_1/08.jpg",
+   "kaynak": {
+    "ad": "Puente de Alcántara",
+    "yazar": "Amfeli",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=105400508"
+   }
+  },
+  {
+   "sira": 2,
+   "ad": "PONS FABRICIUS",
+   "latin": "Roma - M.Ö. 62",
+   "toksin": "Ahşap keson kazıklar",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#ff3d00",
+   "metin": "İki, Pons Fabricius. M.Ö. 62'de su içine çakılan temelleriyle hâlâ kullanımda.",
+   "gorsel": "cikti/_gorsel/mimari_sualtinda_insa_edilmis_ve_hala_kullanilan_1/09.jpg",
+   "kaynak": {
+    "ad": "Ponte dei Quattro Capi",
+    "yazar": "Shardan at Italian Wikipedia",
+    "lisans": "CC BY 2.5",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.5",
+    "sayfa": "https://commons.wikimedia.org/?curid=10503639"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "TRIER ROMA KÖPRÜSÜ",
+   "latin": "Almanya - Moselle Nehri",
+   "toksin": "Su altı taş kuleler",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#d50000",
+   "metin": "Ve bir, Trier Köprüsü! Su tabanına M.S. 144'te dikildi, üstünden trafik akıyor!",
+   "gorsel": "cikti/_gorsel/mimari_sualtinda_insa_edilmis_ve_hala_kullanilan_1/10.jpg",
+   "kaynak": {
+    "ad": "20180513 Roman bridge Trier",
+    "yazar": "Flocci Nivis",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=94136552"
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "HANGİ MİMARİ",
+  "buyuk": "ETKİLEDİ?",
+  "metin": "En çok hangisi şaşırttı? Fikrini yaz, keşfetmek için takip et!",
+  "model": "kristal",
+  "renk": "#00b4d8",
+  "gorsel": "cikti/_gorsel/mimari_sualtinda_insa_edilmis_ve_hala_kullanilan_1/02.jpg",
+  "kolaj": [
+   "cikti/_gorsel/mimari_sualtinda_insa_edilmis_ve_hala_kullanilan_1/02.jpg",
+   "cikti/_gorsel/mimari_sualtinda_insa_edilmis_ve_hala_kullanilan_1/07.svg",
+   "cikti/_gorsel/mimari_sualtinda_insa_edilmis_ve_hala_kullanilan_1/06.svg",
+   "cikti/_gorsel/mimari_sualtinda_insa_edilmis_ve_hala_kullanilan_1/04.svg"
+  ]
+ },
+ "aciklama": "Binlerce yıl önce suyun altında inşa edilen ve günümüzde hâlâ kullanılan 10 antik mimari şaheser! 🏛️🌊 #mimari #tarih #arkeoloji #bilgi #shorts"
+}
