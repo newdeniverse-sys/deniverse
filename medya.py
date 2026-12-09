@@ -146,9 +146,11 @@ def hazirla(k,ad):
     print(f"gerçek görsel bulunan sahne: {foto}/10, çizim: {sum(bool(s.get('cizim')) for s in k['sahneler'])}")
     return foto
 def kunye(k,sinir=2200):
-    """Açıklamaya eklenecek kaynak ve lisans listesi."""
+    """Açıklamaya eklenecek SADE kaynak satırı: yazar (lisans) listesi + CC lisans bağlantıları. Kamu malı görseller listelenmez."""
     ks=[s['kaynak'] for s in otomatik.metinler(k) if s.get('kaynak')]
     if not ks: return ''
-    satir=list(dict.fromkeys(f"• {x['yazar'][:30]} ({x['lisans']}) {x['sayfa']}" for x in ks))   # aynı kaynak tekrarlanmaz
-    lis=sorted({f"{x['lisans']}: {x['lisans_url']}" for x in ks if x['lisans_url'] and x['lisans'].lower().startswith('cc')})
-    return '\n'.join(['Görseller: Wikimedia Commons (kırpılmış)',*satir,*lis]).replace('<','').replace('>','')[:sinir]
+    def serbest(l): l=l.lower(); return 'public domain' in l or l.startswith('cc0') or l.startswith('pd')
+    atif=list(dict.fromkeys(f"{(x['yazar'] or 'Wikimedia Commons')[:30]} ({x['lisans']})" for x in ks if not serbest(x['lisans'])))   # aynı kaynak tekrarlanmaz
+    lis=sorted({f"{x['lisans']}: {x['lisans_url']}" for x in ks if x['lisans_url'] and x['lisans'].lower().startswith('cc') and not serbest(x['lisans'])})
+    ilk='Görseller: Wikimedia Commons (kırpılmış)'+(' — '+' · '.join(atif) if atif else '')
+    return '\n'.join([ilk,*lis]).replace('<','').replace('>','')[:sinir]

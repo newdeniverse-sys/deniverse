@@ -32,7 +32,7 @@ Metinde olmayan bilgi ekleme.''')
     for e in etiket:
         toplam+=len(e)+3
         if e and toplam<=450: sec.append(e)
-    kuyruk='\n\n'+' '.join(hs)+'\n\nSes: yapay zekâ.'
+    kuyruk='\n\n'+' '.join(hs)
     kn=medya.kunye(k)
     if kn: kuyruk+='\n\n'+kn
     # YouTube sınırı 5000 bayt: kaynak listesi korunur, gerekirse açıklama metni kısalır

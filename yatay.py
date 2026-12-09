@@ -30,6 +30,7 @@ def metin(baslik,aciklama,etiket):
     global YORUM_YEDEK
     i=aciklama.find('\n\n#'); govde,kuyruk=(aciklama[:i],aciklama[i:]) if i>=0 else (aciklama,'')
     kuyruk=re.sub(r'\s*#shorts\b','',kuyruk,flags=re.I)
+    kuyruk=re.sub(r'\s*Ses: yapay zek[âa]\.?','',kuyruk)
     try:
         m=otomatik.gemini(f'''Aşağıdaki kısa dikey videonun YATAY, normal YouTube sürümü için başlık ve açıklama yaz. Başlık ve açıklama özgün olsun, kısa sürümünkini tekrar etmesin.
 Kısa sürüm başlığı: {baslik}
