@@ -1,0 +1,192 @@
+{
+ "baslik": "Elmas Yağmurlarının Yağdığı 10 Yabancı Gezegen",
+ "etiket": "Elmas Mekanizması",
+ "olcek": "Elmas Yoğunluğu",
+ "kanca": {
+  "ust": "GÖKYÜZÜNDEN",
+  "buyuk": "ELMAS YAĞIYOR",
+  "metin": "Gökyüzünden elmas yağan gezegenleri hiç duydun mu?",
+  "model": "kristal",
+  "renk": "#00d2ff",
+  "gorsel": "cikti/_gorsel/uzay_elmas_yagmurlarinin_yagdigi_bilinen_10_yabanc/10.jpg",
+  "kolaj": [
+   "cikti/_gorsel/uzay_elmas_yagmurlarinin_yagdigi_bilinen_10_yabanc/10.jpg",
+   "cikti/_gorsel/uzay_elmas_yagmurlarinin_yagdigi_bilinen_10_yabanc/08.jpg",
+   "cikti/_gorsel/uzay_elmas_yagmurlarinin_yagdigi_bilinen_10_yabanc/06.jpg",
+   "cikti/_gorsel/uzay_elmas_yagmurlarinin_yagdigi_bilinen_10_yabanc/03.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "HAT-P-26b",
+   "latin": "Sıcak Neptün",
+   "toksin": "Metan Basıncı",
+   "tehlike": 5,
+   "model": "kristal",
+   "renk": "#4facfe",
+   "metin": "On, HAT-P-26b. Derin atmosferindeki metan, elmas fırtınalarına dönüşüyor.",
+   "gorsel": "cikti/_gorsel/uzay_elmas_yagmurlarinin_yagdigi_bilinen_10_yabanc/01.jpg",
+   "kaynak": {
+    "ad": "Study finds unexpectedly primitive atmosphere around warm Neptune (34512580402)",
+    "yazar": "Hubble ESA",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=97339063"
+   }
+  },
+  {
+   "sira": 9,
+   "ad": "GJ 3470b",
+   "latin": "Gaz Cücesi",
+   "toksin": "Sıcak Karbon",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#00f2fe",
+   "metin": "Dokuz, GJ 3470b. Yüksek basınç, karbonu sert elmas tanelerine sıkıştırır.",
+   "gorsel": "cikti/_gorsel/uzay_elmas_yagmurlarinin_yagdigi_bilinen_10_yabanc/02.jpg",
+   "kaynak": {
+    "ad": "Artist's impression of gas streaming from GJ 3470 b",
+    "yazar": "NASA, ESA, and D. Player (STScI)",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=136173259"
+   }
+  },
+  {
+   "sira": 8,
+   "ad": "KEPLER-138d",
+   "latin": "Yoğun Gaz Dünyası",
+   "toksin": "Sıcak Manto",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#43e97b",
+   "metin": "Sekiz, Kepler-138d. Sıcak ve yoğun manto katmanında elmas yağışı muhtemel.",
+   "gorsel": "cikti/_gorsel/uzay_elmas_yagmurlarinin_yagdigi_bilinen_10_yabanc/03.jpg",
+   "kaynak": {
+    "ad": "Artist's Impression of Kepler 138 Planetary System (2022-048)",
+    "yazar": "ILLUSTRATION: NASA, ESA, Leah Hustak (STScI)",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=131650564"
+   }
+  },
+  {
+   "sira": 7,
+   "ad": "K2-141b",
+   "latin": "Ekstrem Lav Dünyası",
+   "toksin": "Buharlaşan Kaya",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#fa709a",
+   "metin": "Yedi, K2-141b. Aşırı basınçlı atmosferi elmas kristallerini yağdırabilir.",
+   "gorsel": "cikti/_gorsel/uzay_elmas_yagmurlarinin_yagdigi_bilinen_10_yabanc/04.svg",
+   "cizim": true
+  },
+  {
+   "sira": 6,
+   "ad": "HD 219134 b",
+   "latin": "Süper Dünya",
+   "toksin": "Mineral Kristali",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#fee140",
+   "metin": "Altı, HD 219134 b. Değerli taş ve elmas oluşumuyla parlayan bir dünya.",
+   "gorsel": "cikti/_gorsel/uzay_elmas_yagmurlarinin_yagdigi_bilinen_10_yabanc/05.svg",
+   "cizim": true
+  },
+  {
+   "sira": 5,
+   "ad": "GJ 1214 b",
+   "latin": "Mini Neptün",
+   "toksin": "Sıvı Elmas Yağışı",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#30cfd0",
+   "metin": "Beş, GJ 1214 b. Boğucu atmosferi, karbonu sıvı elmas yağmuruna çevirir.",
+   "gorsel": "cikti/_gorsel/uzay_elmas_yagmurlarinin_yagdigi_bilinen_10_yabanc/06.jpg",
+   "kaynak": {
+    "ad": "Exoplanet GJ 1214 b and Its Star (Illustration) (2021-054-01FMJA3A8205K9X4M9QXJK5JX9)",
+    "yazar": "ARTWORK: NASA, ESA, CSA, Dani Player (STScI)",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=128850523"
+   }
+  },
+  {
+   "sira": 4,
+   "ad": "GLIESE 436b",
+   "latin": "Sıcak Buz Devi",
+   "toksin": "Basınçlı Karbon",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#a8edea",
+   "metin": "Dört, Gliese 436b. Aşırı basınçlı göklerinde elmas parçaları süzülür.",
+   "gorsel": "cikti/_gorsel/uzay_elmas_yagmurlarinin_yagdigi_bilinen_10_yabanc/07.svg",
+   "cizim": true
+  },
+  {
+   "sira": 3,
+   "ad": "WASP-12b",
+   "latin": "Karbon Devi",
+   "toksin": "Karbon Fırtınası",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#f39c12",
+   "metin": "Üç, WASP-12b. Atmosferindeki zengin karbon, gökten elmas olarak dökülür.",
+   "gorsel": "cikti/_gorsel/uzay_elmas_yagmurlarinin_yagdigi_bilinen_10_yabanc/08.jpg",
+   "kaynak": {
+    "ad": "WASP-12b a Hot, Carbon-Rich Planet",
+    "yazar": "NASA/JPL-Caltech",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=12351189"
+   }
+  },
+  {
+   "sira": 2,
+   "ad": "PSR J1719-1438 b",
+   "latin": "Pulsar Gezegeni",
+   "toksin": "Kristal Çekirdek",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#e0c3fc",
+   "metin": "İki, PSR J1719-1438 b. Tamamen devasa bir elmas kristaline dönüşmüş!",
+   "gorsel": "cikti/_gorsel/uzay_elmas_yagmurlarinin_yagdigi_bilinen_10_yabanc/09.svg",
+   "cizim": true
+  },
+  {
+   "sira": 1,
+   "ad": "55 CANCRI E",
+   "latin": "Süper Dünya Janssen",
+   "toksin": "Saf Elmas Tabakası",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#ffffff",
+   "metin": "Ve bir numara, 55 Cancri e! Gezegenin üçte biri saf elmastan oluşuyor.",
+   "gorsel": "cikti/_gorsel/uzay_elmas_yagmurlarinin_yagdigi_bilinen_10_yabanc/10.jpg",
+   "kaynak": {
+    "ad": "Super-Earth Exoplanet 55 Cancri e (Artist’s Concept) (2024-102)",
+    "yazar": "Illustration NASA, ESA, CSA, Ralf Crawford (STScI)",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=148198921"
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "UZAYIN",
+  "buyuk": "SIRLARI",
+  "metin": "Sence hangisi daha büyüleyici? Keşfetmek için takip et!",
+  "model": "kristal",
+  "renk": "#00d2ff",
+  "gorsel": "cikti/_gorsel/uzay_elmas_yagmurlarinin_yagdigi_bilinen_10_yabanc/02.jpg",
+  "kolaj": [
+   "cikti/_gorsel/uzay_elmas_yagmurlarinin_yagdigi_bilinen_10_yabanc/02.jpg",
+   "cikti/_gorsel/uzay_elmas_yagmurlarinin_yagdigi_bilinen_10_yabanc/01.jpg",
+   "cikti/_gorsel/uzay_elmas_yagmurlarinin_yagdigi_bilinen_10_yabanc/09.svg",
+   "cikti/_gorsel/uzay_elmas_yagmurlarinin_yagdigi_bilinen_10_yabanc/07.svg"
+  ]
+ },
+ "aciklama": "Uzayda elmas yağmurlarının yağdığı 10 yabancı gezegen! 💎🪐 Sence en etkileyici olan hangisi? #uzay #bilim #elmas #astronomi #keşfet"
+}
