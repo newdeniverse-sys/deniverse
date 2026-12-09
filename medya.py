@@ -56,7 +56,7 @@ Sahne: {sahne.get('ad','')} — {sahne['metin']}
 Ekteki görseller sırayla numaralı (0'dan başlar). Dosya adı ve açıklamaları:\n{liste}
 Sahnede ADI GEÇEN şeyin kendisini gösteren görseli seç. Yalnızca benzemesi YETMEZ: aynı türün akrabası, benzer bir cihaz, başka bir yapı veya temsili resim reddedilir.
 Dosya adı ya da açıklaması görselin o şey olduğunu doğrulamalı. Yanlış tür, belge taraması, logo, okunmaz veya rahatsız edici görsel seçilmez.
-Yalnızca {{"secim":numara_veya_-1,"emin":0-100}} JSON döndür; "emin" görselin gerçekten o şey olduğuna güvenin.''',resimler=resimler,en_cok=2)
+Yalnızca {{"secim":numara_veya_-1,"emin":0-100}} JSON döndür; "emin" görselin gerçekten o şey olduğuna güvenin.''',resimler=resimler,en_cok=2,azalt=True)
     n=int(c['secim'])
     if int(c.get('emin',0))<85: return None
     return var[n] if 0<=n<len(var) else None
@@ -66,7 +66,7 @@ def dogrula_gorsel(sahne,konu,a):
     c=otomatik.gemini(f'''Önce ekteki görselde gerçekte ne olduğunu tarafsızca belirle. Sonra karar ver:
 Video konusu: {konu}\nSahne: {sahne.get('ad','')} ({sahne.get('latin','')}) — {sahne['metin']}
 Bir izleyici bu resme bakınca sahnede anlatılan şeyin kendisini açıkça görür mü? Yakın ama farklı bir şeyse, nesne seçilmiyorsa ya da emin değilsen hayır.
-Yalnızca {{"gorulen":"...","uygun":true|false}} JSON döndür.''',resimler=[(r.headers.get('content-type','image/jpeg').split(';')[0],r.content)],en_cok=2)
+Yalnızca {{"gorulen":"...","uygun":true|false}} JSON döndür.''',resimler=[(r.headers.get('content-type','image/jpeg').split(';')[0],r.content)],en_cok=2,azalt=True)
     if c.get('uygun') is not True: print('ikinci kontrol reddetti:',a['ad'][:60],'| görülen:',str(c.get('gorulen'))[:80],flush=True); return False
     return True
 def sorgular(k):
@@ -80,6 +80,7 @@ Yalnızca {{"sorgular":[["...","..."],...]}} JSON döndür; {len(liste)} satır,
 def temiz_svg(s):
     """Yalnızca kendi içinde kapalı, geçerli SVG kabul edilir; boyutu sabitlenir."""
     s=s[s.index('<svg'):s.rindex('</svg>')+6]
+    s=re.sub(r'<!--.*?-->','',s,flags=re.S)   # zararsız yorumlar çizimi boşuna reddettirmesin
     assert 800<=len(s)<=60000,'çizim çok basit ya da çok büyük'
     assert not re.search(r'<script|<foreignObject|<image|<!|@import|\son\w+\s*=|href\s*=\s*["\'](?!#)|url\(\s*["\']?(?!#)',s,re.I),'güvensiz öğe'
     if 'xmlns=' not in s[:s.index('>')]: s=s.replace('<svg','<svg xmlns="http://www.w3.org/2000/svg"',1)
@@ -94,7 +95,7 @@ Sahnede adı geçen şeyi anlatan AYRINTILI, bilimsel ansiklopedi tarzında bir 
 Nesne ortada ve büyük olsun; degrade, gölge, parlama ve ayırt edici parçalar kullan (en az 40 şekil). Yazı, logo, marka, telifli karakter ve gerçek kişi çizme.
 Script, dış bağlantı, image ve foreignObject kullanma.{ek} Yalnızca {{"svg":"<svg ...>...</svg>"}} JSON döndür.'''
     for deneme in range(2):
-        try: return temiz_svg(otomatik.gemini(istem)['svg'])
+        try: return temiz_svg(otomatik.gemini(istem,azalt=True)['svg'])
         except (AssertionError,KeyError,ValueError,TypeError,ET.ParseError,SystemExit) as e: print('çizim reddedildi:',str(e)[:150],flush=True)
     return None
 def hazirla(k,ad):

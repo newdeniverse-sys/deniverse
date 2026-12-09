@@ -65,8 +65,10 @@ Yalnızca güvenilir kaynaklarla doğrulanabilen bilgiler kullan; abartma, zarar
     kisalt(k)
     dogrula(json.loads(json.dumps(k)))      # önce metni denetle
     return dogrula(k)
-def gemini(istem,hafif=False,resimler=(),en_cok=None):
-    """Zaman aşımı, yoğunluk (429/5xx) ve bozuk yanıtta bekleyip yeniden dener; yedek modele geçer."""
+DUSUNME_YOK=set()   # düşünme ayarını reddeden modeller: bir daha denenmez
+def gemini(istem,hafif=False,resimler=(),en_cok=None,azalt=False):
+    """Zaman aşımı, yoğunluk (429/5xx) ve bozuk yanıtta bekleyip yeniden dener; yedek modele geçer.
+    azalt=True: modelin "düşünme" harcamasını kısar (maliyet). Model ayarı reddederse ayarsız, eski haliyle devam eder."""
     ana=os.getenv('GEMINI_MODEL') or 'gemini-flash-latest'
     # Tek model yoğun/kotası dolu olursa diğerlerine geçilir (aynı aileden değil, farklı modeller)
     buyuk=[ana,'gemini-3.5-flash','gemini-2.5-flash','gemini-flash-lite-latest','gemini-3.5-flash-lite']
@@ -78,9 +80,17 @@ def gemini(istem,hafif=False,resimler=(),en_cok=None):
     for i,m in enumerate(sira):
         if m in yok: continue
         try:
-            r=requests.post(f'https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent',timeout=(30,120),
-                headers={'x-goog-api-key':os.environ['GEMINI_API_KEY']},
-                json={'contents':[{'parts':[{'text':istem}]+[{'inline_data':{'mime_type':m,'data':base64.b64encode(b).decode()}} for m,b in resimler]}],'generationConfig':{'responseMimeType':'application/json'}})
+            cfg={'responseMimeType':'application/json'}
+            if azalt and m not in DUSUNME_YOK and 'lite' not in m:   # lite modeller zaten az düşünür
+                cfg['thinkingConfig']={'thinkingBudget':0} if '2.5' in m else {'thinkingLevel':'low'}
+            def gonder(cfg=cfg,m=m):
+                return requests.post(f'https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent',timeout=(30,120),
+                    headers={'x-goog-api-key':os.environ['GEMINI_API_KEY']},
+                    json={'contents':[{'parts':[{'text':istem}]+[{'inline_data':{'mime_type':t,'data':base64.b64encode(b).decode()}} for t,b in resimler]}],'generationConfig':cfg})
+            r=gonder()
+            if r.status_code==400 and 'thinkingConfig' in cfg:   # ayar bu modelde yok: ayarsız, eski haliyle dene
+                print(f'düşünme ayarı {m} için reddedildi, ayarsız deneniyor',flush=True)
+                DUSUNME_YOK.add(m); cfg.pop('thinkingConfig'); r=gonder()
             if r.status_code in (400,401,403): sys.exit(f'Gemini isteği reddedildi ({r.status_code}): {r.text[:400]}')
             if r.status_code==404: yok.add(m)   # bu model yok/kaldırılmış: bir daha deneme
             if not r.ok: raise ValueError(f'HTTP {r.status_code}: {r.text[:200]}')
