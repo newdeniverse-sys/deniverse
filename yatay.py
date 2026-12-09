@@ -25,16 +25,19 @@ def txt_oku(yol):
     t=yol.read_text(encoding='utf-8')
     b=re.search(r'BAŞLIK:\n(.*?)\n\nAÇIKLAMA:\n(.*?)\n\nETİKETLER:\n(.*)',t,re.S)
     return b.group(1).strip(),b.group(2).strip(),[e.strip() for e in b.group(3).split(',') if e.strip()]
+YORUM_YEDEK=''   # kısa sürümün yorum dosyası yoksa Gemini'den gelen yatay-sürüm yorumu
 def metin(baslik,aciklama,etiket):
+    global YORUM_YEDEK
     i=aciklama.find('\n\n#'); govde,kuyruk=(aciklama[:i],aciklama[i:]) if i>=0 else (aciklama,'')
     kuyruk=re.sub(r'\s*#shorts\b','',kuyruk,flags=re.I)
     try:
         m=otomatik.gemini(f'''Aşağıdaki kısa dikey videonun YATAY, normal YouTube sürümü için başlık ve açıklama yaz. Başlık ve açıklama özgün olsun, kısa sürümünkini tekrar etmesin.
 Kısa sürüm başlığı: {baslik}
 Kısa sürüm açıklaması: {govde}
-Yalnızca JSON döndür: {{"baslik":"en çok 70 karakter, merak uyandıran, yanıltıcı olmayan, farklı kelimelerle","aciklama":"3-4 cümle, ilk cümlesinde ana arama kelimesi, sonda yorum sorusu"}}
+Yalnızca JSON döndür: {{"baslik":"en çok 70 karakter, merak uyandıran, yanıltıcı olmayan, farklı kelimelerle","aciklama":"3-4 cümle, ilk cümlesinde ana arama kelimesi, sonda yorum sorusu","yorum":"kanal sahibinin videonun altına yazacağı ilk yorum: konuya özgü tek bir soru, ardından doğal bir takip çağrısı; 1-3 emoji, en çok 230 karakter, hashtag ve bağlantı yok"}}
 Metinde olmayan bilgi ekleme; #shorts yazma.''',hafif=True)
         b=yukle.temiz(m['baslik']); g=str(m['aciklama']).replace('<','').replace('>','').strip(); assert b and g and b!=baslik
+        YORUM_YEDEK=yukle.temiz(m.get('yorum',''))[:300]
     except (Exception,SystemExit) as e:
         print('Yatay metin üretilemedi, kısa sürümünki kullanılıyor:',type(e).__name__); b=baslik+' (Tam Video)'; g=govde
     g=g.encode()[:max(200,4950-len(kuyruk.encode()))].decode('utf-8','ignore')+kuyruk
@@ -60,9 +63,11 @@ def main():
     yv=d/'yatay.mp4'; yr=d/'yatay.jpg'; yatay_video(mp4,yv); yatay_resim(jpg,yr)
     v=yukle.yukle(yv,snippet,os.getenv('YT_GIZLILIK') or 'private',yr)
     print('Yatay video yüklendi:',snippet['title'],'| https://youtu.be/'+v['id'])
-    yf=mp4.with_suffix('.yorum.txt'); ok=yukle.yorum_yaz(v['id'],yf.read_text(encoding='utf-8').strip()) if yf.exists() else False
+    yf=mp4.with_suffix('.yorum.txt'); yorum=yf.read_text(encoding='utf-8').strip() if yf.exists() else ''
+    yorum=yorum or YORUM_YEDEK or 'Sence en şaşırtıcı olanı hangisiydi? 🤔 Yorumlara yaz 👇 Daha fazlası için takip et! 🌍'
+    ok=yukle.yorum_yaz(v['id'],yorum)
     durum.update(n=n,son=bugun); DURUM.write_text(json.dumps(durum),encoding='utf-8')
-    subprocess.run([sys.executable,str(KOK/'bildir.py'),'basari','🎬 Yatay (normal) video yüklendi: '+snippet['title']+'\nhttps://youtu.be/'+v['id']+('\n💬 İlk yorum yazıldı, sabitlemeyi unutma.' if ok else '')])
+    subprocess.run([sys.executable,str(KOK/'bildir.py'),'basari','🎬 Yatay (normal) video yüklendi: '+snippet['title']+'\nhttps://youtu.be/'+v['id']+('\n💬 İlk yorum yazıldı, sabitlemeyi unutma.' if ok else '\n💬 Yorum otomatik yazılamadı. Şunu yapıştırıp sabitle:\n'+yorum)])
 if __name__=='__main__':
     try: main()
     except BaseException as e:
