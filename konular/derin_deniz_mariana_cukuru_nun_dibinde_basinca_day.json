@@ -1,0 +1,192 @@
+{
+ "baslik": "Mariana Çukuru'nun Dibindeki 10 Gizemli Oluşum",
+ "etiket": "Direnç Sırrı",
+ "olcek": "Basınç Direnci",
+ "kanca": {
+  "ust": "MARİANA ÇUKURU",
+  "buyuk": "10 GİZEMLİ OLUŞUM",
+  "metin": "11 bin metre derindeki basınca ne dayanabilir?",
+  "model": "kristal",
+  "renk": "#00d2ff",
+  "gorsel": "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_dibinde_basinca_day/08.jpg",
+  "kolaj": [
+   "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_dibinde_basinca_day/08.jpg",
+   "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_dibinde_basinca_day/06.jpg",
+   "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_dibinde_basinca_day/05.jpg",
+   "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_dibinde_basinca_day/04.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "KSENOFİYOFOR",
+   "latin": "Xenophyophorea",
+   "toksin": "Organik Zırh",
+   "tehlike": 5,
+   "model": "kristal",
+   "renk": "#4facfe",
+   "metin": "On, ksenofiyofor. Radyasyona ve basınca dayanıklı devasa tek hücreliler.",
+   "gorsel": "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_dibinde_basinca_day/01.jpg",
+   "kaynak": {
+    "ad": "XenophyophoreNOAA",
+    "yazar": "NOAA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=26265506"
+   }
+  },
+  {
+   "sira": 9,
+   "ad": "HADAL AMFİPODU",
+   "latin": "Hirondellea gigas",
+   "toksin": "Alüminyum Zırh",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#00f2fe",
+   "metin": "Dokuz, hadal amfipodu. Metalleri işleyip kabuğunu alüminyum zırhla kaplar.",
+   "gorsel": "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_dibinde_basinca_day/02.svg",
+   "cizim": true
+  },
+  {
+   "sira": 8,
+   "ad": "SALYANGOZ BALIĞI",
+   "latin": "Pseudoliparis swirei",
+   "toksin": "TMAO Enzimi",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#38ef7d",
+   "metin": "Sekiz, salyangoz balığı. İskeleti kafatası kıkırdaktan, içi jel doludur.",
+   "gorsel": "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_dibinde_basinca_day/03.jpg",
+   "kaynak": {
+    "ad": "Pseudoliparis swirei (10.11646-zootaxa.4358.1.7) Figure 8",
+    "yazar": "Gerringer, M.E., Linley, T.D., Jamieson, A.J., Goe",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=107977182"
+   }
+  },
+  {
+   "sira": 7,
+   "ad": "HİDROTERMAL BACALAR",
+   "latin": "Sulfur chimneys",
+   "toksin": "Sülfür Kulesi",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#11998e",
+   "metin": "Yedi, hidrotermal bacalar. Bin kat basınca rağmen dev sütunlar dimdik durur.",
+   "gorsel": "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_dibinde_basinca_day/04.jpg",
+   "kaynak": {
+    "ad": "Blacksmoker in Atlantic Ocean",
+    "yazar": "P. Rona / OAR/National Undersea Research Program (",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=262511"
+   }
+  },
+  {
+   "sira": 6,
+   "ad": "ŞEFFAF DENİZ HIYARI",
+   "latin": "Elpidiidae",
+   "toksin": "Sıvı Doku",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#24fe41",
+   "metin": "Altı, şeffaf deniz hıyarı. Vücudu neredeyse tamamen sudan oluşur, ezilmez.",
+   "gorsel": "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_dibinde_basinca_day/05.jpg",
+   "kaynak": {
+    "ad": "Unidentified Elasipodida",
+    "yazar": "NOAA Okeanos Explorer",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=43437521"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "MANGAN YUMRULARI",
+   "latin": "Polymetallic nodules",
+   "toksin": "Metalik Çökelti",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#f7b733",
+   "metin": "Beş, mangan yumruları. Milyonlarca yılda yüksek basınçta şekillenen metaller.",
+   "gorsel": "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_dibinde_basinca_day/06.jpg",
+   "kaynak": {
+    "ad": "Pelagite (deep seafloor manganese nodule) (Pacific Ocean) 2",
+    "yazar": "James St. John",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=101861185"
+   }
+  },
+  {
+   "sira": 4,
+   "ad": "PİEZO-BAKTERİLER",
+   "latin": "Piezophilic bacteria",
+   "toksin": "Esnek Enzim",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#fc4a1a",
+   "metin": "Dört, piezo-bakteriler. Yüksek basınç olmadan yaşayamaz, yüzeyde parçalanırlar.",
+   "gorsel": "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_dibinde_basinca_day/07.svg",
+   "cizim": true
+  },
+  {
+   "sira": 3,
+   "ad": "DUMBO AHTAPOTU",
+   "latin": "Grimpoteuthis",
+   "toksin": "Hücresel Uyum",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#ff0844",
+   "metin": "Üç, dumbo ahtapotu. İçi jel kaplı dokusuyla devasa basınca meydan okur.",
+   "gorsel": "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_dibinde_basinca_day/08.jpg",
+   "kaynak": {
+    "ad": "Dumbo-hires (cropped)",
+    "yazar": "NOAA Okeanos Explorer",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=59869435"
+   }
+  },
+  {
+   "sira": 2,
+   "ad": "METAN BACALARI",
+   "latin": "Carbonate chimneys",
+   "toksin": "Karbonat Kayası",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#b224ef",
+   "metin": "İki, metan bacaları. Karbonat kayaları, gaz sızıntısıyla sert zırha dönüşür.",
+   "gorsel": "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_dibinde_basinca_day/09.svg",
+   "cizim": true
+  },
+  {
+   "sira": 1,
+   "ad": "SİLİKA BALÇIĞI",
+   "latin": "Diatom ooze",
+   "toksin": "Diyatom Kabuğu",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#f857a6",
+   "metin": "Ve bir, silika balçığı! Ezilmeyen trilyonlarca mikroskobik kabuk katmanı.",
+   "gorsel": "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_dibinde_basinca_day/10.svg",
+   "cizim": true
+  }
+ ],
+ "kapanis": {
+  "ust": "DERİNLİĞİN",
+  "buyuk": "SIRRI",
+  "metin": "En çok hangisi şaşırttı? Keşfetmek için takip et!",
+  "model": "kristal",
+  "renk": "#00d2ff",
+  "gorsel": "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_dibinde_basinca_day/03.jpg",
+  "kolaj": [
+   "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_dibinde_basinca_day/03.jpg",
+   "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_dibinde_basinca_day/01.jpg",
+   "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_dibinde_basinca_day/10.svg",
+   "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_dibinde_basinca_day/09.svg"
+  ]
+ },
+ "aciklama": "Mariana Çukuru'nun dibinde basınca meydan okuyan 10 gizemli oluşum! 🌊⚓ En çok hangisi ilgini çekti? #derindeniz #marianacukuru #bilgi #kesfet #shorts"
+}
