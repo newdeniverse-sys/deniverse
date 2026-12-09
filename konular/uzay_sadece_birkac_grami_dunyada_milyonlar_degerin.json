@@ -1,0 +1,216 @@
+{
+ "baslik": "Gramı Milyonlar Eden 10 Göktaşı",
+ "etiket": "Köken Türü",
+ "olcek": "Nadirlik Seviyesi",
+ "kanca": {
+  "ust": "ALTINDAN DAHA DEĞERLİ",
+  "buyuk": "10 GÖKTAŞI",
+  "metin": "Gökyüzünden düşen bu taşlar altından bin kat daha değerli!",
+  "model": "kristal",
+  "renk": "#ff9f1c",
+  "gorsel": "cikti/_gorsel/uzay_sadece_birkac_grami_dunyada_milyonlar_degerin/10.jpg",
+  "kolaj": [
+   "cikti/_gorsel/uzay_sadece_birkac_grami_dunyada_milyonlar_degerin/10.jpg",
+   "cikti/_gorsel/uzay_sadece_birkac_grami_dunyada_milyonlar_degerin/09.jpg",
+   "cikti/_gorsel/uzay_sadece_birkac_grami_dunyada_milyonlar_degerin/08.jpg",
+   "cikti/_gorsel/uzay_sadece_birkac_grami_dunyada_milyonlar_degerin/07.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "SİHOTE-ALİN",
+   "latin": "Demir Grubu",
+   "toksin": "Saf Demir-Nikel",
+   "tehlike": 3,
+   "model": "kristal",
+   "renk": "#708090",
+   "metin": "On numara, Sihote-Alin. 1947'de Rusya'ya düşen devasa demir kütle.",
+   "gorsel": "cikti/_gorsel/uzay_sadece_birkac_grami_dunyada_milyonlar_degerin/01.jpg",
+   "kaynak": {
+    "ad": "The third biggest piece of the Sikhote-Alin meteorite",
+    "yazar": "Christine und Hagen Graf",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=112862697"
+   }
+  },
+  {
+   "sira": 9,
+   "ad": "ÇELYABİNSK",
+   "latin": "Kondrit",
+   "toksin": "Şoklu Kondrit",
+   "tehlike": 4,
+   "model": "kristal",
+   "renk": "#a9a9a9",
+   "metin": "Dokuz, Çelyabinsk. Şok dalgasıyla ünlü, gramı hızla değerlenen taş.",
+   "gorsel": "cikti/_gorsel/uzay_sadece_birkac_grami_dunyada_milyonlar_degerin/02.jpg",
+   "kaynak": {
+    "ad": "Челябинский метеорит в ЮУ истор. музее 02",
+    "yazar": "Vsatinet",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=181516427"
+   }
+  },
+  {
+   "sira": 8,
+   "ad": "GİBEON",
+   "latin": "Demir Göktaşı",
+   "toksin": "Widmanstätten",
+   "tehlike": 5,
+   "model": "kristal",
+   "renk": "#4682b4",
+   "metin": "Sekiz, Gibeon. Çekirdeğindeki kristal desenler milyonlarca yılda oluştu.",
+   "gorsel": "cikti/_gorsel/uzay_sadece_birkac_grami_dunyada_milyonlar_degerin/03.jpg",
+   "kaynak": {
+    "ad": "Gibeon meteorite slice",
+    "yazar": "Kevin Walsh",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=19090855"
+   }
+  },
+  {
+   "sira": 7,
+   "ad": "ALLENDE",
+   "latin": "Karbonlu Kondrit",
+   "toksin": "Yıldız Tozu",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#2f4f4f",
+   "metin": "Yedi, Allende. Güneş Sistemimizden bile eski yıldız tozları taşır.",
+   "gorsel": "cikti/_gorsel/uzay_sadece_birkac_grami_dunyada_milyonlar_degerin/04.jpg",
+   "kaynak": {
+    "ad": "Allende meteorite (52803099125)",
+    "yazar": "Steve Jurvetson",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=130997029"
+   }
+  },
+  {
+   "sira": 6,
+   "ad": "SEYMÇAN",
+   "latin": "Pallasit",
+   "toksin": "Olivin Taşı",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#20b2aa",
+   "metin": "Altı, Seymçan. Saydam olivin kristalleriyle süslü nadir bir pallasit.",
+   "gorsel": "cikti/_gorsel/uzay_sadece_birkac_grami_dunyada_milyonlar_degerin/05.jpg",
+   "kaynak": {
+    "ad": "Seymchan - Center for Meteorite Studies - Arizona State University - Tempe, AZ - DSC05746",
+    "yazar": "Daderot",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=47485922"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "FUKANG",
+   "latin": "Kıymetli Pallasit",
+   "toksin": "Kristal Mozaik",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#ffd700",
+   "metin": "Beş, Fukang. Altın gibi parıldayan kesitleri servet değerindedir.",
+   "gorsel": "cikti/_gorsel/uzay_sadece_birkac_grami_dunyada_milyonlar_degerin/06.jpg",
+   "kaynak": {
+    "ad": "Fukang, pallasite-PMG - Center for Meteorite Studies - Arizona State University - Tempe, AZ - DSC05835",
+    "yazar": "Daderot",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=47485911"
+   }
+  },
+  {
+   "sira": 4,
+   "ad": "TİSSİNT",
+   "latin": "Mars Şergottiti",
+   "toksin": "Mars Bazaltı",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#cd5c5c",
+   "metin": "Dört, Tissint. Mars'tan kopup Fas çölüne düşen taze bir lav parçası.",
+   "gorsel": "cikti/_gorsel/uzay_sadece_birkac_grami_dunyada_milyonlar_degerin/07.jpg",
+   "kaynak": {
+    "ad": "Tissint meteorite (7920707976)",
+    "yazar": "the paleobear from Lontananza, Loreto, Peru",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=61791717"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "NWA 11273",
+   "latin": "Ay Breşi",
+   "toksin": "Ay Kabuğu",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#e0e0e0",
+   "metin": "Üç, NWA 11273. Ay yüzeyinden kopup gelen saf bir uzay hazinesi.",
+   "gorsel": "cikti/_gorsel/uzay_sadece_birkac_grami_dunyada_milyonlar_degerin/08.jpg",
+   "kaynak": {
+    "ad": "NWA 11273",
+    "yazar": "Steve Jurvetson",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=116134350"
+   }
+  },
+  {
+   "sira": 2,
+   "ad": "KARA GÜZELLİK",
+   "latin": "Mars Breşi",
+   "toksin": "Antik Mars Suyu",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#8b0000",
+   "metin": "İki, Kara Güzellik. Mars'ın 4.4 milyar yıllık antik su izlerini saklar.",
+   "gorsel": "cikti/_gorsel/uzay_sadece_birkac_grami_dunyada_milyonlar_degerin/09.jpg",
+   "kaynak": {
+    "ad": "MarsMeteorite-NWA7034-716969main black beauty full",
+    "yazar": "NASA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=23571238"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "ERG CHECH 002",
+   "latin": "Andezitik Akondrit",
+   "toksin": "En Eski Magma",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#ff4500",
+   "metin": "Ve bir numara, Erg Chech 002! Güneş Sistemi'nin en eski lav kalıntısı.",
+   "gorsel": "cikti/_gorsel/uzay_sadece_birkac_grami_dunyada_milyonlar_degerin/10.jpg",
+   "kaynak": {
+    "ad": "Ungrouped achondrite (Erg Chech 002 Meteorite)",
+    "yazar": "James St. John",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=101790216"
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "HANGİSİ",
+  "buyuk": "SENİN OLSUN?",
+  "metin": "Hangisine sahip olmak isterdin? Keşfetmeye devam etmek için takip et!",
+  "model": "kristal",
+  "renk": "#ffd23f",
+  "gorsel": "cikti/_gorsel/uzay_sadece_birkac_grami_dunyada_milyonlar_degerin/06.jpg",
+  "kolaj": [
+   "cikti/_gorsel/uzay_sadece_birkac_grami_dunyada_milyonlar_degerin/06.jpg",
+   "cikti/_gorsel/uzay_sadece_birkac_grami_dunyada_milyonlar_degerin/05.jpg",
+   "cikti/_gorsel/uzay_sadece_birkac_grami_dunyada_milyonlar_degerin/04.jpg",
+   "cikti/_gorsel/uzay_sadece_birkac_grami_dunyada_milyonlar_degerin/03.jpg"
+  ]
+ },
+ "aciklama": "Gramı altından kat kat değerli 10 eşsiz göktaşı! 🌌☄️ Hangisi seni daha çok şaşırttı? #uzay #göktaşı #bilim #keşfet #shorts"
+}

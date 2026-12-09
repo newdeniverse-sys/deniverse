@@ -16,7 +16,7 @@
 # yapıldı: Derin Deniz: Güneş ışığının hiç ulaşmadığı yerlerde yaşayan 10 şeffaf canlı
 # yapıldı: Derin Deniz: Mariana Çukuru'nun dibinde basınca dayanıklı 10 gizemli oluşum
 # yapıldı: Uzay: Elmas yağmurlarının yağdığı bilinen 10 yabancı gezegen
-Uzay: Sadece birkaç gramı dünyada milyonlar değerinde olan 10 göktaşı
+# yapıldı: Uzay: Sadece birkaç gramı dünyada milyonlar değerinde olan 10 göktaşı
 İnsan Vücudu: Çelikten daha güçlü olan insan vücudundaki 10 doku
 İnsan Vücudu: Kendi kendini onarabilen organlarımıza ait 10 şaşırtıcı detay
 Doğa Olayları: Kilometrelerce uzaktan duyulan 10 gizemli doğa sesi
