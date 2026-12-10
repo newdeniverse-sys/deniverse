@@ -1,0 +1,192 @@
+{
+ "baslik": "İnsan Vücudundaki En Güçlü 10 Doku",
+ "etiket": "Temel Yapı",
+ "olcek": "Direnç Puanı",
+ "kanca": {
+  "ust": "ÇELİKTEN DAHA GÜÇLÜ",
+  "buyuk": "10 VÜCUT DOKUSU",
+  "metin": "Vücudunda çelik halatlardan bile sağlam dokular var!",
+  "model": "kristal",
+  "renk": "#00d2ff",
+  "gorsel": "cikti/_gorsel/i_nsan_vucudu_celikten_daha_guclu_olan_insan_vucud/09.jpg",
+  "kolaj": [
+   "cikti/_gorsel/i_nsan_vucudu_celikten_daha_guclu_olan_insan_vucud/09.jpg",
+   "cikti/_gorsel/i_nsan_vucudu_celikten_daha_guclu_olan_insan_vucud/08.jpg",
+   "cikti/_gorsel/i_nsan_vucudu_celikten_daha_guclu_olan_insan_vucud/06.jpg",
+   "cikti/_gorsel/i_nsan_vucudu_celikten_daha_guclu_olan_insan_vucud/05.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "TIRNAK",
+   "latin": "Unguis",
+   "toksin": "Alfa-keratin",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#ff7675",
+   "metin": "On numara, tırnak. Yoğun keratin katmanları parmak uçlarını zırh gibi korur.",
+   "gorsel": "cikti/_gorsel/i_nsan_vucudu_celikten_daha_guclu_olan_insan_vucud/01.jpg",
+   "kaynak": {
+    "ad": "Fingernails2",
+    "yazar": "Kommissar",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=12035066"
+   }
+  },
+  {
+   "sira": 9,
+   "ad": "SAÇ TELİ",
+   "latin": "Pili",
+   "toksin": "Keratin lifi",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#fdcb6e",
+   "metin": "Dokuz, saç teli. Ağırlığına oranla bir saç teli çelik tel kadar dayanıklıdır.",
+   "gorsel": "cikti/_gorsel/i_nsan_vucudu_celikten_daha_guclu_olan_insan_vucud/02.svg",
+   "cizim": true
+  },
+  {
+   "sira": 8,
+   "ad": "AORT DUVARI",
+   "latin": "Tunica media",
+   "toksin": "Elastin lifleri",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#e17055",
+   "metin": "Sekiz, aort duvarı. Ömür boyu milyonlarca kez basınca yırtılmadan göğüs gerer.",
+   "gorsel": "cikti/_gorsel/i_nsan_vucudu_celikten_daha_guclu_olan_insan_vucud/03.svg",
+   "cizim": true
+  },
+  {
+   "sira": 7,
+   "ad": "EKLEM KIKIRDAĞI",
+   "latin": "Cartilago articularis",
+   "toksin": "Kolajen tip II",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#74b9ff",
+   "metin": "Yedi, eklem kıkırdağı. Vücut ağırlığının katlarca fazlası basınca direnir.",
+   "gorsel": "cikti/_gorsel/i_nsan_vucudu_celikten_daha_guclu_olan_insan_vucud/04.jpg",
+   "kaynak": {
+    "ad": "Histology of articular cartilage zones",
+    "yazar": "Catherine A. Bautista, Hee Jun Park, Courtney M. M",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=87739156"
+   }
+  },
+  {
+   "sira": 6,
+   "ad": "ÇAPRAZ BAĞLAR",
+   "latin": "Ligamentum cruciatum",
+   "toksin": "Kolajen fibril",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#a29bfe",
+   "metin": "Altı, çapraz bağlar. Eklemleri sabitleyen bu lifler tonlarca çekmeye dayanır.",
+   "gorsel": "cikti/_gorsel/i_nsan_vucudu_celikten_daha_guclu_olan_insan_vucud/05.jpg",
+   "kaynak": {
+    "ad": "Knee diagram-ar",
+    "yazar": "Original: Mysid Derivative: User:Mysid",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=52270461"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "DENTİN",
+   "latin": "Substantia eburnea",
+   "toksin": "Kalsifiye kolajen",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#ffeaa7",
+   "metin": "Beş, dentin. Dişin ana gövdesidir; çatlamayı önleyen sağlam bir kalkandır.",
+   "gorsel": "cikti/_gorsel/i_nsan_vucudu_celikten_daha_guclu_olan_insan_vucud/06.jpg",
+   "kaynak": {
+    "ad": "Dentin (PSF)",
+    "yazar": "Pearson Scott Foresman",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=4505622"
+   }
+  },
+  {
+   "sira": 4,
+   "ad": "KORTİKAL KEMİK",
+   "latin": "Substantia compacta",
+   "toksin": "Osteon yapısı",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#dfe6e9",
+   "metin": "Dört, kortikal kemik. Ağırlık başına çelikten daha yüksek basınç kaldırır.",
+   "gorsel": "cikti/_gorsel/i_nsan_vucudu_celikten_daha_guclu_olan_insan_vucud/07.svg",
+   "cizim": true
+  },
+  {
+   "sira": 3,
+   "ad": "FEMUR KEMİĞİ",
+   "latin": "Os femoris",
+   "toksin": "Kemik matriksi",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#b2bec3",
+   "metin": "Üç, femur. Uyluk kemiği, betondan farksızdır ve bir tondan fazla yük taşır.",
+   "gorsel": "cikti/_gorsel/i_nsan_vucudu_celikten_daha_guclu_olan_insan_vucud/08.jpg",
+   "kaynak": {
+    "ad": "Femur - anterior, posterior",
+    "yazar": "MAKY.OREL",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=82862041"
+   }
+  },
+  {
+   "sira": 2,
+   "ad": "AŞİL TENDONU",
+   "latin": "Tendo calcaneus",
+   "toksin": "Kolajen tip I",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#fab1a0",
+   "metin": "İki, aşil tendonu. Çelik halat gibidir, tonlarca çekme kuvvetine direnir.",
+   "gorsel": "cikti/_gorsel/i_nsan_vucudu_celikten_daha_guclu_olan_insan_vucud/09.jpg",
+   "kaynak": {
+    "ad": "1123 Muscles of the Leg that Move the Foot and Toes b",
+    "yazar": "J. Gordon Betts, Kelly A. Young, James A. Wise, Ed",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=64291156"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "DİŞ MİNESİ",
+   "latin": "Enamelum",
+   "toksin": "Hidroksiapatit",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#00cec9",
+   "metin": "Ve bir, diş minesi! Vücudun en sert dokusudur, pek çok çelik alaşımını çizer.",
+   "gorsel": "cikti/_gorsel/i_nsan_vucudu_celikten_daha_guclu_olan_insan_vucud/10.svg",
+   "cizim": true
+  }
+ ],
+ "kapanis": {
+  "ust": "SENİ EN ÇOK",
+  "buyuk": "HANGİSİ ŞAŞIRTTI?",
+  "metin": "Sence en dayanıklısı hangisi? Fikrini yaz, bizi takip et!",
+  "model": "kristal",
+  "renk": "#00d2ff",
+  "gorsel": "cikti/_gorsel/i_nsan_vucudu_celikten_daha_guclu_olan_insan_vucud/04.jpg",
+  "kolaj": [
+   "cikti/_gorsel/i_nsan_vucudu_celikten_daha_guclu_olan_insan_vucud/04.jpg",
+   "cikti/_gorsel/i_nsan_vucudu_celikten_daha_guclu_olan_insan_vucud/01.jpg",
+   "cikti/_gorsel/i_nsan_vucudu_celikten_daha_guclu_olan_insan_vucud/10.svg",
+   "cikti/_gorsel/i_nsan_vucudu_celikten_daha_guclu_olan_insan_vucud/07.svg"
+  ]
+ },
+ "aciklama": "İnsan vücudunda çelikten daha sağlam 10 doku! 🦴💪 Vücudumuzun mucizevi mühendisliği. #biyoloji #bilim #insanvücudu #ilginçbilgiler #keşfet"
+}
