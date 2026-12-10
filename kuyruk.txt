@@ -18,7 +18,7 @@
 # yapıldı: Uzay: Elmas yağmurlarının yağdığı bilinen 10 yabancı gezegen
 # yapıldı: Uzay: Sadece birkaç gramı dünyada milyonlar değerinde olan 10 göktaşı
 # yapıldı: İnsan Vücudu: Çelikten daha güçlü olan insan vücudundaki 10 doku
-İnsan Vücudu: Kendi kendini onarabilen organlarımıza ait 10 şaşırtıcı detay
+# yapıldı: İnsan Vücudu: Kendi kendini onarabilen organlarımıza ait 10 şaşırtıcı detay
 Doğa Olayları: Kilometrelerce uzaktan duyulan 10 gizemli doğa sesi
 Doğa Olayları: Gündüzleri rengini değiştiren 10 sıra dışı göl
 Hayvanlar: Yönünü asla kaybetmeyen ve pusula kullanan 10 göçmen tür

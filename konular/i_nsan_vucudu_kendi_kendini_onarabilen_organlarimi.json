@@ -1,0 +1,216 @@
+{
+ "baslik": "Kendi Kendini Onaran 10 Organımız",
+ "etiket": "Yenilenme Süresi",
+ "olcek": "Yenilenme Gücü",
+ "kanca": {
+  "ust": "KENDİNİ YENİLEYEN",
+  "buyuk": "10 ORGAN",
+  "metin": "Vücudunun kendi kendini baştan yaratabildiğini biliyor musun?",
+  "model": "kristal",
+  "renk": "#00d2ff",
+  "gorsel": "cikti/_gorsel/i_nsan_vucudu_kendi_kendini_onarabilen_organlarimi/10.jpg",
+  "kolaj": [
+   "cikti/_gorsel/i_nsan_vucudu_kendi_kendini_onarabilen_organlarimi/10.jpg",
+   "cikti/_gorsel/i_nsan_vucudu_kendi_kendini_onarabilen_organlarimi/09.jpg",
+   "cikti/_gorsel/i_nsan_vucudu_kendi_kendini_onarabilen_organlarimi/08.jpg",
+   "cikti/_gorsel/i_nsan_vucudu_kendi_kendini_onarabilen_organlarimi/07.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "KALP",
+   "latin": "Cor",
+   "toksin": "%1 / Yıl",
+   "tehlike": 2,
+   "model": "kristal",
+   "renk": "#e63946",
+   "metin": "On, kalp. Hücreleri çok yavaş da olsa yılda yaklaşık yüzde bir yenilenir.",
+   "gorsel": "cikti/_gorsel/i_nsan_vucudu_kendi_kendini_onarabilen_organlarimi/01.jpg",
+   "kaynak": {
+    "ad": "Heart anterior exterior view",
+    "yazar": "Jerm",
+    "lisans": "CC BY 2.5",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.5",
+    "sayfa": "https://commons.wikimedia.org/?curid=113606002"
+   }
+  },
+  {
+   "sira": 9,
+   "ad": "BEYİN",
+   "latin": "Cerebrum",
+   "toksin": "Sürekli Nörojenez",
+   "tehlike": 3,
+   "model": "kristal",
+   "renk": "#f4a261",
+   "metin": "Dokuz, beyin. Hipokampus bölgesi hayat boyu yeni nöronlar üretebilir.",
+   "gorsel": "cikti/_gorsel/i_nsan_vucudu_kendi_kendini_onarabilen_organlarimi/02.jpg",
+   "kaynak": {
+    "ad": "Computed tomography of human brain - large",
+    "yazar": "Department of Radiology, Uppsala University Hospit",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=3479321"
+   }
+  },
+  {
+   "sira": 8,
+   "ad": "AKCİĞER",
+   "latin": "Pulmo",
+   "toksin": "Kök Hücre Onarımı",
+   "tehlike": 4,
+   "model": "kristal",
+   "renk": "#a8dadc",
+   "metin": "Sekiz, akciğer. Doku hasarı sonrası kök hücreler hava yolunu hızla onarır.",
+   "gorsel": "cikti/_gorsel/i_nsan_vucudu_kendi_kendini_onarabilen_organlarimi/03.jpg",
+   "kaynak": {
+    "ad": "Png. Human left lung cardiac notch diagram",
+    "yazar": "Has28",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=202754048"
+   }
+  },
+  {
+   "sira": 7,
+   "ad": "KEMİK",
+   "latin": "Ossa",
+   "toksin": "10 Yılda Tam Tur",
+   "tehlike": 5,
+   "model": "kristal",
+   "renk": "#f1faee",
+   "metin": "Yedi, kemikler. Kırıklar kaynar; iskeletin on yılda bir tamamen yenilenir.",
+   "gorsel": "cikti/_gorsel/i_nsan_vucudu_kendi_kendini_onarabilen_organlarimi/04.jpg",
+   "kaynak": {
+    "ad": "Left femur of extinct elephant, Alaska, Ice Age Wellcome L0057714",
+    "yazar": "bilinmiyor",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=36204095"
+   }
+  },
+  {
+   "sira": 6,
+   "ad": "DİL",
+   "latin": "Lingua",
+   "toksin": "10 Günlük Döngü",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#ff758f",
+   "metin": "Altı, dil. Tat tomurcukları ortalama on günde bir kendini sıfırlar.",
+   "gorsel": "cikti/_gorsel/i_nsan_vucudu_kendi_kendini_onarabilen_organlarimi/05.jpg",
+   "kaynak": {
+    "ad": "Geographic tongue (benign migratory glossitis) – adult female",
+    "yazar": "StephanieFrazier",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=191027922"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "MİDE ZARI",
+   "latin": "Mucosa gastrica",
+   "toksin": "3-5 Gün",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#e76f51",
+   "metin": "Beş, mide zarı. Asitten korunan astar doku, her üç ila beş günde yenilenir.",
+   "gorsel": "cikti/_gorsel/i_nsan_vucudu_kendi_kendini_onarabilen_organlarimi/06.jpg",
+   "kaynak": {
+    "ad": "Anatomytool Muscles of stomach - English",
+    "yazar": "Cenveo",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=126447763"
+   }
+  },
+  {
+   "sira": 4,
+   "ad": "KORNEA",
+   "latin": "Cornea",
+   "toksin": "24-48 Saat",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#48cae4",
+   "metin": "Dört, kornea. Gözün yüzeyindeki çizikler yirmi dört saatte onarılabilir.",
+   "gorsel": "cikti/_gorsel/i_nsan_vucudu_kendi_kendini_onarabilen_organlarimi/07.jpg",
+   "kaynak": {
+    "ad": "Cornea Transplant",
+    "yazar": "Megor1",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=6435163"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "BAĞIRSAK",
+   "latin": "Intestinum",
+   "toksin": "3-7 Gün",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#2a9d8f",
+   "metin": "Üç, bağırsak. Yoğun temas altındaki iç çeperi haftada bir sıfırdan üretilir.",
+   "gorsel": "cikti/_gorsel/i_nsan_vucudu_kendi_kendini_onarabilen_organlarimi/08.jpg",
+   "kaynak": {
+    "ad": "Intestine ca",
+    "yazar": "User:Dflock",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=18348717"
+   }
+  },
+  {
+   "sira": 2,
+   "ad": "DERİ",
+   "latin": "Cutis",
+   "toksin": "28 Günlük Döngü",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#e9c46a",
+   "metin": "İki, deri. Her ay en üst tabakasını dökerek tamamen yepyeni bir katman kurar.",
+   "gorsel": "cikti/_gorsel/i_nsan_vucudu_kendi_kendini_onarabilen_organlarimi/09.jpg",
+   "kaynak": {
+    "ad": "Skin of",
+    "yazar": "RealGatba",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=198749281"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "KARACİĞER",
+   "latin": "Hepar",
+   "toksin": "%75 Yenilenme",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#9d0208",
+   "metin": "Ve bir numara, karaciğer! Yüzde yetmişi alınsa bile hızla tamamen büyüyebilir.",
+   "gorsel": "cikti/_gorsel/i_nsan_vucudu_kendi_kendini_onarabilen_organlarimi/10.jpg",
+   "kaynak": {
+    "ad": "Anatomy Abdomen Tiesworks",
+    "yazar": "Tvanbr",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=11625998"
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "SENİ HANGİSİ",
+  "buyuk": "ŞAŞIRTTI?",
+  "metin": "Seni en çok hangisi şaşırttı? Keşfetmek için takip et!",
+  "model": "kristal",
+  "renk": "#00f5d4",
+  "gorsel": "cikti/_gorsel/i_nsan_vucudu_kendi_kendini_onarabilen_organlarimi/06.jpg",
+  "kolaj": [
+   "cikti/_gorsel/i_nsan_vucudu_kendi_kendini_onarabilen_organlarimi/06.jpg",
+   "cikti/_gorsel/i_nsan_vucudu_kendi_kendini_onarabilen_organlarimi/05.jpg",
+   "cikti/_gorsel/i_nsan_vucudu_kendi_kendini_onarabilen_organlarimi/04.jpg",
+   "cikti/_gorsel/i_nsan_vucudu_kendi_kendini_onarabilen_organlarimi/03.jpg"
+  ]
+ },
+ "aciklama": "Vücudumuzun süper güçleri! Kendi kendini onarabilen 10 organımız 🧬✨ #insanvücudu #bilim #biyoloji #sağlık #keşfet"
+}
