@@ -1,0 +1,186 @@
+{
+ "baslik": "Kilometrelerce uzaktan duyulan 10 gizemli doğa sesi",
+ "etiket": "Duyulma Mesafesi",
+ "olcek": "Ses Gücü Puanı",
+ "kanca": {
+  "ust": "KİLOMETRELERCE ÖTEDEN",
+  "buyuk": "10 DOĞA SESİ",
+  "metin": "Binlerce kilometre uzaktan duyulan bu sesler ürpertiyor!",
+  "model": "kristal",
+  "renk": "#ff4d4d",
+  "gorsel": "cikti/_gorsel/doga_olaylari_kilometrelerce_uzaktan_duyulan_10_gi/10.jpg",
+  "kolaj": [
+   "cikti/_gorsel/doga_olaylari_kilometrelerce_uzaktan_duyulan_10_gi/10.jpg",
+   "cikti/_gorsel/doga_olaylari_kilometrelerce_uzaktan_duyulan_10_gi/09.jpg",
+   "cikti/_gorsel/doga_olaylari_kilometrelerce_uzaktan_duyulan_10_gi/08.jpg",
+   "cikti/_gorsel/doga_olaylari_kilometrelerce_uzaktan_duyulan_10_gi/06.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "ŞARKI SÖYLEYEN KUMLAR",
+   "latin": "Akustik Kum Tepeleri",
+   "toksin": "10 km Menzil",
+   "tehlike": 3,
+   "model": "kristal",
+   "renk": "#e5b869",
+   "metin": "On, şarkı söyleyen kumlar. Çöl rüzgarı kumulları derin bir kornaya dönüştürür.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_kilometrelerce_uzaktan_duyulan_10_gi/01.svg",
+   "cizim": true
+  },
+  {
+   "sira": 9,
+   "ad": "SENECA PATLAMASI",
+   "latin": "Gök Patlaması Olayı",
+   "toksin": "40 km Menzil",
+   "tehlike": 4,
+   "model": "kristal",
+   "renk": "#6ea8fe",
+   "metin": "Dokuz, Seneca patlaması. Berrak gökte top atışı gibi patlayan gizemli bir ses.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_kilometrelerce_uzaktan_duyulan_10_gi/02.svg",
+   "cizim": true
+  },
+  {
+   "sira": 8,
+   "ad": "BUZUL KIRILMASI",
+   "latin": "Kriyosizm Depremi",
+   "toksin": "50 km Menzil",
+   "tehlike": 5,
+   "model": "kristal",
+   "renk": "#4dd4ff",
+   "metin": "Sekiz, buzul kırılması. Devasa buz kütleleri ayrılırken bomba etkisi yaratır.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_kilometrelerce_uzaktan_duyulan_10_gi/03.jpg",
+   "kaynak": {
+    "ad": "Hubbard Glacier calving Alaska. (12027161386)",
+    "yazar": "Bernard Spragg. NZ from Christchurch, New Zealand",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=70319042"
+   }
+  },
+  {
+   "sira": 7,
+   "ad": "SÜPER ŞİMŞEK",
+   "latin": "Megaflash Şoku",
+   "toksin": "100 km Menzil",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#b366ff",
+   "metin": "Yedi, süper şimşekler. Sıradan şimşekten yüz kat güçlü gürültü ovaları titretir.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_kilometrelerce_uzaktan_duyulan_10_gi/04.svg",
+   "cizim": true
+  },
+  {
+   "sira": 6,
+   "ad": "BLOOP SESİ",
+   "latin": "Okyanus Dip Çatlağı",
+   "toksin": "5.000 km Menzil",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#2f80ed",
+   "metin": "Altı, Bloop sesi. Pasifik'te dev bir buzul yarığı binlerce kilometreyi inletti.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_kilometrelerce_uzaktan_duyulan_10_gi/05.svg",
+   "cizim": true
+  },
+  {
+   "sira": 5,
+   "ad": "MAVİ BALİNA SESİ",
+   "latin": "Derin Deniz İletişimi",
+   "toksin": "1.000 km Menzil",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#00b4d8",
+   "metin": "Beş, mavi balina. Suyun altında çıkardığı bas ses okyanuslar boyu yankılanır.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_kilometrelerce_uzaktan_duyulan_10_gi/06.jpg",
+   "kaynak": {
+    "ad": "Anim1754 - Flickr - NOAA Photo Library",
+    "yazar": "NOAA Photo Library",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=17942391"
+   }
+  },
+  {
+   "sira": 4,
+   "ad": "ÇELYABİNSK METEORU",
+   "latin": "Atmosferik Süpersonik Şok",
+   "toksin": "1.200 km Menzil",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#ff9f43",
+   "metin": "Dört, Çelyabinsk meteoru. Gökyüzündeki şok dalgası pencereleri yerle bir etti.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_kilometrelerce_uzaktan_duyulan_10_gi/07.svg",
+   "cizim": true
+  },
+  {
+   "sira": 3,
+   "ad": "TUNGUSKA ŞOKU",
+   "latin": "1908 Sibirya Olayı",
+   "toksin": "1.500 km Menzil",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#ee5253",
+   "metin": "Üç, Tunguska olayı. Havada patlayan cisim ormanları yıktı, sesi kıtayı aştı.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_kilometrelerce_uzaktan_duyulan_10_gi/08.jpg",
+   "kaynak": {
+    "ad": "Tunguska Ereignis-1",
+    "yazar": "Leonid Kulik, the expedition to the Tunguska event",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=158812513"
+   }
+  },
+  {
+   "sira": 2,
+   "ad": "KRAKATOA VOLKANI",
+   "latin": "1883 Tarihi Patlama",
+   "toksin": "4.800 km Menzil",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#ff3838",
+   "metin": "İki, Krakatoa. Tarihteki bu en gür ses neredeyse beş bin kilometreyi aştı.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_kilometrelerce_uzaktan_duyulan_10_gi/09.jpg",
+   "kaynak": {
+    "ad": "Krakatoa eruption lithograph",
+    "yazar": "Lithograph: Parker & Coward, Britain;",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=7696837"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "TONGA YANARDAĞI",
+   "latin": "2022 Atmosferik Dalga",
+   "toksin": "10.000 km Menzil",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#c0392b",
+   "metin": "Ve bir, Tonga yanardağı! Şok dalgası dünyayı turladı, sesi Alaska'dan duyuldu.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_kilometrelerce_uzaktan_duyulan_10_gi/10.jpg",
+   "kaynak": {
+    "ad": "High Resolution View of Tonga-Hunga Eruption (CIRA 2022-01-15)",
+    "yazar": "GOES imagery: CSU/CIRA & NOAA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=171085292"
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "EN ÇOK HANGİSİ",
+  "buyuk": "ŞAŞIRTTI?",
+  "metin": "Seni en çok hangi ses ürküttü? Keşfetmeye devam etmek için takip et!",
+  "model": "kristal",
+  "renk": "#ffd23f",
+  "gorsel": "cikti/_gorsel/doga_olaylari_kilometrelerce_uzaktan_duyulan_10_gi/03.jpg",
+  "kolaj": [
+   "cikti/_gorsel/doga_olaylari_kilometrelerce_uzaktan_duyulan_10_gi/03.jpg",
+   "cikti/_gorsel/doga_olaylari_kilometrelerce_uzaktan_duyulan_10_gi/07.svg",
+   "cikti/_gorsel/doga_olaylari_kilometrelerce_uzaktan_duyulan_10_gi/05.svg",
+   "cikti/_gorsel/doga_olaylari_kilometrelerce_uzaktan_duyulan_10_gi/04.svg"
+  ]
+ },
+ "aciklama": "Kilometrelerce öteden duyulan en esrarengiz 10 doğa sesi 🌋🔊 Sen hangisini duymak isterdin? #doğa #bilgi #keşfet #gizem #shorts"
+}
