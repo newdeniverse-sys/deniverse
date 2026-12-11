@@ -1,0 +1,40 @@
+name: ig-eski
+# Arşivdeki eski videoları Instagram Reels'e yavaş yavaş yükler (günde 3 kez, her seferinde 1 video). Hepsi bitince kendini kapatır.
+on:
+  schedule:
+    - cron: '10 8,13,18 * * *'   # TR 11:10, 16:10, 21:10
+  workflow_dispatch:
+    inputs:
+      adet: {description: 'Bu çalıştırmada kaç video', default: '1'}
+permissions:
+  contents: write
+  actions: write
+concurrency: {group: ig-eski, cancel-in-progress: false}
+jobs:
+  yukle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "${{ github.ref_name }}"}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install requests
+      - id: yap
+        run: python ig_eski.py "${{ inputs.adet || '1' }}"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - name: Durumu kaydet
+        if: always()
+        run: |
+          git config user.name video-bot; git config user.email bot@users.noreply.github.com
+          git add ig_eski_durum.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "ig eski durum" && git pull --rebase && git push)
+      - name: Hepsi bitti, iş akışını kapat
+        if: steps.yap.outputs.bitti == 'true'
+        run: gh workflow disable ig_eski.yml
+        env: {GH_TOKEN: "${{ github.token }}"}
