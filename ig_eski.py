@@ -18,9 +18,28 @@ def artifactlar():
         if not l.strip(): continue
         i,t,n=l.split('\t'); ls.append((datetime.datetime.fromisoformat(t.replace('Z','+00:00')),int(i),n))
     return sorted(ls)
-def txt_oku(yol):
-    b=re.search(r'BAŞLIK:\n(.*?)\n\nAÇIKLAMA:\n(.*?)\n\nETİKETLER:',yol.read_text(encoding='utf-8'),re.S)
-    return b.group(1).strip(),b.group(2).strip()
+def txt_oku(yol,mp4=None):
+    """Başlık+açıklama: önce .txt (güncel biçim), sonra gevşek ayrıştırma, son çare konular/<ad>.json. Bulamazsa None."""
+    try: ham=yol.read_text(encoding='utf-8-sig').replace('\r\n','\n') if yol.exists() else ''
+    except Exception: ham=''
+    b=re.search(r'BAŞLIK:\s*\n(.*?)\n\s*AÇIKLAMA:\s*\n(.*?)\n\s*ETİKETLER?:',ham,re.S) or re.search(r'BAŞLIK:\s*\n(.*?)\n\s*AÇIKLAMA:\s*\n(.*)',ham,re.S)
+    if b and b.group(1).strip() and b.group(2).strip(): return b.group(1).strip(),b.group(2).strip()
+    if mp4 is not None:
+        kj=KOK/'konular'/(mp4.stem+'.json')
+        if kj.exists():
+            try:
+                k=json.loads(kj.read_text(encoding='utf-8')); bs=str(k.get('baslik','')).strip()
+                if bs:
+                    ac=str(k.get('aciklama') or bs).strip()
+                    ac+='\n\n#bilgi #şaşırtıcı #ilginçbilgiler'
+                    try:
+                        import medya; kn=medya.kunye(k)
+                        if kn: ac+='\n\n'+kn
+                    except Exception: pass
+                    print(f'{mp4.stem}: .txt okunamadı, konular/ kaydı kullanıldı')
+                    return bs,ac
+            except Exception as e: print('konular kaydı okunamadı:',type(e).__name__)
+    print('::warning::Metin okunamadı. txt başı:',repr(ham[:200])); return None
 def bildir(msg): instagram.bildir(msg)
 def main():
     adet=int(sys.argv[1]) if len(sys.argv)>1 and sys.argv[1].isdigit() else 1
@@ -37,9 +56,12 @@ def main():
         with z.open('wb') as f: f.write(subprocess.run(['gh','api',f"repos/{os.environ['GITHUB_REPOSITORY']}/actions/artifacts/{kimlik}/zip"],capture_output=True,check=True).stdout)
         zipfile.ZipFile(z).extractall(tmp/'x')
         mp4=next((tmp/'x').rglob('*.mp4'),None)
-        if not mp4 or not mp4.with_suffix('.txt').exists():
+        if not mp4:
             print(f'::warning::{ad}: video/metin dosyası yok, atlandı'); d['yapildi'].append(kimlik); kalan.remove((t,kimlik,ad)); continue
-        baslik,aciklama=txt_oku(mp4.with_suffix('.txt'))
+        bulunan=txt_oku(mp4.with_suffix('.txt'),mp4)
+        if not bulunan:
+            d['deneme'][str(kimlik)]=3; kalan.remove((t,kimlik,ad)); print(f'::warning::{ad}: metin bulunamadı, atlandı'); continue
+        baslik,aciklama=bulunan
         if baslik in d['basliklar']:
             print(f'{ad}: aynı başlık daha önce yüklenmiş, atlandı'); d['yapildi'].append(kimlik); kalan.remove((t,kimlik,ad)); continue
         try:
