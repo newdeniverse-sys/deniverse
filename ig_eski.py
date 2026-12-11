@@ -31,7 +31,7 @@ def txt_oku(yol,mp4=None):
                 k=json.loads(kj.read_text(encoding='utf-8')); bs=str(k.get('baslik','')).strip()
                 if bs:
                     ac=str(k.get('aciklama') or bs).strip()
-                    ac+='\n\n#bilgi #şaşırtıcı #ilginçbilgiler'
+                    if '#' not in ac: ac+='\n\n#bilgi #şaşırtıcı #ilginçbilgiler'
                     try:
                         import medya; kn=medya.kunye(k)
                         if kn: ac+='\n\n'+kn

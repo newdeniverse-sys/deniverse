@@ -27,8 +27,14 @@ def hata(r):
 def yazi(s):
     """Instagram açıklaması: başlık + metin + hashtag + görsel kaynakları, en çok 2200 karakter (kaynak/hashtag korunur)."""
     baslik=s['title'].strip(); aciklama=s['description'].strip()
-    i=aciklama.find('\n\n#'); govde,kuyruk=(aciklama[:i],aciklama[i:]) if i>=0 else (aciklama,'')
-    kuyruk=re.sub(r'\s*#shorts\b','',kuyruk,flags=re.I).strip()
+    aciklama=re.sub(r'#shorts\b[ \t]*','',aciklama,flags=re.I)     # Instagram'da işe yaramaz, hem gövdeden hem sondan çıkar
+    ix=[x for x in (aciklama.find('\n\n#'),aciklama.find('\n\nGörseller')) if x>=0]; i=min(ix) if ix else -1
+    govde,kuyruk=(aciklama[:i],aciklama[i:]) if i>=0 else (aciklama,'')
+    govde=govde.strip()
+    if govde.lower().startswith(baslik.lower()):                       # başlık iki kez yazılmasın
+        kalan=govde[len(baslik):]
+        if not kalan.strip() or not kalan.strip()[0].isalnum(): govde=kalan.lstrip(' .:-–—\n')
+    kuyruk=kuyruk.strip()
     kuyruk=re.sub(r'https?://\S+','',kuyruk)          # bağlantılar Instagram'da tıklanmaz; lisans adı yeterli
     kuyruk=re.sub(r'[ \t]+\n','\n',kuyruk); kuyruk=re.sub(r'\n{3,}','\n\n',kuyruk).strip()
     kuyruk=re.sub(r'(?:^|\n)\s*(?=\n)','\n',kuyruk).strip()
