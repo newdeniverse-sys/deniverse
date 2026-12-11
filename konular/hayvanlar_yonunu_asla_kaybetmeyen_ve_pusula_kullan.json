@@ -1,0 +1,216 @@
+{
+ "baslik": "Yönünü Asla Kaybetmeyen 10 Göçmen Tür",
+ "etiket": "Pusula Türü",
+ "olcek": "Navigasyon Gücü",
+ "kanca": {
+  "ust": "DOĞAL PUSULASI OLAN",
+  "buyuk": "10 GÖÇMEN CANLI",
+  "metin": "Dünyanın en kusursuz doğal pusulalarına hazır mısın?",
+  "model": "kristal",
+  "renk": "#00d2ff",
+  "gorsel": "cikti/_gorsel/hayvanlar_yonunu_asla_kaybetmeyen_ve_pusula_kullan/10.jpg",
+  "kolaj": [
+   "cikti/_gorsel/hayvanlar_yonunu_asla_kaybetmeyen_ve_pusula_kullan/10.jpg",
+   "cikti/_gorsel/hayvanlar_yonunu_asla_kaybetmeyen_ve_pusula_kullan/09.jpg",
+   "cikti/_gorsel/hayvanlar_yonunu_asla_kaybetmeyen_ve_pusula_kullan/08.jpg",
+   "cikti/_gorsel/hayvanlar_yonunu_asla_kaybetmeyen_ve_pusula_kullan/07.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "ÇÖL KARINCASI",
+   "latin": "Cataglyphis fortis",
+   "toksin": "Polarize Işık",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#e67e22",
+   "metin": "On, çöl karıncası. Güneş ışığının açısını hesaplar, çölde asla kaybolmaz.",
+   "gorsel": "cikti/_gorsel/hayvanlar_yonunu_asla_kaybetmeyen_ve_pusula_kullan/01.jpg",
+   "kaynak": {
+    "ad": "Cataglyphis fortis - Philipp Hoenle - 123635982",
+    "yazar": "Philipp Hoenle",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=204005466"
+   }
+  },
+  {
+   "sira": 9,
+   "ad": "SOMON BALIĞI",
+   "latin": "Salmo salar",
+   "toksin": "Manyetik Hafıza",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#ff7675",
+   "metin": "Dokuz, somon balığı. Manyetik alanı hisseder, doğduğu nehir yatağını şaşırmaz.",
+   "gorsel": "cikti/_gorsel/hayvanlar_yonunu_asla_kaybetmeyen_ve_pusula_kullan/02.jpg",
+   "kaynak": {
+    "ad": "Atlantischer Lachs",
+    "yazar": "Hartley, William W.",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=119106"
+   }
+  },
+  {
+   "sira": 8,
+   "ad": "DİKENLİ ISTAKOZ",
+   "latin": "Panulirus argus",
+   "toksin": "Manyetik Harita",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#d63031",
+   "metin": "Sekiz, dikenli ıstakoz. Zifiri karanlık deniz tabanında manyetik rota çizer.",
+   "gorsel": "cikti/_gorsel/hayvanlar_yonunu_asla_kaybetmeyen_ve_pusula_kullan/03.jpg",
+   "kaynak": {
+    "ad": "Caribbean spiny lobster",
+    "yazar": "NOAA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=25118923"
+   }
+  },
+  {
+   "sira": 7,
+   "ad": "KRAL KELEBEĞİ",
+   "latin": "Danaus plexippus",
+   "toksin": "Güneş Pusulası",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#fdcb6e",
+   "metin": "Yedi, kral kelebeği. Antenlerindeki güneş pusulasıyla kıtalar arası uçar.",
+   "gorsel": "cikti/_gorsel/hayvanlar_yonunu_asla_kaybetmeyen_ve_pusula_kullan/04.jpg",
+   "kaynak": {
+    "ad": "Danaus plexippus (7)",
+    "yazar": "Thomas Bresson",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=10348903"
+   }
+  },
+  {
+   "sira": 6,
+   "ad": "POSTA GÜVERCİNİ",
+   "latin": "Columba livia",
+   "toksin": "Çift Pusula",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#74b9ff",
+   "metin": "Altı, posta güvercini. Hem güneşi hem Dünya'nın manyetik alanını haritalar.",
+   "gorsel": "cikti/_gorsel/hayvanlar_yonunu_asla_kaybetmeyen_ve_pusula_kullan/05.jpg",
+   "kaynak": {
+    "ad": "Homing Pigeon",
+    "yazar": "Sundaramoorthy K",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=144119059"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "CARETTA CARETTA",
+   "latin": "Caretta caretta",
+   "toksin": "Jeomanyetik Açı",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#00b894",
+   "metin": "Beş, Caretta caretta. Okyanus akıntılarında manyetik enlemleri kusursuz okur.",
+   "gorsel": "cikti/_gorsel/hayvanlar_yonunu_asla_kaybetmeyen_ve_pusula_kullan/06.jpg",
+   "kaynak": {
+    "ad": "Loggerhead sea turtle",
+    "yazar": "ukanda",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=10481668"
+   }
+  },
+  {
+   "sira": 4,
+   "ad": "KIYI ÇULLUĞU",
+   "latin": "Limosa lapponica",
+   "toksin": "Manyetik Sensör",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#a29bfe",
+   "metin": "Dört, kıyı çulluğu. Durmaksızın 11 bin km uçar, manyetik rotasından sapmaz.",
+   "gorsel": "cikti/_gorsel/hayvanlar_yonunu_asla_kaybetmeyen_ve_pusula_kullan/07.jpg",
+   "kaynak": {
+    "ad": "Limosa lapponica (Bar-tailed godwit), Heligoland",
+    "yazar": "Hobbyfotowiki",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=84446312"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "KIZILGERDAN",
+   "latin": "Erithacus rubecula",
+   "toksin": "Kuantum Pusula",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#e17055",
+   "metin": "Üç, kızılgerdan. Gözündeki özel proteinlerle manyetik alanı bizzat görür!",
+   "gorsel": "cikti/_gorsel/hayvanlar_yonunu_asla_kaybetmeyen_ve_pusula_kullan/08.jpg",
+   "kaynak": {
+    "ad": "Erithacus rubecula -Netherlands-8",
+    "yazar": "Arjan Haverkamp",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=9183045"
+   }
+  },
+  {
+   "sira": 2,
+   "ad": "BOZ BALİNA",
+   "latin": "Eschrichtius robustus",
+   "toksin": "Kıyı ve Manyetizma",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#0984e3",
+   "metin": "İki, boz balina. Yılda 20 bin kilometre yüzer, kutup rotasını asla unutmaz.",
+   "gorsel": "cikti/_gorsel/hayvanlar_yonunu_asla_kaybetmeyen_ve_pusula_kullan/09.jpg",
+   "kaynak": {
+    "ad": "Eschrichtius robustus 01",
+    "yazar": "Merrill Gosho , NOAA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=32752944"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "KUTUP SUMRUSU",
+   "latin": "Sterna paradisaea",
+   "toksin": "Kombine Pusula",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#00cec9",
+   "metin": "Ve bir, kutup sumrusu! Kutuplar arası 70 bin km gezer, yönünü hiç kaybetmez.",
+   "gorsel": "cikti/_gorsel/hayvanlar_yonunu_asla_kaybetmeyen_ve_pusula_kullan/10.jpg",
+   "kaynak": {
+    "ad": "250 Arctic Tern restored",
+    "yazar": "John James Audubon",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=89075421"
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "EN ÇOK",
+  "buyuk": "HANGİSİ?",
+  "metin": "Seni en çok hangi hayvan etkiledi? Merak ettiysen takip et!",
+  "model": "kristal",
+  "renk": "#ffeaa7",
+  "gorsel": "cikti/_gorsel/hayvanlar_yonunu_asla_kaybetmeyen_ve_pusula_kullan/06.jpg",
+  "kolaj": [
+   "cikti/_gorsel/hayvanlar_yonunu_asla_kaybetmeyen_ve_pusula_kullan/06.jpg",
+   "cikti/_gorsel/hayvanlar_yonunu_asla_kaybetmeyen_ve_pusula_kullan/05.jpg",
+   "cikti/_gorsel/hayvanlar_yonunu_asla_kaybetmeyen_ve_pusula_kullan/04.jpg",
+   "cikti/_gorsel/hayvanlar_yonunu_asla_kaybetmeyen_ve_pusula_kullan/03.jpg"
+  ]
+ },
+ "aciklama": "Yönünü asla kaybetmeyen ve dahili pusula kullanan 10 muhteşem göçmen hayvan! 🧭🕊️ #bilgi #hayvanlar #göç #doğa #keşfet"
+}
