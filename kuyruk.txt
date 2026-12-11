@@ -22,4 +22,4 @@
 # yapıldı: Doğa Olayları: Kilometrelerce uzaktan duyulan 10 gizemli doğa sesi
 # yapıldı: Doğa Olayları: Gündüzleri rengini değiştiren 10 sıra dışı göl
 # yapıldı: Hayvanlar: Yönünü asla kaybetmeyen ve pusula kullanan 10 göçmen tür
-Hayvanlar: Su altında nefes alabilmek için deri değiştiren 10 yaratık
+# yapıldı: Hayvanlar: Su altında nefes alabilmek için deri değiştiren 10 yaratık

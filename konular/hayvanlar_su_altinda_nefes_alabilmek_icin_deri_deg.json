@@ -1,0 +1,198 @@
+{
+ "baslik": "Su Altında Nefes Almak İçin Deri Değiştiren 10 Hayvan",
+ "etiket": "Solunum Tipi",
+ "olcek": "Deri Solunumu Puanı",
+ "kanca": {
+  "ust": "SU ALTINDA",
+  "buyuk": "DERİ DEĞİŞTİRENLER",
+  "metin": "Nefes almak için derisini soyan bu canlıları bilmelisin!",
+  "model": "kristal",
+  "renk": "#00d2ff",
+  "gorsel": "cikti/_gorsel/hayvanlar_su_altinda_nefes_alabilmek_icin_deri_deg/09.jpg",
+  "kolaj": [
+   "cikti/_gorsel/hayvanlar_su_altinda_nefes_alabilmek_icin_deri_deg/09.jpg",
+   "cikti/_gorsel/hayvanlar_su_altinda_nefes_alabilmek_icin_deri_deg/08.jpg",
+   "cikti/_gorsel/hayvanlar_su_altinda_nefes_alabilmek_icin_deri_deg/07.jpg",
+   "cikti/_gorsel/hayvanlar_su_altinda_nefes_alabilmek_icin_deri_deg/06.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "MAVİ YENGEÇ",
+   "latin": "Callinectes sapidus",
+   "toksin": "Kütikula Değişimi",
+   "tehlike": 4,
+   "model": "kristal",
+   "renk": "#3a86ff",
+   "metin": "On numara mavi yengeç. Kabuk değiştirip solungaç kılıfını yeniler.",
+   "gorsel": "cikti/_gorsel/hayvanlar_su_altinda_nefes_alabilmek_icin_deri_deg/01.jpg",
+   "kaynak": {
+    "ad": "Blaukrabbe Callinectes sapidus 2",
+    "yazar": "Holger Krisp",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=138405291"
+   }
+  },
+  {
+   "sira": 9,
+   "ad": "YUSUFÇUK LARVASI",
+   "latin": "Anax imperator",
+   "toksin": "Rektal Solungaç",
+   "tehlike": 5,
+   "model": "kristal",
+   "renk": "#06d6a0",
+   "metin": "Dokuz, yusufçuk larvası. Suda deri değiştirip iç solungaçlarını yeniler.",
+   "gorsel": "cikti/_gorsel/hayvanlar_su_altinda_nefes_alabilmek_icin_deri_deg/02.svg",
+   "cizim": true
+  },
+  {
+   "sira": 8,
+   "ad": "MAYIS SİNEĞİ LARVASI",
+   "latin": "Ephemera danica",
+   "toksin": "Trake Solungacı",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#8338ec",
+   "metin": "Sekiz, mayıs sineği larvası. Oksijen çeken narin solungaç derisini döker.",
+   "gorsel": "cikti/_gorsel/hayvanlar_su_altinda_nefes_alabilmek_icin_deri_deg/03.svg",
+   "cizim": true
+  },
+  {
+   "sira": 7,
+   "ad": "ÇAMUR SEMENDERİ",
+   "latin": "Necturus maculosus",
+   "toksin": "Kutanöz Difüzyon",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#ff006e",
+   "metin": "Yedi, çamur semenderi. Eski deriyi soyup sudan oksijen alma hızını artırır.",
+   "gorsel": "cikti/_gorsel/hayvanlar_su_altinda_nefes_alabilmek_icin_deri_deg/04.jpg",
+   "kaynak": {
+    "ad": "Gefleckter Furchenmolch (Necturus maculosus), Seitenansicht",
+    "yazar": "Peter Paplanus",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=159031739"
+   }
+  },
+  {
+   "sira": 6,
+   "ad": "ÇİZGİLİ DENİZ YILANI",
+   "latin": "Laticauda colubrina",
+   "toksin": "Deri Geçirgenliği",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#fb5607",
+   "metin": "Altı, çizgili deniz yılanı. Su altında derisinden nefes almak için soyulur.",
+   "gorsel": "cikti/_gorsel/hayvanlar_su_altinda_nefes_alabilmek_icin_deri_deg/05.jpg",
+   "kaynak": {
+    "ad": "Laticauda colubrina 9098984",
+    "yazar": "melianie_and_max",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=116920819"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "TİTİKAKA SU KURBAĞASI",
+   "latin": "Telmatobius culeus",
+   "toksin": "Kıvrımlı Doku",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#ffbe0b",
+   "metin": "Beş, Titikaka kurbağası. Sarkan derisini dökerek gölden bol oksijen çeker.",
+   "gorsel": "cikti/_gorsel/hayvanlar_su_altinda_nefes_alabilmek_icin_deri_deg/06.jpg",
+   "kaynak": {
+    "ad": "Fig. 1. Female individual of Telmatobius culeus ‘basking’ on a rock (Photo by Arturo Muñoz Saravia)",
+    "yazar": "Arturo Muñoz Saravia",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=159204379"
+   }
+  },
+  {
+   "sira": 4,
+   "ad": "SARI KARINLI DENİZ YILANI",
+   "latin": "Hydrophis platurus",
+   "toksin": "Mikro Gözenekler",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#ff758f",
+   "metin": "Dört, sarı karınlı deniz yılanı. Tıkanan deriyi atarak oksijeni emer.",
+   "gorsel": "cikti/_gorsel/hayvanlar_su_altinda_nefes_alabilmek_icin_deri_deg/07.jpg",
+   "kaynak": {
+    "ad": "Pelamis platura, Costa Rica",
+    "yazar": "Aloaiza",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=3582452"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "AKSOLOTL",
+   "latin": "Ambystoma mexicanum",
+   "toksin": "Epidermal Değişim",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#70e000",
+   "metin": "Üç, aksolotl. Derisini düzenli soyup sudaki gaz geçişini kolaylaştırır.",
+   "gorsel": "cikti/_gorsel/hayvanlar_su_altinda_nefes_alabilmek_icin_deri_deg/08.jpg",
+   "kaynak": {
+    "ad": "Ambystoma mexicanum at Vancouver Aquarium",
+    "yazar": "ZeWrestler",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=10201881"
+   }
+  },
+  {
+   "sira": 2,
+   "ad": "CEHENNEM SEMENDERİ",
+   "latin": "Cryptobranchus alleganiensis",
+   "toksin": "Kılcal Damar Ağı",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#48cae4",
+   "metin": "İki, cehennem semenderi. Akıntıda nefes alan kıvrımlı derisini yeniler.",
+   "gorsel": "cikti/_gorsel/hayvanlar_su_altinda_nefes_alabilmek_icin_deri_deg/09.jpg",
+   "kaynak": {
+    "ad": "Hellbender",
+    "yazar": "Brian Gratwicke",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=10786308"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "ÇİN DEV SEMENDERİ",
+   "latin": "Andrias davidianus",
+   "toksin": "Tam Kutanöz Solunum",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#ff0054",
+   "metin": "Ve bir numara dev semender! Akciğeri zayıftır, derisini dökmezse boğulur.",
+   "gorsel": "cikti/_gorsel/hayvanlar_su_altinda_nefes_alabilmek_icin_deri_deg/10.svg",
+   "cizim": true
+  }
+ ],
+ "kapanis": {
+  "ust": "HANGİSİ",
+  "buyuk": "ŞAŞIRTTI?",
+  "metin": "En çok hangi canlı şaşırttı? Yeni sırlar için takip et!",
+  "model": "kristal",
+  "renk": "#00d2ff",
+  "gorsel": "cikti/_gorsel/hayvanlar_su_altinda_nefes_alabilmek_icin_deri_deg/05.jpg",
+  "kolaj": [
+   "cikti/_gorsel/hayvanlar_su_altinda_nefes_alabilmek_icin_deri_deg/05.jpg",
+   "cikti/_gorsel/hayvanlar_su_altinda_nefes_alabilmek_icin_deri_deg/04.jpg",
+   "cikti/_gorsel/hayvanlar_su_altinda_nefes_alabilmek_icin_deri_deg/01.jpg",
+   "cikti/_gorsel/hayvanlar_su_altinda_nefes_alabilmek_icin_deri_deg/10.svg"
+  ]
+ },
+ "aciklama": "Su altında nefes almak için derisini döken 10 inanılmaz canlı! 🌊🦎 Sen en çok hangisine şaşırdın? #hayvanlaralemi #bilgi #keşfet #doğa #shorts"
+}
