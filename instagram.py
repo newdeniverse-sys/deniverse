@@ -19,8 +19,11 @@ def dene(fonk,deneme=3,bekle=20):
         if i<deneme-1: time.sleep(bekle*(i+1))
     return r
 def hata(r):
-    try: e=r.json().get('error',{}); return f"{r.status_code} kod={e.get('code')} alt={e.get('error_subcode')} {str(e.get('message'))[:300]}"
-    except Exception: return f'{r.status_code} {r.text[:200]}'
+    try:
+        j=r.json(); e=j.get('error') if isinstance(j,dict) else None
+        if e: return f"{r.status_code} kod={e.get('code')} alt={e.get('error_subcode')} {str(e.get('message'))[:300]}"
+    except Exception: pass
+    return f'{r.status_code} {" ".join(r.text.split())[:400]}'
 def yazi(s):
     """Instagram açıklaması: başlık + metin + hashtag + görsel kaynakları, en çok 2200 karakter (kaynak/hashtag korunur)."""
     baslik=s['title'].strip(); aciklama=s['description'].strip()
@@ -40,11 +43,14 @@ def yayinla(video,metin,jeton,ig):
         'caption':metin,'share_to_feed':'true','access_token':jeton}))
     if not r.ok: raise RuntimeError('Kapsayıcı oluşturulamadı: '+hata(r))
     j=r.json(); kap=j['id']; uri=j.get('uri') or f'https://rupload.facebook.com/ig-api-upload/{SUR}/{kap}'
-    def koy():
-        with video.open('rb') as f:
-            return requests.post(uri,data=f,timeout=600,headers={'Authorization':'OAuth '+jeton,'offset':'0','file_size':str(boyut)})
-    r=dene(koy,deneme=2,bekle=30)
-    if not r.ok: raise RuntimeError('Video yüklenemedi: '+hata(r))
+    veri=video.read_bytes(); hatalar=[]
+    for ek in ({}, {'Content-Type':'application/octet-stream'}, {'Content-Type':'video/mp4'}):
+        h={'Authorization':'OAuth '+jeton,'offset':'0','file_size':str(boyut),**ek}
+        try: r=dene(lambda: requests.post(uri,data=veri,timeout=600,headers=h),deneme=2,bekle=30)
+        except requests.RequestException as e: hatalar.append(type(e).__name__); continue
+        if r.ok: break
+        hatalar.append(hata(r)); print('::warning::Yükleme denemesi başarısız:',hatalar[-1],flush=True)
+    else: raise RuntimeError('Video yüklenemedi: '+' || '.join(hatalar)[:700])
     print('Video Meta sunucusuna gönderildi, işlenmesi bekleniyor...',flush=True)
     son=''
     for _ in range(60):                      # en çok ~15 dakika
