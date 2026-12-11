@@ -1,0 +1,204 @@
+{
+ "baslik": "Rengini Değiştiren 10 Sıra Dışı Göl",
+ "etiket": "Renk Sebebi",
+ "olcek": "Renk Değişimi",
+ "kanca": {
+  "ust": "GÜNDÜZLERİ RENK DEĞİŞTİREN",
+  "buyuk": "10 SIRA DIŞI GÖL",
+  "metin": "Bu göller gün içinde adeta bukalemun gibi renk değiştiriyor!",
+  "model": "kristal",
+  "renk": "#00d2d3",
+  "gorsel": "cikti/_gorsel/doga_olaylari_gunduzleri_rengini_degistiren_10_sir/10.jpg",
+  "kolaj": [
+   "cikti/_gorsel/doga_olaylari_gunduzleri_rengini_degistiren_10_sir/10.jpg",
+   "cikti/_gorsel/doga_olaylari_gunduzleri_rengini_degistiren_10_sir/09.jpg",
+   "cikti/_gorsel/doga_olaylari_gunduzleri_rengini_degistiren_10_sir/07.jpg",
+   "cikti/_gorsel/doga_olaylari_gunduzleri_rengini_degistiren_10_sir/06.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "PLİTVİCE GÖLLERİ",
+   "latin": "Hırvatistan",
+   "toksin": "Kalsiyum karbonat",
+   "tehlike": 5,
+   "model": "kristal",
+   "renk": "#2e86de",
+   "metin": "On, Plitvice Gölleri. Güneş açısı ve mineraller rengi maviden yeşile çevirir.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_gunduzleri_rengini_degistiren_10_sir/01.svg",
+   "cizim": true
+  },
+  {
+   "sira": 9,
+   "ad": "ŞOT EL-CERİD",
+   "latin": "Tunus",
+   "toksin": "Tuz kristalleri",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#feca57",
+   "metin": "Dokuz, Şot el-Cerid. Güneş yükseldikçe tuz kristali gümüşten pembeye bürünür.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_gunduzleri_rengini_degistiren_10_sir/02.jpg",
+   "kaynak": {
+    "ad": "Chott el Djerid(js)4",
+    "yazar": "Jerzystrzelecki",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=23717433"
+   }
+  },
+  {
+   "sira": 8,
+   "ad": "BEŞ ÇİÇEK GÖLÜ",
+   "latin": "Çin",
+   "toksin": "Kalsit ve su yosunu",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#1dd1a1",
+   "metin": "Sekiz, Beş Çiçek Gölü. Tabanındaki algler gün boyu sarı, yeşil ve mavi parlar.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_gunduzleri_rengini_degistiren_10_sir/03.jpg",
+   "kaynak": {
+    "ad": "Five Flower Lake 20260511-4",
+    "yazar": "Suicasmo",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=192910117"
+   }
+  },
+  {
+   "sira": 7,
+   "ad": "LAGUNA VERDE",
+   "latin": "Bolivya",
+   "toksin": "Bakır ve arsenik",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#10ac84",
+   "metin": "Yedi, Laguna Verde. Rüzgâr estikçe bakır tortusu suyu zümrüt yeşili yapar.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_gunduzleri_rengini_degistiren_10_sir/04.jpg",
+   "kaynak": {
+    "ad": "Laguna Verde, Bolivia",
+    "yazar": "Pedro Szekely from USA",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=18145627"
+   }
+  },
+  {
+   "sira": 6,
+   "ad": "RETBA GÖLÜ",
+   "latin": "Senegal",
+   "toksin": "Dunaliella salina",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#ff9ff3",
+   "metin": "Altı, Retba Gölü. Güneş ışığı ve tuzcul algler suyu parlak pembeye çevirir.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_gunduzleri_rengini_degistiren_10_sir/05.jpg",
+   "kaynak": {
+    "ad": "Lac Rose 006 (46633565661)",
+    "yazar": "John Crane from Prague, Czech Republic",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=81014229"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "LAGUNA COLORADA",
+   "latin": "Bolivya",
+   "toksin": "Kırmızı mikroalgler",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#ee5253",
+   "metin": "Beş, Laguna Colorada. Alg ve rüzgâr birleşince göl kan kırmızısına döner.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_gunduzleri_rengini_degistiren_10_sir/06.jpg",
+   "kaynak": {
+    "ad": "Laguna Colorada (15764090609)",
+    "yazar": "madras91",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=135291833"
+   }
+  },
+  {
+   "sira": 4,
+   "ad": "BENEKLİ GÖL",
+   "latin": "Kanada",
+   "toksin": "Magnezyum ve sülfat",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#ff9f43",
+   "metin": "Dört, Benekli Göl. Sıcak havayla buharlaşan su, sarı ve yeşil çukurlar bırakır.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_gunduzleri_rengini_degistiren_10_sir/07.jpg",
+   "kaynak": {
+    "ad": "Spotted Lake, Okanagan-Similkameen (48167611937)",
+    "yazar": "GoToVan from Vancouver, Canada",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=113182272"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "KAWAH IJEN",
+   "latin": "Endonezya",
+   "toksin": "Sülfürik asit",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#48dbfb",
+   "metin": "Üç, Kawah Ijen. Yüksek asit oranı ve sülfür, suyu turkuazdan griye çevirir.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_gunduzleri_rengini_degistiren_10_sir/08.svg",
+   "cizim": true
+  },
+  {
+   "sira": 2,
+   "ad": "HILLIER GÖLÜ",
+   "latin": "Avustralya",
+   "toksin": "Halobakteri ve tuz",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#f368e0",
+   "metin": "İki, Hillier Gölü. Güneş ışığı açısına göre pembenin tonları sürekli değişir.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_gunduzleri_rengini_degistiren_10_sir/09.jpg",
+   "kaynak": {
+    "ad": "Lake Hillier Shoreline Pink Hue Salt Deposite",
+    "yazar": "PruneCron",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=75095216"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "KELİMUTU",
+   "latin": "Endonezya",
+   "toksin": "Volkanik gaz çıkışı",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#0abde3",
+   "metin": "Ve bir, Kelimutu! Gaz çıkışı komşu gölleri maviden kırmızı ve siyaha çevirir.",
+   "gorsel": "cikti/_gorsel/doga_olaylari_gunduzleri_rengini_degistiren_10_sir/10.jpg",
+   "kaynak": {
+    "ad": "Kelimutu 2008-08-08",
+    "yazar": "Neil , WWW.NEILSRTW.BLOGSPOT.COM Malaysia",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=9373622"
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "HANGİSİNİ",
+  "buyuk": "BEĞENDİN?",
+  "metin": "Hangi gölün rengi seni büyüledi? Fikrini yaz, takip etmeyi unutma!",
+  "model": "kristal",
+  "renk": "#00d2d3",
+  "gorsel": "cikti/_gorsel/doga_olaylari_gunduzleri_rengini_degistiren_10_sir/05.jpg",
+  "kolaj": [
+   "cikti/_gorsel/doga_olaylari_gunduzleri_rengini_degistiren_10_sir/05.jpg",
+   "cikti/_gorsel/doga_olaylari_gunduzleri_rengini_degistiren_10_sir/04.jpg",
+   "cikti/_gorsel/doga_olaylari_gunduzleri_rengini_degistiren_10_sir/03.jpg",
+   "cikti/_gorsel/doga_olaylari_gunduzleri_rengini_degistiren_10_sir/02.jpg"
+  ]
+ },
+ "aciklama": "Gün içinde rengi değişen 10 büyüleyici göl! 🌊✨ En çok hangisi ilgini çekti? #doğa #keşfet #ilginçbilgiler #shorts"
+}

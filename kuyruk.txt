@@ -20,6 +20,6 @@
 # yapıldı: İnsan Vücudu: Çelikten daha güçlü olan insan vücudundaki 10 doku
 # yapıldı: İnsan Vücudu: Kendi kendini onarabilen organlarımıza ait 10 şaşırtıcı detay
 # yapıldı: Doğa Olayları: Kilometrelerce uzaktan duyulan 10 gizemli doğa sesi
-Doğa Olayları: Gündüzleri rengini değiştiren 10 sıra dışı göl
+# yapıldı: Doğa Olayları: Gündüzleri rengini değiştiren 10 sıra dışı göl
 Hayvanlar: Yönünü asla kaybetmeyen ve pusula kullanan 10 göçmen tür
 Hayvanlar: Su altında nefes alabilmek için deri değiştiren 10 yaratık
