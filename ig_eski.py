@@ -2,7 +2,7 @@
 """Arşivdeki (Actions artifact) eski Shorts videolarını sırayla Instagram Reels olarak yayınlar.
 Her çalıştırmada `adet` kadar video; KESIM tarihinden önce üretilenler. Bitince bitti=true yazar.
 Ortam: GH_TOKEN, GITHUB_REPOSITORY, IG_ACCESS_TOKEN, IG_USER_ID, TELEGRAM_*"""
-import os, re, sys, json, zipfile, pathlib, subprocess, tempfile, datetime
+import os, re, sys, json, zipfile, pathlib, subprocess, tempfile, datetime, difflib
 import instagram
 KOK=pathlib.Path(__file__).resolve().parent
 DURUM=KOK/'ig_eski_durum.json'
@@ -40,6 +40,14 @@ def txt_oku(yol,mp4=None):
                     return bs,ac
             except Exception as e: print('konular kaydı okunamadı:',type(e).__name__)
     print('::warning::Metin okunamadı. txt başı:',repr(ham[:200])); return None
+def benzer(a,b):
+    """Aynı konunun farklı başlıklı kopyalarını yakalar (büyük/küçük harf ve noktalama yok sayılır)."""
+    n=lambda s: re.sub(r'[^a-z0-9ğüşıöç ]','',s.replace('İ','i').replace('I','ı').lower()).strip()
+    a,b=n(a),n(b)
+    if a==b or difflib.SequenceMatcher(None,a,b).ratio()>=.72: return True
+    ka=lambda s:{w[:5] for w in s.split() if len(w)>=5}
+    x,y=ka(a),ka(b)
+    return bool(x and y) and len(x&y)/len(x|y)>=.45
 def bildir(msg): instagram.bildir(msg)
 def main():
     adet=int(sys.argv[1]) if len(sys.argv)>1 and sys.argv[1].isdigit() else 1
@@ -62,7 +70,7 @@ def main():
         if not bulunan:
             d['deneme'][str(kimlik)]=3; kalan.remove((t,kimlik,ad)); print(f'::warning::{ad}: metin bulunamadı, atlandı'); continue
         baslik,aciklama=bulunan
-        if baslik in d['basliklar']:
+        if any(benzer(baslik,x) for x in d['basliklar']):
             print(f'{ad}: aynı başlık daha önce yüklenmiş, atlandı'); d['yapildi'].append(kimlik); kalan.remove((t,kimlik,ad)); continue
         try:
             mid,link=instagram.yayinla(mp4,instagram.yazi({'title':baslik,'description':aciklama}),os.environ['IG_ACCESS_TOKEN'],os.environ['IG_USER_ID'])
