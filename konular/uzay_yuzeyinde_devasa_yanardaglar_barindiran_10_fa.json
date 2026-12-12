@@ -1,0 +1,216 @@
+{
+ "baslik": "Güneş Sisteminin En Devasa 10 Yanardağı",
+ "etiket": "Dev Volkan",
+ "olcek": "Volkanik Ölçek",
+ "kanca": {
+  "ust": "GÜNEŞ SİSTEMİNDE",
+  "buyuk": "DEV YANARDAĞLAR",
+  "metin": "Güneş Sistemi'nin dev yanardağlarına hazır mısın?",
+  "model": "kristal",
+  "renk": "#ff4d4d",
+  "gorsel": "cikti/_gorsel/uzay_yuzeyinde_devasa_yanardaglar_barindiran_10_fa/10.jpg",
+  "kolaj": [
+   "cikti/_gorsel/uzay_yuzeyinde_devasa_yanardaglar_barindiran_10_fa/10.jpg",
+   "cikti/_gorsel/uzay_yuzeyinde_devasa_yanardaglar_barindiran_10_fa/09.jpg",
+   "cikti/_gorsel/uzay_yuzeyinde_devasa_yanardaglar_barindiran_10_fa/08.jpg",
+   "cikti/_gorsel/uzay_yuzeyinde_devasa_yanardaglar_barindiran_10_fa/07.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "AY",
+   "latin": "Dünya'nın Uydusu",
+   "toksin": "Marius Tepeleri",
+   "tehlike": 2,
+   "model": "kristal",
+   "renk": "#a0a0a0",
+   "metin": "On, Ay. Marius Tepeleri, geçmişteki lav akıntılarının sessiz bir kanıtı.",
+   "gorsel": "cikti/_gorsel/uzay_yuzeyinde_devasa_yanardaglar_barindiran_10_fa/01.jpg",
+   "kaynak": {
+    "ad": "Marius Hills (LROC-WAC Nearside mosaic)",
+    "yazar": "NASA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=76605880"
+   }
+  },
+  {
+   "sira": 9,
+   "ad": "MERKÜR",
+   "latin": "Güneş'e En Yakın Gezegen",
+   "toksin": "Caloris Havzası",
+   "tehlike": 3,
+   "model": "kristal",
+   "renk": "#8c7853",
+   "metin": "Dokuz, Merkür. Yüzeyindeki lav düzlükleri devasa püskürmelerle oluştu.",
+   "gorsel": "cikti/_gorsel/uzay_yuzeyinde_devasa_yanardaglar_barindiran_10_fa/02.jpg",
+   "kaynak": {
+    "ad": "Mercury in true color",
+    "yazar": "NASA/Johns Hopkins University Applied Physics Labo",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=83618472"
+   }
+  },
+  {
+   "sira": 8,
+   "ad": "CERES",
+   "latin": "Cüce Gezegen",
+   "toksin": "Ahuna Mons",
+   "tehlike": 4,
+   "model": "kristal",
+   "renk": "#bfa78a",
+   "metin": "Sekiz, Ceres. Dört kilometre yüksekliğindeki Ahuna Mons, buz püskürtür.",
+   "gorsel": "cikti/_gorsel/uzay_yuzeyinde_devasa_yanardaglar_barindiran_10_fa/03.jpg",
+   "kaynak": {
+    "ad": "PIA20349 crop - Ceres' Ahuna Mons side view",
+    "yazar": "NASA / JPL-Caltech / UCLA / Max Planck Institute f",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=47457856"
+   }
+  },
+  {
+   "sira": 7,
+   "ad": "TİTAN",
+   "latin": "Satürn'ün Uydusu",
+   "toksin": "Doom Mons",
+   "tehlike": 5,
+   "model": "kristal",
+   "renk": "#e0a93b",
+   "metin": "Yedi, Titan. Doom Mons adlı kriyovolkan, lav yerine buzlu su fışkırtır.",
+   "gorsel": "cikti/_gorsel/uzay_yuzeyinde_devasa_yanardaglar_barindiran_10_fa/04.jpg",
+   "kaynak": {
+    "ad": "Doom Mons, Sotra Patera, Mohini Fluctus (cropped)",
+    "yazar": "NASA (radar image by Cassini probe)",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=46926251"
+   }
+  },
+  {
+   "sira": 6,
+   "ad": "PLÜTON",
+   "latin": "Cüce Gezegen",
+   "toksin": "Wright Mons",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#c99a7e",
+   "metin": "Altı, Plüton. Yüz elli kilometre genişliğindeki Wright Mons bir buz devi.",
+   "gorsel": "cikti/_gorsel/uzay_yuzeyinde_devasa_yanardaglar_barindiran_10_fa/05.jpg",
+   "kaynak": {
+    "ad": "Pluto possible cryovolcano - Wright Mons",
+    "yazar": "NASA / Johns Hopkins University Applied Physics La",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=44904550"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "TRİTON",
+   "latin": "Neptün'ün Uydusu",
+   "toksin": "Buz Gayzerleri",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#5ec5d4",
+   "metin": "Beş, Triton. Eksi iki yüz derecede nitrojen lavları göğe fışkırıyor.",
+   "gorsel": "cikti/_gorsel/uzay_yuzeyinde_devasa_yanardaglar_barindiran_10_fa/06.jpg",
+   "kaynak": {
+    "ad": "Neptune’s Moon Triton Fosters Rare Icy Union (gemini1903a)",
+    "yazar": "NASA/JPL",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=139651809"
+   }
+  },
+  {
+   "sira": 4,
+   "ad": "VENÜS",
+   "latin": "İkinci Gezegen",
+   "toksin": "Maat Mons",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#e68a3e",
+   "metin": "Dört, Venüs. Sekiz kilometre yüksekliğindeki Maat Mons hâlâ aktif olabilir.",
+   "gorsel": "cikti/_gorsel/uzay_yuzeyinde_devasa_yanardaglar_barindiran_10_fa/07.jpg",
+   "kaynak": {
+    "ad": "Maat Mons on Venus",
+    "yazar": "NASA - Jet Propulsion Laboratory",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=137058"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "DÜNYA",
+   "latin": "Yaşam Barındıran Gezegen",
+   "toksin": "Mauna Kea",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#2e8b57",
+   "metin": "Üç, Dünya. Tabanından ölçüldüğünde Mauna Kea Everest'ten bile daha uzun.",
+   "gorsel": "cikti/_gorsel/uzay_yuzeyinde_devasa_yanardaglar_barindiran_10_fa/08.jpg",
+   "kaynak": {
+    "ad": "Mauna Kea from the ocean",
+    "yazar": "Vadim Kurland",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=10580597"
+   }
+  },
+  {
+   "sira": 2,
+   "ad": "İO",
+   "latin": "Jüpiter'in Uydusu",
+   "toksin": "Loki Patera",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#f7d028",
+   "metin": "İki, İo. Yüzlerce aktif yanardağla Güneş Sistemi'nin en cehennemi yeri.",
+   "gorsel": "cikti/_gorsel/uzay_yuzeyinde_devasa_yanardaglar_barindiran_10_fa/09.jpg",
+   "kaynak": {
+    "ad": "Io highest resolution natural color",
+    "yazar": "NASA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=190990145"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "MARS",
+   "latin": "Kızıl Gezegen",
+   "toksin": "Olympus Mons",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#d14024",
+   "metin": "Ve bir numara, Mars! Yirmi bir kilometre boyundaki Olympus Mons tam bir dev.",
+   "gorsel": "cikti/_gorsel/uzay_yuzeyinde_devasa_yanardaglar_barindiran_10_fa/10.jpg",
+   "kaynak": {
+    "ad": "Olympus Mons - ESA Mars Express - Flickr - Andrea Luck",
+    "yazar": "ESA/DLR/FUBerlin/AndreaLuck",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=130092547"
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "SENİ HANGİSİ",
+  "buyuk": "ŞAŞIRTTI?",
+  "metin": "Buz püskürtenler mi şaşırttı? Keşifler için takip et!",
+  "model": "kristal",
+  "renk": "#ffd23f",
+  "gorsel": "cikti/_gorsel/uzay_yuzeyinde_devasa_yanardaglar_barindiran_10_fa/06.jpg",
+  "kolaj": [
+   "cikti/_gorsel/uzay_yuzeyinde_devasa_yanardaglar_barindiran_10_fa/06.jpg",
+   "cikti/_gorsel/uzay_yuzeyinde_devasa_yanardaglar_barindiran_10_fa/05.jpg",
+   "cikti/_gorsel/uzay_yuzeyinde_devasa_yanardaglar_barindiran_10_fa/04.jpg",
+   "cikti/_gorsel/uzay_yuzeyinde_devasa_yanardaglar_barindiran_10_fa/03.jpg"
+  ]
+ },
+ "aciklama": "Güneş Sistemi'ndeki en devasa 10 yanardağ! 🌋 Sence en ilginci hangisi? #uzay #bilim #keşfet #shorts"
+}
