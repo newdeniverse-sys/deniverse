@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Her sahne için Wikimedia Commons'tan serbest lisanslı GERÇEK görsel bulur. API anahtarı gerekmez.
 Yalnızca kamu malı, CC0 ve CC BY alınır. Uygunluğu Gemini görseli inceleyerek seçer; uygun yoksa görsel konmaz."""
-import os, re, sys, html, time, base64, pathlib, requests
+import os, json, re, sys, html, time, base64, pathlib, requests
 import xml.etree.ElementTree as ET
 import otomatik
 KOK=pathlib.Path(__file__).resolve().parent
@@ -205,7 +205,9 @@ def resim_uret(s,konu,dosya):
             'boyama = manzara/uzay/tarih/doğa atmosferi, karakalem = tarihi yapı/eski eser. '
             'İkinci kelime: hareket = canlı/hayvan, gök cismi, araç, makine veya organ (hafif hareketlendirilir); sabit = bina, manzara, eser, harita, nesne. '
             'Yalnızca iki kelime yaz: stil ve hareket/sabit.',hafif=True,azalt=True)
-        stil=next((a for a in STILLER if a in sec.strip().lower()),'vektor'); hareket='hareket' in sec.lower() and 'sabit' not in sec.lower()
+        sec=sec if isinstance(sec,str) else json.dumps(sec,ensure_ascii=False)   # Gemini JSON döndürür (liste/sözlük olabilir)
+        sec=sec.lower()
+        stil=next((a for a in STILLER if a in sec),'vektor'); hareket='hareket' in sec and 'sabit' not in sec
         istem=(f'Illustration of: {ad}{(" ("+latin+")") if latin else ""}. Context: {konu}. Subject large and centered, fills most of the frame, '
                f'accurate and recognizable, single clear composition. Style: {STILLER[stil]}.')
         for cfg in ({'responseModalities':['IMAGE'],'imageConfig':{'aspectRatio':'5:4'}},{'responseModalities':['IMAGE']}):
@@ -222,7 +224,7 @@ def resim_uret(s,konu,dosya):
                     if len(veri)<15000: continue
                     dosya.write_bytes(veri); RESIM_SAYAC[0]+=1; s['hareket']=hareket; print(f'sahne illüstrasyonu üretildi (stil: {stil}, {"hareketli" if hareket else "sabit"})',flush=True); return True
         print('illüstrasyon yanıtında görsel yok'); return False
-    except (requests.RequestException,KeyError,ValueError,TypeError,SystemExit) as e:
+    except (requests.RequestException,KeyError,ValueError,TypeError,AttributeError,IndexError,SystemExit) as e:
         print('illüstrasyon hatası:',type(e).__name__,str(e)[:150]); return False
 def hazirla(k,ad):
     """k içindeki her sahneye 'gorsel' (dosya yolu veya boş) ve 'kaynak' ekler."""
