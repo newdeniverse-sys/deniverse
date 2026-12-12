@@ -1,0 +1,122 @@
+{
+ "baslik": "Sualtından Çıkarılan 10 Eski Mekanizma",
+ "etiket": "Teknoloji",
+ "olcek": "Mühendislik Puanı",
+ "kanca": {
+  "ust": "DENİZDEN ÇIKAN",
+  "buyuk": "10 MEKANİZMA",
+  "metin": "Deniz altından çıkan bu aletler çağının çok ötesinde!",
+  "model": "kristal",
+  "renk": "#00b4d8"
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "MARSALA GEMİSİ",
+   "latin": "Pön Montaj Kodu",
+   "toksin": "Prefabrik Sistem",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#3a86ff",
+   "metin": "On, Marsala Gemisi. Parçalarındaki işaretler seri üretimi kanıtlıyor."
+  },
+  {
+   "sira": 9,
+   "ad": "KIZILBURUN KISKACI",
+   "latin": "Roma Vinç Aksamı",
+   "toksin": "Taş Kenetleme",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#4361ee",
+   "metin": "Dokuz, Kızılburun kıskacı. Devasa taşları kaldıran akılcı bir mekanizma."
+  },
+  {
+   "sira": 8,
+   "ad": "COMACCHIO POMPASI",
+   "latin": "Sintine Mekanizması",
+   "toksin": "Kurşun Tulumba",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#4cc9f0",
+   "metin": "Sekiz, Comacchio pompası. Roma gemisinin suyunu atan kurşun tulumba."
+  },
+  {
+   "sira": 7,
+   "ad": "ESMERALDA DİSKİ",
+   "latin": "Sodré Batığı Usturlabı",
+   "toksin": "Gök Seyrüseferi",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#06d6a0",
+   "metin": "Yedi, Esmeralda diski. Yıldızları ölçen bilinen en eski deniz usturlabı."
+  },
+  {
+   "sira": 6,
+   "ad": "NEMİ BRONZ VANASI",
+   "latin": "Caligula'nın Gemileri",
+   "toksin": "Hassas Vana",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#118ab2",
+   "metin": "Altı, Nemi bronz vanası. Su sızdırmaz hassas metal işçiliği büyülüyor."
+  },
+  {
+   "sira": 5,
+   "ad": "PORTİCELLO DİŞLİSİ",
+   "latin": "Klasik Batık Aksamı",
+   "toksin": "Ahşap Çark",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#ffd166",
+   "metin": "Beş, Porticello dişlisi. Ahşaptan oyulmuş en eski dişli çark parçası."
+  },
+  {
+   "sira": 4,
+   "ad": "NEMİ BİLYALI RULMANI",
+   "latin": "Antik Rulman Sistemi",
+   "toksin": "Bilyalı Yatak",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#f77f00",
+   "metin": "Dört, Nemi rulmanı. Dönen heykeller için yapılan ilk bilyalı yatak."
+  },
+  {
+   "sira": 3,
+   "ad": "NEMİ ÇİFT PİSTONU",
+   "latin": "Roma Emme Tulumbası",
+   "toksin": "Hidrolik Piston",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#e76f51",
+   "metin": "Üç, Nemi pistonlu tulumbası. Çift silindirle kesintisiz su basıyordu."
+  },
+  {
+   "sira": 2,
+   "ad": "YASSIADA KANTARI",
+   "latin": "Bizans Hassas Terazisi",
+   "toksin": "Mekanik Terazi",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#d62828",
+   "metin": "İki, Yassıada kantarı. Batıktan çıkan hassas mekanik ağırlık ölçer."
+  },
+  {
+   "sira": 1,
+   "ad": "ANTİKYTHERA DÜZENEĞİ",
+   "latin": "Antik Hesap Makinesi",
+   "toksin": "Dişli Takvimi",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#9b5de5",
+   "metin": "Ve bir numara, Antikythera! Gezegenleri hesaplayan ilk analog bilgisayar."
+  }
+ ],
+ "kapanis": {
+  "ust": "HANGİSİ",
+  "buyuk": "ŞAŞIRTTI?",
+  "metin": "En çok hangisi şaşırttı? Fikrini yaz, yeni sırlar için takip et!",
+  "model": "kristal",
+  "renk": "#00f5d4"
+ },
+ "aciklama": "Sualtından çıkarılan ve antik çağın mühendisliğini gözler önüne seren 10 mekanizma! 🌊⚙️ En çok hangisine şaşırdın? #arkeoloji #tarih #bilgi #keşfet #shorts"
+}

@@ -1,0 +1,122 @@
+{
+ "baslik": "Yazıdan Önceki 10 Antik Tapınak",
+ "etiket": "Tahmini Yaş",
+ "olcek": "Gizem Puanı",
+ "kanca": {
+  "ust": "TARİHİN SIFIR NOKTASI",
+  "buyuk": "10 ANTİK TAPINAK",
+  "metin": "Tarih kitapları yanılıyor olabilir, yazıdan bile eskiler!",
+  "model": "kristal",
+  "renk": "#e0a96d"
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "NEWGRANGE",
+   "latin": "İrlanda",
+   "toksin": "5.200 Yıllık",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#52796f",
+   "metin": "On, Newgrange. Kış gündönümünde güneş odasını aydınlatan devasa bir mabet."
+  },
+  {
+   "sira": 9,
+   "ad": "MONTE D'ACCODDI",
+   "latin": "İtalya",
+   "toksin": "6.000 Yıllık",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#84a98c",
+   "metin": "Dokuz, Monte d'Accoddi. Akdeniz'de piramit formuna sahip en eski sunak alanı."
+  },
+  {
+   "sira": 8,
+   "ad": "SECHIN BAJO",
+   "latin": "Peru",
+   "toksin": "5.500 Yıllık",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#c68b59",
+   "metin": "Sekiz, Sechin Bajo. Amerika kıtasının bilinen en eski dairesel tapınak meydanı."
+  },
+  {
+   "sira": 7,
+   "ad": "HAGAR QIM",
+   "latin": "Malta",
+   "toksin": "5.600 Yıllık",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#b5838d",
+   "metin": "Yedi, Hagar Qim. Stonehenge'den eski, güneşe göre hizalanmış dev bir mabet."
+  },
+  {
+   "sira": 6,
+   "ad": "GGANTIJA",
+   "latin": "Malta",
+   "toksin": "5.600 Yıllık",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#d4a373",
+   "metin": "Altı, Ggantija. Efsaneye göre devlerin inşa ettiği, serbest duran ilk taş yapı."
+  },
+  {
+   "sira": 5,
+   "ad": "LEPENSKI VIR",
+   "latin": "Sırbistan",
+   "toksin": "8.000 Yıllık",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#4a7c59",
+   "metin": "Beş, Lepenski Vir. Balık biçimli gizemli tanrı heykelleriyle dolu kutsal alan."
+  },
+  {
+   "sira": 4,
+   "ad": "ÇATALHÖYÜK KÜLTÜ",
+   "latin": "Türkiye",
+   "toksin": "9.000 Yıllık",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#bc6c25",
+   "metin": "Dört, Çatalhöyük. Duvarlarında boğa başları ve leopar motifleri olan mabetler."
+  },
+  {
+   "sira": 3,
+   "ad": "NEVALI ÇORİ",
+   "latin": "Türkiye",
+   "toksin": "10.400 Yıllık",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#ddbea9",
+   "metin": "Üç, Nevalı Çori. İnsan boyutundaki heykeller ve sütunlar burada keşfedildi."
+  },
+  {
+   "sira": 2,
+   "ad": "KARAHANTEPE",
+   "latin": "Türkiye",
+   "toksin": "11.400 Yıllık",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#cb997e",
+   "metin": "İki, Karahantepe. Doğrudan kayaya oyulmuş devasa insan başıyla büyüleyici."
+  },
+  {
+   "sira": 1,
+   "ad": "GÖBEKLİTEPE",
+   "latin": "Türkiye",
+   "toksin": "11.600 Yıllık",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#a5a58d",
+   "metin": "Ve bir, Göbeklitepe! Tarımdan önce dikilen, tarihin sıfır noktası ilk tapınak."
+  }
+ ],
+ "kapanis": {
+  "ust": "TARİHİN DERİNLİĞİ",
+  "buyuk": "HANGİSİ?",
+  "metin": "En çok hangi tapınak ilgini çekti? Keşfetmek için takip et!",
+  "model": "kristal",
+  "renk": "#e0a96d"
+ },
+ "aciklama": "Yazıdan binlerce yıl önce inşa edilmiş en eski 10 tapınak kalıntısı! 🏛️ Sizce o dönem bu yapılar nasıl inşa edildi? #arkeoloji #tarih #göbeklitepe #keşfet #shorts"
+}

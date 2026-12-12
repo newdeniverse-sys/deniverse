@@ -1,0 +1,216 @@
+{
+ "baslik": "Uzayın En Tuhaf 10 Kuyruklu Yıldızı",
+ "etiket": "ÖZELLİK",
+ "olcek": "Tuhaflık Skoru",
+ "kanca": {
+  "ust": "UZAYIN EN HIZLI",
+  "buyuk": "10 TUHAF DEVİ",
+  "metin": "Uzayda akılalmaz hızlarda uçan bu 10 tuhaf devi gördün mü?",
+  "model": "kristal",
+  "renk": "#00d2ff",
+  "gorsel": "cikti/_gorsel/uzay_saniyede_binlerce_kilometre_hizla_hareket_ede/10.jpg",
+  "kolaj": [
+   "cikti/_gorsel/uzay_saniyede_binlerce_kilometre_hizla_hareket_ede/10.jpg",
+   "cikti/_gorsel/uzay_saniyede_binlerce_kilometre_hizla_hareket_ede/09.jpg",
+   "cikti/_gorsel/uzay_saniyede_binlerce_kilometre_hizla_hareket_ede/08.jpg",
+   "cikti/_gorsel/uzay_saniyede_binlerce_kilometre_hizla_hareket_ede/07.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "ENCKE",
+   "latin": "2P/Encke",
+   "toksin": "En Kısa Yörünge",
+   "tehlike": 5,
+   "model": "kristal",
+   "renk": "#4facfe",
+   "metin": "On numara, Encke. Güneş çevresini sadece üç yılda turlayan en hızlı müdavim.",
+   "gorsel": "cikti/_gorsel/uzay_saniyede_binlerce_kilometre_hizla_hareket_ede/01.jpg",
+   "kaynak": {
+    "ad": "Comet Encke",
+    "yazar": "Jim Scotti",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=222756"
+   }
+  },
+  {
+   "sira": 9,
+   "ad": "HALLEY",
+   "latin": "1P/Halley",
+   "toksin": "Ters Yörünge Hızı",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#00f2fe",
+   "metin": "Dokuz, Halley. Gezegenlerin tersine, saniyede yetmiş kilometreyle geri uçar.",
+   "gorsel": "cikti/_gorsel/uzay_saniyede_binlerce_kilometre_hizla_hareket_ede/02.jpg",
+   "kaynak": {
+    "ad": "Lspn comet halley",
+    "yazar": "NASA/W. Liller",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=544352"
+   }
+  },
+  {
+   "sira": 8,
+   "ad": "SHOEMAKER-LEVY 9",
+   "latin": "D/1993 F2",
+   "toksin": "Gezegen Katili",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#43e97b",
+   "metin": "Sekiz, Shoemaker-Levy 9. Parçalanıp Jüpiter'e çarpan dev nükleer güç gibiydi.",
+   "gorsel": "cikti/_gorsel/uzay_saniyede_binlerce_kilometre_hizla_hareket_ede/03.jpg",
+   "kaynak": {
+    "ad": "Shoemaker-Levy 9 on 1994-05-17",
+    "yazar": "NASA, ESA, and H. Weaver and E. Smith (STScI)",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=164667"
+   }
+  },
+  {
+   "sira": 7,
+   "ad": "29P",
+   "latin": "29P/S-W 1",
+   "toksin": "Buz Yanardağı",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#38f9d7",
+   "metin": "Yedi, 29P. Buz lavları fışkırtarak aniden parıldayan tuhaf bir canavar.",
+   "gorsel": "cikti/_gorsel/uzay_saniyede_binlerce_kilometre_hizla_hareket_ede/04.jpg",
+   "kaynak": {
+    "ad": "The Heart of a Centaur - Iotw2149a",
+    "yazar": "International Gemini Observatory/NOIRLab/NSF/AURA/",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=133444484"
+   }
+  },
+  {
+   "sira": 6,
+   "ad": "HALE-BOPP",
+   "latin": "C/1995 O1",
+   "toksin": "Devasa Çekirdek",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#fa709a",
+   "metin": "Altı, Hale-Bopp. Altmış kilometrelik dev çekirdeğiyle aylarca parıldadı.",
+   "gorsel": "cikti/_gorsel/uzay_saniyede_binlerce_kilometre_hizla_hareket_ede/05.jpg",
+   "kaynak": {
+    "ad": "Comet Hale-Bopp Phot-mar14-hbs-2",
+    "yazar": "ESO/E. Slawik",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=128552418"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "67P",
+   "latin": "67P/C-G",
+   "toksin": "Kozmik Ördek",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#fee140",
+   "metin": "Beş, 67P. Garip ördek şekliyle şaşırttı ve insan yapımı bir aracı konuk etti.",
+   "gorsel": "cikti/_gorsel/uzay_saniyede_binlerce_kilometre_hizla_hareket_ede/06.jpg",
+   "kaynak": {
+    "ad": "67P Churyumov-Gerasimenko - Rosetta (32755885495)",
+    "yazar": "Justin Cowart",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=71790842"
+   }
+  },
+  {
+   "sira": 4,
+   "ad": "PONS-BROOKS",
+   "latin": "12P/Pons-Brooks",
+   "toksin": "Şeytan Boynuzları",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#f38181",
+   "metin": "Dört, Pons-Brooks. Gaz patlamaları yüzünden dev boynuzlu bir silüet oluşturdu.",
+   "gorsel": "cikti/_gorsel/uzay_saniyede_binlerce_kilometre_hizla_hareket_ede/07.jpg",
+   "kaynak": {
+    "ad": "Pons brooks",
+    "yazar": "Taavi Niittee/Tõrva Astronoomiaklubi/Tõrva Astrono",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=146202883"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "LOVEJOY",
+   "latin": "C/2011 W3",
+   "toksin": "Güneş Dalışçısı",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#fce38a",
+   "metin": "Üç, Lovejoy. Güneş'in cehennem gibi tacından inanılmaz bir hızla sağ çıktı.",
+   "gorsel": "cikti/_gorsel/uzay_saniyede_binlerce_kilometre_hizla_hareket_ede/08.jpg",
+   "kaynak": {
+    "ad": "Iss030e015472 Edit",
+    "yazar": "NASA/Dan Burbank",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=18881997"
+   }
+  },
+  {
+   "sira": 2,
+   "ad": "BORİSOV",
+   "latin": "2I/Borisov",
+   "toksin": "Yıldızlararası Kaçak",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#a18cd1",
+   "metin": "İki, Borisov. Başka bir yıldızdan gelip muazzam hızla sistemimizi teğet geçti.",
+   "gorsel": "cikti/_gorsel/uzay_saniyede_binlerce_kilometre_hizla_hareket_ede/09.jpg",
+   "kaynak": {
+    "ad": "Comet-2IBorisov-HubbleST-20191016 (cropped)",
+    "yazar": "NASA, ESA, and D. Jewitt (UCLA)",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=83146132"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "IKEYA-SEKİ",
+   "latin": "C/1965 S1",
+   "toksin": "Saniyede 500 km",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#fbc2eb",
+   "metin": "Ve bir numara, Ikeya-Seki! Saniyede beş yüz kilometre hızla Güneş'i sıyırdı.",
+   "gorsel": "cikti/_gorsel/uzay_saniyede_binlerce_kilometre_hizla_hareket_ede/10.jpg",
+   "kaynak": {
+    "ad": "Comet Ikeya-Seki Noao-01854",
+    "yazar": "Roger Lynds/NOIRLab/NSF/AURA/",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=133445335"
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "SENİ EN ÇOK",
+  "buyuk": "HANGİSİ ETKİLEDİ?",
+  "metin": "Seni en çok hangisi etkiledi? Fikrini yaz, yenileri için takip et!",
+  "model": "kristal",
+  "renk": "#00d2ff",
+  "gorsel": "cikti/_gorsel/uzay_saniyede_binlerce_kilometre_hizla_hareket_ede/06.jpg",
+  "kolaj": [
+   "cikti/_gorsel/uzay_saniyede_binlerce_kilometre_hizla_hareket_ede/06.jpg",
+   "cikti/_gorsel/uzay_saniyede_binlerce_kilometre_hizla_hareket_ede/05.jpg",
+   "cikti/_gorsel/uzay_saniyede_binlerce_kilometre_hizla_hareket_ede/04.jpg",
+   "cikti/_gorsel/uzay_saniyede_binlerce_kilometre_hizla_hareket_ede/03.jpg"
+  ]
+ },
+ "aciklama": "Uzayın derinliklerinde saatte milyonlarca kilometre hızla süzülen en tuhaf 10 kuyruklu yıldız! ☄️🛸 #uzay #bilim #astronomi #kuyrukluyıldız #keşfet"
+}

@@ -23,3 +23,15 @@
 # yapıldı: Doğa Olayları: Gündüzleri rengini değiştiren 10 sıra dışı göl
 # yapıldı: Hayvanlar: Yönünü asla kaybetmeyen ve pusula kullanan 10 göçmen tür
 # yapıldı: Hayvanlar: Su altında nefes alabilmek için deri değiştiren 10 yaratık
+# atlandı (görsel yok): Arkeoloji: Yazıdan önce binlerce yıl saklı kalmış 10 antik tapınak kalıntısı
+# atlandı (görsel yok): Arkeoloji: Sualtından çıkarılan ve teknolojisi bugünü şaşırtan 10 eski mekanizma
+# yapıldı: Uzay: Saniyede binlerce kilometre hızla hareket eden 10 tuhaf kuyruklu yıldız
+Uzay: Yüzeyinde devasa yanardağlar barındıran 10 farklı güneş sistemi cismi
+Tarihin Gizemleri: Sadece belirli saatlerde okunabilen 10 şifreli tarihi el yazması
+Tarihin Gizemleri: Yüzyıllardır çözülemeyen 10 kayıp hazine haritası
+İcatlar ve Teknoloji: 19. yüzyılda tasarlanan ancak günümüzü anlatan 10 vizyoner çizim
+İcatlar ve Teknoloji: Sadece güneş ısısıyla katlanıp açılabilen 10 akıllı malzeme
+Bitkiler: Karanlıkta kendi ışığını üreten 10 biyolüminesan bitki türü
+Bitkiler: Suyu metrelerce yukarıya yer çekimine inat taşıyan 10 dev ağaç özelliği
+Coğrafya: Sadece yılda bir kez gölün kurumasıyla ortaya çıkan 10 gizli kaya oluşumu
+Coğrafya: Rüzgarın aşındırmasıyla dev doğal müzik aletlerine dönüşen 10 kanyon
