@@ -1,0 +1,201 @@
+{
+ "baslik": "Sadece Belirli Işık ve Saatte Okunabilen 10 Şifreli El Yazması",
+ "etiket": "ŞİFRE TÜRÜ",
+ "olcek": "Gizem Puanı",
+ "kanca": {
+  "ust": "SADECE IŞIKTA",
+  "buyuk": "GÖRÜNEN YAZILAR",
+  "metin": "Bu el yazmaları sadece doğru ışık ve saatte okunabiliyor!",
+  "model": "kristal",
+  "renk": "#ffaa00",
+  "gorsel": "cikti/_gorsel/tarihin_gizemleri_sadece_belirli_saatlerde_okunabi/09.jpg",
+  "kolaj": [
+   "cikti/_gorsel/tarihin_gizemleri_sadece_belirli_saatlerde_okunabi/09.jpg",
+   "cikti/_gorsel/tarihin_gizemleri_sadece_belirli_saatlerde_okunabi/08.jpg",
+   "cikti/_gorsel/tarihin_gizemleri_sadece_belirli_saatlerde_okunabi/07.jpg",
+   "cikti/_gorsel/tarihin_gizemleri_sadece_belirli_saatlerde_okunabi/05.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "PİCATRİX",
+   "latin": "Gāyat al-Ḥakīm",
+   "toksin": "Gezegen Saatleri",
+   "tehlike": 3,
+   "model": "kristal",
+   "renk": "#6b5b95",
+   "metin": "On, Picatrix. Metinler sadece belirli gezegen saatlerinde okunabiliyordu.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_sadece_belirli_saatlerde_okunabi/01.jpg",
+   "kaynak": {
+    "ad": "Manuscript of the Picatrix",
+    "yazar": "Anonymous author from the Middle Ages, original po",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=87411282"
+   }
+  },
+  {
+   "sira": 9,
+   "ad": "POLİPHİLİ",
+   "latin": "Güneş Şifresi",
+   "toksin": "Gölge Hizalaması",
+   "tehlike": 4,
+   "model": "kristal",
+   "renk": "#feb236",
+   "metin": "Dokuz, Poliphili. Sayfa düzeni, güneşin belirli saatlerdeki açısıyla çözülür.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_sadece_belirli_saatlerde_okunabi/02.jpg",
+   "kaynak": {
+    "ad": "Francesco Colonna - Hypnerotomachia Poliphili - Biblioteca Lázaro Galdiano",
+    "yazar": "Laci3",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=174007944"
+   }
+  },
+  {
+   "sira": 8,
+   "ad": "CULPER CASUSLARI",
+   "latin": "Sempatik Mürekkep",
+   "toksin": "Işık ve Isı Reaksiyonu",
+   "tehlike": 5,
+   "model": "kristal",
+   "renk": "#d64161",
+   "metin": "Sekiz, Culper mektupları. Yazılar sadece gün ışığı ve ısıyla görünür oluyordu.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_sadece_belirli_saatlerde_okunabi/03.png",
+   "hareket": false,
+   "cizim": true
+  },
+  {
+   "sira": 7,
+   "ad": "RİPLEY PARŞÖMENİ",
+   "latin": "Simya Çizelgesi",
+   "toksin": "Gündönümü Şifresi",
+   "tehlike": 5,
+   "model": "kristal",
+   "renk": "#ff7b25",
+   "metin": "Yedi, Ripley Parşömeni. Çizimler gün doğumu ve batımı döngüsüyle şifrelenmiş.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_sadece_belirli_saatlerde_okunabi/04.jpg",
+   "kaynak": {
+    "ad": "Ripley alchemical scroll. Leonard Smethley, 1624, after George Ripley. Princeton University Library",
+    "yazar": "Leonard Smethley, after George Ripley",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=90511076"
+   }
+  },
+  {
+   "sira": 6,
+   "ad": "NOVGOROD KODEKSİ",
+   "latin": "Balmumu Palimpsest",
+   "toksin": "Açılı Gölge Işığı",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#86af49",
+   "metin": "Altı, Novgorod Kodeksi. Kazınmış harfler sadece eğik akşam ışığında okunur.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_sadece_belirli_saatlerde_okunabi/05.jpg",
+   "kaynak": {
+    "ad": "Novgorod Codex - colour",
+    "yazar": "Unknown author Unknown author",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=41678021"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "SİNA PALİMPSESTİ",
+   "latin": "Çift Katmanlı Metin",
+   "toksin": "Doğal Işık Kırılması",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#405d27",
+   "metin": "Beş, Sina Palimpsesti. Silinmiş yazı sadece sert açılı güneş ışığında belirir.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_sadece_belirli_saatlerde_okunabi/06.png",
+   "hareket": false,
+   "cizim": true
+  },
+  {
+   "sira": 4,
+   "ad": "COPİALE ŞİFRESİ",
+   "latin": "Okkültist Semboller",
+   "toksin": "Açısal Optik Kırılma",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#005b96",
+   "metin": "Dört, Copiale Şifresi. Özel büyüteç ve doğru ışık açısı olmadan anlaşılamazdı.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_sadece_belirli_saatlerde_okunabi/07.jpg",
+   "kaynak": {
+    "ad": "Copiale-cipher09s",
+    "yazar": "18th century",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=17157803"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "ROHONC KODEKSİ",
+   "latin": "Çözülemeyen Kod",
+   "toksin": "Güneş Takvimi Şifresi",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#6497b1",
+   "metin": "Üç, Rohonc Kodeksi. Semboller belirli mevsim ve saat tablolarıyla eşleşir.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_sadece_belirli_saatlerde_okunabi/08.jpg",
+   "kaynak": {
+    "ad": "Codex-Rohonci-Copy",
+    "yazar": "Klaus.Schmeh",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=16752221"
+   }
+  },
+  {
+   "sira": 2,
+   "ad": "ARCHİMEDES KODU",
+   "latin": "Kazınmış Matematik",
+   "toksin": "Yatay Işık Analizi",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#b3cde0",
+   "metin": "İki, Archimedes. Gizli matematik yazıları sadece yatay gelen ışıkla okunur.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_sadece_belirli_saatlerde_okunabi/09.jpg",
+   "kaynak": {
+    "ad": "ArPalimTyp2",
+    "yazar": "The Walters Museum",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=5711748"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "VOYNİCH METNİ",
+   "latin": "Gök Bilimi Sayfaları",
+   "toksin": "Astronomi Saat Çarkı",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#ff4040",
+   "metin": "Bir, Voynich El Yazması! Zodyak çarkları sadece gökyüzü saatleriyle örtüşür.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_sadece_belirli_saatlerde_okunabi/10.png",
+   "hareket": false,
+   "cizim": true
+  }
+ ],
+ "kapanis": {
+  "ust": "HANGİSİ",
+  "buyuk": "ETKİLEDİ?",
+  "metin": "En çok hangisi şaşırttı? Gizemler için takip et!",
+  "model": "kristal",
+  "renk": "#ffd23f",
+  "gorsel": "cikti/_gorsel/tarihin_gizemleri_sadece_belirli_saatlerde_okunabi/04.jpg",
+  "kolaj": [
+   "cikti/_gorsel/tarihin_gizemleri_sadece_belirli_saatlerde_okunabi/04.jpg",
+   "cikti/_gorsel/tarihin_gizemleri_sadece_belirli_saatlerde_okunabi/02.jpg",
+   "cikti/_gorsel/tarihin_gizemleri_sadece_belirli_saatlerde_okunabi/01.jpg",
+   "cikti/_gorsel/tarihin_gizemleri_sadece_belirli_saatlerde_okunabi/10.png"
+  ]
+ },
+ "aciklama": "Işık ve saat sırlarıyla korunan 10 tarihi el yazması! 📜✨ Sence hangisi en gizemli? #tarih #gizem #elyazması #bilgi #keşfet"
+}
