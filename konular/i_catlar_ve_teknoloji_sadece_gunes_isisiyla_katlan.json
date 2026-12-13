@@ -1,0 +1,122 @@
+{
+ "baslik": "Sadece Güneş Isısıyla Katlanan 10 Akıllı Malzeme",
+ "etiket": "Tetikleyici Mekanizma",
+ "olcek": "Dönüşüm Gücü",
+ "kanca": {
+  "ust": "ELEKTRİKSİZ HAREKET EDEN",
+  "buyuk": "10 AKILLI MADDE",
+  "metin": "Elektrik olmadan sadece güneşle hareket eden maddeler var!",
+  "model": "kristal",
+  "renk": "#ff8c00"
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "TERMAL BİMETAL",
+   "latin": "Termomekanik Şerit",
+   "toksin": "Genleşme Farkı",
+   "tehlike": 5,
+   "model": "kristal",
+   "renk": "#9aa0a6",
+   "metin": "On, termal bimetal. Farklı genleşen iki metal, güneş ısısıyla bükülür."
+  },
+  {
+   "sira": 9,
+   "ad": "PARAFİN AKTÜATÖR",
+   "latin": "Faz Değiştiren Malzeme",
+   "toksin": "Hacimsel Genleşme",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#fbbc04",
+   "metin": "Dokuz, parafin mumu. Güneşle eriyip genleşerek sera pencerelerini açar."
+  },
+  {
+   "sira": 8,
+   "ad": "HAFIZALI POLİMER",
+   "latin": "Şekil Hafızalı TPU",
+   "toksin": "Moleküler Gevşeme",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#34a853",
+   "metin": "Sekiz, şekil hafızalı polimer. Güneş ısısını alınca eski formuna katlanır."
+  },
+  {
+   "sira": 7,
+   "ad": "PNIPAM HİDROJEL",
+   "latin": "Termo-duyarlı Jel",
+   "toksin": "Faz Dönüşümü",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#4285f4",
+   "metin": "Yedi, PNIPAM jel. Isındığında içindeki suyu atıp anında büzüşerek toplanır."
+  },
+  {
+   "sira": 6,
+   "ad": "SIVI KRİSTAL ELASTOMER",
+   "latin": "LCE Yapay Kas",
+   "toksin": "Anizotropik Kasılma",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#a142f4",
+   "metin": "Altı, sıvı kristal elastomer. Isıyla yapay bir kas gibi hızla geriye çekilir."
+  },
+  {
+   "sira": 5,
+   "ad": "GRAFEN ÇİFT KATMAN",
+   "latin": "Fototermal Membran",
+   "toksin": "Işık Tabanlı Bükülme",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#5f6368",
+   "metin": "Beş, grafen katman. Güneş ışığını emip bükülerek panelleri güneşe çevirir."
+  },
+  {
+   "sira": 4,
+   "ad": "NANOTÜP KOMPOZİT",
+   "latin": "CNT Takviyeli Polimer",
+   "toksin": "Isıl Gerinim",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#202124",
+   "metin": "Dört, nanotüp polimer. Karbon nanotüpler ısıyla mikrosaniyelik katlanma yapar."
+  },
+  {
+   "sira": 3,
+   "ad": "NİTİNOL ALAŞIMI",
+   "latin": "Nikel-Titanyum Hafızalı Tel",
+   "toksin": "Kristal Faz Değişimi",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#e8eaed",
+   "metin": "Üç, nitinol. Güneş ısısına maruz kalınca uzayda kendi açılan anten olur."
+  },
+  {
+   "sira": 2,
+   "ad": "MXENE HİBRİT FİLM",
+   "latin": "2D Karbür Nanotabaka",
+   "toksin": "Fototermal Asimetri",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#12b5cb",
+   "metin": "İki, MXene film. Işığı ısıya çevirip saniyeler içinde origamice katlanır."
+  },
+  {
+   "sira": 1,
+   "ad": "YAPAY GÜNEBAKAN",
+   "latin": "LCP Fototropik Ağ",
+   "toksin": "Fotomekanik Yönelim",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#ea4335",
+   "metin": "Ve bir numara, yapay günebakan! Güneş ısısını izleyerek çiçek gibi açılır."
+  }
+ ],
+ "kapanis": {
+  "ust": "GELECEĞİN",
+  "buyuk": "TEKNOLOJİSİ",
+  "metin": "Bu malzemelerden hangisi ilgini çekti? Keşfetmek için takip et!",
+  "model": "kristal",
+  "renk": "#ff8c00"
+ },
+ "aciklama": "Güneş ısısıyla kendi kendine katlanan 10 akıllı malzeme! ☀️🤖 Geleceğin teknolojisi burada. #teknoloji #bilim #inovasyon #shorts"
+}

@@ -1,0 +1,122 @@
+{
+ "baslik": "19. Yüzyıldan Bugünü Bilen 10 Çizim",
+ "etiket": "Bugünkü Karşılığı",
+ "olcek": "Vizyon Puanı",
+ "kanca": {
+  "ust": "19. YÜZYILDAN",
+  "buyuk": "10 GELECEK ÇİZİMİ",
+  "metin": "19. yüzyıl insanları bugünümüzü inanılmaz doğru çizmiş!",
+  "model": "kristal",
+  "renk": "#3b82f6"
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "ELEKTRİKLİ SÜPÜRGE",
+   "latin": "Jean-Marc Côté, 1899",
+   "toksin": "Robot Süpürgeler",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#60a5fa",
+   "metin": "On, robot süpürge. 1899'da çizilen makine, bugünün robot süpürgelerini öngördü."
+  },
+  {
+   "sira": 9,
+   "ad": "SESLİ EĞİTİM",
+   "latin": "Villemard, 1910",
+   "toksin": "Online Dersler",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#818cf8",
+   "metin": "Dokuz, kulaklıkla ders. Kitapların ses olup aktığı sınıflar bugün online eğitim."
+  },
+  {
+   "sira": 8,
+   "ad": "HAVA POSTACISI",
+   "latin": "Jean-Marc Côté, 1899",
+   "toksin": "Kargo Dronları",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#a78bfa",
+   "metin": "Sekiz, uçan postacı. Kanatlı kurye çizimi, günümüz kargo dronlarını andırıyor."
+  },
+  {
+   "sira": 7,
+   "ad": "FONOGRAFİK HABER",
+   "latin": "Albert Robida, 1883",
+   "toksin": "Podcast ve Sesli Kitap",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#c084fc",
+   "metin": "Yedi, sesli gazete. 1883'te çizilen cihaz, bugünün podcast ve sesli kitapları."
+  },
+  {
+   "sira": 6,
+   "ad": "UZAKTAN DOKTOR",
+   "latin": "Jean-Marc Côté, 1899",
+   "toksin": "Tele-tıp Hizmetleri",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#e879f9",
+   "metin": "Altı, uzaktan muayene. Ekrandan yapılan doktor teşhisi, artık modern tele-tıp."
+  },
+  {
+   "sira": 5,
+   "ad": "MEKANİK TERZİ",
+   "latin": "Jean-Marc Côté, 1899",
+   "toksin": "3D Tekstil Baskısı",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#f472b6",
+   "metin": "Beş, otomatik terzi. Ölçü alıp giysi üreten çizim, şimdiki 3D tekstil baskısı."
+  },
+  {
+   "sira": 4,
+   "ad": "OTOMATİK HASAT",
+   "latin": "Jean-Marc Côté, 1899",
+   "toksin": "Otonom Traktörler",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#fb7185",
+   "metin": "Dört, otonom tarım. Çiftçinin uzaktan yönettiği araçlar bugün akıllı tarım oldu."
+  },
+  {
+   "sira": 3,
+   "ad": "DUVAR SİNEMASI",
+   "latin": "Albert Robida, 1882",
+   "toksin": "Dijital Yayıncılık",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#f97316",
+   "metin": "Üç, ev sineması. Duvardaki ekranlı gösteri, şimdiki dijital yayın servisleri."
+  },
+  {
+   "sira": 2,
+   "ad": "TELEFONSKOP",
+   "latin": "Albert Robida, 1890",
+   "toksin": "Görüntülü Arama",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#f59e0b",
+   "metin": "İki, görüntülü görüşme. Robida'nın 1890'daki telefonskopu tam olarak FaceTime!"
+  },
+  {
+   "sira": 1,
+   "ad": "UÇAN TAKSİLER",
+   "latin": "Jean-Marc Côté, 1899",
+   "toksin": "Hava Taksileri",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#10b981",
+   "metin": "Bir numara, uçan taksi! 1899 çizimindeki hava trafiği artık hayatımıza giriyor."
+  }
+ ],
+ "kapanis": {
+  "ust": "HANGİSİ",
+  "buyuk": "ŞAŞIRTTI?",
+  "metin": "En çok hangi tahmin şaşırttı? Yorumunu bırak ve bizi takip et!",
+  "model": "kristal",
+  "renk": "#10b981"
+ },
+ "aciklama": "19. yüzyılda bugünü hayal eden dahi sanatçıların çizimleri! 🚁📺 En çok hangisi şaşırttı? #tarih #teknoloji #bilim #keşfet #shorts"
+}

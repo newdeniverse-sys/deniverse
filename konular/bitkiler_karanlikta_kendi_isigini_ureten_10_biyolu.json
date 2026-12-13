@@ -1,0 +1,190 @@
+{
+ "baslik": "Karanlıkta Işık Saçan 10 Biyolüminesan Bitki Türü",
+ "etiket": "Işıma Kaynağı",
+ "olcek": "Işık Şiddeti",
+ "kanca": {
+  "ust": "KARANLIKTA PARLAYAN",
+  "buyuk": "10 BİTKİ TÜRÜ",
+  "metin": "Geceleri lamba gibi parlayan bitkiler gerçek mi?",
+  "model": "kristal",
+  "renk": "#00ffcc",
+  "gorsel": "cikti/_gorsel/bitkiler_karanlikta_kendi_isigini_ureten_10_biyolu/07.jpg",
+  "kolaj": [
+   "cikti/_gorsel/bitkiler_karanlikta_kendi_isigini_ureten_10_biyolu/07.jpg",
+   "cikti/_gorsel/bitkiler_karanlikta_kendi_isigini_ureten_10_biyolu/06.jpg",
+   "cikti/_gorsel/bitkiler_karanlikta_kendi_isigini_ureten_10_biyolu/03.jpg",
+   "cikti/_gorsel/bitkiler_karanlikta_kendi_isigini_ureten_10_biyolu/02.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "BİYOLÜMİNESAN ALG",
+   "latin": "Pyrocystis fusiformis",
+   "toksin": "Lusiferin tepkimesi",
+   "tehlike": 3,
+   "model": "kristal",
+   "renk": "#00bfff",
+   "metin": "On numara, parıldayan alg. Okyanusta dalga hareketiyle mavi ışık saçar.",
+   "gorsel": "cikti/_gorsel/bitkiler_karanlikta_kendi_isigini_ureten_10_biyolu/01.jpg",
+   "kaynak": {
+    "ad": "Pyrocystis fusiformis",
+    "yazar": "Aleksandra Szczerbiak",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=64235110"
+   }
+  },
+  {
+   "sira": 9,
+   "ad": "YAKAMOZ ALGI",
+   "latin": "Noctiluca scintillans",
+   "toksin": "Biolüminesan vakuol",
+   "tehlike": 4,
+   "model": "kristal",
+   "renk": "#1ad1d7",
+   "metin": "Dokuz, yakamoz algi. Dokunulduğunda tüm kıyıyı masmavi aydınlatır.",
+   "gorsel": "cikti/_gorsel/bitkiler_karanlikta_kendi_isigini_ureten_10_biyolu/02.jpg",
+   "kaynak": {
+    "ad": "Blue Tide- Noctiluca",
+    "yazar": "Bruce Anderson (University of Stellenbosch).",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=37319916"
+   }
+  },
+  {
+   "sira": 8,
+   "ad": "YEŞİL MİKROALG",
+   "latin": "Chlamydomonas reinhardtii",
+   "toksin": "Biyo-mühendislik geni",
+   "tehlike": 4,
+   "model": "kristal",
+   "renk": "#20e396",
+   "metin": "Sekiz, yeşil alg. Hücrelerine eklenen genlerle karanlıkta yeşil ışıma yapar.",
+   "gorsel": "cikti/_gorsel/bitkiler_karanlikta_kendi_isigini_ureten_10_biyolu/03.jpg",
+   "kaynak": {
+    "ad": "Chlamydomonas6-1",
+    "yazar": "Dartmouth Electron Microscope Facility, Dartmouth ",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=2787116"
+   }
+  },
+  {
+   "sira": 7,
+   "ad": "PARLAYAN HARDAL OTU",
+   "latin": "Arabidopsis thaliana",
+   "toksin": "Lusiferaz sistemi",
+   "tehlike": 5,
+   "model": "kristal",
+   "renk": "#4dfb6a",
+   "metin": "Yedi, hardal otu. Laboratuvarda ateşböceği geniyle donatılan ilk bitkidir.",
+   "gorsel": "cikti/_gorsel/bitkiler_karanlikta_kendi_isigini_ureten_10_biyolu/04.png",
+   "hareket": false,
+   "cizim": true
+  },
+  {
+   "sira": 6,
+   "ad": "IŞIYAN KAVAK",
+   "latin": "Populus tremula",
+   "toksin": "Modifiye kloroplast",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#6eff43",
+   "metin": "Altı, parlayan kavak. Genetik düzenlemeyle yaprakları geceleri loş ışık yayar.",
+   "gorsel": "cikti/_gorsel/bitkiler_karanlikta_kendi_isigini_ureten_10_biyolu/05.png",
+   "hareket": false,
+   "cizim": true
+  },
+  {
+   "sira": 5,
+   "ad": "IŞIKLI SU MERCİMEĞİ",
+   "latin": "Lemna minor",
+   "toksin": "Biyo-ışık döngüsü",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#a6ff00",
+   "metin": "Beş, su mercimeği. Gölet yüzeyinde zayıf da olsa kendi yeşil ışığını üretir.",
+   "gorsel": "cikti/_gorsel/bitkiler_karanlikta_kendi_isigini_ureten_10_biyolu/06.jpg",
+   "kaynak": {
+    "ad": "Lemna minor (iNaturalist)",
+    "yazar": "Attila Oláh",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sayfa": "https://www.inaturalist.org/observations/31863789"
+   }
+  },
+  {
+   "sira": 4,
+   "ad": "IŞILTILI PLANKTON",
+   "latin": "Lingulodinium polyedra",
+   "toksin": "Sintilon organeli",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#00e5ff",
+   "metin": "Dört, ışıltılı alg. Güneş enerjisini gece saf biyolüminesansa dönüştürür.",
+   "gorsel": "cikti/_gorsel/bitkiler_karanlikta_kendi_isigini_ureten_10_biyolu/07.jpg",
+   "kaynak": {
+    "ad": "Bioluminescence in San Diego",
+    "yazar": "Saltytog",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=176711011"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "STARLIGHT TÜTÜNÜ",
+   "latin": "Nicotiana alata",
+   "toksin": "Oto-ışıldayan genler",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#33ffbb",
+   "metin": "Üç, starlight tütünü. Dışarıdan kimyasal vermeden ışıldayan ilk saksı bitkisi.",
+   "gorsel": "cikti/_gorsel/bitkiler_karanlikta_kendi_isigini_ureten_10_biyolu/08.png",
+   "hareket": false,
+   "cizim": true
+  },
+  {
+   "sira": 2,
+   "ad": "IŞILDAYAN TÜTÜN",
+   "latin": "Nicotiana tabacum",
+   "toksin": "Fungal biyolüminesans",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#00ff88",
+   "metin": "İki, mantar genli tütün. Mantar döngüsü sayesinde ömrü boyunca parıldar.",
+   "gorsel": "cikti/_gorsel/bitkiler_karanlikta_kendi_isigini_ureten_10_biyolu/09.png",
+   "hareket": false,
+   "cizim": true
+  },
+  {
+   "sira": 1,
+   "ad": "ATEŞBÖCEĞİ PETUNYASI",
+   "latin": "Petunia hybrida",
+   "toksin": "Kafeik asit döngüsü",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#55ff99",
+   "metin": "Ve bir, ateşböceği petunyası! Evde yetiştirilebilen, sürekli ışık saçan çiçek.",
+   "gorsel": "cikti/_gorsel/bitkiler_karanlikta_kendi_isigini_ureten_10_biyolu/10.svg",
+   "cizim": true
+  }
+ ],
+ "kapanis": {
+  "ust": "HANGİSİNİ",
+  "buyuk": "İSTERDİN?",
+  "metin": "Evinde hangisini büyütmek isterdin? Keşfetmek için takip et!",
+  "model": "kristal",
+  "renk": "#00ffcc",
+  "gorsel": "cikti/_gorsel/bitkiler_karanlikta_kendi_isigini_ureten_10_biyolu/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/bitkiler_karanlikta_kendi_isigini_ureten_10_biyolu/01.jpg",
+   "cikti/_gorsel/bitkiler_karanlikta_kendi_isigini_ureten_10_biyolu/10.svg",
+   "cikti/_gorsel/bitkiler_karanlikta_kendi_isigini_ureten_10_biyolu/09.png",
+   "cikti/_gorsel/bitkiler_karanlikta_kendi_isigini_ureten_10_biyolu/08.png"
+  ]
+ },
+ "aciklama": "Karanlıkta kendi ışığını yayan 10 büyüleyici bitki türü! 🌿✨ Evinde bunlardan biri olsun ister miydin? #bilgi #biyoloji #bilim #keşfet #shorts"
+}
