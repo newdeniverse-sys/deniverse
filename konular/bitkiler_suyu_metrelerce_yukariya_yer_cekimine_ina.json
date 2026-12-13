@@ -1,0 +1,190 @@
+{
+ "baslik": "Dev Ağaçların Suyu Zirveye Taşıma Sırları",
+ "etiket": "Mekanizma",
+ "olcek": "Etki Gücü",
+ "kanca": {
+  "ust": "100 METREYE SUYU",
+  "buyuk": "NASIL TAŞIRLAR?",
+  "metin": "100 metrelik ağaçlar suyu tepeye nasıl basar? İşte sırrı!",
+  "model": "kristal",
+  "renk": "#2ecc71",
+  "gorsel": "cikti/_gorsel/bitkiler_suyu_metrelerce_yukariya_yer_cekimine_ina/09.jpg",
+  "kolaj": [
+   "cikti/_gorsel/bitkiler_suyu_metrelerce_yukariya_yer_cekimine_ina/09.jpg",
+   "cikti/_gorsel/bitkiler_suyu_metrelerce_yukariya_yer_cekimine_ina/07.jpg",
+   "cikti/_gorsel/bitkiler_suyu_metrelerce_yukariya_yer_cekimine_ina/05.jpg",
+   "cikti/_gorsel/bitkiler_suyu_metrelerce_yukariya_yer_cekimine_ina/04.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "KILCALLIK ETKİSİ",
+   "latin": "Kapilarite",
+   "toksin": "Yüzey gerilimi",
+   "tehlike": 3,
+   "model": "kristal",
+   "renk": "#3498db",
+   "metin": "On, kılcallık. İnce borucuklar suyu kendiliğinden bir miktar yukarı taşır.",
+   "gorsel": "cikti/_gorsel/bitkiler_suyu_metrelerce_yukariya_yer_cekimine_ina/01.png",
+   "hareket": false,
+   "cizim": true
+  },
+  {
+   "sira": 9,
+   "ad": "KÖK BASINCI",
+   "latin": "Radix osmozu",
+   "toksin": "Ozmotik itiş",
+   "tehlike": 4,
+   "model": "kristal",
+   "renk": "#e67e22",
+   "metin": "Dokuz, kök basıncı. Kök hücreleri suyu emerek gövde tabanına doğru pompalar.",
+   "gorsel": "cikti/_gorsel/bitkiler_suyu_metrelerce_yukariya_yer_cekimine_ina/02.png",
+   "hareket": true,
+   "cizim": true
+  },
+  {
+   "sira": 8,
+   "ad": "LİGNİN ZIRHI",
+   "latin": "Lignifikasyon",
+   "toksin": "Yapısal destek",
+   "tehlike": 5,
+   "model": "kristal",
+   "renk": "#d35400",
+   "metin": "Sekiz, lignin zırhı. Hücre çeperini sertleştirip borunun ezilmesini engeller.",
+   "gorsel": "cikti/_gorsel/bitkiler_suyu_metrelerce_yukariya_yer_cekimine_ina/03.jpg",
+   "kaynak": {
+    "ad": "Structure and composition of the primary and secondary cell wall of plants",
+    "yazar": "Christophe Loix, Michiel Huybrechts, Jaco Vangrons",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=148813618"
+   }
+  },
+  {
+   "sira": 7,
+   "ad": "GÖZENEK VANALARI",
+   "latin": "Torus margo",
+   "toksin": "Hava kilidi",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#9b59b6",
+   "metin": "Yedi, gözenek vanaları. Hava kabarcığı oluşursa diğer borulara geçişi keser.",
+   "gorsel": "cikti/_gorsel/bitkiler_suyu_metrelerce_yukariya_yer_cekimine_ina/04.jpg",
+   "kaynak": {
+    "ad": "Gymnosperm Stem Circular Bordered Pits in Pinus Wood (36484401545)",
+    "yazar": "Berkshire Community College Bioscience Image Libra",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=70154476"
+   }
+  },
+  {
+   "sira": 6,
+   "ad": "ÖLÜ KSILEM HATTI",
+   "latin": "Ksilem iletimi",
+   "toksin": "Sürtünmesiz kanal",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#1abc9c",
+   "metin": "Altı, ölü ksilem. İçi boş ölü hücreler sürtünmesiz mükemmel bir boru hattıdır.",
+   "gorsel": "cikti/_gorsel/bitkiler_suyu_metrelerce_yukariya_yer_cekimine_ina/05.jpg",
+   "kaynak": {
+    "ad": "Maple Acer saccharum stem XRT phloem & xylem 40x mag",
+    "yazar": "Tgru001",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=182273086"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "ADHEZYON KUVVETİ",
+   "latin": "Moleküler tutunma",
+   "toksin": "Çeper çekimi",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#2980b9",
+   "metin": "Beş, adhezyon kuvveti. Su molekülleri boru çeperine tutunup aşağı kaymaz.",
+   "gorsel": "cikti/_gorsel/bitkiler_suyu_metrelerce_yukariya_yer_cekimine_ina/06.png",
+   "hareket": false,
+   "cizim": true
+  },
+  {
+   "sira": 4,
+   "ad": "YAPRAK STOMALARI",
+   "latin": "Stoma regülasyonu",
+   "toksin": "Basınç kontrolü",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#27ae60",
+   "metin": "Dört, yaprak stomaları. Gözenekler açılıp kapanarak su kaybını tam yönetir.",
+   "gorsel": "cikti/_gorsel/bitkiler_suyu_metrelerce_yukariya_yer_cekimine_ina/07.jpg",
+   "kaynak": {
+    "ad": "Tomato leaf stomate 1-color",
+    "yazar": "Photohound",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=3248530"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "NEGATİF BASINÇ",
+   "latin": "Vakum gerilimi",
+   "toksin": "-15 bar gerilim",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#e74c3c",
+   "metin": "Üç, negatif basınç. Tepeye yaklaştıkça devasa bir vakum emiş gücü doğar.",
+   "gorsel": "cikti/_gorsel/bitkiler_suyu_metrelerce_yukariya_yer_cekimine_ina/08.png",
+   "hareket": false,
+   "cizim": true
+  },
+  {
+   "sira": 2,
+   "ad": "KOHEZYON GÜCÜ",
+   "latin": "Hidrojen bağları",
+   "toksin": "Kopmaz su bağı",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#16a085",
+   "metin": "İki, kohezyon. Su molekülleri birbirine kenetlenip kopmayan zincir kurar.",
+   "gorsel": "cikti/_gorsel/bitkiler_suyu_metrelerce_yukariya_yer_cekimine_ina/09.jpg",
+   "kaynak": {
+    "ad": "210 Hydrogen Bonds Between Water Molecules-01",
+    "yazar": "OpenStax College",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=30131145"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "TERLEME ÇEKİMİ",
+   "latin": "Transpirasyon",
+   "toksin": "Güneş motoru",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#f1c40f",
+   "metin": "Ve bir, terleme çekimi! Güneş suyu buharlaştırdıkça tüm kolon tepeye fırlar.",
+   "gorsel": "cikti/_gorsel/bitkiler_suyu_metrelerce_yukariya_yer_cekimine_ina/10.svg",
+   "cizim": true
+  }
+ ],
+ "kapanis": {
+  "ust": "DOĞANIN",
+  "buyuk": "MÜHENDİSLİĞİ",
+  "metin": "Bu doğa harikası seni şaşırttı mı? Yeni sırlar için takip et!",
+  "model": "kristal",
+  "renk": "#2ecc71",
+  "gorsel": "cikti/_gorsel/bitkiler_suyu_metrelerce_yukariya_yer_cekimine_ina/03.jpg",
+  "kolaj": [
+   "cikti/_gorsel/bitkiler_suyu_metrelerce_yukariya_yer_cekimine_ina/03.jpg",
+   "cikti/_gorsel/bitkiler_suyu_metrelerce_yukariya_yer_cekimine_ina/10.svg",
+   "cikti/_gorsel/bitkiler_suyu_metrelerce_yukariya_yer_cekimine_ina/08.png",
+   "cikti/_gorsel/bitkiler_suyu_metrelerce_yukariya_yer_cekimine_ina/06.png"
+  ]
+ },
+ "aciklama": "Metrelerce yüksekteki ağaçlar suyu yer çekimine inat nasıl taşır? 🌲💧 İşte kusursuz botanik mühendisliği! #bilgi #doğa #ağaçlar #bilim #keşfet"
+}
