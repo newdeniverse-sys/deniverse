@@ -1,0 +1,190 @@
+{
+ "baslik": "Tarihin Gizemleri: Çözülemeyen 10 Hazine Haritası",
+ "etiket": "Kayıp İpucu",
+ "olcek": "Gizem Seviyesi",
+ "kanca": {
+  "ust": "ÇÖZÜLEMEYEN",
+  "buyuk": "10 HAZİNE HARİTASI",
+  "metin": "Milyarlarca dolar saklı ama bu haritaları kimse çözemedi!",
+  "model": "kristal",
+  "renk": "#e0a93b",
+  "gorsel": "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_cozulemeyen_10_kayi/10.jpg",
+  "kolaj": [
+   "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_cozulemeyen_10_kayi/10.jpg",
+   "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_cozulemeyen_10_kayi/09.jpg",
+   "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_cozulemeyen_10_kayi/07.jpg",
+   "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_cozulemeyen_10_kayi/04.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "KAPTAN KIDD",
+   "latin": "Korsan Arşivi",
+   "toksin": "Gizli Çizimler",
+   "tehlike": 5,
+   "model": "kristal",
+   "renk": "#d19736",
+   "metin": "On, Kaptan Kidd'in haritası. İdam edilmeden önce bıraktığı çizimler hâlâ sır.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_cozulemeyen_10_kayi/01.jpg",
+   "kaynak": {
+    "ad": "William Kidd",
+    "yazar": "James Thornhill",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=138485"
+   }
+  },
+  {
+   "sira": 9,
+   "ad": "COCOS ADASI",
+   "latin": "Lima Hazinesi",
+   "toksin": "Kayıp Eskiz",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#c58a30",
+   "metin": "Dokuz, Cocos Adası haritası. Lima'dan kaçırılan dev altınların yeri meçhul.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_cozulemeyen_10_kayi/02.png",
+   "hareket": false,
+   "cizim": true
+  },
+  {
+   "sira": 8,
+   "ad": "PERALTA TAŞLARI",
+   "latin": "Superstition Dağları",
+   "toksin": "Taş Oymalar",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#b77e2a",
+   "metin": "Sekiz, Peralta taşları. Arizona çölünde saklı altın madenini işaret ediyor.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_cozulemeyen_10_kayi/03.png",
+   "hareket": false,
+   "cizim": true
+  },
+  {
+   "sira": 7,
+   "ad": "SAN SABA HARİTASI",
+   "latin": "Bowie Efsanesi",
+   "toksin": "İspanyol Belgesi",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#aa7224",
+   "metin": "Yedi, San Saba haritası. Teksas'taki kayıp İspanyol gümüşleri hiç bulunamadı.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_cozulemeyen_10_kayi/04.jpg",
+   "kaynak": {
+    "ad": "Lost San Saba Mine",
+    "yazar": "Garden City Publishing Company, Inc.",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=191307966"
+   }
+  },
+  {
+   "sira": 6,
+   "ad": "YAMASHITA HARİTASI",
+   "latin": "Filipin Tünelleri",
+   "toksin": "Sembolik Plan",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#9c651e",
+   "metin": "Altı, Yamashita haritaları. İkinci Dünya Savaşı ganimetleri ormanda gizli.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_cozulemeyen_10_kayi/05.png",
+   "hareket": false,
+   "cizim": true
+  },
+  {
+   "sira": 5,
+   "ad": "MONTEZUMA HARİTASI",
+   "latin": "Aztek Mirası",
+   "toksin": "Kaya Piktogramı",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#8f5919",
+   "metin": "Beş, Montezuma haritası. Azteklerin İspanyollardan kaçırdığı tonlarca altın.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_cozulemeyen_10_kayi/06.png",
+   "hareket": false,
+   "cizim": true
+  },
+  {
+   "sira": 4,
+   "ad": "MEŞE ADASI ŞİFRESİ",
+   "latin": "Para Çukuru",
+   "toksin": "Oyma Taş Şifresi",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#814d13",
+   "metin": "Dört, Meşe Adası şifresi. İki asırdır kazılan tuzaklı kuyunun sırrı çözülmedi.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_cozulemeyen_10_kayi/07.jpg",
+   "kaynak": {
+    "ad": "Digs and Buildings, photo 2, Oak Island, Nova Scotia, Canada, August 1931",
+    "yazar": "Richard McCully",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=25260436"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "RENNES-LE-CHÂTEAU",
+   "latin": "Fransız Parşömenleri",
+   "toksin": "Gizli El Yazması",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#74410d",
+   "metin": "Üç, Rennes-le-Château. Rahibin bulduğu şifreli parşömenler hâlâ çözülemedi.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_cozulemeyen_10_kayi/08.svg",
+   "cizim": true
+  },
+  {
+   "sira": 2,
+   "ad": "BAKIR PARŞÖMEN",
+   "latin": "Ölü Deniz Yazmaları",
+   "toksin": "64 Gizli Konum",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#663507",
+   "metin": "İki, Bakır Parşömen. 64 farklı hazine noktası yazıyor fakat yerleri belirsiz.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_cozulemeyen_10_kayi/09.jpg",
+   "kaynak": {
+    "ad": "Part of Qumran Copper Scroll",
+    "yazar": "na",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=20897575"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "BEALE ŞİFRELERİ",
+   "latin": "Virginia Dağları",
+   "toksin": "Çözümsüz Rakamlar",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#592902",
+   "metin": "Ve bir numara, Beale Şifreleri! İki metin iki yüz yıldır kırılamıyor.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_cozulemeyen_10_kayi/10.jpg",
+   "kaynak": {
+    "ad": "Beale Papers (1885) - Cover",
+    "yazar": "IQLUSION.Be",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=105314387"
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "HANGİSİNİ",
+  "buyuk": "ARARDIN?",
+  "metin": "Sen hangisini arardın? Fikrini yaz, yeni gizemler için takip et!",
+  "model": "kristal",
+  "renk": "#ffd23f",
+  "gorsel": "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_cozulemeyen_10_kayi/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_cozulemeyen_10_kayi/01.jpg",
+   "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_cozulemeyen_10_kayi/08.svg",
+   "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_cozulemeyen_10_kayi/06.png",
+   "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_cozulemeyen_10_kayi/05.png"
+  ]
+ },
+ "aciklama": "Yüzyıllardır çözülemeyen 10 efsanevi hazine haritası! 🗺️💰 Sen hangisini aramak isterdin? #tarih #gizem #hazine #keşfet #shorts"
+}
