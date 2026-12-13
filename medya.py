@@ -148,8 +148,9 @@ def ikon_al(anahtar,renk):
     """Anahtar kelimeye uyan ilk simgeyi (iç svg, viewBox) döndürür."""
     d=al(ICON+'/search',params={'query':anahtar,'limit':16,'prefixes':','.join(IKON_SETLERI)}).json().get('icons',[])
     sirali=sorted((i for i in d if ':' in i),key=lambda i:IKON_SETLERI.index(i.split(':')[0]) if i.split(':')[0] in IKON_SETLERI else 99)
-    for i in sirali[:3]:
-        on,ad=i.split(':',1); s=al(f'{ICON}/{on}/{ad}.svg').text.replace('currentColor',renk)
+    YASAK=('cross','close','cancel','multiply','forbid','prohibit','error','denied','delete','remove','block','wrong','fail','x-mark','xmark','x-circle','x-square','no-entry','stop')
+    for i in [x for x in sirali if not any(y in x.split(':',1)[1].lower() for y in YASAK) and x.split(':',1)[1].lower() not in ('x','cross')][:3]:
+        on,ad=i.split(':',1); print('ikon seçildi:',anahtar,'->',i,flush=True); s=al(f'{ICON}/{on}/{ad}.svg').text.replace('currentColor',renk)
         if '<svg' not in s or re.search(r'<script|<image|<foreignObject|href\s*=\s*["\'](?!#)',s,re.I): continue
         kok=ET.fromstring(s); vb=kok.get('viewBox') or '0 0 24 24'
         ic=re.sub(r'^.*?<svg[^>]*>','',s,count=1,flags=re.S); ic=ic[:ic.rindex('</svg>')]
@@ -167,10 +168,11 @@ Yalnızca {{"anahtar":["...","..."]}} JSON döndür.''',hafif=True,azalt=True)
     except (KeyError,TypeError,ValueError,SystemExit) as e:
         print('ikon anahtarı alınamadı:',type(e).__name__); return None
     bulunan=[]
-    for a in anahtarlar:
+    for n,a in enumerate(anahtarlar):
         try:
             r=ikon_al(a,renk)
             if r: bulunan.append(r)
+            elif n==0: print('ana ikon bulunamadı, bilgi kartına düşülüyor:',a,flush=True); return None   # ana nesne yoksa yan simgelerle sahne kurulmaz
         except (requests.RequestException,ET.ParseError,ValueError,KeyError) as e: print('ikon hatası:',a,type(e).__name__)
         if len(bulunan)>=3: break
     if not bulunan: return None
