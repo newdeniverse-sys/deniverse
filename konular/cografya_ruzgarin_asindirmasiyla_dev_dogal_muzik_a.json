@@ -1,0 +1,216 @@
+{
+ "baslik": "Rüzgarla Müzik Yapan 10 Doğa Harikası Kanyon",
+ "etiket": "Akustik Etki",
+ "olcek": "Rezonans Gücü",
+ "kanca": {
+  "ust": "RÜZGARIN ŞARKISI",
+  "buyuk": "10 DEV KANYON",
+  "metin": "Rüzgar bu kanyonlarda dev bir flüt gibi ses çıkarıyor!",
+  "model": "kristal",
+  "renk": "#e67e22",
+  "gorsel": "cikti/_gorsel/cografya_ruzgarin_asindirmasiyla_dev_dogal_muzik_a/10.jpg",
+  "kolaj": [
+   "cikti/_gorsel/cografya_ruzgarin_asindirmasiyla_dev_dogal_muzik_a/10.jpg",
+   "cikti/_gorsel/cografya_ruzgarin_asindirmasiyla_dev_dogal_muzik_a/09.jpg",
+   "cikti/_gorsel/cografya_ruzgarin_asindirmasiyla_dev_dogal_muzik_a/08.jpg",
+   "cikti/_gorsel/cografya_ruzgarin_asindirmasiyla_dev_dogal_muzik_a/07.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "ANTİLOP KANYONU",
+   "latin": "Arizona, ABD",
+   "toksin": "Yarık Rezonansı",
+   "tehlike": 5,
+   "model": "kristal",
+   "renk": "#d35400",
+   "metin": "On, Antilop Kanyonu. Dar yarıkları rüzgarla dev bir org borusuna döner.",
+   "gorsel": "cikti/_gorsel/cografya_ruzgarin_asindirmasiyla_dev_dogal_muzik_a/01.jpg",
+   "kaynak": {
+    "ad": "USA Antelope-Canyon",
+    "yazar": "Lucas Löffler",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=2545984"
+   }
+  },
+  {
+   "sira": 9,
+   "ad": "BRYCE KANYONU",
+   "latin": "Utah, ABD",
+   "toksin": "Kule Uğultusu",
+   "tehlike": 5,
+   "model": "kristal",
+   "renk": "#e74c3c",
+   "metin": "Dokuz, Bryce Kanyonu. Peri bacaları arasından geçen hava derin uğuldar.",
+   "gorsel": "cikti/_gorsel/cografya_ruzgarin_asindirmasiyla_dev_dogal_muzik_a/02.jpg",
+   "kaynak": {
+    "ad": "Hoodoos in the Bryce Canyon National Park",
+    "yazar": "Michael Gäbler",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=8740016"
+   }
+  },
+  {
+   "sira": 8,
+   "ad": "ÇARYN KANYONU",
+   "latin": "Almatı, Kazakistan",
+   "toksin": "Islık Frekansı",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#c0392b",
+   "metin": "Sekiz, Çaryn Kanyonu. Rüzgar kızıl kaya kulelerinde dramatik ıslık çalar.",
+   "gorsel": "cikti/_gorsel/cografya_ruzgarin_asindirmasiyla_dev_dogal_muzik_a/03.jpg",
+   "kaynak": {
+    "ad": "Charyn Canyon, Kazakhstan 03",
+    "yazar": "Bgag",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=143020515"
+   }
+  },
+  {
+   "sira": 7,
+   "ad": "VADİ RUM",
+   "latin": "Akabe, Ürdün",
+   "toksin": "Eko Tüneli",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#f39c12",
+   "metin": "Yedi, Vadi Rum. Kumtaşı kanyonunda yankılanan rüzgar kaval melodisi gibidir.",
+   "gorsel": "cikti/_gorsel/cografya_ruzgarin_asindirmasiyla_dev_dogal_muzik_a/04.jpg",
+   "kaynak": {
+    "ad": "Wadi rum desert",
+    "yazar": "Peter Chisholm",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=78789274"
+   }
+  },
+  {
+   "sira": 6,
+   "ad": "ZION KANYONU",
+   "latin": "Utah, ABD",
+   "toksin": "Akustik Koridor",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#e67e22",
+   "metin": "Altı, Zion Kanyonu. Yüksek dar duvarlar rüzgarı akortlu bir uğultuya çevirir.",
+   "gorsel": "cikti/_gorsel/cografya_ruzgarin_asindirmasiyla_dev_dogal_muzik_a/05.jpg",
+   "kaynak": {
+    "ad": "Zion Angels landing Panorama",
+    "yazar": "Lucavanmeijl",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=178445540"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "GUARTELÁ KANYONU",
+   "latin": "Paraná, Brezilya",
+   "toksin": "Bas Titreşimi",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#16a085",
+   "metin": "Beş, Guartelá. Rüzgar oyuk kayalara çarptıkça bas tonlarında ses yayar.",
+   "gorsel": "cikti/_gorsel/cografya_ruzgarin_asindirmasiyla_dev_dogal_muzik_a/06.jpg",
+   "kaynak": {
+    "ad": "Canion guartela",
+    "yazar": "Felipe Timmermann",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=11818464"
+   }
+  },
+  {
+   "sira": 4,
+   "ad": "BLYDE NEHRİ KANYONU",
+   "latin": "Mpumalanga, G. Afrika",
+   "toksin": "Doğal Flüt Tonu",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#27ae60",
+   "metin": "Dört, Blyde Kanyonu. Dev taş oyuklarda rüzgar flüt melodileri üretir.",
+   "gorsel": "cikti/_gorsel/cografya_ruzgarin_asindirmasiyla_dev_dogal_muzik_a/07.jpg",
+   "kaynak": {
+    "ad": "Panorama Route, Part I- Blyde River Canyon - Panorama3845",
+    "yazar": "lumoplank",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=195911906"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "TARA KANYONU",
+   "latin": "Durmitor, Karadağ",
+   "toksin": "Megafon Yankısı",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#2980b9",
+   "metin": "Üç, Tara Kanyonu. Derin vadi tabanı fırtınada doğal bir megafona dönüşür.",
+   "gorsel": "cikti/_gorsel/cografya_ruzgarin_asindirmasiyla_dev_dogal_muzik_a/08.jpg",
+   "kaynak": {
+    "ad": "2025-07-13 Tara River Canyon 1",
+    "yazar": "Alexkom000",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=170709805"
+   }
+  },
+  {
+   "sira": 2,
+   "ad": "GÖREME VADİLERİ",
+   "latin": "Nevşehir, Türkiye",
+   "toksin": "Koro Uğultusu",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#8e44ad",
+   "metin": "İki, Göreme Kanyonları. Aşınmış tüf kayalar fısıltılı bir koro gibi tınlar.",
+   "gorsel": "cikti/_gorsel/cografya_ruzgarin_asindirmasiyla_dev_dogal_muzik_a/09.jpg",
+   "kaynak": {
+    "ad": "Goreme valley fairy chimneys",
+    "yazar": "Ginny Smith Uploaded by Brinerustle at en.wikipedi",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=17918766"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "YARDANG KANYONU",
+   "latin": "Qaidam, Çin",
+   "toksin": "Çöl Senfonisi",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#2c3e50",
+   "metin": "Ve zirvede Yardang! Çöldeki sert rüzgar kanyon labirentinde şarkı söyler.",
+   "gorsel": "cikti/_gorsel/cografya_ruzgarin_asindirmasiyla_dev_dogal_muzik_a/10.jpg",
+   "kaynak": {
+    "ad": "Dunhuang Yardang National Geopark",
+    "yazar": "lwtt93",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=153245712"
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "DOĞANIN",
+  "buyuk": "MÜZİĞİ",
+  "metin": "Sence en büyüleyici ses hangisinde? Takipte kal, keşfetmeye devam et!",
+  "model": "kristal",
+  "renk": "#f1c40f",
+  "gorsel": "cikti/_gorsel/cografya_ruzgarin_asindirmasiyla_dev_dogal_muzik_a/06.jpg",
+  "kolaj": [
+   "cikti/_gorsel/cografya_ruzgarin_asindirmasiyla_dev_dogal_muzik_a/06.jpg",
+   "cikti/_gorsel/cografya_ruzgarin_asindirmasiyla_dev_dogal_muzik_a/05.jpg",
+   "cikti/_gorsel/cografya_ruzgarin_asindirmasiyla_dev_dogal_muzik_a/04.jpg",
+   "cikti/_gorsel/cografya_ruzgarin_asindirmasiyla_dev_dogal_muzik_a/03.jpg"
+  ]
+ },
+ "aciklama": "Rüzgarın aşındırmasıyla dev doğal müzik aletlerine dönüşen 10 kanyon! 🏜️🎶 #coğrafya #kanyon #doğa #keşfet #shorts"
+}

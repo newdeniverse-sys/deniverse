@@ -1,0 +1,122 @@
+{
+ "baslik": "Sular Çekilince Ortaya Çıkan 10 Kaya Oluşumu",
+ "etiket": "KAYA TÜRÜ",
+ "olcek": "Gizem Puanı",
+ "kanca": {
+  "ust": "SULAR ÇEKİLİNCE BELİREN",
+  "buyuk": "10 GİZLİ KAYA",
+  "metin": "Sular çekilince beliren bu devleri daha önce görmedin!",
+  "model": "kristal",
+  "renk": "#e07a5f"
+ },
+ "sahneler": [
+  {
+   "sira": 10,
+   "ad": "MONO TÜFLERİ",
+   "latin": "Mono Gölü, ABD",
+   "toksin": "Kireçtaşı Kulesi",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#d4a373",
+   "metin": "On, Mono Tüfleri. Sular çekilince göl tabanında kireçtaşı kuleler belirir."
+  },
+  {
+   "sira": 9,
+   "ad": "CROWLEY SÜTUNLARI",
+   "latin": "Crowley Gölü, ABD",
+   "toksin": "Volkanik Tüf",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#ccd5ae",
+   "metin": "Dokuz, Crowley Sütunları. Volkanik küllerin suyla birleştiği gizemli sütunlar."
+  },
+  {
+   "sira": 8,
+   "ad": "ABBE BACALARI",
+   "latin": "Abbe Gölü, Cibuti",
+   "toksin": "Traverten Baca",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#e9d8a6",
+   "metin": "Sekiz, Abbe Bacaları. Sıcak su buharıyla yükselen devasa traverten bacalar."
+  },
+  {
+   "sira": 7,
+   "ad": "RACETRACK KAYALARI",
+   "latin": "Ölüm Vadisi, ABD",
+   "toksin": "Dolomit Taşı",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#ee9b00",
+   "metin": "Yedi, Racetrack Kayaları. Kuruyan çamurda kendi kendine hareket eden bloklar."
+  },
+  {
+   "sira": 6,
+   "ad": "NATRON RESİFLERİ",
+   "latin": "Natron Gölü, Tanzanya",
+   "toksin": "Soda Kristali",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#ca6702",
+   "metin": "Altı, Natron Kuleleri. Kostik sular çekilince ortaya çıkan kızıl yapılar."
+  },
+  {
+   "sira": 5,
+   "ad": "LUT BACALARI",
+   "latin": "Ölü Deniz, Ürdün",
+   "toksin": "Halit Tuzu",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#94d2bd",
+   "metin": "Beş, Lut Tuzu Bacaları. Göldeki ani kuruma sonucu beliren tuzdan kuleler."
+  },
+  {
+   "sira": 4,
+   "ad": "EYRE SIRTLARI",
+   "latin": "Eyre Gölü, Avustralya",
+   "toksin": "Alçı Taşı Kabuğu",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#0a9396",
+   "metin": "Dört, Eyre Kristal Sırtları. Yılda bir kuruyan havzanın dev kristal setleri."
+  },
+  {
+   "sira": 3,
+   "ad": "MAGADİ ÇÖRTLERİ",
+   "latin": "Magadi Gölü, Kenya",
+   "toksin": "Silisli Çört",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#005f73",
+   "metin": "Üç, Magadi Çörtleri. Silisli suların geride bıraktığı keskin kaya sırtları."
+  },
+  {
+   "sira": 2,
+   "ad": "URMİYE PİRAMİTLERİ",
+   "latin": "Urmiye Gölü, İran",
+   "toksin": "Tuz Tortusu",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#ae2012",
+   "metin": "İki, Urmiye Piramitleri. Kurak mevsimde sudan yükselen sert tuz kayaları."
+  },
+  {
+   "sira": 1,
+   "ad": "POWELL KULELERİ",
+   "latin": "Powell Gölü, ABD",
+   "toksin": "Kumtaşı Monoliti",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#9b2226",
+   "metin": "Ve bir numara, Powell Kuleleri! Su tabanı boşalınca dev kumtaşı anıtlar doğar."
+  }
+ ],
+ "kapanis": {
+  "ust": "HANGİSİ DAHA",
+  "buyuk": "ETKİLEYİCİ?",
+  "metin": "En çok hangisi büyüledi? Fikrini yaz, yenileri için takip et!",
+  "model": "kristal",
+  "renk": "#e07a5f"
+ },
+ "aciklama": "Göllerde sular çekilince ortaya çıkan en gizemli 10 kaya oluşumu! 🏜️🪨 #coğrafya #jeoloji #keşfet #doğa #shorts"
+}

@@ -33,5 +33,5 @@
 # atlandı (görsel yok): İcatlar ve Teknoloji: Sadece güneş ısısıyla katlanıp açılabilen 10 akıllı malzeme
 # yapıldı: Bitkiler: Karanlıkta kendi ışığını üreten 10 biyolüminesan bitki türü
 # yapıldı: Bitkiler: Suyu metrelerce yukarıya yer çekimine inat taşıyan 10 dev ağaç özelliği
-Coğrafya: Sadece yılda bir kez gölün kurumasıyla ortaya çıkan 10 gizli kaya oluşumu
-Coğrafya: Rüzgarın aşındırmasıyla dev doğal müzik aletlerine dönüşen 10 kanyon
+# atlandı (görsel yok): Coğrafya: Sadece yılda bir kez gölün kurumasıyla ortaya çıkan 10 gizli kaya oluşumu
+# yapıldı: Coğrafya: Rüzgarın aşındırmasıyla dev doğal müzik aletlerine dönüşen 10 kanyon
