@@ -163,6 +163,8 @@ window.draw=function(i,t,total,gt){const s=window.data.scenes[i],col=hex(s.renk)
  }else{const a=back((t+.4)/.5),b=back((t+.3)/.5);out.save();out.translate(540,255);out.scale(a,a);txt(s.ust,0,0,70,{st:12});out.restore();out.save();out.translate(540,385);out.scale(b,b);out.rotate(-.025);pill(-440,-82,880,164,28,s.renk);txt(s.buyuk,0,7,120,{max:820});out.restore()}
  captions(s,t);
  for(let k=0;k<window.data.scenes.length;k++){const n=window.data.scenes.length,w=(960-(n-1)*8)/n,x=60+k*(w+8);pill(x,110,w,8,4,'rgba(255,255,255,.22)');const f=k<i?1:k==i?p:0;if(f>0)pill(x,110,w*f,8,4,'#fff')}
+ // kapanış: son 2.4 sn'de kanal adı ve "Abone ol" kartı (Shorts arayüzünün altında kalan alanın üstünde)
+ if(i==window.data.scenes.length-1&&s.dur-t<2.4){const a=back((2.4-(s.dur-t))/.35);out.save();out.translate(540,1555);out.scale(a,a);pill(-420,-95,840,190,44,'rgba(8,10,20,.88)','#ff2d55');txt('NewDeniverse',0,-36,50,{max:780});pill(-210,4,420,72,36,'#ff2d55');txt('▶ ABONE OL',0,42,40,{max:380});out.restore()}
  // geçiş: renkli eğik süpürme
  const sweep=(q,c)=>{out.save();out.translate(540,960);out.rotate(-.35);const x=-2300+q*4600;out.fillStyle=c;out.fillRect(x-620,-1600,1240,3200);out.fillStyle='#fff';out.fillRect(x+640,-1600,60,3200);out.restore()};
  if(i>0&&t<.22)sweep(.5+t/.44,s.renk);const nx=window.data.scenes[i+1];if(nx&&s.dur-t<.22)sweep(.5-(s.dur-t)/.44,nx.renk);
