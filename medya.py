@@ -264,7 +264,7 @@ def hazirla(k,ad):
             except (requests.RequestException,AssertionError,KeyError,ValueError,TypeError,SystemExit) as e: print('iNaturalist hatası:',type(e).__name__,str(e)[:120])
         print(f"görsel {i+1}/{len(liste)}: {s.get('kaynak',{}).get('ad','bulunamadı')}",flush=True)
     foto=sum(bool(s['gorsel']) for s in k['sahneler'])
-    if foto>=5:   # konu üretilecekse eksik sahneleri çizimle tamamla
+    if foto>=max(3,round(len(k['sahneler'])*.5)):   # konu üretilecekse eksik sahneleri çizimle tamamla
         for i,s in enumerate(liste):
             if s['gorsel'] or s not in k['sahneler']: continue
             h=None
@@ -285,7 +285,7 @@ def hazirla(k,ad):
     for s,parca in ((k['kanca'],dolu[:4]),(k['kapanis'],dolu[4:8] if len(dolu)>=8 else dolu[:4])):
         if parca:
             s['gorsel']=parca[0]['gorsel']; s['kolaj']=[x['gorsel'] for x in parca]
-    print(f"gerçek görsel bulunan sahne: {foto}/10, çizim: {sum(bool(s.get('cizim')) for s in k['sahneler'])}")
+    print(f"gerçek görsel bulunan sahne: {foto}/{len(k["sahneler"])}, çizim: {sum(bool(s.get('cizim')) for s in k['sahneler'])}")
     return foto
 def kunye(k,sinir=2200):
     """Açıklamaya eklenecek SADE kaynak satırı: yazar (lisans) listesi + CC lisans bağlantıları. Kamu malı görseller listelenmez."""

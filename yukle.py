@@ -27,7 +27,7 @@ Metinde olmayan bilgi ekleme.''')
         print('SEO üretilemedi, varsayılan kullanılıyor:',type(e).__name__)
         baslik=k['baslik']; aciklama=k.get('aciklama',k['baslik']); etiket=[k['baslik']]; hs=['#bilgi','#keşfet']; kp={}; yorum=''
     yorum=yorum or 'Sence en şaşırtıcı olanı hangisiydi? 🤔 Yorumlara yaz 👇 Daha fazlası için takip et! 🌍'
-    hs=[h for h in dict.fromkeys(['#shorts',*hs]) if len(h)>1][:6]
+    hs=[h for h in dict.fromkeys(hs) if len(h)>1 and h.lower()!='#shorts'][:5]
     sec=[]; toplam=0
     for e in etiket:
         toplam+=len(e)+3

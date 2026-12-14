@@ -3,6 +3,8 @@
 Ortam: GOOGLE_TTS_API_KEY, GEMINI_API_KEY   (isteğe bağlı: GEMINI_MODEL)"""
 import os, re, sys, json, base64, time, random, pathlib, subprocess, requests
 KOK=pathlib.Path(__file__).resolve().parent
+SAHNE=6   # videodaki madde sayısı (35-45 sn hedefi); başlıklardaki "10" bu sayıya çevrilir
+ABONE_CAGRILARI=['Her gün yeni bir bilgi için abone ol!','Bunun gibi bilgiler için abone ol!','Daha fazlası için abone olmayı unutma!','Her gün bir bilgi daha: abone ol!']
 MODELLER='zakkum yuksuk belladonna kurtbogan porsuk baldiran subaldirani mansinel hintyagi boncuk mantar kristal gezegen'.split()
 def sayi(v,a,b): return max(a,min(b,float(v)))
 def nokta(v):
@@ -21,7 +23,7 @@ def parca(q):
     else: raise AssertionError('bilinmeyen parça: '+str(t))
     return r
 def dogrula(k):
-    assert len(k['sahneler'])==10,'10 sahne olmalı'
+    assert len(k['sahneler'])==SAHNE,f'{SAHNE} sahne olmalı'
     for s in [k['kanca'],*k['sahneler'],k['kapanis']]:
         assert s['metin'].strip() and re.fullmatch('#[0-9a-fA-F]{6}',s['renk']),'metin/renk hatalı'
         if s.get('parcalar'):
@@ -32,30 +34,35 @@ def dogrula(k):
         for a in ('sira','ad','latin','toksin','tehlike'): assert a in s,a
         s['tehlike']=max(1,min(10,int(s['tehlike']))); s['sira']=int(s['sira'])
     n=sum(len(s['metin']) for s in [k['kanca'],*k['sahneler'],k['kapanis']])
-    assert 600<=n<=1600,f'metin uzunluğu {n}; 600-1600 karakter olmalı'
+    assert 330<=n<=820,f'metin uzunluğu {n}; 330-820 karakter olmalı'
     return k
 def metinler(k): return [k['kanca'],*k['sahneler'],k['kapanis']]
 def uzunluk(k): return sum(len(s['metin']) for s in metinler(k))
 def kisalt(k):
-    """Uzun senaryoyu reddetmek yerine metinleri kısalttırır (hedef yaklaşık 60 sn)."""
+    """Uzun senaryoyu reddetmek yerine metinleri kısalttırır (hedef yaklaşık 40 sn)."""
     for deneme in range(3):
         n=uzunluk(k)
-        if n<=1100: return
+        if n<=700: return
         print(f'metin {n} karakter, kısaltılıyor',flush=True)
         eski=[s['metin'] for s in metinler(k)]
         try:
-            y=gemini(f'Aşağıdaki Türkçe video seslendirme cümlelerini kısalt. Toplam şu an {n} karakter; toplam en çok 950 olmalı, her cümle en çok 80 karakter. '
+            y=gemini(f'Aşağıdaki Türkçe video seslendirme cümlelerini kısalt. Toplam şu an {n} karakter; toplam en çok 640 olmalı, her cümle en çok 75 karakter. '
                 'Sayı sırası, anlam ve bilgiler korunsun, yeni bilgi ekleme. Yalnızca {"metinler":[...]} JSON döndür; aynı sayıda ve sırada.\n'+json.dumps(eski,ensure_ascii=False),hafif=True)['metinler']
             assert len(y)==len(eski) and all(isinstance(m,str) and m.strip() for m in y),'kısaltma yanıtı hatalı'
-            if 600<=sum(map(len,y))<n:
+            if 330<=sum(map(len,y))<n:
                 for s,m in zip(metinler(k),y): s['metin']=m.strip()
         except (AssertionError,KeyError,ValueError,TypeError) as e: print('kısaltma reddedildi:',e,flush=True)
 def yaz(konu):
-    ornek=(KOK/'konular'/'zehirli_bitkiler.json').read_text(encoding='utf-8')
-    istem=f"""Türkçe, merak uyandıran, 60 saniyelik dikey bilgi videosu senaryosu yaz. Konu: {konu}
+    konu=re.sub(r'\b10\b',str(SAHNE),konu)   # kuyruktaki "10 ..." başlıkları SAHNE maddeye çevrilir
+    o=json.loads((KOK/'konular'/'zehirli_bitkiler.json').read_text(encoding='utf-8'))
+    o['sahneler']=o['sahneler'][:SAHNE]
+    for n,s in enumerate(o['sahneler']): s['sira']=SAHNE-n
+    ornek=json.dumps(o,ensure_ascii=False,indent=1)
+    istem=f"""Türkçe, merak uyandıran, 40 saniyelik dikey bilgi videosu senaryosu yaz. Konu: {konu}
+Tam olarak {SAHNE} madde ("sahneler" dizisinde {SAHNE} eleman) olsun; "sira" {SAHNE}'dan 1'e düşsün; "baslik" alanında sayı {SAHNE} olsun (örn. "... {SAHNE} ...").
 Yalnızca JSON döndür; yapı örnekle aynı olsun, ek olarak üst düzeyde "etiket" (bilgi rozetinin başlığı) ve "olcek" (10 üzerinden puanın adı) ver.
-"latin" kısa alt başlık, "toksin" rozetin değeri, "tehlike" 1-10 puan. İlk cümle güçlü bir kanca olsun, 10'dan 1'e say. Kapanış cümlesi kısa bir yorum sorusu ve ardından doğal bir abone çağrısı içersin (örneğin "Hangisi şaşırttı? Daha fazlası için takip et!"); çağrıyı her videoda biraz farklı kelimelerle yaz, "abone ol" yerine "takip et" tercih et.
-UZUNLUK SINIRI (çok önemli): kanca en çok 60, her sahne "metin"i en çok 80, kapanış en çok 70 karakter; tüm metinlerin toplamı en çok 950 karakter.
+"latin" kısa alt başlık, "toksin" rozetin değeri, "tehlike" 1-10 puan. İlk cümle ("kanca") listeyi anons etmesin; en şaşırtıcı bilgiyle ya da tek bir soruyla açsın, hemen merak uyandırsın. {SAHNE}'dan 1'e say. Kapanış cümlesi kısa bir yorum sorusu içersin ("Hangisi şaşırttı?" gibi); abone çağrısı videonun ortasına ayrıca eklenecek, kapanışa yazma.
+UZUNLUK SINIRI (çok önemli): kanca en çok 60, her sahne "metin"i en çok 75, kapanış en çok 60 karakter; tüm metinlerin toplamı en çok 640 karakter.
 Yalnızca güvenilir kaynaklarla doğrulanabilen bilgiler kullan; abartma, zarar vermeye yarayacak doz veya hazırlama bilgisi verme.
 Şimdilik 3D model üretme; "model" alanlarını örnekteki gibi bırak.
 Örnek:\n{ornek}"""
@@ -64,6 +71,7 @@ Yalnızca güvenilir kaynaklarla doğrulanabilen bilgiler kullan; abartma, zarar
         x['model']='kristal'; x.pop('parcalar',None)
     kisalt(k)
     dogrula(json.loads(json.dumps(k)))      # önce metni denetle
+    ort=k['sahneler'][2]; ort['metin']=ort['metin'].rstrip()+' '+random.choice(ABONE_CAGRILARI)   # ~15-20. saniyede sözlü abone çağrısı
     return dogrula(k)
 DUSUNME_YOK=set()   # düşünme ayarını reddeden modeller: bir daha denenmez
 def gemini(istem,hafif=False,resimler=(),en_cok=None,azalt=False):
@@ -111,7 +119,7 @@ def konu_ekle(satirlar):
     ekle=[]
     for deneme in range(3):
         alan=random.sample(ALANLAR,6)
-        yeni=gemini(f'Türkçe, kısa videoda çok merak uyandıracak, birbirinden tamamen farklı 12 "10 ..." liste başlığı üret. Alanlar: {", ".join(alan)}; her alandan en çok 2 tane. '
+        yeni=gemini(f'Türkçe, kısa videoda çok merak uyandıracak, birbirinden tamamen farklı 12 "6 ..." liste başlığı üret (sayı her zaman 6). Alanlar: {", ".join(alan)}; her alandan en çok 2 tane. '
             'Somut, şaşırtıcı ve doğrulanabilir olsun; siyaset, din, şiddet ayrıntısı ve tehlikeli tarif olmasın. Şunlara benzeyen konu verme: '
             +json.dumps((eski+ekle)[-300:],ensure_ascii=False)+' Yalnızca JSON metin dizisi döndür.',hafif=True)
         for y in yeni:
@@ -137,7 +145,7 @@ def main():
             yol.write_text(json.dumps(k,ensure_ascii=False,indent=1),encoding='utf-8')
         import medya  # sahnelere gerçek, serbest lisanslı görsel bul
         k=json.loads(yol.read_text(encoding='utf-8'))
-        if medya.hazirla(k,ad)<5:
+        if medya.hazirla(k,ad)<max(3,round(len(k['sahneler'])*.5)):
             print('::warning::Yeterli gerçek görsel yok, konu atlandı: '+konu,flush=True)
             satirlar[i]='# atlandı (görsel yok): '+konu; kuyruk.write_text('\n'.join(satirlar)+'\n',encoding='utf-8')
             atlanan+=1

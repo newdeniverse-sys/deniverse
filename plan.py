@@ -2,7 +2,7 @@
 Sayılan: başarıyla YÜKLENEN videolar ("video yuklendi" işareti). Eski düzende (GECIS'ten önce) "video uretildi" kaydı sayılırdı."""
 import os, subprocess, datetime
 TR=datetime.timezone(datetime.timedelta(hours=3))
-SAATLER=(9,14,19)
+SAATLER=(13,19)
 GECIS=datetime.datetime(2026,12,8,10,0,tzinfo=TR)   # bu andan önceki "uretildi" kayıtları yükleme sayılır
 simdi=datetime.datetime.now(TR)
 gerekli=sum(1 for s in SAATLER if simdi.hour>=s)
