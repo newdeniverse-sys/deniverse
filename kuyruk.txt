@@ -35,3 +35,15 @@
 # yapıldı: Bitkiler: Suyu metrelerce yukarıya yer çekimine inat taşıyan 10 dev ağaç özelliği
 # atlandı (görsel yok): Coğrafya: Sadece yılda bir kez gölün kurumasıyla ortaya çıkan 10 gizli kaya oluşumu
 # yapıldı: Coğrafya: Rüzgarın aşındırmasıyla dev doğal müzik aletlerine dönüşen 10 kanyon
+# yapıldı: Derin Deniz: Hiçbir gözü olmadan avlanan 6 gizemli okyanus canlısı
+Derin Deniz: Güneş ışığı olmadan kendi enerjisini üreten 6 dip akıntısı ekosistemi
+İnsan Vücudu: Sadece kasılarak ses üretebilen 6 iç organ mekanizması
+İnsan Vücudu: Yaşlandıkça kemik yapısı değişen 6 şaşırtıcı anatomik bölge
+Hayvanlar: Avını yakalamak için ultrasonik ses kullanan 6 gece avcısı
+Hayvanlar: Yalnızca manyetik alanları takip ederek yuva bulan 6 deniz türü
+Bitkiler: Dokunulduğunda yapraklarını saniyeler içinde kapatan 6 hassas tür
+Bitkiler: Kökleriyle birbirine sinyal gönderen 6 dev orman ağacı
+Tarihin Gizemleri: Yüzyıllardır kili açılamayan 6 antik mühürlü tablet
+Tarihin Gizemleri: Sadece özel açıyla bakıldığında harita gösteren 6 tarihi parşömen
+Uzay: Kendi ekseni etrafında saatte binlerce kilometre hızla dönen 6 pulsars
+Uzay: Atmosferinde devasa buz bulutları barındıran 6 dış gezegen

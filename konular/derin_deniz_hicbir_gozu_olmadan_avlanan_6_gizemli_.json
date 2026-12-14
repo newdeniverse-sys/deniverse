@@ -1,0 +1,144 @@
+{
+ "baslik": "Gözsüz Avlanan 6 Derin Deniz Canlısı",
+ "etiket": "Avlanma Duyusu",
+ "olcek": "Avcılık Puanı",
+ "kanca": {
+  "ust": "ZİFİRİ DERİNLİKLERDE",
+  "buyuk": "KÖR AVCILAR",
+  "metin": "Zifiri karanlıkta gözleri olmadan nasıl avlanıyorlar?",
+  "model": "kristal",
+  "renk": "#0d1b2a",
+  "gorsel": "cikti/_gorsel/derin_deniz_hicbir_gozu_olmadan_avlanan_6_gizemli_/06.jpg",
+  "kolaj": [
+   "cikti/_gorsel/derin_deniz_hicbir_gozu_olmadan_avlanan_6_gizemli_/06.jpg",
+   "cikti/_gorsel/derin_deniz_hicbir_gozu_olmadan_avlanan_6_gizemli_/05.jpg",
+   "cikti/_gorsel/derin_deniz_hicbir_gozu_olmadan_avlanan_6_gizemli_/04.jpg",
+   "cikti/_gorsel/derin_deniz_hicbir_gozu_olmadan_avlanan_6_gizemli_/03.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 6,
+   "ad": "KÖR ISTAKOZ",
+   "latin": "Thaumastocheles",
+   "toksin": "Kıskaç kılları",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#1b263b",
+   "metin": "Altı: Kör ıstakoz. Gözsüzdür, kıskaç kıllarıyla sudaki titreşimi sezer.",
+   "gorsel": "cikti/_gorsel/derin_deniz_hicbir_gozu_olmadan_avlanan_6_gizemli_/01.jpg",
+   "kaynak": {
+    "ad": "Thaumastocheles massonktenos (MNHN-IU-2013-1041)",
+    "yazar": "Laura Flamme",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=88625208"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "DERİN MEDÜZ",
+   "latin": "Tiburonia granrojo",
+   "toksin": "Duyu kolları",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#415a77",
+   "metin": "Beş: Büyük kırmızı medüz. Göz yerine etli kollarıyla avına dokunup sarar.",
+   "gorsel": "cikti/_gorsel/derin_deniz_hicbir_gozu_olmadan_avlanan_6_gizemli_/02.jpg",
+   "kaynak": {
+    "ad": "Tiburonia granrojo- noaa expl0827",
+    "yazar": "NOAA/Monterey Bay Aquarium Research Institute",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=6424652"
+   }
+  },
+  {
+   "sira": 4,
+   "ad": "TRİPOD BALIĞI",
+   "latin": "Bathypterois grallator",
+   "toksin": "Yüzgeç sensörü",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#0077b6",
+   "metin": "Dört: Tripod balığı. Körelmiş gözleri yerine uzun yüzgeçleriyle hisseder. Bunun gibi bilgiler için abone ol!",
+   "gorsel": "cikti/_gorsel/derin_deniz_hicbir_gozu_olmadan_avlanan_6_gizemli_/03.jpg",
+   "kaynak": {
+    "ad": "Campagne BIOZAIRE 2 - Poisson trépied ou poisson tripode (Ifremer 00574-68561) 1",
+    "yazar": "null",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=165140873"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "YIRTICI TÜNİKAT",
+   "latin": "Megalodicopia hians",
+   "toksin": "Kapan refleksi",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#0096c7",
+   "metin": "Üç: Yırtıcı tünikat. Gözsüz dev ağzı, içine giren avı saniyede yutar.",
+   "gorsel": "cikti/_gorsel/derin_deniz_hicbir_gozu_olmadan_avlanan_6_gizemli_/04.jpg",
+   "kaynak": {
+    "ad": "Megalodicopia hians (iNaturalist)",
+    "yazar": "Nick Tobler (Cowturtle)",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sayfa": "https://www.inaturalist.org/observations/418407313"
+   }
+  },
+  {
+   "sira": 2,
+   "ad": "CADI BALIĞI",
+   "latin": "Myxine glutinosa",
+   "toksin": "Koku duyusu",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#00b4d8",
+   "metin": "İki: Cadı balığı. Görmez ama güçlü koku duyusuyla leşleri hemen bulur.",
+   "gorsel": "cikti/_gorsel/derin_deniz_hicbir_gozu_olmadan_avlanan_6_gizemli_/05.jpg",
+   "kaynak": {
+    "ad": "Myxine glutinosa (iNaturalist)",
+    "yazar": "Vsevolod Rudyi",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sayfa": "https://www.inaturalist.org/observations/184600136"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "KÖR IPNOPS",
+   "latin": "Ipnops murrayi",
+   "toksin": "Yanal çizgi",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#90e0ef",
+   "metin": "Ve bir: Kör ipnops. Gerçek gözü yoktur, yanal çizgisiyle avı takip eder.",
+   "gorsel": "cikti/_gorsel/derin_deniz_hicbir_gozu_olmadan_avlanan_6_gizemli_/06.jpg",
+   "kaynak": {
+    "ad": "Ipnops",
+    "yazar": "see above",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=5179222"
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "DERİN DENİZİN",
+  "buyuk": "GİZEMİ",
+  "metin": "Bu kör avcılardan seni en çok hangisi şaşırttı?",
+  "model": "kristal",
+  "renk": "#48cae4",
+  "gorsel": "cikti/_gorsel/derin_deniz_hicbir_gozu_olmadan_avlanan_6_gizemli_/06.jpg",
+  "kolaj": [
+   "cikti/_gorsel/derin_deniz_hicbir_gozu_olmadan_avlanan_6_gizemli_/06.jpg",
+   "cikti/_gorsel/derin_deniz_hicbir_gozu_olmadan_avlanan_6_gizemli_/05.jpg",
+   "cikti/_gorsel/derin_deniz_hicbir_gozu_olmadan_avlanan_6_gizemli_/04.jpg",
+   "cikti/_gorsel/derin_deniz_hicbir_gozu_olmadan_avlanan_6_gizemli_/03.jpg"
+  ]
+ },
+ "aciklama": "Hiçbir gözü olmadan zifiri karanlıkta avlanan 6 gizemli derin deniz canlısı! 🌊🦑 #okyanus #belgesel #derindeniz #bilgi #keşfet"
+}
