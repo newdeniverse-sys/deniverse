@@ -1,0 +1,129 @@
+{
+ "baslik": "Güneş Işığı Olmayan 6 Dip Ekosistemi",
+ "etiket": "Enerji Kaynağı",
+ "olcek": "Ekstrem Derecesi",
+ "kanca": {
+  "ust": "ZİFİRİ KARANLIKTA",
+  "buyuk": "HAYAT VAR MI?",
+  "metin": "Güneş ışığının hiç ulaşmadığı yerde hayat nasıl kaynıyor?",
+  "model": "kristal",
+  "renk": "#00d2ff",
+  "gorsel": "cikti/_gorsel/derin_deniz_gunes_isigi_olmadan_kendi_enerjisini_u/06.jpg",
+  "kolaj": [
+   "cikti/_gorsel/derin_deniz_gunes_isigi_olmadan_kendi_enerjisini_u/06.jpg",
+   "cikti/_gorsel/derin_deniz_gunes_isigi_olmadan_kendi_enerjisini_u/03.jpg",
+   "cikti/_gorsel/derin_deniz_gunes_isigi_olmadan_kendi_enerjisini_u/02.jpg",
+   "cikti/_gorsel/derin_deniz_gunes_isigi_olmadan_kendi_enerjisini_u/05.png"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 6,
+   "ad": "ÇAMUR VOLKANLARI",
+   "latin": "Sedimanter gayzerler",
+   "toksin": "Metan gazı",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#5c9dff",
+   "metin": "Altı, çamur volkanları. Gaz püskürten bu tepeler kemosentezle beslenir.",
+   "gorsel": "cikti/_gorsel/derin_deniz_gunes_isigi_olmadan_kendi_enerjisini_u/01.png",
+   "hareket": false,
+   "cizim": true
+  },
+  {
+   "sira": 5,
+   "ad": "TUZLU SU GÖLLERİ",
+   "latin": "Dip salamura havuzları",
+   "toksin": "Yoğun tuz ve metan",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#3a7bd5",
+   "metin": "Beş, deniz altı gölleri. Okyanus tabanında metan yiyen mikroplar yaşar.",
+   "gorsel": "cikti/_gorsel/derin_deniz_gunes_isigi_olmadan_kendi_enerjisini_u/02.jpg",
+   "kaynak": {
+    "ad": "2018 Gulf of Mexico Brine Pool",
+    "yazar": "Image courtesy of the NOAA Office of Ocean Explora",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=71511935"
+   }
+  },
+  {
+   "sira": 4,
+   "ad": "BALİNA DÜŞÜŞLERİ",
+   "latin": "Organik dip vahaları",
+   "toksin": "Lipit kemosentezi",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#00c6ff",
+   "metin": "Dört, balina leşleri. Kemiklerdeki yağlar bakterileri on yıllarca besler. Her gün bir bilgi daha: abone ol!",
+   "gorsel": "cikti/_gorsel/derin_deniz_gunes_isigi_olmadan_kendi_enerjisini_u/03.jpg",
+   "kaynak": {
+    "ad": "Whalefall hires",
+    "yazar": "Craig Smith NOAA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=16243613"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "SOĞUK SIZINTILAR",
+   "latin": "Metan sızıntı bölgeleri",
+   "toksin": "Hidrojen sülfür",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#0072ff",
+   "metin": "Üç, soğuk sızıntılar. Yayılan zehirli gazlar dev midyelere enerji sağlar.",
+   "gorsel": "cikti/_gorsel/derin_deniz_gunes_isigi_olmadan_kendi_enerjisini_u/04.png",
+   "hareket": false,
+   "cizim": true
+  },
+  {
+   "sira": 2,
+   "ad": "KAYIP ŞEHİR BACALARI",
+   "latin": "Alkali hidrotermal alan",
+   "toksin": "Serpentinizasyon",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#70a6ff",
+   "metin": "İki, Kayıp Şehir. Kaya tepkimelerinden doğan hidrojen yaşamı ayakta tutar.",
+   "gorsel": "cikti/_gorsel/derin_deniz_gunes_isigi_olmadan_kendi_enerjisini_u/05.png",
+   "hareket": false,
+   "cizim": true
+  },
+  {
+   "sira": 1,
+   "ad": "KARA BACALAR",
+   "latin": "Hidrotermal bacalar",
+   "toksin": "Sülfür mineralleri",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#ff5c5c",
+   "metin": "Ve bir, kara bacalar. Dört yüz derecelik kükürtlü su zengin yaşam üretir.",
+   "gorsel": "cikti/_gorsel/derin_deniz_gunes_isigi_olmadan_kendi_enerjisini_u/06.jpg",
+   "kaynak": {
+    "ad": "Blacksmoker in Atlantic Ocean",
+    "yazar": "P. Rona / OAR/National Undersea Research Program (",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=262511"
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "SENİN",
+  "buyuk": "FAVORİN?",
+  "metin": "Karanlıktaki bu güçlerden hangisi seni en çok şaşırttı?",
+  "model": "kristal",
+  "renk": "#ffd23f",
+  "gorsel": "cikti/_gorsel/derin_deniz_gunes_isigi_olmadan_kendi_enerjisini_u/06.jpg",
+  "kolaj": [
+   "cikti/_gorsel/derin_deniz_gunes_isigi_olmadan_kendi_enerjisini_u/06.jpg",
+   "cikti/_gorsel/derin_deniz_gunes_isigi_olmadan_kendi_enerjisini_u/03.jpg",
+   "cikti/_gorsel/derin_deniz_gunes_isigi_olmadan_kendi_enerjisini_u/02.jpg",
+   "cikti/_gorsel/derin_deniz_gunes_isigi_olmadan_kendi_enerjisini_u/05.png"
+  ]
+ },
+ "aciklama": "Güneş ışığı olmadan kendi enerjisini üreten 6 dip ekosistemi! 🌊🔬 En çok hangisi şaşırttı? #derindeniz #bilim #okyanus #keşfet"
+}
