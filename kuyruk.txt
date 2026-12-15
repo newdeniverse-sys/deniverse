@@ -37,8 +37,8 @@
 # yapıldı: Coğrafya: Rüzgarın aşındırmasıyla dev doğal müzik aletlerine dönüşen 10 kanyon
 # yapıldı: Derin Deniz: Hiçbir gözü olmadan avlanan 6 gizemli okyanus canlısı
 # yapıldı: Derin Deniz: Güneş ışığı olmadan kendi enerjisini üreten 6 dip akıntısı ekosistemi
-İnsan Vücudu: Sadece kasılarak ses üretebilen 6 iç organ mekanizması
-İnsan Vücudu: Yaşlandıkça kemik yapısı değişen 6 şaşırtıcı anatomik bölge
+# atlandı (görsel yok): İnsan Vücudu: Sadece kasılarak ses üretebilen 6 iç organ mekanizması
+# yapıldı: İnsan Vücudu: Yaşlandıkça kemik yapısı değişen 6 şaşırtıcı anatomik bölge
 Hayvanlar: Avını yakalamak için ultrasonik ses kullanan 6 gece avcısı
 Hayvanlar: Yalnızca manyetik alanları takip ederek yuva bulan 6 deniz türü
 Bitkiler: Dokunulduğunda yapraklarını saniyeler içinde kapatan 6 hassas tür

@@ -1,0 +1,134 @@
+{
+ "baslik": "Yaşlandıkça Kemik Yapısı Değişen 6 Bölge",
+ "etiket": "Değişim Tipi",
+ "olcek": "Yapısal Etki",
+ "kanca": {
+  "ust": "KEMİKLERİN",
+  "buyuk": "DEĞİŞİYOR",
+  "metin": "Yaşlandıkça iskeletinin sabit kaldığını mı sanıyorsun?",
+  "model": "kristal",
+  "renk": "#e056fd",
+  "gorsel": "cikti/_gorsel/i_nsan_vucudu_yaslandikca_kemik_yapisi_degisen_6_s/06.jpg",
+  "kolaj": [
+   "cikti/_gorsel/i_nsan_vucudu_yaslandikca_kemik_yapisi_degisen_6_s/06.jpg",
+   "cikti/_gorsel/i_nsan_vucudu_yaslandikca_kemik_yapisi_degisen_6_s/05.jpg",
+   "cikti/_gorsel/i_nsan_vucudu_yaslandikca_kemik_yapisi_degisen_6_s/03.jpg",
+   "cikti/_gorsel/i_nsan_vucudu_yaslandikca_kemik_yapisi_degisen_6_s/01.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 6,
+   "ad": "GÖZ ÇUKURU",
+   "latin": "Orbita",
+   "toksin": "Kemik Genişlemesi",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#ff7979",
+   "metin": "Altı, göz çukuru. Yaşla birlikte genişler, gözlerin içeri çökük görünür.",
+   "gorsel": "cikti/_gorsel/i_nsan_vucudu_yaslandikca_kemik_yapisi_degisen_6_s/01.jpg",
+   "kaynak": {
+    "ad": "Eye orbit anatomy anterior2",
+    "yazar": "Patrick J. Lynch, medical illustrator",
+    "lisans": "CC BY 2.5",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.5",
+    "sayfa": "https://commons.wikimedia.org/?curid=1485875"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "BURUN AÇIKLIĞI",
+   "latin": "Apertura piriformis",
+   "toksin": "Açıklık Büyümesi",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#badc58",
+   "metin": "Beş, burun açıklığı. Kafatasındaki bu kemik yuvası genişler, burun sarkar.",
+   "gorsel": "cikti/_gorsel/i_nsan_vucudu_yaslandikca_kemik_yapisi_degisen_6_s/02.png",
+   "hareket": false,
+   "cizim": true
+  },
+  {
+   "sira": 4,
+   "ad": "ÇENE KEMİĞİ",
+   "latin": "Mandibula",
+   "toksin": "Kemik Erimesi",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#f6e58d",
+   "metin": "Dört, çene kemiği. Diş kökleri çevresindeki kemik hacmi zamanla erir. Daha fazlası için abone olmayı unutma!",
+   "gorsel": "cikti/_gorsel/i_nsan_vucudu_yaslandikca_kemik_yapisi_degisen_6_s/03.jpg",
+   "kaynak": {
+    "ad": "Mandible Simple",
+    "yazar": "RosarioVanTulpe created and Teflotax modified it.",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=9105727"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "OMURGA",
+   "latin": "Columna vertebralis",
+   "toksin": "Yükseklik Kaybı",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#686de0",
+   "metin": "Üç, omurga. Omur kemikleri incelir ve diskler çökerek boyu kısaltır.",
+   "gorsel": "cikti/_gorsel/i_nsan_vucudu_yaslandikca_kemik_yapisi_degisen_6_s/04.png",
+   "hareket": true,
+   "cizim": true
+  },
+  {
+   "sira": 2,
+   "ad": "LEĞEN KEMİĞİ",
+   "latin": "Pelvis",
+   "toksin": "Sürekli Genişleme",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#48dbfb",
+   "metin": "İki, leğen kemiği. Boy uzaması dursa da bu kemik genişlemeyi sürdürür.",
+   "gorsel": "cikti/_gorsel/i_nsan_vucudu_yaslandikca_kemik_yapisi_degisen_6_s/05.jpg",
+   "kaynak": {
+    "ad": "Gray241",
+    "yazar": "Henry Vandyke Carter",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=323668"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "ALIN KEMİĞİ",
+   "latin": "Os frontale",
+   "toksin": "Açı Değişimi",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#ffbe76",
+   "metin": "Bir, alın kemiği. Geriye doğru eğilerek yüzün tüm profilini değiştirir.",
+   "gorsel": "cikti/_gorsel/i_nsan_vucudu_yaslandikca_kemik_yapisi_degisen_6_s/06.jpg",
+   "kaynak": {
+    "ad": "Gray135",
+    "yazar": "Henry Vandyke Carter",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=564605"
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "EN ÇOK",
+  "buyuk": "HANGİSİ?",
+  "metin": "Seni bu kemik değişimlerinden en çok hangisi şaşırttı?",
+  "model": "kristal",
+  "renk": "#22a6b3",
+  "gorsel": "cikti/_gorsel/i_nsan_vucudu_yaslandikca_kemik_yapisi_degisen_6_s/06.jpg",
+  "kolaj": [
+   "cikti/_gorsel/i_nsan_vucudu_yaslandikca_kemik_yapisi_degisen_6_s/06.jpg",
+   "cikti/_gorsel/i_nsan_vucudu_yaslandikca_kemik_yapisi_degisen_6_s/05.jpg",
+   "cikti/_gorsel/i_nsan_vucudu_yaslandikca_kemik_yapisi_degisen_6_s/03.jpg",
+   "cikti/_gorsel/i_nsan_vucudu_yaslandikca_kemik_yapisi_degisen_6_s/01.jpg"
+  ]
+ },
+ "aciklama": "Yaşlandıkça kemik yapısı değişen 6 anatomik bölge 🦴 Sence en ilginci hangisi? #bilgi #insanvücudu #anatomi #shorts"
+}

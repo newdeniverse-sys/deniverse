@@ -1,0 +1,82 @@
+{
+ "baslik": "İç Organların Kasılarak Ses Çıkardığı 6 Mekanizma",
+ "etiket": "Ses Şiddeti",
+ "olcek": "Akustik Güç",
+ "kanca": {
+  "ust": "İÇİMİZDEKİ SESLER",
+  "buyuk": "6 MEKANİZMA",
+  "metin": "Vücudunun sadece kasılarak çıkardığı sesleri duydun mu?",
+  "model": "kristal",
+  "renk": "#ff4d4d"
+ },
+ "sahneler": [
+  {
+   "sira": 6,
+   "ad": "TENSOR TYMPANİ",
+   "latin": "Musculus tensor tympani",
+   "toksin": "Derin Uğultu",
+   "tehlike": 3,
+   "model": "kristal",
+   "renk": "#6b8aff",
+   "metin": "Altı, kulak kası. Gözlerini sıkınca içeride duyduğun uğultunun kaynağı bu."
+  },
+  {
+   "sira": 5,
+   "ad": "PERİSTALTİZM",
+   "latin": "Borborigmus",
+   "toksin": "Karın Guruldaması",
+   "tehlike": 5,
+   "model": "kristal",
+   "renk": "#ff8c42",
+   "metin": "Beş, bağırsak kasları. Düz kaslar ritmik kasılarak borborigmi sesi üretir."
+  },
+  {
+   "sira": 4,
+   "ad": "DİYAFRAM",
+   "latin": "Singultus",
+   "toksin": "Hıçkırık Sesi",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#ffc83b",
+   "metin": "Dört, diyafram. Bu kas aniden spazmla kasılınca hıçkırık sesi doğar. Bunun gibi bilgiler için abone ol!"
+  },
+  {
+   "sira": 3,
+   "ad": "BOĞAZ SFİNKTERİ",
+   "latin": "Musculus cricopharyngeus",
+   "toksin": "Boğaz Guruldaması",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#9d4edd",
+   "metin": "Üç, yemek borusu sfinkteri. Açılma ve kasılmayla iç hava sesini yönetir."
+  },
+  {
+   "sira": 2,
+   "ad": "KALP MİYOKARDI",
+   "latin": "Myocardium",
+   "toksin": "Kapak Çarpması",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#e63946",
+   "metin": "İki, kalp miyokardı. Kasılıp gevşedikçe bilinen 'lub-dub' ritmini fısıldar."
+  },
+  {
+   "sira": 1,
+   "ad": "SES TELLERİ",
+   "latin": "Musculus vocalis",
+   "toksin": "İnsan Sesi",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#2a9d8f",
+   "metin": "Ve bir, ses kasları. Milimetrik kasılmalarla havayı büküp konuşmanı sağlar."
+  }
+ ],
+ "kapanis": {
+  "ust": "EN ÇOK",
+  "buyuk": "HANGİSİ?",
+  "metin": "Bu seslerden en çok hangisi seni şaşırttı?",
+  "model": "kristal",
+  "renk": "#ffd23f"
+ },
+ "aciklama": "İç organların kasılarak ürettiği 6 ilginç ses mekanizması! 🫀🔊 Hangisi seni daha çok şaşırttı? #biyoloji #insanvücudu #bilgi #keşfet #shorts"
+}
