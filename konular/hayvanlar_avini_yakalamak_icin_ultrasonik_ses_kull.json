@@ -1,0 +1,144 @@
+{
+ "baslik": "Ultrasonik Ses Kullanan 6 Gece Avcısı",
+ "etiket": "Frekans",
+ "olcek": "Avcılık Hassasiyeti",
+ "kanca": {
+  "ust": "KARANLIKTA SESLE",
+  "buyuk": "ÖLDÜRENLER",
+  "metin": "Zifiri karanlıkta ses dalgalarıyla avlananları gördün mü?",
+  "model": "kristal",
+  "renk": "#ef4444",
+  "gorsel": "cikti/_gorsel/hayvanlar_avini_yakalamak_icin_ultrasonik_ses_kull/06.jpg",
+  "kolaj": [
+   "cikti/_gorsel/hayvanlar_avini_yakalamak_icin_ultrasonik_ses_kull/06.jpg",
+   "cikti/_gorsel/hayvanlar_avini_yakalamak_icin_ultrasonik_ses_kull/05.jpg",
+   "cikti/_gorsel/hayvanlar_avini_yakalamak_icin_ultrasonik_ses_kull/04.jpg",
+   "cikti/_gorsel/hayvanlar_avini_yakalamak_icin_ultrasonik_ses_kull/03.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 6,
+   "ad": "KUZEY SİVRİFARESİ",
+   "latin": "Blarina brevicauda",
+   "toksin": "30-55 kHz",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#708090",
+   "metin": "Altı, Sivrifare. Zifiri karanlıkta sesle böceklerin yerini bulur.",
+   "gorsel": "cikti/_gorsel/hayvanlar_avini_yakalamak_icin_ultrasonik_ses_kull/01.jpg",
+   "kaynak": {
+    "ad": "Blarina brevicauda",
+    "yazar": "Gilles Gonthier from Canada",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=2036748"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "BATI CADI MAKİSİ",
+   "latin": "Cephalopachus bancanus",
+   "toksin": "70-91 kHz",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#d29054",
+   "metin": "Beş, Cadı Makisi. Tamamen ultrasonik frekansta avını dinleyip yakalar.",
+   "gorsel": "cikti/_gorsel/hayvanlar_avini_yakalamak_icin_ultrasonik_ses_kull/02.jpg",
+   "kaynak": {
+    "ad": "Cephalopachus bancanus 84654030",
+    "yazar": "Wich’yanan L",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=142197073"
+   }
+  },
+  {
+   "sira": 4,
+   "ad": "BASIK BURUNLU YARASA",
+   "latin": "Barbastella barbastellus",
+   "toksin": "40 kHz",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#8a5cf5",
+   "metin": "Dört, Basık Burunlu Yarasa. Fısıltılı seslerle güveleri gafil avlar. Bunun gibi bilgiler için abone ol!",
+   "gorsel": "cikti/_gorsel/hayvanlar_avini_yakalamak_icin_ultrasonik_ses_kull/03.jpg",
+   "kaynak": {
+    "ad": "Barbastella barbastellus 247054162",
+    "yazar": "Jan Ebr",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=128005909"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "NALBURUNLU YARASA",
+   "latin": "Rhinolophus ferrumequinum",
+   "toksin": "80-110 kHz",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#3b82f6",
+   "metin": "Üç, Nalburunlu Yarasa. Burun yapısıyla sesi odaklayıp avı haritalar.",
+   "gorsel": "cikti/_gorsel/hayvanlar_avini_yakalamak_icin_ultrasonik_ses_kull/04.jpg",
+   "kaynak": {
+    "ad": "Rhinolophus ferrumequinum 110412929",
+    "yazar": "Raffaele Maiorano",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=144009635"
+   }
+  },
+  {
+   "sira": 2,
+   "ad": "BALIKÇI YARASA",
+   "latin": "Noctilio leporinus",
+   "toksin": "140 kHz",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#06b6d4",
+   "metin": "İki, Balıkçı Yarasa. Su yüzeyindeki dalgaları sesle anında tespit eder.",
+   "gorsel": "cikti/_gorsel/hayvanlar_avini_yakalamak_icin_ultrasonik_ses_kull/05.jpg",
+   "kaynak": {
+    "ad": "Captive Noctilio leporinus",
+    "yazar": "Susan Ellis, Bugwood.org",
+    "lisans": "CC BY 3.0 us",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=6860019"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "VAMPİR YARASA",
+   "latin": "Desmodus rotundus",
+   "toksin": "100 kHz",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#ff385c",
+   "metin": "Bir, Vampir Yarasa. Yüksek frekansla kurbanının damarlarını bulur.",
+   "gorsel": "cikti/_gorsel/hayvanlar_avini_yakalamak_icin_ultrasonik_ses_kull/06.jpg",
+   "kaynak": {
+    "ad": "Desmodus rotundus 91479551",
+    "yazar": "Carlos Funes",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=115845089"
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "HANGİSİ DAHA",
+  "buyuk": "ŞAŞIRTICI?",
+  "metin": "Bu ses ustalarından en çok hangisi seni şaşırttı?",
+  "model": "kristal",
+  "renk": "#ffd23f",
+  "gorsel": "cikti/_gorsel/hayvanlar_avini_yakalamak_icin_ultrasonik_ses_kull/06.jpg",
+  "kolaj": [
+   "cikti/_gorsel/hayvanlar_avini_yakalamak_icin_ultrasonik_ses_kull/06.jpg",
+   "cikti/_gorsel/hayvanlar_avini_yakalamak_icin_ultrasonik_ses_kull/05.jpg",
+   "cikti/_gorsel/hayvanlar_avini_yakalamak_icin_ultrasonik_ses_kull/04.jpg",
+   "cikti/_gorsel/hayvanlar_avini_yakalamak_icin_ultrasonik_ses_kull/03.jpg"
+  ]
+ },
+ "aciklama": "Avını yakalamak için ultrasonik ses kullanan 6 gece avcısı 🦇🔊 En çok hangisine şaşırdın? #hayvanlar #bilgi #doğa #keşfet #shorts"
+}

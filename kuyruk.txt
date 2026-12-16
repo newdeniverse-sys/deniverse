@@ -39,7 +39,7 @@
 # yapıldı: Derin Deniz: Güneş ışığı olmadan kendi enerjisini üreten 6 dip akıntısı ekosistemi
 # atlandı (görsel yok): İnsan Vücudu: Sadece kasılarak ses üretebilen 6 iç organ mekanizması
 # yapıldı: İnsan Vücudu: Yaşlandıkça kemik yapısı değişen 6 şaşırtıcı anatomik bölge
-Hayvanlar: Avını yakalamak için ultrasonik ses kullanan 6 gece avcısı
+# yapıldı: Hayvanlar: Avını yakalamak için ultrasonik ses kullanan 6 gece avcısı
 Hayvanlar: Yalnızca manyetik alanları takip ederek yuva bulan 6 deniz türü
 Bitkiler: Dokunulduğunda yapraklarını saniyeler içinde kapatan 6 hassas tür
 Bitkiler: Kökleriyle birbirine sinyal gönderen 6 dev orman ağacı
