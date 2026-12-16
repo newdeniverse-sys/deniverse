@@ -1,0 +1,144 @@
+{
+ "baslik": "Manyetik Alanla Yuva Bulan 6 Deniz Canlısı",
+ "etiket": "Manyetik Duyu",
+ "olcek": "Manyetik Hassasiyet",
+ "kanca": {
+  "ust": "GİZLİ PUSULA",
+  "buyuk": "DENİZİN SIRRI",
+  "metin": "Okyanusun zifiri karanlığında yollarını nasıl buluyorlar?",
+  "model": "kristal",
+  "renk": "#00b4d8",
+  "gorsel": "cikti/_gorsel/hayvanlar_yalnizca_manyetik_alanlari_takip_ederek_/06.jpg",
+  "kolaj": [
+   "cikti/_gorsel/hayvanlar_yalnizca_manyetik_alanlari_takip_ederek_/06.jpg",
+   "cikti/_gorsel/hayvanlar_yalnizca_manyetik_alanlari_takip_ederek_/05.jpg",
+   "cikti/_gorsel/hayvanlar_yalnizca_manyetik_alanlari_takip_ederek_/04.jpg",
+   "cikti/_gorsel/hayvanlar_yalnizca_manyetik_alanlari_takip_ederek_/03.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 6,
+   "ad": "DİKENLİ ISTAKOZ",
+   "latin": "Panulirus argus",
+   "toksin": "Jeomanyetik yönelim",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#e76f51",
+   "metin": "Altı, ıstakoz. Gözleri kapalıyken bile manyetik rotasını asla kaybetmez.",
+   "gorsel": "cikti/_gorsel/hayvanlar_yalnizca_manyetik_alanlari_takip_ederek_/01.jpg",
+   "kaynak": {
+    "ad": "Lobster 300",
+    "yazar": "bilinmiyor",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=32060"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "AVRUPA YILAN BALIĞI",
+   "latin": "Anguilla anguilla",
+   "toksin": "Manyetik haritalama",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#2a9d8f",
+   "metin": "Beş, yılan balığı. Binlerce kilometrelik Sargasso yolunu manyetizma çözer.",
+   "gorsel": "cikti/_gorsel/hayvanlar_yalnizca_manyetik_alanlari_takip_ederek_/02.jpg",
+   "kaynak": {
+    "ad": "Anguilla anguilla Belgium 1",
+    "yazar": "vranken martin",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=157661939"
+   }
+  },
+  {
+   "sira": 4,
+   "ad": "ÇEKİÇBAŞLI KÖPEKBALIĞI",
+   "latin": "Sphyrna lewini",
+   "toksin": "Lorenzini ampulleri",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#457b9d",
+   "metin": "Dört, çekiçbaş. Kafasındaki özel gözenekler dünyanın manyetik ağını okur. Her gün bir bilgi daha: abone ol!",
+   "gorsel": "cikti/_gorsel/hayvanlar_yalnizca_manyetik_alanlari_takip_ederek_/03.jpg",
+   "kaynak": {
+    "ad": "Scalloped hammerhead shark (Sphyrna lewini) Costa Rica (cropped)",
+    "yazar": "Kris-Mikael Krister",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=197917571"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "SARIKANAT ORKİNOS",
+   "latin": "Thunnus albacares",
+   "toksin": "Manyetit kristalleri",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#1d3557",
+   "metin": "Üç, orkinos. Burnundaki manyetit kristalleri sayesinde tam hedefe yüzer.",
+   "gorsel": "cikti/_gorsel/hayvanlar_yalnizca_manyetik_alanlari_takip_ederek_/04.jpg",
+   "kaynak": {
+    "ad": "Thunnus albacares (iNaturalist)",
+    "yazar": "Michel Frisch",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sayfa": "https://www.inaturalist.org/observations/39110541"
+   }
+  },
+  {
+   "sira": 2,
+   "ad": "KRAL SOMON",
+   "latin": "Oncorhynchus tshawytscha",
+   "toksin": "Manyetik koku izi",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#f4a261",
+   "metin": "İki, somon. Doğduğu nehrin manyetik imzasını yıllar sonra eksiksiz bulur.",
+   "gorsel": "cikti/_gorsel/hayvanlar_yalnizca_manyetik_alanlari_takip_ederek_/05.jpg",
+   "kaynak": {
+    "ad": "Chinook Salmon Adult Male",
+    "yazar": "A. Hoen and Co.",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=29188296"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "CARETTA CARETTA",
+   "latin": "Caretta caretta",
+   "toksin": "Doğal biyo-pusula",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#588157",
+   "metin": "Ve bir, deniz kaplumbağası. Doğduğu kumsala manyetik haritayla geri döner.",
+   "gorsel": "cikti/_gorsel/hayvanlar_yalnizca_manyetik_alanlari_takip_ederek_/06.jpg",
+   "kaynak": {
+    "ad": "Loggerhead sea turtle",
+    "yazar": "ukanda",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=10481668"
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "HANGİSİ",
+  "buyuk": "ŞAŞIRTTI?",
+  "metin": "Bu canlı pusulalardan hangisi seni daha çok şaşırttı?",
+  "model": "kristal",
+  "renk": "#e9c46a",
+  "gorsel": "cikti/_gorsel/hayvanlar_yalnizca_manyetik_alanlari_takip_ederek_/06.jpg",
+  "kolaj": [
+   "cikti/_gorsel/hayvanlar_yalnizca_manyetik_alanlari_takip_ederek_/06.jpg",
+   "cikti/_gorsel/hayvanlar_yalnizca_manyetik_alanlari_takip_ederek_/05.jpg",
+   "cikti/_gorsel/hayvanlar_yalnizca_manyetik_alanlari_takip_ederek_/04.jpg",
+   "cikti/_gorsel/hayvanlar_yalnizca_manyetik_alanlari_takip_ederek_/03.jpg"
+  ]
+ },
+ "aciklama": "Manyetik alanları takip ederek yuvasını bulan 6 deniz canlısı! 🌊🧭 #hayvanlaralemi #bilim #okyanus #shorts #ilginçbilgiler"
+}
