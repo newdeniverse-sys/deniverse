@@ -1,0 +1,144 @@
+{
+ "baslik": "Dokununca Kapanan 6 Hassas Bitki",
+ "etiket": "Tepki Hızı",
+ "olcek": "Hassasiyet Skoru",
+ "kanca": {
+  "ust": "DOKUNUNCA KAÇAN",
+  "buyuk": "HASSAS BİTKİLER",
+  "metin": "Bir bitkinin dokunuşunuzu hissedip kaçtığını gördünüz mü?",
+  "model": "kristal",
+  "renk": "#2ecc71",
+  "gorsel": "cikti/_gorsel/bitkiler_dokunuldugunda_yapraklarini_saniyeler_ici/06.jpg",
+  "kolaj": [
+   "cikti/_gorsel/bitkiler_dokunuldugunda_yapraklarini_saniyeler_ici/06.jpg",
+   "cikti/_gorsel/bitkiler_dokunuldugunda_yapraklarini_saniyeler_ici/05.jpg",
+   "cikti/_gorsel/bitkiler_dokunuldugunda_yapraklarini_saniyeler_ici/04.jpg",
+   "cikti/_gorsel/bitkiler_dokunuldugunda_yapraklarini_saniyeler_ici/03.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 6,
+   "ad": "HASSAS BEZELYE",
+   "latin": "Chamaecrista nictitans",
+   "toksin": "2-3 saniye",
+   "tehlike": 5,
+   "model": "kristal",
+   "renk": "#a3e635",
+   "metin": "Altı, hassas bezelye. Yaprakları parmak ucunu hissettiği an hızla büzülür.",
+   "gorsel": "cikti/_gorsel/bitkiler_dokunuldugunda_yapraklarini_saniyeler_ici/01.jpg",
+   "kaynak": {
+    "ad": "Chamaecrista nictitans, the Partridge Pea. (9337833885)",
+    "yazar": "Dick Culbert from Gibsons, B.C., Canada",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=34451084"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "DANS EDEN BİTKİ",
+   "latin": "Codariocalyx motorius",
+   "toksin": "Birkaç saniye",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#4ade80",
+   "metin": "Beş, dans eden bitki. Sıcaklık ve dokunuşla yaprakçıklarını hemen eğer.",
+   "gorsel": "cikti/_gorsel/bitkiler_dokunuldugunda_yapraklarini_saniyeler_ici/02.jpg",
+   "kaynak": {
+    "ad": "Thozhukanni",
+    "yazar": "പ്രശാന്ത്‌ ഇറവങ്കര",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=15025765"
+   }
+  },
+  {
+   "sira": 4,
+   "ad": "DUYARLI YAŞAM OTU",
+   "latin": "Biophytum sensitivum",
+   "toksin": "1-2 saniye",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#2dd4bf",
+   "metin": "Dört, duyarlı ot. Palmiye benzeri yaprakları temasta saniyede kapanır. Daha fazlası için abone olmayı unutma!",
+   "gorsel": "cikti/_gorsel/bitkiler_dokunuldugunda_yapraklarini_saniyeler_ici/03.jpg",
+   "kaynak": {
+    "ad": "Biophytum sensitivum (iNaturalist)",
+    "yazar": "Boson",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sayfa": "https://www.inaturalist.org/observations/308394677"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "SU MİMOSASI",
+   "latin": "Neptunia oleracea",
+   "toksin": "1 saniye",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#38bdf8",
+   "metin": "Üç, su mimosası. Göletlerde yüzen yaprakları parmak değince anında söner.",
+   "gorsel": "cikti/_gorsel/bitkiler_dokunuldugunda_yapraklarini_saniyeler_ici/04.jpg",
+   "kaynak": {
+    "ad": "Neptunia oleracea in Sakuya Konohana Kan, Osaka",
+    "yazar": "M108t",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=156352015"
+   }
+  },
+  {
+   "sira": 2,
+   "ad": "KÜSTÜM OTU",
+   "latin": "Mimosa pudica",
+   "toksin": "0.5 saniye",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#f472b6",
+   "metin": "İki, küstüm otu. En ufak dokunuşta tüm dalı saniyeler içinde kilitlenir.",
+   "gorsel": "cikti/_gorsel/bitkiler_dokunuldugunda_yapraklarini_saniyeler_ici/05.jpg",
+   "kaynak": {
+    "ad": "തൊട്ടാവാടിയുടെ പൂവ്",
+    "yazar": "Binoyjsdk at Malayalam Wikipedia",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=11771201"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "VENÜS SİNEK KAPANI",
+   "latin": "Dionaea muscipula",
+   "toksin": "0.1 saniye",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#ef4444",
+   "metin": "Bir, Venüs kapanı. Tüylerine temas edilince yaprak salisede kenetlenir.",
+   "gorsel": "cikti/_gorsel/bitkiler_dokunuldugunda_yapraklarini_saniyeler_ici/06.jpg",
+   "kaynak": {
+    "ad": "Venus Flytrap 020",
+    "yazar": "Tippitiwichet",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=115487055"
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "HANGİSİ DAHA",
+  "buyuk": "ŞAŞIRTICI?",
+  "metin": "Bu bitkilerden en çok hangisi seni şaşırttı?",
+  "model": "kristal",
+  "renk": "#fbbf24",
+  "gorsel": "cikti/_gorsel/bitkiler_dokunuldugunda_yapraklarini_saniyeler_ici/06.jpg",
+  "kolaj": [
+   "cikti/_gorsel/bitkiler_dokunuldugunda_yapraklarini_saniyeler_ici/06.jpg",
+   "cikti/_gorsel/bitkiler_dokunuldugunda_yapraklarini_saniyeler_ici/05.jpg",
+   "cikti/_gorsel/bitkiler_dokunuldugunda_yapraklarini_saniyeler_ici/04.jpg",
+   "cikti/_gorsel/bitkiler_dokunuldugunda_yapraklarini_saniyeler_ici/03.jpg"
+  ]
+ },
+ "aciklama": "Dokununca saniyeler içinde yapraklarını kapatan 6 şaşırtıcı bitki! 🌿⚡ #doğa #bitkiler #ilginçbilgiler #shorts"
+}

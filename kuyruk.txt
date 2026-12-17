@@ -41,7 +41,7 @@
 # yapıldı: İnsan Vücudu: Yaşlandıkça kemik yapısı değişen 6 şaşırtıcı anatomik bölge
 # yapıldı: Hayvanlar: Avını yakalamak için ultrasonik ses kullanan 6 gece avcısı
 # yapıldı: Hayvanlar: Yalnızca manyetik alanları takip ederek yuva bulan 6 deniz türü
-Bitkiler: Dokunulduğunda yapraklarını saniyeler içinde kapatan 6 hassas tür
+# yapıldı: Bitkiler: Dokunulduğunda yapraklarını saniyeler içinde kapatan 6 hassas tür
 Bitkiler: Kökleriyle birbirine sinyal gönderen 6 dev orman ağacı
 Tarihin Gizemleri: Yüzyıllardır kili açılamayan 6 antik mühürlü tablet
 Tarihin Gizemleri: Sadece özel açıyla bakıldığında harita gösteren 6 tarihi parşömen
