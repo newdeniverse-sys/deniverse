@@ -1,0 +1,144 @@
+{
+ "baslik": "Kökleriyle Konuşan 6 Dev Orman Ağacı",
+ "etiket": "Sinyal Türü",
+ "olcek": "Ağ Gücü",
+ "kanca": {
+  "ust": "ORMANIN İNTERNETİ",
+  "buyuk": "AĞAÇLAR KONUŞUR MU?",
+  "metin": "Ağaçların yer altından sohbet ettiğini biliyor muydun?",
+  "model": "kristal",
+  "renk": "#2ecc71",
+  "gorsel": "cikti/_gorsel/bitkiler_kokleriyle_birbirine_sinyal_gonderen_6_de/06.jpg",
+  "kolaj": [
+   "cikti/_gorsel/bitkiler_kokleriyle_birbirine_sinyal_gonderen_6_de/06.jpg",
+   "cikti/_gorsel/bitkiler_kokleriyle_birbirine_sinyal_gonderen_6_de/05.jpg",
+   "cikti/_gorsel/bitkiler_kokleriyle_birbirine_sinyal_gonderen_6_de/04.jpg",
+   "cikti/_gorsel/bitkiler_kokleriyle_birbirine_sinyal_gonderen_6_de/03.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 6,
+   "ad": "KÂĞIT HUŞU",
+   "latin": "Betula papyrifera",
+   "toksin": "Karbon aktarımı",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#a8e6cf",
+   "metin": "Altı: Kâğıt Huşu. Kök mantarlarıyla komşu ağaçlara karbon gönderir.",
+   "gorsel": "cikti/_gorsel/bitkiler_kokleriyle_birbirine_sinyal_gonderen_6_de/01.jpg",
+   "kaynak": {
+    "ad": "13. The Fall of Acadia (4039110079)",
+    "yazar": "InAweofGod'sCreation",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=49917591"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "ŞEKER AKÇAAĞACI",
+   "latin": "Acer saccharum",
+   "toksin": "Su paylaşımı",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#ffd3b6",
+   "metin": "Beş: Şeker Akçaağacı. Derinlerden çektiği suyu kurak ağaçlarla paylaşır.",
+   "gorsel": "cikti/_gorsel/bitkiler_kokleriyle_birbirine_sinyal_gonderen_6_de/02.jpg",
+   "kaynak": {
+    "ad": "Acer saccharum 1-jgreenlee (5098070608)",
+    "yazar": "Superior National Forest",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=29788701"
+   }
+  },
+  {
+   "sira": 4,
+   "ad": "SAPLI MEŞE",
+   "latin": "Quercus robur",
+   "toksin": "Böcek alarmı",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#dcedc1",
+   "metin": "Dört: Saplı Meşe. Zararlı saldırısını köklerden komşularına haber verir. Bunun gibi bilgiler için abone ol!",
+   "gorsel": "cikti/_gorsel/bitkiler_kokleriyle_birbirine_sinyal_gonderen_6_de/03.jpg",
+   "kaynak": {
+    "ad": "Quercus robur 3 RF",
+    "yazar": "Robert Flogaus-Faust",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=76780312"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "SAHİL SEKOYASI",
+   "latin": "Sequoia sempervirens",
+   "toksin": "Kök kaynaşması",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#ff8b94",
+   "metin": "Üç: Sahil Sekoyası. Birbirine dolanan köklerle tek bir dev gibi yaşar.",
+   "gorsel": "cikti/_gorsel/bitkiler_kokleriyle_birbirine_sinyal_gonderen_6_de/04.jpg",
+   "kaynak": {
+    "ad": "Sequoia sempervirens Big Basin Redwoods State Park 4",
+    "yazar": "Allie_Caulfield from Germany",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=25029678"
+   }
+  },
+  {
+   "sira": 2,
+   "ad": "AVRUPA KAYINI",
+   "latin": "Fagus sylvatica",
+   "toksin": "Şeker transferi",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#6b8e23",
+   "metin": "İki: Avrupa Kayını. Hasta komşularını köklerinden şekerle besleyip korur.",
+   "gorsel": "cikti/_gorsel/bitkiler_kokleriyle_birbirine_sinyal_gonderen_6_de/05.jpg",
+   "kaynak": {
+    "ad": "Fagus sylvatica (iNaturalist)",
+    "yazar": "Erwin Gruber",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sayfa": "https://www.inaturalist.org/observations/198314097"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "DUGLAS GÖKNARI",
+   "latin": "Pseudotsuga menziesii",
+   "toksin": "Ana ağaç ağı",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#2e8b57",
+   "metin": "Ve bir: Duglas Göknarı. Ormanın merkezinde yüzlerce fidanı kökten yönetir.",
+   "gorsel": "cikti/_gorsel/bitkiler_kokleriyle_birbirine_sinyal_gonderen_6_de/06.jpg",
+   "kaynak": {
+    "ad": "Douglas Firs Mount Hood National Forest",
+    "yazar": "T. B. Thomas, U.S. Forest Service",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=200918"
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "ORMANIN SIRRI",
+  "buyuk": "HANGİSİ ŞAŞIRTTI?",
+  "metin": "Ağaçların bu gizli bağı hakkında sen ne düşünüyorsun?",
+  "model": "kristal",
+  "renk": "#27ae60",
+  "gorsel": "cikti/_gorsel/bitkiler_kokleriyle_birbirine_sinyal_gonderen_6_de/06.jpg",
+  "kolaj": [
+   "cikti/_gorsel/bitkiler_kokleriyle_birbirine_sinyal_gonderen_6_de/06.jpg",
+   "cikti/_gorsel/bitkiler_kokleriyle_birbirine_sinyal_gonderen_6_de/05.jpg",
+   "cikti/_gorsel/bitkiler_kokleriyle_birbirine_sinyal_gonderen_6_de/04.jpg",
+   "cikti/_gorsel/bitkiler_kokleriyle_birbirine_sinyal_gonderen_6_de/03.jpg"
+  ]
+ },
+ "aciklama": "Kökleriyle birbirine sinyal gönderen 6 dev orman ağacı! 🌲📡 Ağaçların gizli yer altı iletişim ağı hakkında ne düşünüyorsun? #bilgi #doğa #ağaçlar #orman #shorts"
+}
