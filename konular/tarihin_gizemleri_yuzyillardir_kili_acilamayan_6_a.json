@@ -1,0 +1,134 @@
+{
+ "baslik": "Sırrı Çözülemeyen 6 Mühürlü Antik Tablet",
+ "etiket": "Dönem",
+ "olcek": "Gizem Puanı",
+ "kanca": {
+  "ust": "TARİHİN GİZEMİ",
+  "buyuk": "6 KİL ZARF",
+  "metin": "Binlerce yıldır kırılmayan killi zarflarda ne saklanıyor?",
+  "model": "kristal",
+  "renk": "#d4af37",
+  "gorsel": "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_kili_acilamayan_6_a/06.jpg",
+  "kolaj": [
+   "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_kili_acilamayan_6_a/06.jpg",
+   "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_kili_acilamayan_6_a/05.jpg",
+   "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_kili_acilamayan_6_a/04.jpg",
+   "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_kili_acilamayan_6_a/03.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 6,
+   "ad": "KÜLTEPE ZARFI",
+   "latin": "Kaniş Mektubu",
+   "toksin": "M.Ö. 1900",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#c29b38",
+   "metin": "Altı, Kültepe zarfı. Kırılmamış kil kılıf, 4 bin yıllık ticari bir sır.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_kili_acilamayan_6_a/01.png",
+   "hareket": false,
+   "cizim": true
+  },
+  {
+   "sira": 5,
+   "ad": "URUK BULLASI",
+   "latin": "Mühürlü Kil Küre",
+   "toksin": "M.Ö. 3300",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#b8860b",
+   "metin": "Beş, Uruk bullası. Mühürlü kil kürenin içindeki jetonlar röntgenle görüldü.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_kili_acilamayan_6_a/02.png",
+   "hareket": false,
+   "cizim": true
+  },
+  {
+   "sira": 4,
+   "ad": "PROTO-ELAM TABLETİ",
+   "latin": "Susa Arşivi",
+   "toksin": "M.Ö. 3100",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#cd853f",
+   "metin": "Dört, Proto-Elam. Mühürlü kilin üzerindeki bu karmaşık yazı hâlâ çözülemedi. Her gün bir bilgi daha: abone ol!",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_kili_acilamayan_6_a/03.jpg",
+   "kaynak": {
+    "ad": "Proto-Elamite tablet",
+    "yazar": "VIGNERON",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=77687660"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "TARTARİA TABLETİ",
+   "latin": "Vinča Kültürü",
+   "toksin": "M.Ö. 5300",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#a0522d",
+   "metin": "Üç, Tartaria. Üzerindeki gizemli semboller yazının tarihini sorgulatıyor.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_kili_acilamayan_6_a/04.jpg",
+   "kaynak": {
+    "ad": "Tărtăria Amulet Tablet",
+    "yazar": "FlorinCB",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=27067595"
+   }
+  },
+  {
+   "sira": 2,
+   "ad": "PHAİSTOS DİSKİ",
+   "latin": "Girit Damgası",
+   "toksin": "M.Ö. 1700",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#8b4513",
+   "metin": "İki, Phaistos diski. Spiralle basılmış mühür sembolleri hâlâ anlaşılamadı.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_kili_acilamayan_6_a/05.jpg",
+   "kaynak": {
+    "ad": "Phaistos Disc — Side A",
+    "yazar": "Gleb Simonov",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=165326676"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "İNDUS MÜHÜRLERİ",
+   "latin": "Harappa Kil Mührü",
+   "toksin": "M.Ö. 2500",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#654321",
+   "metin": "Ve bir, İndus mührü. Kayıp bir medeniyetin şifresi yüzyıllardır kırılamadı.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_kili_acilamayan_6_a/06.jpg",
+   "kaynak": {
+    "ad": "Indus script recovered from Khirsara, Indus Valley Civilization",
+    "yazar": "Anil K. Pokharia, Rajesh Agnihotri , Shalini Sharm",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=78859679"
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "HANGİSİ DAHA",
+  "buyuk": "GİZEMLİ?",
+  "metin": "Sence bu antik mühürlerin ardında ne gizli? Yorumunu yaz.",
+  "model": "kristal",
+  "renk": "#ffd23f",
+  "gorsel": "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_kili_acilamayan_6_a/06.jpg",
+  "kolaj": [
+   "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_kili_acilamayan_6_a/06.jpg",
+   "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_kili_acilamayan_6_a/05.jpg",
+   "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_kili_acilamayan_6_a/04.jpg",
+   "cikti/_gorsel/tarihin_gizemleri_yuzyillardir_kili_acilamayan_6_a/03.jpg"
+  ]
+ },
+ "aciklama": "Yüzyıllardır kili açılamayan 6 antik mühürlü tablet 🏺📜 Sence içlerinde ne yazıyor? #tarih #arkeoloji #gizem #shorts"
+}

@@ -43,7 +43,7 @@
 # yapıldı: Hayvanlar: Yalnızca manyetik alanları takip ederek yuva bulan 6 deniz türü
 # yapıldı: Bitkiler: Dokunulduğunda yapraklarını saniyeler içinde kapatan 6 hassas tür
 # yapıldı: Bitkiler: Kökleriyle birbirine sinyal gönderen 6 dev orman ağacı
-Tarihin Gizemleri: Yüzyıllardır kili açılamayan 6 antik mühürlü tablet
+# yapıldı: Tarihin Gizemleri: Yüzyıllardır kili açılamayan 6 antik mühürlü tablet
 Tarihin Gizemleri: Sadece özel açıyla bakıldığında harita gösteren 6 tarihi parşömen
 Uzay: Kendi ekseni etrafında saatte binlerce kilometre hızla dönen 6 pulsars
 Uzay: Atmosferinde devasa buz bulutları barındıran 6 dış gezegen
