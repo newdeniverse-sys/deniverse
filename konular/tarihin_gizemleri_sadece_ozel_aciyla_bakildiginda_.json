@@ -1,0 +1,139 @@
+{
+ "baslik": "Gizli Açıyla Harita Gösteren 6 Tarihi Parşömen",
+ "etiket": "Keşif Yöntemi",
+ "olcek": "Gizem Derecesi",
+ "kanca": {
+  "ust": "GİZLİ PARŞÖMENLER",
+  "buyuk": "KAYIP HARİTALAR",
+  "metin": "Bu boş parşömende eğik ışıkla dev bir harita beliriyor!",
+  "model": "kristal",
+  "renk": "#d4af37",
+  "gorsel": "cikti/_gorsel/tarihin_gizemleri_sadece_ozel_aciyla_bakildiginda_/06.jpg",
+  "kolaj": [
+   "cikti/_gorsel/tarihin_gizemleri_sadece_ozel_aciyla_bakildiginda_/06.jpg",
+   "cikti/_gorsel/tarihin_gizemleri_sadece_ozel_aciyla_bakildiginda_/05.jpg",
+   "cikti/_gorsel/tarihin_gizemleri_sadece_ozel_aciyla_bakildiginda_/03.jpg",
+   "cikti/_gorsel/tarihin_gizemleri_sadece_ozel_aciyla_bakildiginda_/02.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 6,
+   "ad": "PİRİ REİS DERİSİ",
+   "latin": "Ceylan derisi parşömen",
+   "toksin": "Eğik Işık İzi",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#c29b38",
+   "metin": "Altı: Piri Reis. Parşömenin eğik ışığında gizli rota çizgileri parlar.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_sadece_ozel_aciyla_bakildiginda_/01.jpg",
+   "kaynak": {
+    "ad": "Piri reis world map 01",
+    "yazar": "Piri Reis",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=345064"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "GOUGH HARİTASI",
+   "latin": "Orta Çağ yol atlası",
+   "toksin": "Kızılötesi Açısı",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#a37c40",
+   "metin": "Beş: Gough Haritası. Özel açılı ışıkla silinmiş antik yollar ortaya çıkar.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_sadece_ozel_aciyla_bakildiginda_/02.jpg",
+   "kaynak": {
+    "ad": "Gough Kaart (hoge resolutie)",
+    "yazar": "Unknown author Unknown author",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=3499458"
+   }
+  },
+  {
+   "sira": 4,
+   "ad": "ARŞİMET PALİMPSESTİ",
+   "latin": "Geri dönüştürülmüş parşömen",
+   "toksin": "Çoklu Spektrum",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#8c6239",
+   "metin": "Dört: Arşimet Parşömeni. Kazınmış harita izleri ancak açılı ışıkta okunur. Bunun gibi bilgiler için abone ol!",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_sadece_ozel_aciyla_bakildiginda_/03.jpg",
+   "kaynak": {
+    "ad": "ArPalimTypPage",
+    "yazar": "The Walters Museum",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=5711744"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "DA VINCI ANAMORFİK",
+   "latin": "Perspektif eskizi",
+   "toksin": "Dar Bakış Açısı",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#b58d3d",
+   "metin": "Üç: Leonardo eskizi. Dar bir bakış açısıyla gizli ada haritasına dönüşür.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_sadece_ozel_aciyla_bakildiginda_/04.png",
+   "hareket": false,
+   "cizim": true
+  },
+  {
+   "sira": 2,
+   "ad": "VINLAND PARŞÖMENİ",
+   "latin": "Tartışmalı Kuzey haritası",
+   "toksin": "Yatay Yansıma",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#7a5c2e",
+   "metin": "İki: Vinland Parşömeni. Yüzeyine yatay vuran ışık gizli kıtayı gösterir.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_sadece_ozel_aciyla_bakildiginda_/05.jpg",
+   "kaynak": {
+    "ad": "Vinland Map HiRes",
+    "yazar": "Yale University Press",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=2698304"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "BORGIA DÜNYA HARİTASI",
+   "latin": "Kazıma deri levha",
+   "toksin": "Metalik Kırılma",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#e5c158",
+   "metin": "Ve bir: Borgia Haritası. Doğru açıda parlayan kazıma izleri rotayı çizer.",
+   "gorsel": "cikti/_gorsel/tarihin_gizemleri_sadece_ozel_aciyla_bakildiginda_/06.jpg",
+   "kaynak": {
+    "ad": "Mapa de Borgia XV",
+    "yazar": "Anonymous Unknown author",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=11083817"
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "TARİHİN",
+  "buyuk": "GİZEMİ",
+  "metin": "Sence bu gizli haritalardan hangisi en şaşırtıcı?",
+  "model": "kristal",
+  "renk": "#ffd23f",
+  "gorsel": "cikti/_gorsel/tarihin_gizemleri_sadece_ozel_aciyla_bakildiginda_/06.jpg",
+  "kolaj": [
+   "cikti/_gorsel/tarihin_gizemleri_sadece_ozel_aciyla_bakildiginda_/06.jpg",
+   "cikti/_gorsel/tarihin_gizemleri_sadece_ozel_aciyla_bakildiginda_/05.jpg",
+   "cikti/_gorsel/tarihin_gizemleri_sadece_ozel_aciyla_bakildiginda_/03.jpg",
+   "cikti/_gorsel/tarihin_gizemleri_sadece_ozel_aciyla_bakildiginda_/02.jpg"
+  ]
+ },
+ "aciklama": "Sadece özel bir açıyla bakıldığında harita gösteren 6 tarihi parşömen! 📜🗺️ Sence hangisi en şaşırtıcı? #tarih #gizem #harita #keşfet"
+}
