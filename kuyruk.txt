@@ -45,5 +45,5 @@
 # yapıldı: Bitkiler: Kökleriyle birbirine sinyal gönderen 6 dev orman ağacı
 # yapıldı: Tarihin Gizemleri: Yüzyıllardır kili açılamayan 6 antik mühürlü tablet
 # yapıldı: Tarihin Gizemleri: Sadece özel açıyla bakıldığında harita gösteren 6 tarihi parşömen
-Uzay: Kendi ekseni etrafında saatte binlerce kilometre hızla dönen 6 pulsars
+# yapıldı: Uzay: Kendi ekseni etrafında saatte binlerce kilometre hızla dönen 6 pulsars
 Uzay: Atmosferinde devasa buz bulutları barındıran 6 dış gezegen

@@ -1,0 +1,129 @@
+{
+ "baslik": "Evrenin En Hızlı Dönen 6 Pulsarı",
+ "etiket": "Dönüş Hızı",
+ "olcek": "Hız Skoru",
+ "kanca": {
+  "ust": "IŞIK HIZINDA",
+  "buyuk": "DÖNEN YILDIZLAR",
+  "metin": "Bir şehir kadar yıldız saniyede 700 kez dönebilir mi?",
+  "model": "kristal",
+  "renk": "#00d2ff",
+  "gorsel": "cikti/_gorsel/uzay_kendi_ekseni_etrafinda_saatte_binlerce_kilome/03.jpg",
+  "kolaj": [
+   "cikti/_gorsel/uzay_kendi_ekseni_etrafinda_saatte_binlerce_kilome/03.jpg",
+   "cikti/_gorsel/uzay_kendi_ekseni_etrafinda_saatte_binlerce_kilome/02.jpg",
+   "cikti/_gorsel/uzay_kendi_ekseni_etrafinda_saatte_binlerce_kilome/01.jpg",
+   "cikti/_gorsel/uzay_kendi_ekseni_etrafinda_saatte_binlerce_kilome/06.png"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 6,
+   "ad": "VELA PULSARI",
+   "latin": "PSR B0833-45",
+   "toksin": "11 devir/sn",
+   "tehlike": 5,
+   "model": "kristal",
+   "renk": "#3a86ff",
+   "metin": "Altı numara, Vela. Genç süpernova kalıntısı saniyede on bir kez döner.",
+   "gorsel": "cikti/_gorsel/uzay_kendi_ekseni_etrafinda_saatte_binlerce_kilome/01.jpg",
+   "kaynak": {
+    "ad": "Vela Pulsar jet",
+    "yazar": "NASA/CXC/PSU/G.Pavlov et al.",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=135898"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "YENGEÇ PULSARI",
+   "latin": "PSR B0531+21",
+   "toksin": "30 devir/sn",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#8338ec",
+   "metin": "Beş, Yengeç. Bir saniyede otuz tam tur atıp muazzam enerji yayar.",
+   "gorsel": "cikti/_gorsel/uzay_kendi_ekseni_etrafinda_saatte_binlerce_kilome/02.jpg",
+   "kaynak": {
+    "ad": "Chandra-crab",
+    "yazar": "Optical: NASA/HST/ASU/J. Hester et al. X-Ray: NASA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=238064"
+   }
+  },
+  {
+   "sira": 4,
+   "ad": "PSR J1311",
+   "latin": "PSR J1311-3430",
+   "toksin": "390 devir/sn",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#ff006e",
+   "metin": "Dört, J1311. Saniyede 390 kez dönerek eş yıldızını buharlaştırır. Her gün bir bilgi daha: abone ol!",
+   "gorsel": "cikti/_gorsel/uzay_kendi_ekseni_etrafinda_saatte_binlerce_kilome/03.jpg",
+   "kaynak": {
+    "ad": "PSR J1311-3430",
+    "yazar": "NASA/Goddard Media Studios",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=159303189"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "PSR B1937+21",
+   "latin": "Milisaniye Pulsarı",
+   "toksin": "642 devir/sn",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#fb5607",
+   "metin": "Üç, B1937. Tarihte keşfedilen ilk milisaniye pulsarı, tam 642 devir!",
+   "gorsel": "cikti/_gorsel/uzay_kendi_ekseni_etrafinda_saatte_binlerce_kilome/04.png",
+   "hareket": true,
+   "cizim": true
+  },
+  {
+   "sira": 2,
+   "ad": "KARA DUL PULSARI",
+   "latin": "PSR J0952-0607",
+   "toksin": "707 devir/sn",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#ffbe0b",
+   "metin": "İki, Kara Dul. Saniyede 707 turla galaksinin en ağır nötron yıldızı.",
+   "gorsel": "cikti/_gorsel/uzay_kendi_ekseni_etrafinda_saatte_binlerce_kilome/05.png",
+   "hareket": false,
+   "cizim": true
+  },
+  {
+   "sira": 1,
+   "ad": "PSR J1748",
+   "latin": "PSR J1748-2446ad",
+   "toksin": "716 devir/sn",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#06d6a0",
+   "metin": "Ve bir, J1748! Saniyede 716 devirle ekvatoru ışığın çeyrek hızında döner.",
+   "gorsel": "cikti/_gorsel/uzay_kendi_ekseni_etrafinda_saatte_binlerce_kilome/06.png",
+   "hareket": false,
+   "cizim": true
+  }
+ ],
+ "kapanis": {
+  "ust": "HANGİSİ",
+  "buyuk": "ŞAŞIRTTI?",
+  "metin": "Bu inanılmaz hızlardan hangisi seni en çok şaşırttı?",
+  "model": "kristal",
+  "renk": "#00f5d4",
+  "gorsel": "cikti/_gorsel/uzay_kendi_ekseni_etrafinda_saatte_binlerce_kilome/03.jpg",
+  "kolaj": [
+   "cikti/_gorsel/uzay_kendi_ekseni_etrafinda_saatte_binlerce_kilome/03.jpg",
+   "cikti/_gorsel/uzay_kendi_ekseni_etrafinda_saatte_binlerce_kilome/02.jpg",
+   "cikti/_gorsel/uzay_kendi_ekseni_etrafinda_saatte_binlerce_kilome/01.jpg",
+   "cikti/_gorsel/uzay_kendi_ekseni_etrafinda_saatte_binlerce_kilome/06.png"
+  ]
+ },
+ "aciklama": "Evrenin en hızlı dönen 6 pulsarı! 🌌 Saniyede yüzlerce tur atan bu devasa enerji kaynaklarından hangisi seni şaşırttı? #uzay #bilim #astronomi #shorts"
+}
