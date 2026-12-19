@@ -1,0 +1,129 @@
+{
+ "baslik": "Buz bulutları barındıran 6 dış gezegen",
+ "etiket": "Bulut Türü",
+ "olcek": "Buz Yoğunluğu",
+ "kanca": {
+  "ust": "DERİN UZAYDA",
+  "buyuk": "DONMUŞ DÜNYALAR",
+  "metin": "Gökyüzünden su buzu yağan devasa gezegenler var mı?",
+  "model": "kristal",
+  "renk": "#38bdf8",
+  "gorsel": "cikti/_gorsel/uzay_atmosferinde_devasa_buz_bulutlari_barindiran_/05.jpg",
+  "kolaj": [
+   "cikti/_gorsel/uzay_atmosferinde_devasa_buz_bulutlari_barindiran_/05.jpg",
+   "cikti/_gorsel/uzay_atmosferinde_devasa_buz_bulutlari_barindiran_/03.jpg",
+   "cikti/_gorsel/uzay_atmosferinde_devasa_buz_bulutlari_barindiran_/02.jpg",
+   "cikti/_gorsel/uzay_atmosferinde_devasa_buz_bulutlari_barindiran_/06.png"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 6,
+   "ad": "HAT-P-11 b",
+   "latin": "Kuğu Takımyıldızı",
+   "toksin": "Su buzu kristalleri",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#0284c7",
+   "metin": "Altı, HAT-P-11 b. Atmosferinde hidrojenle karışık su buzu kristalleri var.",
+   "gorsel": "cikti/_gorsel/uzay_atmosferinde_devasa_buz_bulutlari_barindiran_/01.png",
+   "hareket": false,
+   "cizim": true
+  },
+  {
+   "sira": 5,
+   "ad": "KEPLER-138 d",
+   "latin": "Çalgı Takımyıldızı",
+   "toksin": "Yoğun su buharı ve buz",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#0ea5e9",
+   "metin": "Beş, Kepler-138 d. Kütlesi su dolu, göğü kalın buz bulutlarıyla kaplı.",
+   "gorsel": "cikti/_gorsel/uzay_atmosferinde_devasa_buz_bulutlari_barindiran_/02.jpg",
+   "kaynak": {
+    "ad": "Artist's Impression of Kepler 138 Planetary System (2022-048)",
+    "yazar": "ILLUSTRATION: NASA, ESA, Leah Hustak (STScI)",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=131650564"
+   }
+  },
+  {
+   "sira": 4,
+   "ad": "GJ 436 b",
+   "latin": "Aslan Takımyıldızı",
+   "toksin": "Sıcak buz örtüsü",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#38bdf8",
+   "metin": "Dört, GJ 436 b. Muazzam basınçla oluşan kavurucu buz bulutlarına sahip. Her gün yeni bir bilgi için abone ol!",
+   "gorsel": "cikti/_gorsel/uzay_atmosferinde_devasa_buz_bulutlari_barindiran_/03.jpg",
+   "kaynak": {
+    "ad": "Gliese-436-b",
+    "yazar": "NASA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=2176962"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "GJ 1214 b",
+   "latin": "Yılancı Takımyıldızı",
+   "toksin": "Aerosol ve buz bulutu",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#67e8f9",
+   "metin": "Üç, GJ 1214 b. Gezegenin parlak örtüsü devasa buz bulutlarından oluşuyor.",
+   "gorsel": "cikti/_gorsel/uzay_atmosferinde_devasa_buz_bulutlari_barindiran_/04.png",
+   "hareket": false,
+   "cizim": true
+  },
+  {
+   "sira": 2,
+   "ad": "K2-18 b",
+   "latin": "Aslan Takımyıldızı",
+   "toksin": "Metan ve buz kristalleri",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#a5f3fc",
+   "metin": "İki, K2-18 b. Okyanus dünyasının göğü donmuş buz kristalleriyle kaplı.",
+   "gorsel": "cikti/_gorsel/uzay_atmosferinde_devasa_buz_bulutlari_barindiran_/05.jpg",
+   "kaynak": {
+    "ad": "Exoplanet K2-18 b (Illustration)",
+    "yazar": "Illustration: NASA, ESA, CSA, Joseph Olmsted (STSc",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=137418814"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "HD 106906 b",
+   "latin": "Güneyhaçı Takımyıldızı",
+   "toksin": "Derin uzay buzu",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#e0f2fe",
+   "metin": "Ve bir, HD 106906 b. Sonsuz karanlıkta, dondurucu buz bulutlarıyla kaplı.",
+   "gorsel": "cikti/_gorsel/uzay_atmosferinde_devasa_buz_bulutlari_barindiran_/06.png",
+   "hareket": false,
+   "cizim": true
+  }
+ ],
+ "kapanis": {
+  "ust": "HANGİSİ DAHA",
+  "buyuk": "ŞAŞIRTICI?",
+  "metin": "Bu dondurucu gezegenlerden hangisi seni en çok şaşırttı?",
+  "model": "kristal",
+  "renk": "#38bdf8",
+  "gorsel": "cikti/_gorsel/uzay_atmosferinde_devasa_buz_bulutlari_barindiran_/05.jpg",
+  "kolaj": [
+   "cikti/_gorsel/uzay_atmosferinde_devasa_buz_bulutlari_barindiran_/05.jpg",
+   "cikti/_gorsel/uzay_atmosferinde_devasa_buz_bulutlari_barindiran_/03.jpg",
+   "cikti/_gorsel/uzay_atmosferinde_devasa_buz_bulutlari_barindiran_/02.jpg",
+   "cikti/_gorsel/uzay_atmosferinde_devasa_buz_bulutlari_barindiran_/06.png"
+  ]
+ },
+ "aciklama": "Atmosferinde devasa buz bulutları barındıran 6 dış gezegen 🪐❄️ Hangisi seni daha çok şaşırttı? #uzay #astronomi #bilim #gezegenler #shorts"
+}
