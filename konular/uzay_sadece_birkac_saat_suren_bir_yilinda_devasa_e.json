@@ -1,0 +1,82 @@
+{
+ "baslik": "Yılı Saatler Süren 6 Çılgın Ötegezegen",
+ "etiket": "Ekstrem Özellik",
+ "olcek": "Ekstrem Puanı",
+ "kanca": {
+  "ust": "GÖKTE ELMAS YAĞAN",
+  "buyuk": "6 ÇILGIN GEZEGEN",
+  "metin": "Bir yılı sadece iki saat süren bir gezegen hayal edin!",
+  "model": "kristal",
+  "renk": "#4facfe"
+ },
+ "sahneler": [
+  {
+   "sira": 6,
+   "ad": "KEPLER-78B",
+   "latin": "Lav Dünyası",
+   "toksin": "8,5 Saatlik Yıl",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#ff5722",
+   "metin": "Altı, Kepler-78b. Burada bir yıl 8,5 saat ve yüzeyi lav denizi."
+  },
+  {
+   "sira": 5,
+   "ad": "WASP-76B",
+   "latin": "Metalik Atmosfer",
+   "toksin": "Erimiş Demir",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#ff3838",
+   "metin": "Beş, WASP-76b. Buharlaşan demir, geceleri sıvı metal olarak yağar."
+  },
+  {
+   "sira": 4,
+   "ad": "K2-141B",
+   "latin": "Kaya Fırtınaları",
+   "toksin": "6,7 Saatlik Yıl",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#e67e22",
+   "metin": "Dört, K2-141b. Yılı yedi saat bile sürmez; gökten erimiş taşlar yağar. Bunun gibi bilgiler için abone ol!"
+  },
+  {
+   "sira": 3,
+   "ad": "HAT-P-7B",
+   "latin": "Mücevher Bulutları",
+   "toksin": "Safir Fırtınası",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#3498db",
+   "metin": "Üç, HAT-P-7b. Gökyüzündeki bulutlar yakut ve safir minerallerinden oluşur."
+  },
+  {
+   "sira": 2,
+   "ad": "55 CANCRI E",
+   "latin": "Karbon Gezegeni",
+   "toksin": "18 Saatlik Yıl",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#00d2d3",
+   "metin": "İki, 55 Cancri e. Yılı 18 saattir ve yüksek basınçla elmasla kaplanmıştır."
+  },
+  {
+   "sira": 1,
+   "ad": "PSR J1719-1438 B",
+   "latin": "Kristal Çekirdek",
+   "toksin": "2,2 Saatlik Yıl",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#54a0ff",
+   "metin": "Bir, J1719-1438 b. Yılı 2 saat sürer ve neredeyse tamamen katı elmastır."
+  }
+ ],
+ "kapanis": {
+  "ust": "HANGİSİ DAHA",
+  "buyuk": "ŞAŞIRTICI?",
+  "metin": "Bu gezegenlerden en çok hangisi seni şaşırttı?",
+  "model": "kristal",
+  "renk": "#00f2fe"
+ },
+ "aciklama": "Yılı sadece birkaç saat süren ve elmas yağmurları kopan 6 çılgın ötegezegen! 🌌💎 Hangisi daha ilginç? #uzay #bilim #ötegezegen #keşfet"
+}

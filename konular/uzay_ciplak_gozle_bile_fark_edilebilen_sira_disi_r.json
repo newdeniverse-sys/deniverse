@@ -1,0 +1,144 @@
+{
+ "baslik": "Çıplak Gözle Görülebilen 6 Dev Nebula",
+ "etiket": "Uzaklık",
+ "olcek": "Görkem Puanı",
+ "kanca": {
+  "ust": "GÖKYÜZÜNDEKİ DEVLER",
+  "buyuk": "6 NEBULA",
+  "metin": "Gökyüzüne bakıp devasa bir gaz bulutu görebilir misin?",
+  "model": "kristal",
+  "renk": "#7042f4",
+  "gorsel": "cikti/_gorsel/uzay_ciplak_gozle_bile_fark_edilebilen_sira_disi_r/06.jpg",
+  "kolaj": [
+   "cikti/_gorsel/uzay_ciplak_gozle_bile_fark_edilebilen_sira_disi_r/06.jpg",
+   "cikti/_gorsel/uzay_ciplak_gozle_bile_fark_edilebilen_sira_disi_r/05.jpg",
+   "cikti/_gorsel/uzay_ciplak_gozle_bile_fark_edilebilen_sira_disi_r/04.jpg",
+   "cikti/_gorsel/uzay_ciplak_gozle_bile_fark_edilebilen_sira_disi_r/03.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 6,
+   "ad": "KARTAL NEBULASI",
+   "latin": "Messier 16",
+   "toksin": "7.000 Işık Yılı",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#e056fd",
+   "metin": "Altı, Kartal Nebulası. Yaratılış Sütunları'na ev sahipliği yapar.",
+   "gorsel": "cikti/_gorsel/uzay_ciplak_gozle_bile_fark_edilebilen_sira_disi_r/01.jpg",
+   "kaynak": {
+    "ad": "Eagle Nebula from ESO",
+    "yazar": "ESO",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=7338740"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "OMEGA NEBULASI",
+   "latin": "Messier 17",
+   "toksin": "5.500 Işık Yılı",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#ff5252",
+   "metin": "Beş, Omega Nebulası. Sıcak hidrojen gazıyla kızıl parıldar.",
+   "gorsel": "cikti/_gorsel/uzay_ciplak_gozle_bile_fark_edilebilen_sira_disi_r/02.jpg",
+   "kaynak": {
+    "ad": "VST image of the spectacular star-forming region Messier 17 (Omega Nebula)",
+    "yazar": "ESO/INAF-VST/OmegaCAM. Acknowledgement: OmegaCen/A",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=26367295"
+   }
+  },
+  {
+   "sira": 4,
+   "ad": "LAGÜN NEBULASI",
+   "latin": "Messier 8",
+   "toksin": "4.100 Işık Yılı",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#ff793f",
+   "metin": "Dört, Lagün Nebulası. Samanyolu merkezinde pembe bir devdir. Her gün bir bilgi daha: abone ol!",
+   "gorsel": "cikti/_gorsel/uzay_ciplak_gozle_bile_fark_edilebilen_sira_disi_r/03.jpg",
+   "kaynak": {
+    "ad": "VST images the Lagoon Nebula",
+    "yazar": "ESO/VPHAS+ team",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=30759954"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "TARANTULA NEBULASI",
+   "latin": "NGC 2070",
+   "toksin": "160.000 Işık Yılı",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#33d9b2",
+   "metin": "Üç, Tarantula. Samanyolu dışından bile gözle seçilebilen tek nebula.",
+   "gorsel": "cikti/_gorsel/uzay_ciplak_gozle_bile_fark_edilebilen_sira_disi_r/04.jpg",
+   "kaynak": {
+    "ad": "Tarantula Nebula by JWST",
+    "yazar": "NASA, ESA, CSA, STScI, Webb ERO Production Team",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=122725725"
+   }
+  },
+  {
+   "sira": 2,
+   "ad": "KARİNA NEBULASI",
+   "latin": "NGC 3372",
+   "toksin": "7.500 Işık Yılı",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#34ace0",
+   "metin": "İki, Karina. Orion'dan dört kat büyük ve çok daha parlaktır.",
+   "gorsel": "cikti/_gorsel/uzay_ciplak_gozle_bile_fark_edilebilen_sira_disi_r/05.jpg",
+   "kaynak": {
+    "ad": "The spectacular star-forming Carina Nebula imaged by the VLT Survey Telescope",
+    "yazar": "ESO",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=23045519"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "ORİON NEBULASI",
+   "latin": "Messier 42",
+   "toksin": "1.344 Işık Yılı",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#706fd3",
+   "metin": "Ve bir numara, Orion. Avcı'nın kılıcında parlayan kozmik bir beşik.",
+   "gorsel": "cikti/_gorsel/uzay_ciplak_gozle_bile_fark_edilebilen_sira_disi_r/06.jpg",
+   "kaynak": {
+    "ad": "Orion Nebula - Hubble 2006 mosaic 18000",
+    "yazar": "NASA, ESA, M. Robberto (Space Telescope Science In",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=1164360"
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "EN ÇOK",
+  "buyuk": "HANGİSİ?",
+  "metin": "Bu devlerden en çok hangisi seni büyüledi?",
+  "model": "kristal",
+  "renk": "#ffb142",
+  "gorsel": "cikti/_gorsel/uzay_ciplak_gozle_bile_fark_edilebilen_sira_disi_r/06.jpg",
+  "kolaj": [
+   "cikti/_gorsel/uzay_ciplak_gozle_bile_fark_edilebilen_sira_disi_r/06.jpg",
+   "cikti/_gorsel/uzay_ciplak_gozle_bile_fark_edilebilen_sira_disi_r/05.jpg",
+   "cikti/_gorsel/uzay_ciplak_gozle_bile_fark_edilebilen_sira_disi_r/04.jpg",
+   "cikti/_gorsel/uzay_ciplak_gozle_bile_fark_edilebilen_sira_disi_r/03.jpg"
+  ]
+ },
+ "aciklama": "Çıplak gözle bile fark edilebilen 6 dev nebula! 🌌✨ Bu kozmik güzelliklerden hangisi seni daha çok şaşırttı? #uzay #nebula #astronomi #bilim #shorts"
+}
