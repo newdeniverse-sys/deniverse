@@ -47,3 +47,12 @@
 # yapıldı: Tarihin Gizemleri: Sadece özel açıyla bakıldığında harita gösteren 6 tarihi parşömen
 # yapıldı: Uzay: Kendi ekseni etrafında saatte binlerce kilometre hızla dönen 6 pulsars
 # yapıldı: Uzay: Atmosferinde devasa buz bulutları barındıran 6 dış gezegen
+# atlandı (görsel yok): İcatlar ve Teknoloji: Pil gerektirmeden sadece vücut ısısıyla çalışan 6 giyilebilir teknoloji
+# yapıldı: İcatlar ve Teknoloji: Antik Mısır'da kullanılan ve bugünkü modern dişli sistemine sahip 6 mekanik alet
+Uzay: Sadece birkaç saat süren bir yılında devasa elmas fırtınaları kopan 6 ötegezegen
+Uzay: Çıplak gözle bile fark edilebilen sıra dışı renklere sahip 6 dev nebulalar
+Arkeoloji: Günümüzün betonundan bile daha sağlam olan antik Roma yapımı 6 su sarnıcı
+Arkeoloji: Yüzyıllardır su altında kalmasına rağmen çürümeden korunan 6 ahşap batık kalıntısı
+Derin Deniz: Güneş görmeyen karanlıkta kendi avını neon ışıklarla cezbeden 6 dip balığı
+Derin Deniz: Mariana Çukuru'nun devasa basıncına meydan okuyan 6 esnek kabuklu organizma
+Tarihin Gizemleri: Üzerindeki semboller hala çözülememiş 6 kilden yapılmış antik mühürlü tablet

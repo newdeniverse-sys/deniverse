@@ -1,0 +1,82 @@
+{
+ "baslik": "Vücut Isısıyla Çalışan 6 Teknoloji",
+ "etiket": "Güç Kaynağı",
+ "olcek": "Yenilikçilik Puanı",
+ "kanca": {
+  "ust": "PİL GEREKMEYEN",
+  "buyuk": "VÜCUT ENERJİSİ",
+  "metin": "Vücudun her an küçük bir santral gibi elektrik üretiyor!",
+  "model": "kristal",
+  "renk": "#ff9f1c"
+ },
+ "sahneler": [
+  {
+   "sira": 6,
+   "ad": "TERMAL AKILLI YÜZÜK",
+   "latin": "Termoelektrik jeneratör",
+   "toksin": "Seebeck çipi",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#e71d36",
+   "metin": "Altı, termal yüzük. Parmağın yaydığı ısıyla mini sensörleri çalıştırır."
+  },
+  {
+   "sira": 5,
+   "ad": "POWERWATCH SAAT",
+   "latin": "Matrix PowerWatch",
+   "toksin": "Termoelektrik modül",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#ff5c9d",
+   "metin": "Beş, PowerWatch. Şarj kablosu yok; bilek ısıyla çalışan ilk akıllı saat."
+  },
+  {
+   "sira": 4,
+   "ad": "LUMEN EL FENERİ",
+   "latin": "Lumen fener",
+   "toksin": "Peltier jeneratör",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#ffd166",
+   "metin": "Dört, Lumen. Tek bir parmak dokunuşuyla LED ışığı yakacak elektrik üretir. Her gün yeni bir bilgi için abone ol!"
+  },
+  {
+   "sira": 3,
+   "ad": "ESNEK DERİ YAMASI",
+   "latin": "E-skin TEG yama",
+   "toksin": "Biyouyumlu TEG",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#06d6a0",
+   "metin": "Üç, deri yaması. Vücut ısısını emerek nabız ve şekeri pilsiz takip eder."
+  },
+  {
+   "sira": 2,
+   "ad": "AKILLI TERMAL KUMAŞ",
+   "latin": "Termoelektrik dokuma",
+   "toksin": "İletken polimer",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#118ab2",
+   "metin": "İki, termal kumaş. Giyilen tişört, vücut sıcaklığını elektriğe dönüştürür."
+  },
+  {
+   "sira": 1,
+   "ad": "PİLSİZ İŞİTME CİHAZI",
+   "latin": "Kulak içi biyo-sensör",
+   "toksin": "Mikro termal çip",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#073b4c",
+   "metin": "Ve bir numara! Kulak kanalındaki ısıyla çalışan pilsiz işitme cihazları."
+  }
+ ],
+ "kapanis": {
+  "ust": "PİLSİZ",
+  "buyuk": "GELECEK",
+  "metin": "Sence piller tarihe karışacak mı? Yorumunu yaz!",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "aciklama": "Pil gerektirmeden sadece vücut ısısıyla çalışan 6 teknoloji! ⚡ Sence gelecekte şarj sorunu biter mi? #teknoloji #bilim #icatlar #shorts"
+}

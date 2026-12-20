@@ -1,0 +1,129 @@
+{
+ "baslik": "Antik Mısır'ın 6 İnanılmaz Dişli Makinesi",
+ "etiket": "Mekanizma Türü",
+ "olcek": "Karmaşıklık Skoru",
+ "kanca": {
+  "ust": "ANTİK ÇAĞIN",
+  "buyuk": "6 DİŞLİ MAKİNESİ",
+  "metin": "Modern dişli çarklar aslında Antik Mısır'da mı doğdu?",
+  "model": "kristal",
+  "renk": "#d97706",
+  "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_antik_misir_da_kullanilan_ve/06.jpg",
+  "kolaj": [
+   "cikti/_gorsel/i_catlar_ve_teknoloji_antik_misir_da_kullanilan_ve/06.jpg",
+   "cikti/_gorsel/i_catlar_ve_teknoloji_antik_misir_da_kullanilan_ve/05.jpg",
+   "cikti/_gorsel/i_catlar_ve_teknoloji_antik_misir_da_kullanilan_ve/01.jpg",
+   "cikti/_gorsel/i_catlar_ve_teknoloji_antik_misir_da_kullanilan_ve/04.png"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 6,
+   "ad": "SAKİA SU ÇARKI",
+   "latin": "Rota aquaria",
+   "toksin": "Açısal Dişli",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#eab308",
+   "metin": "Altı, Sakia. Dik açılı dişlilerle Nil suyunu tarlalara taşıdı.",
+   "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_antik_misir_da_kullanilan_ve/01.jpg",
+   "kaynak": {
+    "ad": "Peinture d’une saqia, Tombe de la nécropole ouest d’Alexandrie (entre IIe siècle av. J.-C. et IIIe siècle ap. J.-C.))",
+    "yazar": "bilinmiyor",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=201406568"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "DİŞLİ SU SAATİ",
+   "latin": "Horologium",
+   "toksin": "Kremayer Dişli",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#3b82f6",
+   "metin": "Beş, dişli su saati. Kremayer çarklar zamanı kusursuz gösterdi.",
+   "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_antik_misir_da_kullanilan_ve/02.png",
+   "hareket": true,
+   "cizim": true
+  },
+  {
+   "sira": 4,
+   "ad": "ANTİK ODOMETRE",
+   "latin": "Hodometron",
+   "toksin": "Sonsuz Vida Dişlisi",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#10b981",
+   "metin": "Dört, antik takometre. Sonsuz dişliler alınan yolu hatasız ölçtü. Her gün yeni bir bilgi için abone ol!",
+   "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_antik_misir_da_kullanilan_ve/03.png",
+   "hareket": true,
+   "cizim": true
+  },
+  {
+   "sira": 3,
+   "ad": "BAROULKOS VİNCİ",
+   "latin": "Baroulkos",
+   "toksin": "Çoklu Dişli Treni",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#8b5cf6",
+   "metin": "Üç, dişli vinç. İç içe geçen çarklar dev taş blokları kaldırdı.",
+   "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_antik_misir_da_kullanilan_ve/04.png",
+   "hareket": false,
+   "cizim": true
+  },
+  {
+   "sira": 2,
+   "ad": "OTOMATİK KAPI",
+   "latin": "Aetoma",
+   "toksin": "Ağırlıklı Dişli",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#f97316",
+   "metin": "İki, tapınak kapısı. Gizli dişli düzenek ateş yanınca kapıyı açtı.",
+   "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_antik_misir_da_kullanilan_ve/05.jpg",
+   "kaynak": {
+    "ad": "Heron's automated temple doors, Kotsanas Museum of Ancient Greek Technology",
+    "yazar": "Aga39memnon",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=160462253"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "KTESİBİOS POMPASI",
+   "latin": "Ctesibica machina",
+   "toksin": "Çift Pistonlu Dişli",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#ef4444",
+   "metin": "Ve bir, antik pompa. Dişli kollu pistonlar basınçlı su fışkırttı.",
+   "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_antik_misir_da_kullanilan_ve/06.jpg",
+   "kaynak": {
+    "ad": "Πυροσβεστική αντλία Κτησιβίου και Ήρωνος, Μουσείο Αρχαίας Ελληνικής Τεχνολογίας Κώστα Κοτσανά",
+    "yazar": "Aga39memnon",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=159678337"
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "HANGİSİ",
+  "buyuk": "ŞAŞIRTTI?",
+  "metin": "Bu antik icatlardan en çok hangisi seni şaşırttı?",
+  "model": "kristal",
+  "renk": "#f59e0b",
+  "gorsel": "cikti/_gorsel/i_catlar_ve_teknoloji_antik_misir_da_kullanilan_ve/06.jpg",
+  "kolaj": [
+   "cikti/_gorsel/i_catlar_ve_teknoloji_antik_misir_da_kullanilan_ve/06.jpg",
+   "cikti/_gorsel/i_catlar_ve_teknoloji_antik_misir_da_kullanilan_ve/05.jpg",
+   "cikti/_gorsel/i_catlar_ve_teknoloji_antik_misir_da_kullanilan_ve/01.jpg",
+   "cikti/_gorsel/i_catlar_ve_teknoloji_antik_misir_da_kullanilan_ve/04.png"
+  ]
+ },
+ "aciklama": "Antik Mısır'da kullanılan ve bugünkü modern dişli sistemine sahip 6 mekanik alet ⚙️🏛️ Hangisi seni daha çok şaşırttı? #tarih #teknoloji #bilgi #shorts"
+}
