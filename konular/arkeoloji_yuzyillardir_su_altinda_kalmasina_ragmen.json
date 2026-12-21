@@ -1,0 +1,82 @@
+{
+ "baslik": "Su Altında Çürümeyen 6 Ahşap Batık",
+ "etiket": "Korunma Nedeni",
+ "olcek": "Korunma Derecesi",
+ "kanca": {
+  "ust": "OKYANUSUN DİBİNDE",
+  "buyuk": "NASIL ÇÜRÜMEDİ?",
+  "metin": "Ahşap bir gemi asırlarca suda çürümeden nasıl kalabilir?",
+  "model": "kristal",
+  "renk": "#00d2ff"
+ },
+ "sahneler": [
+  {
+   "sira": 6,
+   "ad": "ULUBURUN",
+   "latin": "Geç Tunç Çağı Batığı",
+   "toksin": "Kum ve kireç tabakası",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#ff5c9d",
+   "metin": "Altı, Uluburun. 3300 yıllık geminin sedir ağacı tabanı çürümeden korundu."
+  },
+  {
+   "sira": 5,
+   "ad": "YENİKAPI BATIKLARI",
+   "latin": "Theodosius Limanı",
+   "toksin": "Oksijensiz balçık",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#c86bff",
+   "metin": "Beş, Yenikapı. Liman balçığına gömülen Bizans kadırgaları günümüze ulaştı."
+  },
+  {
+   "sira": 4,
+   "ad": "MARY ROSE",
+   "latin": "Tudor Donanması",
+   "toksin": "Dip silt çamuru",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#8f6bff",
+   "metin": "Dört, Mary Rose. 1545'te batan devasa Tudor gemisini dip çamuru sakladı. Her gün bir bilgi daha: abone ol!"
+  },
+  {
+   "sira": 3,
+   "ad": "KARADENİZ ANTİK BATIĞI",
+   "latin": "Antik Yunan Gemisi",
+   "toksin": "Oksijensiz dip suları",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#4f7dff",
+   "metin": "Üç, Karadeniz batığı. 2400 yıllık Yunan gemisi oksijensiz dipte bozulmadı."
+  },
+  {
+   "sira": 2,
+   "ad": "VASA",
+   "latin": "İsveç Kraliyet Gemisi",
+   "toksin": "Teredosuz soğuk su",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#2fd68a",
+   "metin": "İki, Vasa. Baltık'ın az tuzlu suyu, 1628'den kalan ahşap oymaları korudu."
+  },
+  {
+   "sira": 1,
+   "ad": "ENDURANCE",
+   "latin": "Shackleton Keşif Gemisi",
+   "toksin": "Kutup donduruculuğu",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#00d2ff",
+   "metin": "Bir, Endurance. Antarktika'nın buzlu suyunda dün batmış gibi duruyor."
+  }
+ ],
+ "kapanis": {
+  "ust": "EN ÇOK",
+  "buyuk": "HANGİSİ?",
+  "metin": "Bu mucizevi batıklardan hangisi seni daha çok şaşırttı?",
+  "model": "kristal",
+  "renk": "#ffd23f"
+ },
+ "aciklama": "Su altında yüzyıllarca çürümeden kalan 6 ahşap batık! ⚓🌊 #arkeoloji #tarih #gemi #bilgi #shorts"
+}

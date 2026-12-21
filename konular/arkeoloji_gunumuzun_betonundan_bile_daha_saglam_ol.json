@@ -1,0 +1,82 @@
+{
+ "baslik": "Modern Betona Meydan Okuyan 6 Antik Roma Sarnıcı",
+ "etiket": "Harç Teknolojisi",
+ "olcek": "Dayanıklılık Puanı",
+ "kanca": {
+  "ust": "MODERN BETONDAN GÜÇLÜ",
+  "buyuk": "ROMA MUCİZESİ",
+  "metin": "İki bin yıllık Roma betonu neden bugün hâlâ çatlamıyor?",
+  "model": "kristal",
+  "renk": "#38bdf8"
+ },
+ "sahneler": [
+  {
+   "sira": 6,
+   "ad": "PISCINA MIRABILIS",
+   "latin": "Bacoli, İtalya",
+   "toksin": "Puzolanik Harç",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#0ea5e9",
+   "metin": "Altı: Piscina Mirabilis. Donanma için oyulan dev havuz suyla sertleşti."
+  },
+  {
+   "sira": 5,
+   "ad": "SETTE SALE",
+   "latin": "Roma, İtalya",
+   "toksin": "Opus Signinum",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#0284c7",
+   "metin": "Beş: Sette Sale. Trajan Hamamları'nı besleyen yapı asırlara direndi."
+  },
+  {
+   "sira": 4,
+   "ad": "FERMO SARNICI",
+   "latin": "Fermo, İtalya",
+   "toksin": "Kireçtaşı Harcı",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#2563eb",
+   "metin": "Dört: Fermo Sarnıçları. Otuz odalı devasa yeraltı labirenti hâlâ sağlam. Her gün bir bilgi daha: abone ol!"
+  },
+  {
+   "sira": 3,
+   "ad": "ALBANO CISTERNONE",
+   "latin": "Albano, İtalya",
+   "toksin": "Volkanik Kül",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#1d4ed8",
+   "metin": "Üç: Albano Sarnıcı. Lejyonlar için yapıldı, bugün bile su tutabiliyor."
+  },
+  {
+   "sira": 2,
+   "ad": "LA MALGA",
+   "latin": "Kartaca, Tunus",
+   "toksin": "Su Geçirmez Sıva",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#0d9488",
+   "metin": "İki: La Malga. Kartaca'yı besleyen tonozlar binlerce yıldır ayakta."
+  },
+  {
+   "sira": 1,
+   "ad": "YEREBATAN SARNICI",
+   "latin": "İstanbul, Türkiye",
+   "toksin": "Kendi Kendini Onaran Harç",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#059669",
+   "metin": "Ve bir: Yerebatan. Roma harcı suyla temas ettikçe daha da güçlendi."
+  }
+ ],
+ "kapanis": {
+  "ust": "HANGİSİ",
+  "buyuk": "ŞAŞIRTTI?",
+  "metin": "Bu yapılardan hangisini canlı görmek isterdin?",
+  "model": "kristal",
+  "renk": "#f59e0b"
+ },
+ "aciklama": "Modern betondan bile sağlam kalan 6 antik Roma sarnıcı! 🏛️💧 Hangisi seni daha çok şaşırttı? #arkeoloji #tarih #roma #mühendislik #shorts"
+}

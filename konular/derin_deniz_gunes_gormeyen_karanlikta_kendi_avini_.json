@@ -1,0 +1,139 @@
+{
+ "baslik": "Karanlıkta Neon Işıklarla Avlanan 6 Dip Balığı",
+ "etiket": "Işık Organı",
+ "olcek": "Avcılık Etkisi",
+ "kanca": {
+  "ust": "DERİN DENİZİN",
+  "buyuk": "ÖLÜMCÜL IŞIKLARI",
+  "metin": "Zifiri karanlıkta gördüğün parlak ışık ölümcül bir tuzak!",
+  "model": "kristal",
+  "renk": "#00f0ff",
+  "gorsel": "cikti/_gorsel/derin_deniz_gunes_gormeyen_karanlikta_kendi_avini_/05.jpg",
+  "kolaj": [
+   "cikti/_gorsel/derin_deniz_gunes_gormeyen_karanlikta_kendi_avini_/05.jpg",
+   "cikti/_gorsel/derin_deniz_gunes_gormeyen_karanlikta_kendi_avini_/04.jpg",
+   "cikti/_gorsel/derin_deniz_gunes_gormeyen_karanlikta_kendi_avini_/03.jpg",
+   "cikti/_gorsel/derin_deniz_gunes_gormeyen_karanlikta_kendi_avini_/02.jpg"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 6,
+   "ad": "FENER BALIĞI",
+   "latin": "Melanocetus johnsonii",
+   "toksin": "Bakteriyel esca",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#00d2ff",
+   "metin": "Altı, fener balığı. Başındaki parlayan oltayla avını ağzına çeker.",
+   "gorsel": "cikti/_gorsel/derin_deniz_gunes_gormeyen_karanlikta_kendi_avini_/01.jpg",
+   "kaynak": {
+    "ad": "Melanocetus johnsoni",
+    "yazar": "D. ROSS ROBERTSON, ARTURO ANGULO, CAROLE C. BALDWI",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=162867767"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "ENGEREK BALIĞI",
+   "latin": "Chauliodus sloani",
+   "toksin": "Sırt yüzgeci fotoforu",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#3a86ff",
+   "metin": "Beş, engerek balığı. Sırtındaki ışıklı antenle kurbanını büyüler.",
+   "gorsel": "cikti/_gorsel/derin_deniz_gunes_gormeyen_karanlikta_kendi_avini_/02.jpg",
+   "kaynak": {
+    "ad": "Chauliodus sloani (iNaturalist)",
+    "yazar": "Julien Savoie",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sayfa": "https://www.inaturalist.org/observations/298508879"
+   }
+  },
+  {
+   "sira": 4,
+   "ad": "EJDERHA BALIĞI",
+   "latin": "Idiacanthus atlanticus",
+   "toksin": "Çene altı bıyığı",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#8338ec",
+   "metin": "Dört, ejderha balığı. Çenesinden sarkan neon bıyığıyla pusu kurar. Daha fazlası için abone olmayı unutma!",
+   "gorsel": "cikti/_gorsel/derin_deniz_gunes_gormeyen_karanlikta_kendi_avini_/03.jpg",
+   "kaynak": {
+    "ad": "Melanostomias bartonbeani",
+    "yazar": "Naturalis Biodiversity Center",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/?curid=129714671"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "PELİKAN YILANBALIĞI",
+   "latin": "Eurypharynx pelecanoides",
+   "toksin": "Kuyruk ucu organı",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#ff006e",
+   "metin": "Üç, pelikan balığı. Kuyruk ucundaki pembe ışıkla avları dev ağzına çeker.",
+   "gorsel": "cikti/_gorsel/derin_deniz_gunes_gormeyen_karanlikta_kendi_avini_/04.jpg",
+   "kaynak": {
+    "ad": "Eurypharynx pelecanoides",
+    "yazar": "bilinmiyor",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=634435"
+   }
+  },
+  {
+   "sira": 2,
+   "ad": "BALTA BALIĞI",
+   "latin": "Argyropelecus gigas",
+   "toksin": "Gövde fotoforları",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#06d6a0",
+   "metin": "İki, balta balığı. Gövdesindeki ışıklarla hem gizlenir hem av çeker.",
+   "gorsel": "cikti/_gorsel/derin_deniz_gunes_gormeyen_karanlikta_kendi_avini_/05.jpg",
+   "kaynak": {
+    "ad": "Argyropelecus gigas",
+    "yazar": "NOAA's Fisheries Collection",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=22588666"
+   }
+  },
+  {
+   "sira": 1,
+   "ad": "KIRMIZI FENERÇENE",
+   "latin": "Malacosteus niger",
+   "toksin": "Kırmızı fotofor",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#ff3838",
+   "metin": "Ve bir: Fenerçene. Derin denizde kimsenin göremediği kırmızı ışığı saçar.",
+   "gorsel": "cikti/_gorsel/derin_deniz_gunes_gormeyen_karanlikta_kendi_avini_/06.png",
+   "hareket": true,
+   "cizim": true
+  }
+ ],
+ "kapanis": {
+  "ust": "DERİN DENİZ",
+  "buyuk": "HANGİSİ?",
+  "metin": "Bu neon avcılardan en çok hangisi seni şaşırttı?",
+  "model": "kristal",
+  "renk": "#00f0ff",
+  "gorsel": "cikti/_gorsel/derin_deniz_gunes_gormeyen_karanlikta_kendi_avini_/05.jpg",
+  "kolaj": [
+   "cikti/_gorsel/derin_deniz_gunes_gormeyen_karanlikta_kendi_avini_/05.jpg",
+   "cikti/_gorsel/derin_deniz_gunes_gormeyen_karanlikta_kendi_avini_/04.jpg",
+   "cikti/_gorsel/derin_deniz_gunes_gormeyen_karanlikta_kendi_avini_/03.jpg",
+   "cikti/_gorsel/derin_deniz_gunes_gormeyen_karanlikta_kendi_avini_/02.jpg"
+  ]
+ },
+ "aciklama": "Güneş görmeyen derinliklerde neon ışıklarla avlanan 6 dip balığı! 🌊💡 Hangisi daha etkileyici? #derindeniz #okyanus #hayvanlar #belgesel #bilgi"
+}

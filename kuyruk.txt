@@ -51,8 +51,8 @@
 # yapıldı: İcatlar ve Teknoloji: Antik Mısır'da kullanılan ve bugünkü modern dişli sistemine sahip 6 mekanik alet
 # atlandı (görsel yok): Uzay: Sadece birkaç saat süren bir yılında devasa elmas fırtınaları kopan 6 ötegezegen
 # yapıldı: Uzay: Çıplak gözle bile fark edilebilen sıra dışı renklere sahip 6 dev nebulalar
-Arkeoloji: Günümüzün betonundan bile daha sağlam olan antik Roma yapımı 6 su sarnıcı
-Arkeoloji: Yüzyıllardır su altında kalmasına rağmen çürümeden korunan 6 ahşap batık kalıntısı
-Derin Deniz: Güneş görmeyen karanlıkta kendi avını neon ışıklarla cezbeden 6 dip balığı
+# atlandı (görsel yok): Arkeoloji: Günümüzün betonundan bile daha sağlam olan antik Roma yapımı 6 su sarnıcı
+# atlandı (görsel yok): Arkeoloji: Yüzyıllardır su altında kalmasına rağmen çürümeden korunan 6 ahşap batık kalıntısı
+# yapıldı: Derin Deniz: Güneş görmeyen karanlıkta kendi avını neon ışıklarla cezbeden 6 dip balığı
 Derin Deniz: Mariana Çukuru'nun devasa basıncına meydan okuyan 6 esnek kabuklu organizma
 Tarihin Gizemleri: Üzerindeki semboller hala çözülememiş 6 kilden yapılmış antik mühürlü tablet
