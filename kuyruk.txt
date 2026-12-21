@@ -54,5 +54,5 @@
 # atlandı (görsel yok): Arkeoloji: Günümüzün betonundan bile daha sağlam olan antik Roma yapımı 6 su sarnıcı
 # atlandı (görsel yok): Arkeoloji: Yüzyıllardır su altında kalmasına rağmen çürümeden korunan 6 ahşap batık kalıntısı
 # yapıldı: Derin Deniz: Güneş görmeyen karanlıkta kendi avını neon ışıklarla cezbeden 6 dip balığı
-Derin Deniz: Mariana Çukuru'nun devasa basıncına meydan okuyan 6 esnek kabuklu organizma
+# yapıldı: Derin Deniz: Mariana Çukuru'nun devasa basıncına meydan okuyan 6 esnek kabuklu organizma
 Tarihin Gizemleri: Üzerindeki semboller hala çözülememiş 6 kilden yapılmış antik mühürlü tablet

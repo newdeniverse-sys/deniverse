@@ -1,0 +1,129 @@
+{
+ "baslik": "Mariana Çukuru'nun Basıncına Direnen 6 Kabuklu",
+ "etiket": "Basınç Kalkanı",
+ "olcek": "Basınç Direnci",
+ "kanca": {
+  "ust": "MARİANA ÇUKURU",
+  "buyuk": "EZİCİ BASINÇ",
+  "metin": "Bin filin ağırlığına ezilmeden nasıl hayatta kalıyorlar?",
+  "model": "kristal",
+  "renk": "#00d2ff",
+  "gorsel": "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_devasa_basincina_me/03.jpg",
+  "kolaj": [
+   "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_devasa_basincina_me/03.jpg",
+   "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_devasa_basincina_me/02.jpg",
+   "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_devasa_basincina_me/01.jpg",
+   "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_devasa_basincina_me/06.png"
+  ]
+ },
+ "sahneler": [
+  {
+   "sira": 6,
+   "ad": "DERİN AMFİPOD",
+   "latin": "Eurythenes gryllus",
+   "toksin": "TMAO proteini",
+   "tehlike": 6,
+   "model": "kristal",
+   "renk": "#00b4d8",
+   "metin": "Altı, Eurythenes. TMAO molekülü sayesinde hücresi basınçta ezilmez.",
+   "gorsel": "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_devasa_basincina_me/01.jpg",
+   "kaynak": {
+    "ad": "Eurythenes gryllus - Castelnau",
+    "yazar": "François-Louis Laporte, comte de Castelnau",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=6858404"
+   }
+  },
+  {
+   "sira": 5,
+   "ad": "BODUR ISTAKOZ",
+   "latin": "Munidopsis",
+   "toksin": "Esnek kitin",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#0077b6",
+   "metin": "Beş, bodur ıstakoz. İnce ve esnek kabuğu çatlamadan bükülür.",
+   "gorsel": "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_devasa_basincina_me/02.jpg",
+   "kaynak": {
+    "ad": "Munidopsis tridentata",
+    "yazar": "Picture taken by S. Bernhardt.",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=16466400"
+   }
+  },
+  {
+   "sira": 4,
+   "ad": "TOHUM KARİDESİ",
+   "latin": "Bathyconchoecia",
+   "toksin": "Kalsiyumsuz kılıf",
+   "tehlike": 7,
+   "model": "kristal",
+   "renk": "#023e8a",
+   "metin": "Dört, ostrakod. Kalsiyumsuz yumuşak kabuğu derin basınca direnir. Daha fazlası için abone olmayı unutma!",
+   "gorsel": "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_devasa_basincina_me/03.jpg",
+   "kaynak": {
+    "ad": "Karpvähiline0424",
+    "yazar": "Janek Lass",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/?curid=155125178"
+   }
+  },
+  {
+   "sira": 3,
+   "ad": "MARİANA İZOPODU",
+   "latin": "Macrostylis hadalis",
+   "toksin": "Segmanlı gövde",
+   "tehlike": 8,
+   "model": "kristal",
+   "renk": "#48cae4",
+   "metin": "Üç, Mariana izopodu. Minik ve eklemli zırhı su basıncını emer.",
+   "gorsel": "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_devasa_basincina_me/04.png",
+   "hareket": true,
+   "cizim": true
+  },
+  {
+   "sira": 2,
+   "ad": "SÜPER DEV AMFİPOD",
+   "latin": "Alicella gigantea",
+   "toksin": "Geniş esnek kütikül",
+   "tehlike": 9,
+   "model": "kristal",
+   "renk": "#90e0ef",
+   "metin": "İki, süper dev amfipod. Esnek dış iskeleti bin bar basınca dayanır.",
+   "gorsel": "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_devasa_basincina_me/05.png",
+   "hareket": true,
+   "cizim": true
+  },
+  {
+   "sira": 1,
+   "ad": "HADAL AMFİPODU",
+   "latin": "Hirondellea gigas",
+   "toksin": "Alüminyum jel zırh",
+   "tehlike": 10,
+   "model": "kristal",
+   "renk": "#caf0f8",
+   "metin": "Ve bir, Hirondellea. Kabuğunu alüminyumla kaplayıp zırha dönüştürür.",
+   "gorsel": "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_devasa_basincina_me/06.png",
+   "hareket": true,
+   "cizim": true
+  }
+ ],
+ "kapanis": {
+  "ust": "EN DERİN",
+  "buyuk": "GİZEM",
+  "metin": "Basınca meydan okuyan bu canlılardan hangisi şaşırttı?",
+  "model": "kristal",
+  "renk": "#0096c7",
+  "gorsel": "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_devasa_basincina_me/03.jpg",
+  "kolaj": [
+   "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_devasa_basincina_me/03.jpg",
+   "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_devasa_basincina_me/02.jpg",
+   "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_devasa_basincina_me/01.jpg",
+   "cikti/_gorsel/derin_deniz_mariana_cukuru_nun_devasa_basincina_me/06.png"
+  ]
+ },
+ "aciklama": "Mariana Çukuru'nun ölümcül basıncına dayanan 6 kabuklu canlı! 🌊🦀 En çok hangisinin zırhı ilgini çekti? #derindeniz #bilgi #keşfet #shorts"
+}
