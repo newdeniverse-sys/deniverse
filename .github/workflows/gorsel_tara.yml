@@ -1,0 +1,16 @@
+name: gorsel-tara
+# Elle çalıştırılır: bekleyen senaryolar için fotoğraf adaylarını toplar. Video üretmez, yayınlamaz, yapay zekâ kullanmaz.
+on: workflow_dispatch
+permissions: {contents: read}
+jobs:
+  tara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -r requirements.txt pillow
+      - run: python gorsel_tara.py
+      - uses: actions/upload-artifact@v4
+        with: {name: tara, path: cikti/tara/, retention-days: 7}

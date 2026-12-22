@@ -93,10 +93,14 @@ def listeye_ekle(kimlik,seri):
         pid=next((p['id'] for p in r.json().get('items',[]) if p['snippet']['title']==seri),None)
         if not pid:
             r=requests.post(u+'playlists?part=snippet,status',headers=h,timeout=60,json={'snippet':{'title':seri,'defaultLanguage':'tr'},'status':{'privacyStatus':'public'}}); r.raise_for_status(); pid=r.json()['id']
-        r=requests.post(u+'playlistItems?part=snippet',headers=h,timeout=60,json={'snippet':{'playlistId':pid,'resourceId':{'kind':'youtube#video','videoId':kimlik}}}); r.raise_for_status()
+        for i in range(4):
+            r=requests.post(u+'playlistItems?part=snippet',headers=h,timeout=60,json={'snippet':{'playlistId':pid,'resourceId':{'kind':'youtube#video','videoId':kimlik}}})
+            if r.status_code!=409: break
+            time.sleep(10*(i+1))      # yeni açılan liste kısa süre 409 verebiliyor
+        r.raise_for_status()
         print('Oynatma listesine eklendi:',seri); return 'https://www.youtube.com/playlist?list='+pid
     except (requests.RequestException,KeyError,ValueError,SystemExit) as e: print('::warning::Oynatma listesine eklenemedi:',type(e).__name__,str(e)[:150]); return ''
-def yukle(video,snippet,gizlilik,resim=None):
+def yukle(video,snippet,gizlilik,resim=None,yuklenince=None):
     h={'Authorization':'Bearer '+jeton(),'X-Upload-Content-Type':'video/mp4','X-Upload-Content-Length':str(video.stat().st_size)}
     r=dene(lambda: requests.post('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status',headers=h,timeout=60,
         json={'snippet':snippet,'status':{'privacyStatus':gizlilik,'selfDeclaredMadeForKids':False}}))
@@ -107,6 +111,7 @@ def yukle(video,snippet,gizlilik,resim=None):
     r=dene(koy,deneme=2,bekle=30)
     if not r.ok: sys.exit(f'Yükleme hatası ({r.status_code}): {r.text[:500]}')
     v=r.json()
+    if yuklenince: yuklenince(v['id'])
     if resim and resim.exists():
         # Shorts'ta kapak, video işlenmeden gönderilirse uygulanmayabiliyor: bekleyip iki kez gönder.
         for dakika in (6,8):
@@ -121,11 +126,14 @@ def main():
     hazir=KOK/'cikti'/(yol.stem+'.yt.json')
     if not hazir.exists(): paketle(k,yol.stem)
     s=json.loads(hazir.read_text(encoding='utf-8'))
-    v=yukle(video,s,os.getenv('YT_GIZLILIK') or 'private',KOK/'cikti'/(yol.stem+'.jpg'))
-    print('Yüklendi:',s['title'],'| durum:',v.get('status',{}).get('privacyStatus'),'| https://youtu.be/'+v['id'])
-    if k.get('seri'): listeye_ekle(v['id'],k['seri'])
     yf=KOK/'cikti'/(yol.stem+'.yorum.txt'); yorum=yf.read_text(encoding='utf-8').strip() if yf.exists() else ''
-    link='https://youtu.be/'+v['id']; ok=yorum_yaz(v['id'],yorum) if yorum else False
+    durum={'ok':False}
+    def hemen(kimlik):      # izleyici videoyu gördüğünde ilk yorum hazır olsun
+        print('Yüklendi:',s['title'],'| https://youtu.be/'+kimlik,flush=True)
+        if yorum: durum['ok']=yorum_yaz(kimlik,yorum)
+        if k.get('seri'): listeye_ekle(kimlik,k['seri'])
+    v=yukle(video,s,os.getenv('YT_GIZLILIK') or 'private',KOK/'cikti'/(yol.stem+'.jpg'),hemen)
+    link='https://youtu.be/'+v['id']; ok=durum['ok'] or (yorum_yaz(v['id'],yorum) if yorum else False)   # ilk deneme olmadıysa bekleme sonrası bir kez daha
     msg=f"✅ Video yüklendi: {s['title']}\n{link}\n"+("💬 İlk yorum yazıldı. Sabitle: Yorumlar → ⋮ → Sabitle" if ok else f"💬 Yorum otomatik yazılamadı. Şunu yapıştırıp sabitle:\n{yorum}")
     (KOK/'cikti'/'bildirim.txt').write_text(msg,encoding='utf-8')
 if __name__=='__main__': main()
