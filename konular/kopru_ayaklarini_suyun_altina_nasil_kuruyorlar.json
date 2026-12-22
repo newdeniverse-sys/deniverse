@@ -20,7 +20,6 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Brooklyn Bridge construction",
     "Brooklyn Bridge"
    ],
    "ust": "YIL 1870",
@@ -36,8 +35,7 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Brooklyn Bridge caisson",
-    "Caisson engineering"
+    "Brooklyn Bridge caisson"
    ],
    "ust": "TERS ÇEVRİLMİŞ",
    "buyuk": "BARDAK GİBİ",
@@ -52,8 +50,8 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Caisson workers sandhogs",
-    "Brooklyn Bridge tower construction"
+    "Brooklyn Bridge construction",
+    "caisson workers"
    ],
    "ust": "İŞÇİLER",
    "buyuk": "DİBİ KAZDI",
@@ -69,7 +67,7 @@
    "tehlike": 1,
    "ara": [
     "Washington Roebling",
-    "Decompression chamber"
+    "caisson disease"
    ],
    "ust": "GİZEMLİ",
    "buyuk": "KESON HASTALIĞI",
@@ -84,8 +82,7 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Emily Warren Roebling",
-    "Emily Roebling portrait"
+    "Emily Roebling"
    ],
    "ust": "KÖPRÜYÜ",
    "buyuk": "EMILY BİTİRDİ",

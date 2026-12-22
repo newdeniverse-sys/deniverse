@@ -20,8 +20,7 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Falkirk Wheel",
-    "Falkirk Wheel boat lift"
+    "Falkirk Wheel"
    ],
    "ust": "İSKOÇYA",
    "buyuk": "FALKIRK ÇARKI",
@@ -36,8 +35,8 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Falkirk Wheel gondola",
-    "Falkirk Wheel boat"
+    "Falkirk Wheel boat",
+    "Falkirk Wheel gondola"
    ],
    "ust": "İKİ DEV",
    "buyuk": "SU HAZNESİ",
@@ -53,7 +52,7 @@
    "tehlike": 1,
    "ara": [
     "Falkirk Wheel rotating",
-    "Falkirk Wheel side view"
+    "Falkirk Wheel turning"
    ],
    "ust": "ARŞİMET",
    "buyuk": "DEVREDE",
@@ -68,8 +67,8 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Falkirk Wheel gears",
-    "Falkirk Wheel mechanism"
+    "Falkirk Wheel gear",
+    "Falkirk Wheel detail"
    ],
    "ust": "8 SU ISITICISI",
    "buyuk": "KADAR ENERJİ",
@@ -84,8 +83,9 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Canal locks flight",
-    "Canal lock Scotland"
+    "canal lock Scotland",
+    "Neptune's Staircase",
+    "canal lock flight"
    ],
    "ust": "ESKİDEN",
    "buyuk": "TAM BİR GÜN",

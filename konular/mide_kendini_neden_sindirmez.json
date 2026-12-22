@@ -20,8 +20,8 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Human stomach anatomy",
-    "Stomach diagram"
+    "stomach anatomy",
+    "human stomach"
    ],
    "ust": "İÇİNDE",
    "buyuk": "HİDROKLORİK ASİT",
@@ -36,8 +36,8 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Gastric mucosa histology",
-    "Stomach lining endoscopy"
+    "gastric mucosa",
+    "gastric fundus histology"
    ],
    "ust": "İLK KALKAN",
    "buyuk": "KALIN MUKUS",
@@ -52,8 +52,8 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Gastric pits histology",
-    "Gastric gland micrograph"
+    "stomach mucosa micrograph",
+    "gastric glands"
    ],
    "ust": "İKİNCİ KALKAN",
    "buyuk": "ASİDİ SÖNDÜRÜR",
@@ -68,8 +68,8 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Epithelial cells stomach micrograph",
-    "Gastric epithelium"
+    "gastric epithelium",
+    "epithelial cells micrograph"
    ],
    "ust": "ÜÇÜNCÜ KALKAN",
    "buyuk": "YENİ DUVAR",
@@ -84,8 +84,7 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Helicobacter pylori",
-    "Gastric ulcer endoscopy"
+    "Helicobacter pylori"
    ],
    "ust": "KALKAN",
    "buyuk": "DELİNİRSE",

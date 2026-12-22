@@ -27,7 +27,7 @@ def madde_gorseli(sorgu):
             return r
     return []
 BILGI={'prop':'imageinfo','iiprop':'url|size|mime|extmetadata','iiurlwidth':1280}
-def ara(sorgu,adet=12):
+def ara(sorgu,adet=50):
     return coz(al(API,params={'action':'query','format':'json','generator':'search','gsrsearch':sorgu+' filetype:bitmap','gsrnamespace':6,'gsrlimit':adet,**BILGI}).json())
 def coz(d):
     sonuc=[]

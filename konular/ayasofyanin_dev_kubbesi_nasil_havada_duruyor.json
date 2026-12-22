@@ -20,7 +20,6 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Hagia Sophia interior dome",
     "Hagia Sophia interior"
    ],
    "ust": "YAKLAŞIK",
@@ -36,8 +35,8 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Hagia Sophia pendentive seraph",
-    "Hagia Sophia pendentive"
+    "Hagia Sophia pendentive",
+    "Hagia Sophia seraph"
    ],
    "ust": "YÜKÜ",
    "buyuk": "KÖŞELER TAŞIYOR",
@@ -52,7 +51,6 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Hagia Sophia dome windows",
     "Hagia Sophia dome"
    ],
    "ust": "40 PENCERE",
@@ -68,8 +66,8 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Hagia Sophia semi dome",
-    "Hagia Sophia section drawing"
+    "Hagia Sophia semi-dome",
+    "Hagia Sophia ceiling"
    ],
    "ust": "ÇÖKÜNCE",
    "buyuk": "YÜKSELTTİLER",
@@ -84,8 +82,8 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Hagia Sophia buttresses exterior",
-    "Hagia Sophia exterior"
+    "Hagia Sophia exterior",
+    "Hagia Sophia buttress"
    ],
    "ust": "ASIRLARCA",
    "buyuk": "DESTEKLENDİ",
