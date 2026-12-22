@@ -28,7 +28,15 @@ def madde_gorseli(sorgu):
     return []
 BILGI={'prop':'imageinfo','iiprop':'url|size|mime|extmetadata','iiurlwidth':1280}
 def ara(sorgu,adet=50):
-    return coz(al(API,params={'action':'query','format':'json','generator':'search','gsrsearch':sorgu+' filetype:bitmap','gsrnamespace':6,'gsrlimit':adet,**BILGI}).json())
+    """Commons araması. Yanıt parça parça gelebilir ('continue'); hepsi birleştirilir, yoksa sonuçların çoğu kaybolur."""
+    p={'action':'query','format':'json','generator':'search','gsrsearch':sorgu+' filetype:bitmap','gsrnamespace':6,'gsrlimit':adet,**BILGI}
+    sayfalar={}; ek={}
+    for _ in range(12):
+        d=al(API,params={**p,**ek}).json()
+        for no,s in d.get('query',{}).get('pages',{}).items(): sayfalar.setdefault(no,{}).update(s)
+        ek=d.get('continue') or {}
+        if not ek or 'gsroffset' in ek and 'iicontinue' not in ek and 'iistart' not in ek: break
+    return coz({'query':{'pages':sayfalar}})
 def coz(d):
     sonuc=[]
     for s in sorted(d.get('query',{}).get('pages',{}).values(),key=lambda s:s.get('index',99)):
