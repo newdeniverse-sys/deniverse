@@ -1,0 +1,126 @@
+{
+ "baslik": "Köprü ayaklarını suyun altına nasıl kurdular?",
+ "seri": "Nasıl Yapmışlar?",
+ "no": 5,
+ "bicim": "soru",
+ "etiket": "Nasıl Yapmışlar?",
+ "olcek": "",
+ "kanca": {
+  "ust": "SUYUN ALTINDA",
+  "buyuk": "KURU BİR ODA",
+  "metin": "Brooklyn Köprüsü'nün ayakları için işçiler nehrin dibinde kazı yaptı. Hem de kuru zeminde.",
+  "model": "kristal",
+  "renk": "#ff9f1c"
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Brooklyn Köprüsü",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Brooklyn Bridge construction",
+    "Brooklyn Bridge"
+   ],
+   "ust": "YIL 1870",
+   "buyuk": "DALGIÇ YOK",
+   "metin": "1870'te New York'ta, nehrin dibine inmek için dev bir ahşap kutu yaptılar.",
+   "model": "kristal",
+   "renk": "#ff9f1c"
+  },
+  {
+   "sira": 0,
+   "ad": "Keson",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Brooklyn Bridge caisson",
+    "Caisson engineering"
+   ],
+   "ust": "TERS ÇEVRİLMİŞ",
+   "buyuk": "BARDAK GİBİ",
+   "metin": "Kutuyu ters bardak gibi suya indirdiler. İçine basınçlı hava basınca su dışarıda kaldı.",
+   "model": "kristal",
+   "renk": "#2ec4b6"
+  },
+  {
+   "sira": 0,
+   "ad": "Keson işçileri",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Caisson workers sandhogs",
+    "Brooklyn Bridge tower construction"
+   ],
+   "ust": "İŞÇİLER",
+   "buyuk": "DİBİ KAZDI",
+   "metin": "İşçiler içeride kazdıkça kutu alçaldı, üstünde taş kule yükseldi. Nasıl Yapmışlar serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#e76f51"
+  },
+  {
+   "sira": 0,
+   "ad": "Washington Roebling",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Washington Roebling",
+    "Decompression chamber"
+   ],
+   "ust": "GİZEMLİ",
+   "buyuk": "KESON HASTALIĞI",
+   "metin": "Ama hızlı yukarı çıkanlar hastalandı. Bugün buna vurgun diyoruz.",
+   "model": "kristal",
+   "renk": "#4cc9f0"
+  },
+  {
+   "sira": 0,
+   "ad": "Emily Roebling",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Emily Warren Roebling",
+    "Emily Roebling portrait"
+   ],
+   "ust": "KÖPRÜYÜ",
+   "buyuk": "EMILY BİTİRDİ",
+   "metin": "Başmühendis de hastalandı. İşin yürümesini eşi Emily Roebling sağladı.",
+   "model": "kristal",
+   "renk": "#ffd23f"
+  }
+ ],
+ "kapanis": {
+  "ust": "SEN",
+  "buyuk": "İNER MİYDİN?",
+  "metin": "O kutunun içine girip çalışır mıydın?",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Köprü ayaklarını suyun altına nasıl kurdular?",
+  "aciklama": "Brooklyn Köprüsü'nün ayakları, içine basınçlı hava basılan dev ahşap kesonların içinde kazılarak kuruldu. Yüzden fazla işçi ve başmühendis Washington Roebling keson hastalığına yakalandı.",
+  "etiketler": [
+   "brooklyn köprüsü",
+   "köprü nasıl yapılır",
+   "keson",
+   "mühendislik",
+   "new york",
+   "nasıl yapmışlar",
+   "emily roebling"
+  ],
+  "yorum": "O kutuya girip nehrin dibinde çalışır mıydın? Evet / Hayır 👇",
+  "kapak": {
+   "rozet": "1870!",
+   "ust": "SUYUN ALTINDA",
+   "vurgu": "KURU ODA",
+   "alt": "BROOKLYN KÖPRÜSÜ",
+   "serit": "TERS BARDAK HİLESİ"
+  },
+  "kaynaklar": "HISTORY, Institution of Civil Engineers"
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "baslik": "Parmakların suda neden buruşuyor?",
+ "seri": "Vücudun Sırları",
+ "no": 1,
+ "bicim": "soru",
+ "etiket": "Vücudun Sırları",
+ "olcek": "",
+ "kanca": {
+  "ust": "SU EMDİĞİ İÇİN",
+  "buyuk": "DEĞİL",
+  "metin": "Parmakların suda şiştiği için buruşmuyor. Bunu sinir sistemin yapıyor.",
+  "model": "kristal",
+  "renk": "#ff5d5d"
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Suda buruşmuş parmaklar",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Wrinkled fingers water",
+    "pruney fingers"
+   ],
+   "ust": "SANILANIN AKSİNE",
+   "buyuk": "ŞİŞME DEĞİL",
+   "metin": "Uzun süre derinin su emip şiştiği sanıldı.",
+   "model": "kristal",
+   "renk": "#ff5d5d"
+  },
+  {
+   "sira": 0,
+   "ad": "El sinirleri",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Median nerve hand anatomy",
+    "Nerves of the hand Gray"
+   ],
+   "ust": "DOKTORLARIN",
+   "buyuk": "İLK İPUCU",
+   "metin": "Ama 1930'larda fark edildi: siniri hasarlı parmaklar suda buruşmuyor.",
+   "model": "kristal",
+   "renk": "#ff9f1c"
+  },
+  {
+   "sira": 0,
+   "ad": "Parmak damarları",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Hand arteries anatomy",
+    "Finger blood vessels"
+   ],
+   "ust": "DAMARLAR",
+   "buyuk": "DARALIYOR",
+   "metin": "Meğer sinirler parmak ucundaki damarları daraltıyor, deri içe çekilip kıvrılıyor. Vücudun Sırları için abone ol!",
+   "model": "kristal",
+   "renk": "#38d9a9"
+  },
+  {
+   "sira": 0,
+   "ad": "Islak lastik deseni",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Glass marbles",
+    "Tire tread water"
+   ],
+   "ust": "LASTİK DİŞİ",
+   "buyuk": "GİBİ Mİ?",
+   "metin": "Bir deneyde buruşuk parmaklar ıslak bilyeleri daha hızlı taşıdı. Lastik dişi gibi.",
+   "model": "kristal",
+   "renk": "#4cc9f0"
+  },
+  {
+   "sira": 0,
+   "ad": "Islak el",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Hand in water",
+    "Human hand palm"
+   ],
+   "ust": "TARTIŞMA",
+   "buyuk": "SÜRÜYOR",
+   "metin": "Başka bir deney aynı farkı bulamadı. Yani neden buruştuğu hâlâ tartışılıyor.",
+   "model": "kristal",
+   "renk": "#c77dff"
+  }
+ ],
+ "kapanis": {
+  "ust": "SENİNKİ",
+  "buyuk": "KAÇ DAKİKADA?",
+  "metin": "Senin parmakların suda kaç dakikada buruşuyor?",
+  "model": "kristal",
+  "renk": "#ff9f1c"
+ },
+ "yt": {
+  "baslik": "Parmakların suda neden buruşuyor?",
+  "aciklama": "Parmakların suda buruşması derinin şişmesi değil, otonom sinir sisteminin damarları daraltmasıyla oluyor. Tutuşu iyileştirip iyileştirmediği ise hâlâ tartışmalı.",
+  "etiketler": [
+   "parmaklar neden buruşur",
+   "insan vücudu",
+   "sinir sistemi",
+   "vücudun sırları",
+   "ilginç bilgiler",
+   "bilim"
+  ],
+  "yorum": "Senin parmakların suda kaç dakikada buruşuyor? Dene, buraya yaz 👇",
+  "kapak": {
+   "rozet": "ŞAŞIRTICI!",
+   "ust": "ŞİŞTİĞİ İÇİN",
+   "vurgu": "DEĞİL",
+   "alt": "PARMAKLAR NEDEN BURUŞUR",
+   "serit": "SİNİRLERİN YAPIYOR"
+  },
+  "kaynaklar": "Newcastle Üniversitesi (2013), PLoS ONE (2014)"
+ }
+}

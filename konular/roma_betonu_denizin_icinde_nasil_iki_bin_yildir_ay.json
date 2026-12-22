@@ -1,0 +1,127 @@
+{
+ "baslik": "Roma betonu denizde nasıl 2000 yıldır ayakta?",
+ "seri": "Nasıl Yapmışlar?",
+ "no": 1,
+ "bicim": "soru",
+ "etiket": "Nasıl Yapmışlar?",
+ "olcek": "",
+ "kanca": {
+  "ust": "DENİZ SUYU",
+  "buyuk": "ONU GÜÇLENDİRDİ",
+  "metin": "Bugünün betonunu yıpratan deniz suyu, Roma betonunu güçlendirmiş.",
+  "model": "kristal",
+  "renk": "#ff9f1c"
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Roma liman kalıntısı",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Roman concrete harbour ruins",
+    "Portus Julius ruins",
+    "Caesarea Maritima harbour"
+   ],
+   "ust": "2000 YILDIR",
+   "buyuk": "DENİZİN İÇİNDE",
+   "metin": "Roma'nın liman kalıntıları iki bin yıldır dalgaların içinde.",
+   "model": "kristal",
+   "renk": "#ff9f1c"
+  },
+  {
+   "sira": 0,
+   "ad": "Volkanik kül",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Pozzolana volcanic ash",
+    "Campi Flegrei Pozzuoli"
+   ],
+   "ust": "GİZLİ MALZEME",
+   "buyuk": "YANARDAĞ KÜLÜ",
+   "metin": "Sır, karışımdaki volkanik kül. Romalılar külü kireç ve deniz suyuyla karıştırdı.",
+   "model": "kristal",
+   "renk": "#2ec4b6"
+  },
+  {
+   "sira": 0,
+   "ad": "Roma betonu",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Roman concrete opus caementicium",
+    "Tobermorite crystals"
+   ],
+   "ust": "SU SIZDIKÇA",
+   "buyuk": "KRİSTAL BÜYÜDÜ",
+   "metin": "Deniz suyu betona sızdıkça içinde yeni mineral kristalleri büyüdü. Nasıl Yapmışlar serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#e76f51"
+  },
+  {
+   "sira": 0,
+   "ad": "Beton dokusu",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Opus caementicium wall",
+    "phillipsite crystals"
+   ],
+   "ust": "KRİSTALLER",
+   "buyuk": "ÇATLAĞI TUTTU",
+   "metin": "Bu kristaller betonun içini birbirine kenetledi, çatlakların büyümesini zorlaştırdı.",
+   "model": "kristal",
+   "renk": "#4cc9f0"
+  },
+  {
+   "sira": 0,
+   "ad": "Pantheon kubbesi",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Pantheon Rome dome interior",
+    "Pantheon Rome"
+   ],
+   "ust": "AYNI USTALIK",
+   "buyuk": "HÂLÂ AYAKTA",
+   "metin": "Aynı ustalık Roma'daki Pantheon'un dev beton kubbesini de bugüne taşıdı.",
+   "model": "kristal",
+   "renk": "#ffd23f"
+  }
+ ],
+ "kapanis": {
+  "ust": "SENCE",
+  "buyuk": "BUGÜN OLUR MU?",
+  "metin": "Bugünün binaları iki bin yıl dayanır mı? Evet mi, hayır mı?",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Roma betonu denizde nasıl 2000 yıldır ayakta?",
+  "aciklama": "Modern beton deniz suyunda onlarca yılda yıpranırken Roma liman betonu iki bin yıldır ayakta. Araştırmacılara göre sır, volkanik külün deniz suyuyla tepkimesinden doğan mineral kristallerinde.",
+  "etiketler": [
+   "roma betonu",
+   "antik roma",
+   "mühendislik",
+   "pantheon",
+   "volkanik kül",
+   "nasıl yapmışlar",
+   "ilginç bilgiler"
+  ],
+  "yorum": "Bugünün binaları 2000 yıl dayanır mı? Evet / Hayır yaz 👇",
+  "kapak": {
+   "rozet": "NASIL?",
+   "ust": "2000 YILLIK",
+   "vurgu": "BETON",
+   "alt": "ROMA'NIN SIRRI",
+   "serit": "DENİZ ONU GÜÇLENDİRDİ"
+  },
+  "kaynaklar": "Utah Üniversitesi, Berkeley Lab (2017)"
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "baslik": "Mars'ta gün batımı neden mavi?",
+ "seri": "Uzayın Tuhaflıkları",
+ "no": 2,
+ "bicim": "soru",
+ "etiket": "Uzayın Tuhaflıkları",
+ "olcek": "",
+ "kanca": {
+  "ust": "KIZIL GEZEGENDE",
+  "buyuk": "MAVİ GÜN BATIMI",
+  "metin": "Kızıl gezegende gün batımı kızıl değil, mavi.",
+  "model": "kristal",
+  "renk": "#7b61ff"
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Mars gün batımı",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Mars sunset Curiosity Gale crater",
+    "Mars sunset Spirit Gusev"
+   ],
+   "ust": "GERÇEK FOTOĞRAF",
+   "buyuk": "MARS'TAN",
+   "metin": "Bunu Mars'taki araçlar fotoğrafladı: Güneş'in çevresi masmavi.",
+   "model": "kristal",
+   "renk": "#7b61ff"
+  },
+  {
+   "sira": 0,
+   "ad": "Dünya gün batımı",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Red sunset sea",
+    "Sunset orange sky"
+   ],
+   "ust": "DÜNYA'DA",
+   "buyuk": "TAM TERSİ",
+   "metin": "Dünya'da akşam mavi ışık yolda saçılıp dağılır, bize kızıl kalır.",
+   "model": "kristal",
+   "renk": "#4cc9f0"
+  },
+  {
+   "sira": 0,
+   "ad": "Mars toz fırtınası",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Mars dust storm",
+    "Mars dust devil"
+   ],
+   "ust": "MARS'TA",
+   "buyuk": "İNCE TOZ VAR",
+   "metin": "Mars havasında ise çok ince toz asılı. İşi değiştiren bu toz. Uzayın Tuhaflıkları için abone ol!",
+   "model": "kristal",
+   "renk": "#ff5d8f"
+  },
+  {
+   "sira": 0,
+   "ad": "Mars gökyüzü",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Mars sky panorama rover",
+    "Mars surface panorama Curiosity"
+   ],
+   "ust": "TOZ",
+   "buyuk": "MAVİYİ GEÇİRİYOR",
+   "metin": "Bu toz mavi ışığı Güneş'e yakın yönde tutuyor, diğer renkleri dağıtıyor.",
+   "model": "kristal",
+   "renk": "#ffd23f"
+  },
+  {
+   "sira": 0,
+   "ad": "Mars gündüz manzarası",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Mars landscape Perseverance",
+    "Jezero crater panorama"
+   ],
+   "ust": "GÜNDÜZ",
+   "buyuk": "GÖK TURUNCU",
+   "metin": "Sonuç ters bir dünya: gündüz gök turuncumsu, akşam mavi.",
+   "model": "kristal",
+   "renk": "#38d9a9"
+  }
+ ],
+ "kapanis": {
+  "ust": "HANGİSİ",
+  "buyuk": "DAHA GÜZEL?",
+  "metin": "Sence hangisi daha güzel: mavi mi, kızıl mı?",
+  "model": "kristal",
+  "renk": "#4cc9f0"
+ },
+ "yt": {
+  "baslik": "Mars'ta gün batımı neden mavi?",
+  "aciklama": "Mars'ın ince tozu mavi ışığı Güneş'in çevresinde yoğunlaştırıyor. Bu yüzden Dünya'nın tersine Mars'ta gün batımı mavi görünüyor.",
+  "etiketler": [
+   "mars",
+   "mars gün batımı",
+   "mavi gün batımı",
+   "nasa",
+   "uzay",
+   "uzayın tuhaflıkları",
+   "gezegenler"
+  ],
+  "yorum": "Hangisi daha güzel: 🔵 Mars'ın mavisi mi, 🔴 Dünya'nın kızılı mı?",
+  "kapak": {
+   "rozet": "GERÇEK!",
+   "ust": "MAVİ",
+   "vurgu": "GÜN BATIMI",
+   "alt": "MARS'TAN FOTOĞRAF",
+   "serit": "KIZIL GEZEGENDE"
+  },
+  "kaynaklar": "NASA/JPL-Caltech"
+ }
+}
