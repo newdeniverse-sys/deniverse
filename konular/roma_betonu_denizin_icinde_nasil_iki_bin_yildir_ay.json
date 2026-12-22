@@ -10,7 +10,14 @@
   "buyuk": "ONU GÜÇLENDİRDİ",
   "metin": "Bugünün betonunu yıpratan deniz suyu, Roma betonunu güçlendirmiş.",
   "model": "kristal",
-  "renk": "#ff9f1c"
+  "renk": "#ff9f1c",
+  "gorsel": "cikti/_gorsel/roma_betonu_denizin_icinde_nasil_iki_bin_yildir_ay/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/roma_betonu_denizin_icinde_nasil_iki_bin_yildir_ay/01.jpg",
+   "cikti/_gorsel/roma_betonu_denizin_icinde_nasil_iki_bin_yildir_ay/02.jpg",
+   "cikti/_gorsel/roma_betonu_denizin_icinde_nasil_iki_bin_yildir_ay/03.jpg",
+   "cikti/_gorsel/roma_betonu_denizin_icinde_nasil_iki_bin_yildir_ay/04.jpg"
+  ]
  },
  "sahneler": [
   {
@@ -32,6 +39,14 @@
    "renk": "#ff9f1c",
    "secili": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/125423_caesarea_national_park_PikiWiki_Israel.jpg/1280px-125423_caesarea_national_park_PikiWiki_Israel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "125423 caesarea national park PikiWiki Israel",
+    "yazar": "זאב שטיין",
+    "lisans": "CC BY 2.5",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.5",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:125423_caesarea_national_park_PikiWiki_Israel.jpg"
+   },
+   "gorsel": "cikti/_gorsel/roma_betonu_denizin_icinde_nasil_iki_bin_yildir_ay/01.jpg",
+   "kaynak": {
     "ad": "125423 caesarea national park PikiWiki Israel",
     "yazar": "זאב שטיין",
     "lisans": "CC BY 2.5",
@@ -63,6 +78,14 @@
     "lisans": "CC BY 3.0",
     "lisans_url": "https://creativecommons.org/licenses/by/3.0",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Campi_Flegrei.JPG"
+   },
+   "gorsel": "cikti/_gorsel/roma_betonu_denizin_icinde_nasil_iki_bin_yildir_ay/02.jpg",
+   "kaynak": {
+    "ad": "Campi Flegrei",
+    "yazar": "Donar Reiskoffer",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Campi_Flegrei.JPG"
    }
   },
   {
@@ -82,6 +105,14 @@
    "renk": "#e76f51",
    "secili": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Roman_concrete.jpg/1280px-Roman_concrete.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Roman concrete",
+    "yazar": "Tiia Monto",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Roman_concrete.jpg"
+   },
+   "gorsel": "cikti/_gorsel/roma_betonu_denizin_icinde_nasil_iki_bin_yildir_ay/03.jpg",
+   "kaynak": {
     "ad": "Roman concrete",
     "yazar": "Tiia Monto",
     "lisans": "CC BY 4.0",
@@ -112,6 +143,14 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:OpusCaementiciumViaAppiaAntica.jpg"
+   },
+   "gorsel": "cikti/_gorsel/roma_betonu_denizin_icinde_nasil_iki_bin_yildir_ay/04.jpg",
+   "kaynak": {
+    "ad": "OpusCaementiciumViaAppiaAntica",
+    "yazar": "No machine-readable author provided. MM assumed (b",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:OpusCaementiciumViaAppiaAntica.jpg"
    }
   },
   {
@@ -137,6 +176,14 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Roma_Pantheon_001.jpg"
+   },
+   "gorsel": "cikti/_gorsel/roma_betonu_denizin_icinde_nasil_iki_bin_yildir_ay/05.jpg",
+   "kaynak": {
+    "ad": "Roma Pantheon 001",
+    "yazar": "German Ramos",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Roma_Pantheon_001.jpg"
    }
   }
  ],
@@ -145,7 +192,14 @@
   "buyuk": "BUGÜN OLUR MU?",
   "metin": "Bugünün binaları iki bin yıl dayanır mı? Evet mi, hayır mı?",
   "model": "kristal",
-  "renk": "#2ec4b6"
+  "renk": "#2ec4b6",
+  "gorsel": "cikti/_gorsel/roma_betonu_denizin_icinde_nasil_iki_bin_yildir_ay/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/roma_betonu_denizin_icinde_nasil_iki_bin_yildir_ay/01.jpg",
+   "cikti/_gorsel/roma_betonu_denizin_icinde_nasil_iki_bin_yildir_ay/02.jpg",
+   "cikti/_gorsel/roma_betonu_denizin_icinde_nasil_iki_bin_yildir_ay/03.jpg",
+   "cikti/_gorsel/roma_betonu_denizin_icinde_nasil_iki_bin_yildir_ay/04.jpg"
+  ]
  },
  "yt": {
   "baslik": "Roma betonu denizde nasıl 2000 yıldır ayakta?",
