@@ -20,8 +20,8 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Cerebellum anatomy",
-    "Cerebellum MRI"
+    "Cerebellum",
+    "Human cerebellum"
    ],
    "ust": "SORUMLUSU",
    "buyuk": "BEYİNCİK",
@@ -37,7 +37,8 @@
    "tehlike": 1,
    "ara": [
     "Somatosensory cortex",
-    "Human brain lateral view"
+    "Postcentral gyrus",
+    "Human brain"
    ],
    "ust": "TAHMİN TUTUNCA",
    "buyuk": "HİS KISILIYOR",
@@ -52,8 +53,9 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "MRI scanner",
-    "fMRI brain activity"
+    "Magnetic resonance imaging",
+    "Functional magnetic resonance imaging",
+    "MRI scanners"
    ],
    "ust": "DENEYDE",
    "buyuk": "ROBOT KULLANDILAR",
@@ -69,7 +71,8 @@
    "tehlike": 1,
    "ara": [
     "Robotic arm",
-    "Robot arm laboratory"
+    "Robotic arms",
+    "Industrial robot"
    ],
    "ust": "ARAYA GECİKME",
    "buyuk": "GİRİNCE",
@@ -84,8 +87,9 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Foot sole",
-    "Bare feet soles"
+    "Sole (foot)",
+    "Human feet",
+    "Tickling"
    ],
    "ust": "İŞE YARIYOR",
    "buyuk": "DIŞARIYI AYIRIYOR",

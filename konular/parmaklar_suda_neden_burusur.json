@@ -20,8 +20,10 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "wrinkled fingers",
-    "wrinkly fingers"
+    "Wrinkled fingers",
+    "Pruney fingers",
+    "Wrinkle",
+    "Maceration (skin)"
    ],
    "ust": "SANILANIN AKSİNE",
    "buyuk": "ŞİŞME DEĞİL",
@@ -36,8 +38,9 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "nerves of the hand",
-    "median nerve"
+    "Median nerve",
+    "Nerves of the hand",
+    "Hand"
    ],
    "ust": "DOKTORLARIN",
    "buyuk": "İLK İPUCU",
@@ -52,8 +55,9 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "arteries of the hand",
-    "digital arteries hand"
+    "Superficial palmar arch",
+    "Arteries of the hand",
+    "Proper palmar digital arteries"
    ],
    "ust": "DAMARLAR",
    "buyuk": "DARALIYOR",
@@ -68,8 +72,10 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "marbles glass",
-    "tire tread wet"
+    "Marble (toy)",
+    "Glass marbles",
+    "Tire",
+    "Tread"
    ],
    "ust": "LASTİK DİŞİ",
    "buyuk": "GİBİ Mİ?",
@@ -84,8 +90,9 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "hand water",
-    "washing hands"
+    "Hand washing",
+    "Human hands",
+    "Finger"
    ],
    "ust": "TARTIŞMA",
    "buyuk": "SÜRÜYOR",

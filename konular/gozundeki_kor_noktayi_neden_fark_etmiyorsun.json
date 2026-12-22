@@ -20,8 +20,9 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "human eye diagram",
-    "eye anatomy"
+    "Human eye",
+    "Eye",
+    "Optic nerve"
    ],
    "ust": "KABLO ÇIKIŞI",
    "buyuk": "ORADA GÖRME YOK",
@@ -36,8 +37,9 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "fundus photograph",
-    "retina fundus"
+    "Fundus photography",
+    "Optic disc",
+    "Fundus (eye)"
    ],
    "ust": "İŞTE",
    "buyuk": "O NOKTA",
@@ -52,8 +54,9 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "human eyes",
-    "woman eyes close-up"
+    "Human eyes",
+    "Iris (anatomy)",
+    "Eye color"
    ],
    "ust": "İLK HİLE",
    "buyuk": "DİĞER GÖZ",
@@ -68,8 +71,9 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "visual cortex",
-    "visual pathway"
+    "Visual cortex",
+    "Visual system",
+    "Occipital lobe"
    ],
    "ust": "İKİNCİ HİLE",
    "buyuk": "BEYİN UYDURUYOR",
@@ -84,8 +88,10 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "octopus eye",
-    "Octopus vulgaris"
+    "Cephalopod eye",
+    "Octopus",
+    "Octopus eyes",
+    "Common octopus"
    ],
    "ust": "AHTAPOTTA",
    "buyuk": "KÖR NOKTA YOK",

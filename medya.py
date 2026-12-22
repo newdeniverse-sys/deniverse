@@ -19,7 +19,7 @@ def al(url,**kw):
 WIKI='https://en.wikipedia.org/w/api.php'
 def wiki(url,params):
     """Wikimedia API çağrısı. Yoğunlukta 200 koduyla 'error' döner; bu 'sonuç yok' DEĞİLDİR: beklenip yeniden denenir."""
-    for bekle in (3,6,12,20,30,45,0):
+    for bekle in (3,8,20,0):
         d=al(url,params=params).json()
         if not d.get('error'): time.sleep(1); return d
         kod=str(d['error'].get('code'))
@@ -46,6 +46,22 @@ def ara(sorgu,adet=50):
         ek=d.get('continue') or {}
         if not ek or 'gsroffset' in ek and 'iicontinue' not in ek and 'iistart' not in ek: break
     return coz({'query':{'pages':sayfalar}})
+def topla(url,p,tur=8):
+    sayfalar={}; ek={}
+    for _ in range(tur):
+        d=wiki(url,{**p,**ek})
+        for no,s in d.get('query',{}).get('pages',{}).items(): sayfalar.setdefault(s.get('title') or no,{}).update(s)
+        ek=d.get('continue') or {}
+        if not ek or not any(x.startswith('ii') for x in ek): break
+    return coz({'query':{'pages':sayfalar}})
+def dogrudan(ad):
+    """Arama motorunu kullanmadan: 'ad' adlı İngilizce Vikipedi maddesinin ve Commons kategorisinin fotoğrafları (arama yoğunken de çalışır)."""
+    sonuc={}
+    for url,p in ((WIKI,{'generator':'images','titles':ad,'gimlimit':50,'redirects':1}),(API,{'generator':'categorymembers','gcmtitle':'Category:'+ad,'gcmtype':'file','gcmlimit':50})):
+        try:
+            for a in topla(url,{'action':'query','format':'json',**p,**BILGI}): sonuc.setdefault(a['ad'],a)
+        except (requests.RequestException,ValueError) as e: print('doğrudan erişim hatası:',ad,type(e).__name__,flush=True)
+    return [a for a in sonuc.values() if not re.search(r'logo|icon|flag of|map|coat of arms|signature',a['ad'],re.I)]
 def coz(d):
     sonuc=[]
     for s in sorted(d.get('query',{}).get('pages',{}).values(),key=lambda s:s.get('index',99)):
@@ -54,7 +70,7 @@ def coz(d):
             if i['mime'] not in ('image/jpeg','image/png') or min(i['width'],i['height'])<500 or not serbest(lisans): continue
             sonuc.append({'url':i['thumburl'],'ad':duz(s['title'].removeprefix('File:').rsplit('.',1)[0]),'lisans':lisans,
                 'lisans_url':m.get('LicenseUrl',{}).get('value',''),'yazar':duz(m.get('Artist',{}).get('value',''))[:50] or 'bilinmiyor',
-                'sayfa':f"https://commons.wikimedia.org/?curid={s['pageid']}",
+                'sayfa':i.get('descriptionurl') or f"https://commons.wikimedia.org/?curid={s['pageid']}",
                 'aciklama':duz(m.get('ImageDescription',{}).get('value',''))[:200]})
         except (KeyError,IndexError,TypeError): continue
     return sonuc
@@ -254,11 +270,20 @@ def hazirla(k,ad):
     kullanilan=set(); liste=otomatik.metinler(k); gemini_kesinti=0   # Gemini art arda yanıt vermezse konu atlanmaz, çalışma durur ve sonra yeniden denenir
     for i,s in enumerate(liste):
         s['gorsel']=''; s.pop('kolaj',None); s.pop('kaynak',None); s.pop('cizim',None); s.pop('hareket',None); s.pop('parcalar',None); s['model']='kristal'
-        if s is k['kanca'] or s is k['kapanis'] or s.get('ciz') or s.get('hazir'): continue   # giriş/kapanış kolaj olur; 'ciz' sahnesi çizilir
+        if s is k['kanca'] or s is k['kapanis']: continue
+        if s.get('secili'):      # ekibin elle seçtiği fotoğraf: arama ve yapay zekâ kontrolü gerekmez
+            try:
+                a=s['secili']; veri=al(a['url']).content; dosya=klasor/f'{i:02}.jpg'; dosya.write_bytes(veri)
+                s['gorsel']=dosya.relative_to(KOK).as_posix(); s['kaynak']={x:a[x] for x in ('ad','yazar','lisans','lisans_url','sayfa')}; kullanilan.add(a['sayfa'])
+                print(f"görsel {i+1}/{len(liste)}: {a['ad']} (elle seçilmiş)",flush=True); continue
+            except (requests.RequestException,KeyError,OSError) as e: print('seçili görsel alınamadı, aranacak:',type(e).__name__)
+        if s.get('ciz') or s.get('hazir'): continue   # giriş/kapanış kolaj olur; 'ciz' sahnesi çizilir
         ozel=s.get('ara')
         for q in dict.fromkeys([*(ozel or []),*ar[i]]):
             try:
-                bulunanlar=(madde_gorseli(q) if not ozel and q==ar[i][0] else [])+ara(q)
+                bulunanlar=dogrudan(q)
+                try: bulunanlar=[*bulunanlar[:3],*(madde_gorseli(q) if not ozel and q==ar[i][0] else []),*ara(q),*bulunanlar[3:]]
+                except ValueError as e: print(str(e)[:120],flush=True)
                 adaylar=list({a['sayfa']:a for a in bulunanlar if a['sayfa'] not in kullanilan}.values())[:5]
                 a=sec(s,k['baslik'],adaylar) if adaylar else None
                 if not a or not dogrula_gorsel(s,k['baslik'],a): continue

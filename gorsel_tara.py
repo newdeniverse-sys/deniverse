@@ -14,10 +14,13 @@ for konu in [s.strip() for s in (KOK/'kuyruk.txt').read_text(encoding='utf-8').s
     sayfa=Image.new('RGB',(EN*8,(BOY+18)*2*len(ss)),(20,20,20)); d=ImageDraw.Draw(sayfa)
     for i,s in enumerate(ss):
         adaylar={}
-        for n,q in enumerate(s.get('ara') or [s['ad']]):
-            try:
-                for a in ([*medya.madde_gorseli(q),*medya.ara(q)] if n==0 else medya.ara(q)): adaylar.setdefault(a['sayfa'],a)
-            except Exception as e: print('arama hatası',q,type(e).__name__)
+        for q in s.get('ara') or [s['ad']]:
+            for a in medya.dogrudan(q): adaylar.setdefault(a['sayfa'],a)
+        if len(adaylar)<4:
+            for q in s.get('ara') or [s['ad']]:
+                try:
+                    for a in medya.ara(q): adaylar.setdefault(a['sayfa'],a)
+                except Exception as e: print('arama hatası',q,str(e)[:80])
         gor=[set(a['sayfa'] for a in x) for x in hepsi[y.stem]]
         L=[a for a in adaylar.values() if not any(a['sayfa'] in g for g in gor)][:N]; hepsi[y.stem].append(L)
         for j,a in enumerate(L):

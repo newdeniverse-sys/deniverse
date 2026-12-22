@@ -20,8 +20,9 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "astronaut floating space station",
-    "astronaut weightless ISS"
+    "Weightlessness",
+    "Micro-g environment",
+    "Astronaut"
    ],
    "ust": "O ZAMAN",
    "buyuk": "NEDEN SÜZÜLÜYOR?",
@@ -51,8 +52,9 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Earth from space station",
-    "Earth limb ISS"
+    "Earth from the International Space Station",
+    "Low Earth orbit",
+    "Earth observation from the International Space Station"
    ],
    "ust": "SAATTE",
    "buyuk": "28 BİN KM",
@@ -67,8 +69,9 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "drop tower ride",
-    "free fall tower"
+    "Drop tower",
+    "Drop tower (ride)",
+    "Free fall"
    ],
    "ust": "LUNAPARKTA",
    "buyuk": "BİR ANLIĞINA",
@@ -83,8 +86,9 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "sunrise from space station",
-    "orbital sunrise"
+    "Sunrises from space",
+    "Sunrise",
+    "Cupola (ISS module)"
    ],
    "ust": "GÜNDE",
    "buyuk": "16 GÜN DOĞUMU",

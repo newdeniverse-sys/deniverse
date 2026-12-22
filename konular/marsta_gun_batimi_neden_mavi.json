@@ -20,7 +20,9 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Mars sunset"
+    "Astronomy on Mars",
+    "Sunsets on Mars",
+    "Atmosphere of Mars"
    ],
    "ust": "GERÇEK FOTOĞRAF",
    "buyuk": "MARS'TAN",
@@ -35,8 +37,8 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "sunset sea",
-    "red sunset"
+    "Sunset",
+    "Sunsets"
    ],
    "ust": "DÜNYA'DA",
    "buyuk": "TAM TERSİ",
@@ -51,8 +53,9 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Mars dust storm",
-    "dust devil Mars"
+    "Climate of Mars",
+    "Martian dust storms",
+    "Dust devils on Mars"
    ],
    "ust": "MARS'TA",
    "buyuk": "İNCE TOZ VAR",
@@ -67,8 +70,9 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Mars panorama Curiosity",
-    "Mars sky"
+    "Gale (crater)",
+    "Curiosity (rover)",
+    "Atmosphere of Mars"
    ],
    "ust": "TOZ",
    "buyuk": "MAVİYİ GEÇİRİYOR",
@@ -83,8 +87,9 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Perseverance Mars landscape",
-    "Jezero"
+    "Jezero (crater)",
+    "Perseverance (rover)",
+    "Panoramas of Mars"
    ],
    "ust": "GÜNDÜZ",
    "buyuk": "GÖK TURUNCU",

@@ -35,7 +35,9 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Brooklyn Bridge caisson"
+    "Caisson (engineering)",
+    "Caissons (engineering)",
+    "Construction of the Brooklyn Bridge"
    ],
    "ust": "TERS ÇEVRİLMİŞ",
    "buyuk": "BARDAK GİBİ",
@@ -50,8 +52,9 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Brooklyn Bridge construction",
-    "caisson workers"
+    "Construction of the Brooklyn Bridge",
+    "Brooklyn Bridge",
+    "Sandhog"
    ],
    "ust": "İŞÇİLER",
    "buyuk": "DİBİ KAZDI",
@@ -67,7 +70,8 @@
    "tehlike": 1,
    "ara": [
     "Washington Roebling",
-    "caisson disease"
+    "Decompression sickness",
+    "Diving chamber"
    ],
    "ust": "GİZEMLİ",
    "buyuk": "KESON HASTALIĞI",
@@ -82,7 +86,7 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Emily Roebling"
+    "Emily Warren Roebling"
    ],
    "ust": "KÖPRÜYÜ",
    "buyuk": "EMILY BİTİRDİ",

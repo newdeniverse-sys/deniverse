@@ -20,8 +20,7 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Venus planet",
-    "Venus Mariner 10"
+    "Venus"
    ],
    "ust": "EN SICAK",
    "buyuk": "VENÜS",
@@ -36,8 +35,7 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Mercury planet MESSENGER",
-    "Mercury surface"
+    "Mercury (planet)"
    ],
    "ust": "MERKÜR",
    "buyuk": "ISIYI TUTAMIYOR",
@@ -52,8 +50,8 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Venus clouds ultraviolet",
-    "Venus atmosphere Akatsuki"
+    "Atmosphere of Venus",
+    "Clouds on Venus"
    ],
    "ust": "VENÜS'TE",
    "buyuk": "DEV BATTANİYE",
@@ -68,8 +66,9 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Venus surface radar Magellan",
-    "Maat Mons Venus"
+    "Maat Mons",
+    "Geology of Venus",
+    "Magellan (spacecraft)"
    ],
    "ust": "GECE DE",
    "buyuk": "AYNI SICAK",
@@ -84,8 +83,9 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Venera 13 surface",
-    "Venera 13 lander"
+    "Venera 13",
+    "Venera",
+    "Venera 9"
    ],
    "ust": "İNEN ARAÇLAR",
    "buyuk": "2 SAAT DAYANDI",

@@ -20,8 +20,7 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "James Webb Space Telescope mirror",
-    "JWST"
+    "James Webb Space Telescope"
    ],
    "ust": "SORUN",
    "buyuk": "KENDİ ISISI",
@@ -36,8 +35,8 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Webb sunshield",
-    "James Webb sunshield"
+    "Sunshield (JWST)",
+    "James Webb Space Telescope sunshield"
    ],
    "ust": "ÇÖZÜM",
    "buyuk": "TENİS KORTU KADAR",
@@ -52,7 +51,8 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "sunshield layers Webb"
+    "Sunshield (JWST)",
+    "James Webb Space Telescope sunshield"
    ],
    "ust": "5 KATMAN",
    "buyuk": "SAÇ TELİ İNCE",
@@ -67,8 +67,9 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Webb Ariane 5",
-    "Webb folded"
+    "Launch of the James Webb Space Telescope",
+    "Launch and commissioning of the James Webb Space Telescope",
+    "Ariane flight VA256"
    ],
    "ust": "ROKETE",
    "buyuk": "KATLANIP GİRDİ",
@@ -83,8 +84,8 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Webb First Deep Field",
-    "Webb galaxy cluster"
+    "Webb's First Deep Field",
+    "James Webb Space Telescope"
    ],
    "ust": "SONUÇ",
    "buyuk": "13 MİLYAR YIL",

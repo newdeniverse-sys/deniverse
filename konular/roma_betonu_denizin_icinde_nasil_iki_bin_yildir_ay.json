@@ -20,9 +20,10 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Baiae underwater ruins",
-    "Caesarea harbour ruins",
-    "Portus ruins harbour"
+    "Caesarea Maritima",
+    "Portus",
+    "Baiae",
+    "Portus Julius"
    ],
    "ust": "2000 YILDIR",
    "buyuk": "DENİZİN İÇİNDE",
@@ -37,8 +38,10 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Solfatara Pozzuoli",
-    "volcanic ash deposit Campi Flegrei"
+    "Phlegraean Fields",
+    "Solfatara (volcano)",
+    "Pozzolana",
+    "Volcanic ash"
    ],
    "ust": "GİZLİ MALZEME",
    "buyuk": "YANARDAĞ KÜLÜ",
@@ -53,8 +56,8 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "opus caementicium",
-    "Roman concrete"
+    "Roman concrete",
+    "Opus caementicium"
    ],
    "ust": "SU SIZDIKÇA",
    "buyuk": "KRİSTAL BÜYÜDÜ",
@@ -69,8 +72,9 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "opus reticulatum",
-    "Roman concrete wall ruins"
+    "Opus reticulatum",
+    "Opus incertum",
+    "Phillipsite"
    ],
    "ust": "KRİSTALLER",
    "buyuk": "ÇATLAĞI TUTTU",
@@ -85,8 +89,9 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Pantheon dome interior",
-    "Pantheon Rome"
+    "Pantheon, Rome",
+    "Interior of the Pantheon (Rome)",
+    "Dome of the Pantheon (Rome)"
    ],
    "ust": "AYNI USTALIK",
    "buyuk": "HÂLÂ AYAKTA",

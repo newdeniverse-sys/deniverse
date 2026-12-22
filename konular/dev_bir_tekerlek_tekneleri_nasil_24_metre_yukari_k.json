@@ -35,8 +35,7 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Falkirk Wheel boat",
-    "Falkirk Wheel gondola"
+    "Falkirk Wheel"
    ],
    "ust": "İKİ DEV",
    "buyuk": "SU HAZNESİ",
@@ -51,8 +50,8 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Falkirk Wheel rotating",
-    "Falkirk Wheel turning"
+    "Falkirk Wheel",
+    "Boat lift"
    ],
    "ust": "ARŞİMET",
    "buyuk": "DEVREDE",
@@ -67,8 +66,8 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "Falkirk Wheel gear",
-    "Falkirk Wheel detail"
+    "Falkirk Wheel",
+    "Union Canal (Scotland)"
    ],
    "ust": "8 SU ISITICISI",
    "buyuk": "KADAR ENERJİ",
@@ -83,9 +82,10 @@
    "toksin": "",
    "tehlike": 1,
    "ara": [
-    "canal lock Scotland",
     "Neptune's Staircase",
-    "canal lock flight"
+    "Lock (water navigation)",
+    "Forth and Clyde Canal",
+    "Caen Hill Locks"
    ],
    "ust": "ESKİDEN",
    "buyuk": "TAM BİR GÜN",
