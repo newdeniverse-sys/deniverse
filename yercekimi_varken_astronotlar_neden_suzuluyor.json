@@ -1,0 +1,126 @@
+{
+ "baslik": "Yerçekimi varken astronotlar neden süzülüyor?",
+ "seri": "Uzayın Tuhaflıkları",
+ "no": 5,
+ "bicim": "soru",
+ "etiket": "Uzayın Tuhaflıkları",
+ "olcek": "",
+ "kanca": {
+  "ust": "ORADA",
+  "buyuk": "YERÇEKİMİ VAR",
+  "metin": "Uzay istasyonunda yerçekimi var. Hem de yerdekinin yaklaşık yüzde 90'ı kadar.",
+  "model": "kristal",
+  "renk": "#7b61ff"
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Uzay istasyonunda astronot",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Astronaut floating ISS",
+    "Astronaut International Space Station cupola"
+   ],
+   "ust": "O ZAMAN",
+   "buyuk": "NEDEN SÜZÜLÜYOR?",
+   "metin": "Peki astronotlar neden havada süzülüyor?",
+   "model": "kristal",
+   "renk": "#7b61ff"
+  },
+  {
+   "sira": 0,
+   "ad": "Uluslararası Uzay İstasyonu",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "International Space Station",
+    "ISS over Earth"
+   ],
+   "ust": "CEVAP",
+   "buyuk": "DÜŞÜYORLAR",
+   "metin": "Çünkü durmadan düşüyorlar. İstasyon da onlarla birlikte düşüyor.",
+   "model": "kristal",
+   "renk": "#4cc9f0"
+  },
+  {
+   "sira": 0,
+   "ad": "Yörüngeden Dünya",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Earth from ISS",
+    "Earth horizon orbit"
+   ],
+   "ust": "SAATTE",
+   "buyuk": "28 BİN KM",
+   "metin": "Ama yana doğru saatte 28 bin kilometre gidiyor. Düştükçe Dünya altından kıvrılıyor. Uzayın Tuhaflıkları için abone ol!",
+   "model": "kristal",
+   "renk": "#ff5d8f"
+  },
+  {
+   "sira": 0,
+   "ad": "Lunapark kulesi",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Drop tower amusement park",
+    "Free fall tower ride"
+   ],
+   "ust": "LUNAPARKTA",
+   "buyuk": "BİR ANLIĞINA",
+   "metin": "Serbest düşüş kulesinde midenin havalandığı an, onların her anı.",
+   "model": "kristal",
+   "renk": "#ffd23f"
+  },
+  {
+   "sira": 0,
+   "ad": "Dünya üzerinde gün doğumu",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Sunrise from ISS",
+    "Orbital sunrise"
+   ],
+   "ust": "GÜNDE",
+   "buyuk": "16 GÜN DOĞUMU",
+   "metin": "Bu hızla Dünya'yı günde 16 kez dönüyor, 16 gün doğumu görüyorlar.",
+   "model": "kristal",
+   "renk": "#38d9a9"
+  }
+ ],
+ "kapanis": {
+  "ust": "GİTMEK",
+  "buyuk": "İSTER MİYDİN?",
+  "metin": "Bir hafta orada yaşamak ister miydin?",
+  "model": "kristal",
+  "renk": "#4cc9f0"
+ },
+ "yt": {
+  "baslik": "Yerçekimi varken astronotlar neden süzülüyor?",
+  "aciklama": "Uzay istasyonunun yüksekliğinde yerçekimi yerdekinin yaklaşık yüzde 90'ı kadar. Astronotlar yerçekimi olmadığı için değil, istasyonla birlikte sürekli düştükleri için süzülüyor.",
+  "etiketler": [
+   "yerçekimi",
+   "astronot",
+   "uzay istasyonu",
+   "iss",
+   "nasa",
+   "uzayın tuhaflıkları",
+   "serbest düşüş"
+  ],
+  "yorum": "Bir hafta uzay istasyonunda yaşar mıydın? Evet / Hayır 🚀👇",
+  "kapak": {
+   "rozet": "YANLIŞ!",
+   "ust": "YERÇEKİMİ",
+   "vurgu": "VAR",
+   "alt": "ASTRONOTLAR DÜŞÜYOR",
+   "serit": "SAATTE 28 BİN KM"
+  },
+  "kaynaklar": "NASA"
+ }
+}

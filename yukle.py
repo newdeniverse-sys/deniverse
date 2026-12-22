@@ -8,9 +8,17 @@ def temiz(s): return ' '.join(str(s).replace('<','').replace('>','').split())
 def kirp(s,n):
     return s if len(s)<=n else s[:n].rsplit(' ',1)[0]
 def bilgi(k):
+    s=bilgi_yaz(k)
+    if k.get('seri') and k.get('no'):          # "Soru? | Seri #3"
+        ek=f" | {k['seri']} #{k['no']}"; s['title']=kirp(s['title'],100-len(ek))+ek
+    return s
+def bilgi_yaz(k):
     metin=' '.join(s['metin'] for s in [k['kanca'],*k['sahneler'],k['kapanis']])
     try:
-        m=otomatik.gemini(f'''Aşağıdaki Türkçe YouTube Shorts videosu için SEO bilgisi yaz. Konu: {k['baslik']}
+        y=k.get('yt')
+        if y:      # ekipçe elle yazılmış ve kaynaktan doğrulanmış bilgi: yapay zekâ çağrısı gerekmez
+            m={**y,'hashtagler':[k.get('seri','bilgi'),*y['etiketler'][:3]],'aciklama':y['aciklama']+(f"\n\nBilgi kaynağı: {y['kaynaklar']}" if y.get('kaynaklar') else '')}
+        else: m=otomatik.gemini(f'''Aşağıdaki Türkçe YouTube Shorts videosu için SEO bilgisi yaz. Konu: {k['baslik']}
 Metin: {metin}
 Yalnızca JSON döndür: {{"baslik":"en çok 70 karakter, merak uyandıran, yanıltıcı olmayan, ana arama kelimesi başta",
 "aciklama":"ilk cümlesinde ana arama kelimesi geçen 3-5 cümle, sonda yorum sorusu",
@@ -77,6 +85,17 @@ def yorum_yaz(kimlik,metin):
     except (requests.RequestException,SystemExit) as e: print('::warning::Yorum yazılamadı:',type(e).__name__); return False
     if r.ok: print('İlk yorum yazıldı.'); return True
     print(f'::warning::Yorum yazılamadı ({r.status_code}): {r.text[:200]}'); return False
+def listeye_ekle(kimlik,seri):
+    """Videoyu serinin oynatma listesine ekler; liste yoksa açar. Hata olursa yayını etkilemez."""
+    try:
+        h={'Authorization':'Bearer '+jeton()}; u='https://www.googleapis.com/youtube/v3/'
+        r=requests.get(u+'playlists?part=snippet&mine=true&maxResults=50',headers=h,timeout=60); r.raise_for_status()
+        pid=next((p['id'] for p in r.json().get('items',[]) if p['snippet']['title']==seri),None)
+        if not pid:
+            r=requests.post(u+'playlists?part=snippet,status',headers=h,timeout=60,json={'snippet':{'title':seri,'defaultLanguage':'tr'},'status':{'privacyStatus':'public'}}); r.raise_for_status(); pid=r.json()['id']
+        r=requests.post(u+'playlistItems?part=snippet',headers=h,timeout=60,json={'snippet':{'playlistId':pid,'resourceId':{'kind':'youtube#video','videoId':kimlik}}}); r.raise_for_status()
+        print('Oynatma listesine eklendi:',seri); return 'https://www.youtube.com/playlist?list='+pid
+    except (requests.RequestException,KeyError,ValueError,SystemExit) as e: print('::warning::Oynatma listesine eklenemedi:',type(e).__name__,str(e)[:150]); return ''
 def yukle(video,snippet,gizlilik,resim=None):
     h={'Authorization':'Bearer '+jeton(),'X-Upload-Content-Type':'video/mp4','X-Upload-Content-Length':str(video.stat().st_size)}
     r=dene(lambda: requests.post('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status',headers=h,timeout=60,
@@ -104,6 +123,7 @@ def main():
     s=json.loads(hazir.read_text(encoding='utf-8'))
     v=yukle(video,s,os.getenv('YT_GIZLILIK') or 'private',KOK/'cikti'/(yol.stem+'.jpg'))
     print('Yüklendi:',s['title'],'| durum:',v.get('status',{}).get('privacyStatus'),'| https://youtu.be/'+v['id'])
+    if k.get('seri'): listeye_ekle(v['id'],k['seri'])
     yf=KOK/'cikti'/(yol.stem+'.yorum.txt'); yorum=yf.read_text(encoding='utf-8').strip() if yf.exists() else ''
     link='https://youtu.be/'+v['id']; ok=yorum_yaz(v['id'],yorum) if yorum else False
     msg=f"✅ Video yüklendi: {s['title']}\n{link}\n"+("💬 İlk yorum yazıldı. Sabitle: Yorumlar → ⋮ → Sabitle" if ok else f"💬 Yorum otomatik yazılamadı. Şunu yapıştırıp sabitle:\n{yorum}")

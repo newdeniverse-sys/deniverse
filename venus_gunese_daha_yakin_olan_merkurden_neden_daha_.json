@@ -1,0 +1,126 @@
+{
+ "baslik": "Venüs neden Merkür'den daha sıcak?",
+ "seri": "Uzayın Tuhaflıkları",
+ "no": 4,
+ "bicim": "soru",
+ "etiket": "Uzayın Tuhaflıkları",
+ "olcek": "",
+ "kanca": {
+  "ust": "GÜNEŞ'E UZAK",
+  "buyuk": "AMA DAHA SICAK",
+  "metin": "Güneş'e en yakın gezegen Merkür. Ama en sıcağı o değil.",
+  "model": "kristal",
+  "renk": "#7b61ff"
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Venüs gezegeni",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Venus planet",
+    "Venus Mariner 10"
+   ],
+   "ust": "EN SICAK",
+   "buyuk": "VENÜS",
+   "metin": "En sıcak gezegen Venüs. Yüzeyi yaklaşık 465 derece, kurşunu eritecek kadar.",
+   "model": "kristal",
+   "renk": "#7b61ff"
+  },
+  {
+   "sira": 0,
+   "ad": "Merkür gezegeni",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Mercury planet MESSENGER",
+    "Mercury surface"
+   ],
+   "ust": "MERKÜR",
+   "buyuk": "ISIYI TUTAMIYOR",
+   "metin": "Merkür'ün havası yok denecek kadar ince. Gece ısıyı uzaya kaçırıp eksi 180'e düşüyor.",
+   "model": "kristal",
+   "renk": "#4cc9f0"
+  },
+  {
+   "sira": 0,
+   "ad": "Venüs bulutları",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Venus clouds ultraviolet",
+    "Venus atmosphere Akatsuki"
+   ],
+   "ust": "VENÜS'TE",
+   "buyuk": "DEV BATTANİYE",
+   "metin": "Venüs'ün üstünde ise kalın bir karbondioksit battaniyesi var. Isı girip çıkamıyor. Uzayın Tuhaflıkları için abone ol!",
+   "model": "kristal",
+   "renk": "#ff5d8f"
+  },
+  {
+   "sira": 0,
+   "ad": "Venüs yüzeyi",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Venus surface radar Magellan",
+    "Maat Mons Venus"
+   ],
+   "ust": "GECE DE",
+   "buyuk": "AYNI SICAK",
+   "metin": "Bu yüzden Venüs'te gece ile gündüz neredeyse aynı sıcaklıkta.",
+   "model": "kristal",
+   "renk": "#ffd23f"
+  },
+  {
+   "sira": 0,
+   "ad": "Venera uzay aracı",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Venera 13 surface",
+    "Venera 13 lander"
+   ],
+   "ust": "İNEN ARAÇLAR",
+   "buyuk": "2 SAAT DAYANDI",
+   "metin": "Yüzeye inen Sovyet araçlarının en dayanıklısı yaklaşık iki saat çalışabildi.",
+   "model": "kristal",
+   "renk": "#38d9a9"
+  }
+ ],
+ "kapanis": {
+  "ust": "BİR GÜN",
+  "buyuk": "HANGİSİ?",
+  "metin": "Bir gün geçirmek zorunda olsan: Venüs mü, Merkür mü?",
+  "model": "kristal",
+  "renk": "#4cc9f0"
+ },
+ "yt": {
+  "baslik": "Venüs neden Merkür'den daha sıcak?",
+  "aciklama": "Venüs, Güneş'e Merkür'den uzak olmasına rağmen yaklaşık 465 dereceyle en sıcak gezegen. Sebebi, ısıyı hapseden kalın karbondioksit atmosferi.",
+  "etiketler": [
+   "venüs",
+   "merkür",
+   "en sıcak gezegen",
+   "sera etkisi",
+   "uzay",
+   "uzayın tuhaflıkları",
+   "gezegenler"
+  ],
+  "yorum": "Bir gün geçirmek zorunda olsan: Venüs mü, Merkür mü? 👇",
+  "kapak": {
+   "rozet": "465°C!",
+   "ust": "GÜNEŞ'E UZAK",
+   "vurgu": "DAHA SICAK",
+   "alt": "VENÜS'ÜN SIRRI",
+   "serit": "KURŞUN BİLE ERİR"
+  },
+  "kaynaklar": "NASA"
+ }
+}

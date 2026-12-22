@@ -1,0 +1,126 @@
+{
+ "baslik": "Kendini neden gıdıklayamıyorsun?",
+ "seri": "Vücudun Sırları",
+ "no": 3,
+ "bicim": "soru",
+ "etiket": "Vücudun Sırları",
+ "olcek": "",
+ "kanca": {
+  "ust": "BEYNİN",
+  "buyuk": "ÖNCEDEN BİLİYOR",
+  "metin": "Kendini gıdıklayamazsın, çünkü beynin hareketi senden önce hesaplıyor.",
+  "model": "kristal",
+  "renk": "#ff5d5d"
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Beyincik",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Cerebellum anatomy",
+    "Cerebellum MRI"
+   ],
+   "ust": "SORUMLUSU",
+   "buyuk": "BEYİNCİK",
+   "metin": "Elini oynattığında beyincik, birazdan ne hissedeceğini tahmin ediyor.",
+   "model": "kristal",
+   "renk": "#ff5d5d"
+  },
+  {
+   "sira": 0,
+   "ad": "Beyin dokunma bölgesi",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Somatosensory cortex",
+    "Human brain lateral view"
+   ],
+   "ust": "TAHMİN TUTUNCA",
+   "buyuk": "HİS KISILIYOR",
+   "metin": "Tahmin tutunca beyin o hissi kısıyor. Sürpriz yoksa gıdıklanma da yok.",
+   "model": "kristal",
+   "renk": "#ff9f1c"
+  },
+  {
+   "sira": 0,
+   "ad": "Beyin taraması cihazı",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "MRI scanner",
+    "fMRI brain activity"
+   ],
+   "ust": "DENEYDE",
+   "buyuk": "ROBOT KULLANDILAR",
+   "metin": "Araştırmacılar bunu bir robotla sınadı: aynı dokunuşu robot yapınca daha çok gıdıkladı. Vücudun Sırları için abone ol!",
+   "model": "kristal",
+   "renk": "#38d9a9"
+  },
+  {
+   "sira": 0,
+   "ad": "Robot kol",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Robotic arm",
+    "Robot arm laboratory"
+   ],
+   "ust": "ARAYA GECİKME",
+   "buyuk": "GİRİNCE",
+   "metin": "Sonra kişinin kendi hareketine küçük bir gecikme eklediler. Gıdıklanma geri geldi.",
+   "model": "kristal",
+   "renk": "#4cc9f0"
+  },
+  {
+   "sira": 0,
+   "ad": "Gülen çocuk ya da ayak tabanı",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Foot sole",
+    "Bare feet soles"
+   ],
+   "ust": "İŞE YARIYOR",
+   "buyuk": "DIŞARIYI AYIRIYOR",
+   "metin": "Bu sistem, kendi dokunuşunu dışarıdan gelenden ayırmanı sağlıyor.",
+   "model": "kristal",
+   "renk": "#c77dff"
+  }
+ ],
+ "kapanis": {
+  "ust": "EN ÇOK",
+  "buyuk": "NEREN?",
+  "metin": "En çok neren gıdıklanıyor?",
+  "model": "kristal",
+  "renk": "#ff9f1c"
+ },
+ "yt": {
+  "baslik": "Kendini neden gıdıklayamıyorsun?",
+  "aciklama": "Beyincik, kendi hareketinin yaratacağı hissi önceden tahmin ediyor ve beyin bu hissi kısıyor. University College London deneyinde araya gecikme girince gıdıklanma arttı.",
+  "etiketler": [
+   "gıdıklanma",
+   "kendini gıdıklama",
+   "beyin",
+   "beyincik",
+   "vücudun sırları",
+   "insan vücudu",
+   "bilim"
+  ],
+  "yorum": "En çok neren gıdıklanıyor? 😄👇",
+  "kapak": {
+   "rozet": "DENE!",
+   "ust": "KENDİNİ",
+   "vurgu": "GIDIKLA",
+   "alt": "BEYNİN İZİN VERMEZ",
+   "serit": "ROBOTLA TEST ETTİLER"
+  },
+  "kaynaklar": "Blakemore ve ark., Nature Neuroscience (1998)"
+ }
+}

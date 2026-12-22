@@ -24,7 +24,7 @@ def buyut(s): return ' '.join(str(s).split()).replace('i','İ').replace('ı','I'
 def ciz(k,y,hedef):
     sahneler=sorted(k['sahneler'],key=lambda s:s.get('sira',99))
     s=next((s for s in sahneler if s['model']!='kristal'),sahneler[0])
-    varsayilan={'rozet':'DİKKAT!','ust':k['kanca']['ust'],'vurgu':k['kanca']['buyuk'],'alt':'10 İLGİNÇ GERÇEK','serit':'SONUNA KADAR İZLE'}
+    varsayilan={'rozet':'DİKKAT!','ust':k['kanca']['ust'],'vurgu':k['kanca']['buyuk'],'alt':k.get('seri') or 'İLGİNÇ GERÇEKLER','serit':'SONUNA KADAR İZLE'}
     t={a:buyut((y or {}).get(a) or v) for a,v in varsayilan.items()}
     foto=next((KOK/x['gorsel'] for x in sorted(sahneler,key=lambda x:bool(x.get('cizim'))) if x.get('gorsel') and (KOK/x['gorsel']).exists()),None)
     o=dict(foto=('data:image/'+('svg+xml' if foto and foto.suffix=='.svg' else 'jpeg')+';base64,'+base64.b64encode(foto.read_bytes()).decode()) if foto else None,model=s['model'],parcalar=s.get('parcalar'),renk=s['renk'],rot=-.35,olcek=1.1,camz=7.1,dy=110,yazilar=[

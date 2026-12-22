@@ -239,7 +239,7 @@ def hazirla(k,ad):
         s['gorsel']=''; s.pop('kolaj',None); s.pop('kaynak',None); s.pop('cizim',None); s.pop('hareket',None); s.pop('parcalar',None); s['model']='kristal'
         if s is k['kanca'] or s is k['kapanis'] or s.get('ciz') or s.get('hazir'): continue   # giriş/kapanış kolaj olur; 'ciz' sahnesi çizilir
         ozel=s.get('ara')
-        for q in (ozel or ar[i]):
+        for q in dict.fromkeys([*(ozel or []),*ar[i]]):
             try:
                 bulunanlar=(madde_gorseli(q) if not ozel and q==ar[i][0] else [])+ara(q)
                 adaylar=list({a['sayfa']:a for a in bulunanlar if a['sayfa'] not in kullanilan}.values())[:5]
