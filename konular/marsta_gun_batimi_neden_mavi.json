@@ -28,7 +28,15 @@
    "buyuk": "MARS'TAN",
    "metin": "Bunu Mars'taki araçlar fotoğrafladı: Güneş'in çevresi masmavi.",
    "model": "kristal",
-   "renk": "#7b61ff"
+   "renk": "#7b61ff",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/MarsSunset.jpg/1280px-MarsSunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "MarsSunset",
+    "yazar": "NASA/JPL/Texas A&M/Cornell",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:MarsSunset.jpg"
+   }
   },
   {
    "sira": 0,
@@ -44,7 +52,15 @@
    "buyuk": "TAM TERSİ",
    "metin": "Dünya'da akşam mavi ışık yolda saçılıp dağılır, bize kızıl kalır.",
    "model": "kristal",
-   "renk": "#4cc9f0"
+   "renk": "#4cc9f0",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Fiery_sunset_clouds_over_city_silhouette.jpg/1280px-Fiery_sunset_clouds_over_city_silhouette.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Fiery sunset clouds over city silhouette",
+    "yazar": "Imad Saddik",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Fiery_sunset_clouds_over_city_silhouette.jpg"
+   }
   },
   {
    "sira": 0,
@@ -61,7 +77,15 @@
    "buyuk": "İNCE TOZ VAR",
    "metin": "Mars havasında ise çok ince toz asılı. İşi değiştiren bu toz. Uzayın Tuhaflıkları için abone ol!",
    "model": "kristal",
-   "renk": "#ff5d8f"
+   "renk": "#ff5d8f",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/PIA03170_fig1duststroms.jpg/1280px-PIA03170_fig1duststroms.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "PIA03170 fig1duststroms",
+    "yazar": "Jim Secosky picked out this NASA image NASA/JPL/MS",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:PIA03170_fig1duststroms.jpg"
+   }
   },
   {
    "sira": 0,
@@ -78,7 +102,15 @@
    "buyuk": "MAVİYİ GEÇİRİYOR",
    "metin": "Bu toz mavi ışığı Güneş'e yakın yönde tutuyor, diğer renkleri dağıtıyor.",
    "model": "kristal",
-   "renk": "#ffd23f"
+   "renk": "#ffd23f",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Marsrover_Perseverance_Navcam_Sol_548_%2852869886673%29.jpg/1280px-Marsrover_Perseverance_Navcam_Sol_548_%2852869886673%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Marsrover Perseverance Navcam Sol 548 (52869886673)",
+    "yazar": "semeion.photo",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Marsrover_Perseverance_Navcam_Sol_548_(52869886673).jpg"
+   }
   },
   {
    "sira": 0,
@@ -95,7 +127,15 @@
    "buyuk": "GÖK TURUNCU",
    "metin": "Sonuç ters bir dünya: gündüz gök turuncumsu, akşam mavi.",
    "model": "kristal",
-   "renk": "#38d9a9"
+   "renk": "#38d9a9",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/676029main_pia16052-color-full_full.jpg/1280px-676029main_pia16052-color-full_full.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "676029main pia16052-color-full full",
+    "yazar": "NASA/JPL-Caltech/MSSS",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:676029main_pia16052-color-full_full.jpg"
+   }
   }
  ],
  "kapanis": {

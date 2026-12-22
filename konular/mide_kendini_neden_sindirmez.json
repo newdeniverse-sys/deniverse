@@ -27,7 +27,15 @@
    "buyuk": "HİDROKLORİK ASİT",
    "metin": "Midenin asidi, yediğin eti parçalamaya yardım ediyor. Mide de etten.",
    "model": "kristal",
-   "renk": "#ff5d5d"
+   "renk": "#ff5d5d",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/2414_Stomach.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "2414 Stomach",
+    "yazar": "OpenStax College",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:2414_Stomach.jpg"
+   }
   },
   {
    "sira": 0,
@@ -44,7 +52,15 @@
    "buyuk": "KALIN MUKUS",
    "metin": "İlk kalkan yapışkan bir mukus tabakası. Asitle duvarın arasına giriyor.",
    "model": "kristal",
-   "renk": "#ff9f1c"
+   "renk": "#ff9f1c",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Histology_of_normal_antral_mucosa.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Histology of normal antral mucosa",
+    "yazar": "Carrasco G, Corvalan AH",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Histology_of_normal_antral_mucosa.png"
+   }
   },
   {
    "sira": 0,
@@ -61,7 +77,15 @@
    "buyuk": "ASİDİ SÖNDÜRÜR",
    "metin": "Mukusun içindeki bikarbonat, sızan asidi duvara değmeden etkisizleştiriyor. Vücudun Sırları için abone ol!",
    "model": "kristal",
-   "renk": "#38d9a9"
+   "renk": "#38d9a9",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Parietal_cells.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Parietal cells",
+    "yazar": "Jpogi at English Wikipedia",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Parietal_cells.jpg"
+   }
   },
   {
    "sira": 0,
@@ -77,7 +101,15 @@
    "buyuk": "YENİ DUVAR",
    "metin": "Üstelik iç yüzey hücreleri birkaç günde bir yenileniyor.",
    "model": "kristal",
-   "renk": "#4cc9f0"
+   "renk": "#4cc9f0",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Histology_of_normal_fundic_mucosa.png/1280px-Histology_of_normal_fundic_mucosa.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Histology of normal fundic mucosa",
+    "yazar": "Carrasco G, Corvalan AH",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Histology_of_normal_fundic_mucosa.png"
+   }
   },
   {
    "sira": 0,
@@ -93,7 +125,15 @@
    "buyuk": "DELİNİRSE",
    "metin": "Bu kalkan zayıflarsa ülser oluşabiliyor. Sık nedenlerden biri küçük bir bakteri.",
    "model": "kristal",
-   "renk": "#c77dff"
+   "renk": "#c77dff",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Ulcer-causing_Bacterium_%28H.Pylori%29_Crossing_Mucus_Layer_of_Stomach.jpg/1280px-Ulcer-causing_Bacterium_%28H.Pylori%29_Crossing_Mucus_Layer_of_Stomach.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Ulcer-causing Bacterium (H.Pylori) Crossing Mucus Layer of Stomach",
+    "yazar": "Illustration Credit: Zina Deretsky, National Scien",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Ulcer-causing_Bacterium_(H.Pylori)_Crossing_Mucus_Layer_of_Stomach.jpg"
+   }
   }
  ],
  "kapanis": {

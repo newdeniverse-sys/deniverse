@@ -5,6 +5,20 @@ from PIL import Image,ImageDraw
 import medya
 KOK=pathlib.Path(__file__).resolve().parent; C=KOK/'cikti'/'tara'; C.mkdir(parents=True,exist_ok=True)
 def dosya(konu): return re.sub(r'[^a-z0-9]+','_',konu.lower().translate(str.maketrans('çğıöşü','cgiosu'))).strip('_')[:50]
+if 'onizle' in sys.argv:      # seçilmiş fotoğraflarla gerçek kareleri üretir (Gemini ve seslendirme kullanmaz)
+    import subprocess
+    for konu in [s.strip() for s in (KOK/'kuyruk.txt').read_text(encoding='utf-8').splitlines() if s.strip() and not s.startswith('#')]:
+        ad=dosya(konu); y=KOK/'konular'/f'{ad}.json'
+        if not y.exists(): continue
+        k=json.loads(y.read_text(encoding='utf-8'))
+        if not all(s.get('secili') for s in k['sahneler']): print('ATLANDI (eksik seçim):',ad); continue
+        n=medya.hazirla(k,ad); print('ONIZLEME',ad,n,flush=True)
+        g=KOK/'konular'/'zz_onizleme.json'; g.write_text(json.dumps(k,ensure_ascii=False),encoding='utf-8')
+        subprocess.run([sys.executable,'uret.py',str(g),'--kare'],cwd=KOK,check=True); g.unlink()
+        L=sorted((KOK/'cikti'/'_zz_onizleme').glob('k*.jpg')); o=Image.new('RGB',(270*len(L),480))
+        for j,x in enumerate(L): o.paste(Image.open(x).resize((270,480)),(270*j,0)); x.unlink()
+        o.save(C/f'onizleme_{ad}.jpg',quality=82)
+    sys.exit()
 EN,BOY,N=230,175,16
 hepsi={}
 for konu in [s.strip() for s in (KOK/'kuyruk.txt').read_text(encoding='utf-8').splitlines() if s.strip() and not s.startswith('#')]:

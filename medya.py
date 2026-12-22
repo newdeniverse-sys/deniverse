@@ -264,7 +264,7 @@ def resim_uret(s,konu,dosya):
 def hazirla(k,ad):
     """k içindeki her sahneye 'gorsel' (dosya yolu veya boş) ve 'kaynak' ekler."""
     klasor=KOK/'cikti'/'_gorsel'/ad; klasor.mkdir(parents=True,exist_ok=True)
-    try: ar=sorgular(k)
+    try: ar=[[] for _ in otomatik.metinler(k)] if all(s.get('secili') for s in k['sahneler']) else sorgular(k)   # hepsi elle seçilmişse yapay zekâ çağrısı gerekmez
     except (AssertionError,KeyError,ValueError,TypeError,SystemExit) as e:
         print('arama ifadeleri alınamadı:',e); ar=[[s.get('latin') or s.get('ad') or k['baslik'], s.get('ad') or k['baslik']] for s in otomatik.metinler(k)]
     kullanilan=set(); liste=otomatik.metinler(k); gemini_kesinti=0   # Gemini art arda yanıt vermezse konu atlanmaz, çalışma durur ve sonra yeniden denenir

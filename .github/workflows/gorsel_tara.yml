@@ -1,6 +1,9 @@
 name: gorsel-tara
 # Elle çalıştırılır: bekleyen senaryolar için fotoğraf adaylarını toplar. Video üretmez, yayınlamaz, yapay zekâ kullanmaz.
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      kip: {description: 'tara = adaylari topla, onizle = secilenlerle kare uret', default: tara}
 permissions: {contents: write}
 jobs:
   tara:
@@ -11,7 +14,10 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - run: pip install -r requirements.txt pillow
-      - run: python gorsel_tara.py
+      - if: inputs.kip == 'onizle'
+        run: playwright install --with-deps chromium
+      - run: python gorsel_tara.py "$KIP"
+        env: {KIP: "${{ inputs.kip }}"}
       - name: Sonucu geçici 'tara' dalına yaz (main'e dokunmaz)
         run: |
           cd cikti/tara && git init -q -b tara && git config user.name video-bot && git config user.email bot@users.noreply.github.com

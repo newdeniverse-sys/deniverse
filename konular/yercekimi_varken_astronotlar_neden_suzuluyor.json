@@ -28,7 +28,15 @@
    "buyuk": "NEDEN SÜZÜLÜYOR?",
    "metin": "Peki astronotlar neden havada süzülüyor?",
    "model": "kristal",
-   "renk": "#7b61ff"
+   "renk": "#7b61ff",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/ISS-50_Peggy_Whitson_on_the_Fluids_System_Servicer_in_the_Columbus_module.jpg/1280px-ISS-50_Peggy_Whitson_on_the_Fluids_System_Servicer_in_the_Columbus_module.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "ISS-50 Peggy Whitson on the Fluids System Servicer in the Columbus module",
+    "yazar": "NASA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:ISS-50_Peggy_Whitson_on_the_Fluids_System_Servicer_in_the_Columbus_module.jpg"
+   }
   },
   {
    "sira": 0,
@@ -43,7 +51,15 @@
    "buyuk": "DÜŞÜYORLAR",
    "metin": "Çünkü durmadan düşüyorlar. İstasyon da onlarla birlikte düşüyor.",
    "model": "kristal",
-   "renk": "#4cc9f0"
+   "renk": "#4cc9f0",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/STS-130_Endeavour_flyaround_5.jpg/1280px-STS-130_Endeavour_flyaround_5.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "STS-130 Endeavour flyaround 5",
+    "yazar": "NASA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:STS-130_Endeavour_flyaround_5.jpg"
+   }
   },
   {
    "sira": 0,
@@ -60,7 +76,15 @@
    "buyuk": "28 BİN KM",
    "metin": "Ama yana doğru saatte 28 bin kilometre gidiyor. Düştükçe Dünya altından kıvrılıyor. Uzayın Tuhaflıkları için abone ol!",
    "model": "kristal",
-   "renk": "#ff5d8f"
+   "renk": "#ff5d8f",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/ISS-36_HTV-4_berthing_2.jpg/1280px-ISS-36_HTV-4_berthing_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "ISS-36 HTV-4 berthing 2",
+    "yazar": "NASA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:ISS-36_HTV-4_berthing_2.jpg"
+   }
   },
   {
    "sira": 0,
@@ -77,7 +101,15 @@
    "buyuk": "BİR ANLIĞINA",
    "metin": "Serbest düşüş kulesinde midenin havalandığı an, onların her anı.",
    "model": "kristal",
-   "renk": "#ffd23f"
+   "renk": "#ffd23f",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Freefall_moviepark.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Freefall moviepark",
+    "yazar": "Schue~commonswiki",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Freefall_moviepark.png"
+   }
   },
   {
    "sira": 0,
@@ -94,7 +126,15 @@
    "buyuk": "16 GÜN DOĞUMU",
    "metin": "Bu hızla Dünya'yı günde 16 kez dönüyor, 16 gün doğumu görüyorlar.",
    "model": "kristal",
-   "renk": "#38d9a9"
+   "renk": "#38d9a9",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Cupola_above_the_darkened_Earth.jpg/1280px-Cupola_above_the_darkened_Earth.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Cupola above the darkened Earth",
+    "yazar": "NASA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Cupola_above_the_darkened_Earth.jpg"
+   }
   }
  ],
  "kapanis": {

@@ -27,7 +27,15 @@
    "buyuk": "20 BİN KİŞİLİK",
    "metin": "Derinkuyu'nun, 20 bin kişiye kadar insanı barındırabildiği tahmin ediliyor.",
    "model": "kristal",
-   "renk": "#ff9f1c"
+   "renk": "#ff9f1c",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Underground_city_of_Derinkuyu_-_Cappadocia%2C_Turkey_-_panoramio.jpg/1280px-Underground_city_of_Derinkuyu_-_Cappadocia%2C_Turkey_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Underground city of Derinkuyu - Cappadocia, Turkey - panoramio",
+    "yazar": "belemita@gmail.com",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Underground_city_of_Derinkuyu_-_Cappadocia,_Turkey_-_panoramio.jpg"
+   }
   },
   {
    "sira": 0,
@@ -44,7 +52,15 @@
    "buyuk": "ELLE OYULDU",
    "metin": "Kapadokya'nın volkanik kayası yumuşak. Odalar bu kaya oyularak açıldı.",
    "model": "kristal",
-   "renk": "#2ec4b6"
+   "renk": "#2ec4b6",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Cappadocia_camini_delle_fate.jpg/1280px-Cappadocia_camini_delle_fate.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Cappadocia camini delle fate",
+    "yazar": "bilinmiyor",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Cappadocia_camini_delle_fate.jpg"
+   }
   },
   {
    "sira": 0,
@@ -93,9 +109,17 @@
    ],
    "ust": "İÇERİDE",
    "buyuk": "AHIR VE KİLER",
-   "metin": "İçeride ahırlar, kilerler ve şapel vardı. Yani saklanıp günlerce yaşanabiliyordu.",
+   "metin": "Komşusu Kaymaklı gibi içinde ahırlar, kilerler ve şapel vardı. Yani günlerce yaşanabiliyordu.",
    "model": "kristal",
-   "renk": "#ffd23f"
+   "renk": "#ffd23f",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Kaymakl%C4%B1_Underground_City_-_Cappadocia_-_Turkey_-_29_Nov._2012.jpg/1280px-Kaymakl%C4%B1_Underground_City_-_Cappadocia_-_Turkey_-_29_Nov._2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Kaymaklı Underground City - Cappadocia - Turkey - 29 Nov. 2012",
+    "yazar": "LWYang from USA",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Kaymakl%C4%B1_Underground_City_-_Cappadocia_-_Turkey_-_29_Nov._2012.jpg"
+   }
   }
  ],
  "kapanis": {

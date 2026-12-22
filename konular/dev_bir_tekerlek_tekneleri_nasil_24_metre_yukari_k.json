@@ -26,7 +26,15 @@
    "buyuk": "FALKIRK ÇARKI",
    "metin": "İskoçya'daki Falkirk Çarkı, iki ayrı kanalı birbirine bağlıyor.",
    "model": "kristal",
-   "renk": "#ff9f1c"
+   "renk": "#ff9f1c",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/FalkirkWheelSide_2004_SeanMcClean.jpg/1280px-FalkirkWheelSide_2004_SeanMcClean.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "FalkirkWheelSide 2004 SeanMcClean",
+    "yazar": "Sean Mack",
+    "lisans": "CC BY 2.5",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.5",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:FalkirkWheelSide_2004_SeanMcClean.jpg"
+   }
   },
   {
    "sira": 0,
@@ -41,7 +49,15 @@
    "buyuk": "SU HAZNESİ",
    "metin": "Çarkın iki ucunda suyla dolu birer dev tekne haznesi var.",
    "model": "kristal",
-   "renk": "#2ec4b6"
+   "renk": "#2ec4b6",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Falkirk_Wheel_%2817272988469%29.jpg/1280px-Falkirk_Wheel_%2817272988469%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Falkirk Wheel (17272988469)",
+    "yazar": "S. Alexander Gilmour",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Falkirk_Wheel_(17272988469).jpg"
+   }
   },
   {
    "sira": 0,
@@ -57,7 +73,15 @@
    "buyuk": "DEVREDE",
    "metin": "Tekne içeri girince ağırlığı kadar suyu dışarı itiyor. Yani iki taraf hep eşit. Nasıl Yapmışlar serisi için abone ol!",
    "model": "kristal",
-   "renk": "#e76f51"
+   "renk": "#e76f51",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Falkirk_half_way_round.jpg/1280px-Falkirk_half_way_round.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Falkirk half way round",
+    "yazar": "Lowattboy at English Wikipedia",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Falkirk_half_way_round.jpg"
+   }
   },
   {
    "sira": 0,
@@ -73,7 +97,15 @@
    "buyuk": "KADAR ENERJİ",
    "metin": "Bu denge sayesinde yarım tur, sekiz su ısıtıcısını kaynatacak kadar enerji harcıyor.",
    "model": "kristal",
-   "renk": "#4cc9f0"
+   "renk": "#4cc9f0",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Cog_mechanism_falkirk.jpg/1280px-Cog_mechanism_falkirk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Cog mechanism falkirk",
+    "yazar": "Lowattboy at English Wikipedia",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Cog_mechanism_falkirk.jpg"
+   }
   },
   {
    "sira": 0,
@@ -91,7 +123,15 @@
    "buyuk": "TAM BİR GÜN",
    "metin": "Eskiden aynı yol 11 havuzdan geçiyor ve neredeyse bir gün sürüyordu.",
    "model": "kristal",
-   "renk": "#ffd23f"
+   "renk": "#ffd23f",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Fort_William%2C_Westliche_Schleusenkette_des_Caledonian_Canal_%2838560554856%29.jpg/1280px-Fort_William%2C_Westliche_Schleusenkette_des_Caledonian_Canal_%2838560554856%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Fort William, Westliche Schleusenkette des Caledonian Canal (38560554856)",
+    "yazar": "Herbert Frank from Wien (Vienna), AT",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Fort_William,_Westliche_Schleusenkette_des_Caledonian_Canal_(38560554856).jpg"
+   }
   }
  ],
  "kapanis": {

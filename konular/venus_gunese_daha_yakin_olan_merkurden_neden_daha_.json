@@ -26,7 +26,15 @@
    "buyuk": "VENÜS",
    "metin": "En sıcak gezegen Venüs. Yüzeyi yaklaşık 465 derece, kurşunu eritecek kadar.",
    "model": "kristal",
-   "renk": "#7b61ff"
+   "renk": "#7b61ff",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Venus_-_December_23_2016.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Venus - December 23 2016",
+    "yazar": "Kevin M. Gill",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Venus_-_December_23_2016.png"
+   }
   },
   {
    "sira": 0,
@@ -41,7 +49,15 @@
    "buyuk": "ISIYI TUTAMIYOR",
    "metin": "Merkür'ün havası yok denecek kadar ince. Gece ısıyı uzaya kaçırıp eksi 180'e düşüyor.",
    "model": "kristal",
-   "renk": "#4cc9f0"
+   "renk": "#4cc9f0",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Mercury_in_true_color.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Mercury in true color",
+    "yazar": "NASA/Johns Hopkins University Applied Physics Labo",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Mercury_in_true_color.jpg"
+   }
   },
   {
    "sira": 0,
@@ -57,7 +73,15 @@
    "buyuk": "DEV BATTANİYE",
    "metin": "Venüs'ün üstünde ise kalın bir karbondioksit battaniyesi var. Isı girip çıkamıyor. Uzayın Tuhaflıkları için abone ol!",
    "model": "kristal",
-   "renk": "#ff5d8f"
+   "renk": "#ff5d8f",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Global_view_uvi_Venus_%28Akatsuki%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Global view uvi Venus (Akatsuki)",
+    "yazar": "Meli thev",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Global_view_uvi_Venus_(Akatsuki).jpg"
+   }
   },
   {
    "sira": 0,
@@ -74,7 +98,15 @@
    "buyuk": "AYNI SICAK",
    "metin": "Bu yüzden Venüs'te gece ile gündüz neredeyse aynı sıcaklıkta.",
    "model": "kristal",
-   "renk": "#ffd23f"
+   "renk": "#ffd23f",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Venus_-_3D_Perspective_View_of_Maat_Mons.jpg/1280px-Venus_-_3D_Perspective_View_of_Maat_Mons.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Venus - 3D Perspective View of Maat Mons",
+    "yazar": "This image or video was catalogued by Jet Propulsi",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Venus_-_3D_Perspective_View_of_Maat_Mons.jpg"
+   }
   },
   {
    "sira": 0,
@@ -91,7 +123,15 @@
    "buyuk": "2 SAAT DAYANDI",
    "metin": "Yüzeye inen Sovyet araçlarının en dayanıklısı yaklaşık iki saat çalışabildi.",
    "model": "kristal",
-   "renk": "#38d9a9"
+   "renk": "#38d9a9",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Venera_9_Space_Probe_01.jpg/1280px-Venera_9_Space_Probe_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Venera 9 Space Probe 01",
+    "yazar": "Stolbovsky",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Venera_9_Space_Probe_01.jpg"
+   }
   }
  ],
  "kapanis": {

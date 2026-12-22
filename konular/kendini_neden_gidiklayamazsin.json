@@ -27,7 +27,15 @@
    "buyuk": "BEYİNCİK",
    "metin": "Elini oynattığında beyincik, birazdan ne hissedeceğini tahmin ediyor.",
    "model": "kristal",
-   "renk": "#ff5d5d"
+   "renk": "#ff5d5d",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Cerebellum_-_DK_ATLAS.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Cerebellum - DK ATLAS",
+    "yazar": "RAZVAN V. MARINESCU",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Cerebellum_-_DK_ATLAS.png"
+   }
   },
   {
    "sira": 0,
@@ -44,7 +52,15 @@
    "buyuk": "HİS KISILIYOR",
    "metin": "Tahmin tutunca beyin o hissi kısıyor. Sürpriz yoksa gıdıklanma da yok.",
    "model": "kristal",
-   "renk": "#ff9f1c"
+   "renk": "#ff9f1c",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Postcentral_-_DK_ATLAS.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Postcentral - DK ATLAS",
+    "yazar": "RAZVAN V. MARINESCU",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Postcentral_-_DK_ATLAS.png"
+   }
   },
   {
    "sira": 0,
@@ -61,7 +77,15 @@
    "buyuk": "ROBOT KULLANDILAR",
    "metin": "Araştırmacılar bunu bir robotla sınadı: aynı dokunuşu robot yapınca daha çok gıdıkladı. Vücudun Sırları için abone ol!",
    "model": "kristal",
-   "renk": "#38d9a9"
+   "renk": "#38d9a9",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/XBio_illustration_%E2%80%93_Functional_Magnetic_Resonance_Imaging_%28fMRI%29.png/1280px-XBio_illustration_%E2%80%93_Functional_Magnetic_Resonance_Imaging_%28fMRI%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "XBio illustration – Functional Magnetic Resonance Imaging (fMRI)",
+    "yazar": "explorebiology",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:XBio_illustration_%E2%80%93_Functional_Magnetic_Resonance_Imaging_(fMRI).png"
+   }
   },
   {
    "sira": 0,
@@ -78,7 +102,15 @@
    "buyuk": "GİRİNCE",
    "metin": "Sonra kişinin kendi hareketine küçük bir gecikme eklediler. Gıdıklanma geri geldi.",
    "model": "kristal",
-   "renk": "#4cc9f0"
+   "renk": "#4cc9f0",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Dobot-_A_Robot_arm.png/1280px-Dobot-_A_Robot_arm.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Dobot- A Robot arm",
+    "yazar": "DangerAlpha",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Dobot-_A_Robot_arm.png"
+   }
   },
   {
    "sira": 0,
@@ -95,7 +127,15 @@
    "buyuk": "DIŞARIYI AYIRIYOR",
    "metin": "Bu sistem, kendi dokunuşunu dışarıdan gelenden ayırmanı sağlıyor.",
    "model": "kristal",
-   "renk": "#c77dff"
+   "renk": "#c77dff",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Newborn-Baby-Feet.jpg/1280px-Newborn-Baby-Feet.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Newborn-Baby-Feet",
+    "yazar": "Evan-Amos",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Newborn-Baby-Feet.jpg"
+   }
   }
  ],
  "kapanis": {

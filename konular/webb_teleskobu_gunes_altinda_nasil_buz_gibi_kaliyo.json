@@ -26,7 +26,15 @@
    "buyuk": "KENDİ ISISI",
    "metin": "Webb, uzaydan gelen çok zayıf ısıyı görüyor. Kendisi ısınırsa kör olur.",
    "model": "kristal",
-   "renk": "#7b61ff"
+   "renk": "#7b61ff",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/JWST_Full_Mirror.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "JWST Full Mirror",
+    "yazar": "NASA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:JWST_Full_Mirror.jpg"
+   }
   },
   {
    "sira": 0,
@@ -42,7 +50,15 @@
    "buyuk": "TENİS KORTU KADAR",
    "metin": "Çözüm, tenis kortu büyüklüğünde bir güneşlik.",
    "model": "kristal",
-   "renk": "#4cc9f0"
+   "renk": "#4cc9f0",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/James_Webb_telescope_sunshield.jpg/1280px-James_Webb_telescope_sunshield.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "James Webb telescope sunshield",
+    "yazar": "Chris Gunn",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:James_Webb_telescope_sunshield.jpg"
+   }
   },
   {
    "sira": 0,
@@ -58,7 +74,15 @@
    "buyuk": "SAÇ TELİ İNCE",
    "metin": "Beş katmanı var, her biri saç teli kadar ince. Isı katman aralarından uzaya kaçıyor. Uzayın Tuhaflıkları için abone ol!",
    "model": "kristal",
-   "renk": "#ff5d8f"
+   "renk": "#ff5d8f",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Final_Sunshield_Layer_Completed_for_NASA%E2%80%99s_James_Webb_Space_Telescope_%2830692697265%29.jpg/1280px-Final_Sunshield_Layer_Completed_for_NASA%E2%80%99s_James_Webb_Space_Telescope_%2830692697265%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Final Sunshield Layer Completed for NASA’s James Webb Space Telescope (30692697265)",
+    "yazar": "NASA Goddard Space Flight Center from Greenbelt, M",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Final_Sunshield_Layer_Completed_for_NASA%E2%80%99s_James_Webb_Space_Telescope_(30692697265).jpg"
+   }
   },
   {
    "sira": 0,
@@ -75,7 +99,15 @@
    "buyuk": "KATLANIP GİRDİ",
    "metin": "Rokete sığsın diye katlandı ve uzayda açıldı.",
    "model": "kristal",
-   "renk": "#ffd23f"
+   "renk": "#ffd23f",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/The_James_Webb_Space_Telescope_in_the_Cleanroom_at_the_Launch_Site_%2851604442070%29.jpg/1280px-The_James_Webb_Space_Telescope_in_the_Cleanroom_at_the_Launch_Site_%2851604442070%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "The James Webb Space Telescope in the Cleanroom at the Launch Site (51604442070)",
+    "yazar": "Chris Gunn",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:The_James_Webb_Space_Telescope_in_the_Cleanroom_at_the_Launch_Site_(51604442070).jpg"
+   }
   },
   {
    "sira": 0,
@@ -91,7 +123,15 @@
    "buyuk": "13 MİLYAR YIL",
    "metin": "O soğukta, ışığı 13 milyar yıldan uzun süredir yolda olan galaksileri görüyor.",
    "model": "kristal",
-   "renk": "#38d9a9"
+   "renk": "#38d9a9",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Webb%27s_First_Deep_Field_%28adjusted%29.jpg/1280px-Webb%27s_First_Deep_Field_%28adjusted%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Webb's First Deep Field (adjusted)",
+    "yazar": "NASA, ESA, CSA, and STScI",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field_(adjusted).jpg"
+   }
   }
  ],
  "kapanis": {

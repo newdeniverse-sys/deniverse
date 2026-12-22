@@ -26,7 +26,15 @@
    "buyuk": "DALGIÇ YOK",
    "metin": "1870'te New York'ta, nehrin dibine inmek için dev bir ahşap kutu yaptılar.",
    "model": "kristal",
-   "renk": "#ff9f1c"
+   "renk": "#ff9f1c",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Currier_and_Ives_Brooklyn_Bridge2.jpg/1280px-Currier_and_Ives_Brooklyn_Bridge2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Currier and Ives Brooklyn Bridge2",
+    "yazar": "Currier and Ives",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Currier_and_Ives_Brooklyn_Bridge2.jpg"
+   }
   },
   {
    "sira": 0,
@@ -43,7 +51,15 @@
    "buyuk": "BARDAK GİBİ",
    "metin": "Kutuyu ters bardak gibi suya indirdiler. İçine basınçlı hava basınca su dışarıda kaldı.",
    "model": "kristal",
-   "renk": "#2ec4b6"
+   "renk": "#2ec4b6",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/AmCyc_Caisson_-_Caisson_of_East_River_Bridge.jpg/1280px-AmCyc_Caisson_-_Caisson_of_East_River_Bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "AmCyc Caisson - Caisson of East River Bridge",
+    "yazar": "unknown artist/W. A. Roebling, engineer",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:AmCyc_Caisson_-_Caisson_of_East_River_Bridge.jpg"
+   }
   },
   {
    "sira": 0,
@@ -60,7 +76,15 @@
    "buyuk": "DİBİ KAZDI",
    "metin": "İşçiler içeride kazdıkça kutu alçaldı, üstünde taş kule yükseldi. Nasıl Yapmışlar serisi için abone ol!",
    "model": "kristal",
-   "renk": "#e76f51"
+   "renk": "#e76f51",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Die_Gartenlaube_%281881%29_b_797.jpg/1280px-Die_Gartenlaube_%281881%29_b_797.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Die Gartenlaube (1881) b 797",
+    "yazar": "various",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Die_Gartenlaube_(1881)_b_797.jpg"
+   }
   },
   {
    "sira": 0,
@@ -77,7 +101,15 @@
    "buyuk": "KESON HASTALIĞI",
    "metin": "Ama hızlı yukarı çıkanlar hastalandı. Bugün buna vurgun diyoruz.",
    "model": "kristal",
-   "renk": "#4cc9f0"
+   "renk": "#4cc9f0",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/WashingtonAugustusRoebling.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "WashingtonAugustusRoebling",
+    "yazar": "bilinmiyor",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:WashingtonAugustusRoebling.jpg"
+   }
   },
   {
    "sira": 0,
@@ -92,7 +124,15 @@
    "buyuk": "EMILY BİTİRDİ",
    "metin": "Başmühendis de hastalandı. İşin yürümesini eşi Emily Roebling sağladı.",
    "model": "kristal",
-   "renk": "#ffd23f"
+   "renk": "#ffd23f",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Brooklyn_Museum_-_Portrait_of_Emily_Warren_Roebling_-_Charles-%C3%89mile-Auguste_Carolus-Duran_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Brooklyn Museum - Portrait of Emily Warren Roebling - Charles-Émile-Auguste Carolus-Duran (cropped)",
+    "yazar": "Carolus-Duran",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Portrait_of_Emily_Warren_Roebling_-_Charles-%C3%89mile-Auguste_Carolus-Duran_(cropped).jpg"
+   }
   }
  ],
  "kapanis": {

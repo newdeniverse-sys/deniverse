@@ -28,7 +28,15 @@
    "buyuk": "ORADA GÖRME YOK",
    "metin": "Görme siniri gözden çıkarken ağ tabakada bir boşluk bırakıyor. Orada ışığı algılayan hücre yok.",
    "model": "kristal",
-   "renk": "#ff5d5d"
+   "renk": "#ff5d5d",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Blausen_0388_EyeAnatomy_01.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Blausen 0388 EyeAnatomy 01",
+    "yazar": "BruceBlaus . When using this image in external sou",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Blausen_0388_EyeAnatomy_01.png"
+   }
   },
   {
    "sira": 0,
@@ -45,7 +53,15 @@
    "buyuk": "O NOKTA",
    "metin": "Göz doktorunun çektiği fotoğraftaki parlak daire tam o nokta.",
    "model": "kristal",
-   "renk": "#ff9f1c"
+   "renk": "#ff9f1c",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Fundus_photograph_of_normal_left_eye.jpg/1280px-Fundus_photograph_of_normal_left_eye.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Fundus photograph of normal left eye",
+    "yazar": "Mikael Häggström . When using this image in extern",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Fundus_photograph_of_normal_left_eye.jpg"
+   }
   },
   {
    "sira": 0,
@@ -62,7 +78,15 @@
    "buyuk": "DİĞER GÖZ",
    "metin": "Bir gözün göremediğini öteki görüyor, açık kapanıyor. Vücudun Sırları için abone ol!",
    "model": "kristal",
-   "renk": "#38d9a9"
+   "renk": "#38d9a9",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/A_Hazel.jpg/1280px-A_Hazel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "A Hazel",
+    "yazar": "Computer0001",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:A_Hazel.jpg"
+   }
   },
   {
    "sira": 0,
@@ -79,7 +103,15 @@
    "buyuk": "BEYİN UYDURUYOR",
    "metin": "Tek gözünü kapatsan da karanlık görmüyorsun. Beyin boşluğu çevresine bakıp dolduruyor.",
    "model": "kristal",
-   "renk": "#4cc9f0"
+   "renk": "#4cc9f0",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Gray726_occipital_lobe.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Gray726 occipital lobe",
+    "yazar": "Gray, vectorized by Mysid, colourd by was_a_bee.",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Gray726_occipital_lobe.png"
+   }
   },
   {
    "sira": 0,
@@ -97,7 +129,15 @@
    "buyuk": "KÖR NOKTA YOK",
    "metin": "Ahtapotun siniri ağ tabakanın arkasından çıkıyor. Onda kör nokta yok.",
    "model": "kristal",
-   "renk": "#c77dff"
+   "renk": "#c77dff",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Graneledone_boreopacifica_%28white_background%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Graneledone boreopacifica (white background)",
+    "yazar": "NOAA/MBARI",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Graneledone_boreopacifica_(white_background).jpg"
+   }
   }
  ],
  "kapanis": {

@@ -29,7 +29,15 @@
    "buyuk": "DENİZİN İÇİNDE",
    "metin": "Roma'nın liman kalıntıları iki bin yıldır dalgaların içinde.",
    "model": "kristal",
-   "renk": "#ff9f1c"
+   "renk": "#ff9f1c",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/125423_caesarea_national_park_PikiWiki_Israel.jpg/1280px-125423_caesarea_national_park_PikiWiki_Israel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "125423 caesarea national park PikiWiki Israel",
+    "yazar": "זאב שטיין",
+    "lisans": "CC BY 2.5",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.5",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:125423_caesarea_national_park_PikiWiki_Israel.jpg"
+   }
   },
   {
    "sira": 0,
@@ -47,7 +55,15 @@
    "buyuk": "YANARDAĞ KÜLÜ",
    "metin": "Sır, karışımdaki volkanik kül. Romalılar külü kireç ve deniz suyuyla karıştırdı.",
    "model": "kristal",
-   "renk": "#2ec4b6"
+   "renk": "#2ec4b6",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Campi_Flegrei.JPG/1280px-Campi_Flegrei.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Campi Flegrei",
+    "yazar": "Donar Reiskoffer",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Campi_Flegrei.JPG"
+   }
   },
   {
    "sira": 0,
@@ -63,7 +79,15 @@
    "buyuk": "KRİSTAL BÜYÜDÜ",
    "metin": "Deniz suyu betona sızdıkça içinde yeni mineral kristalleri büyüdü. Nasıl Yapmışlar serisi için abone ol!",
    "model": "kristal",
-   "renk": "#e76f51"
+   "renk": "#e76f51",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Roman_concrete.jpg/1280px-Roman_concrete.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Roman concrete",
+    "yazar": "Tiia Monto",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Roman_concrete.jpg"
+   }
   },
   {
    "sira": 0,
@@ -80,7 +104,15 @@
    "buyuk": "ÇATLAĞI TUTTU",
    "metin": "Bu kristaller betonun içini birbirine kenetledi, çatlakların büyümesini zorlaştırdı.",
    "model": "kristal",
-   "renk": "#4cc9f0"
+   "renk": "#4cc9f0",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/OpusCaementiciumViaAppiaAntica.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "OpusCaementiciumViaAppiaAntica",
+    "yazar": "No machine-readable author provided. MM assumed (b",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:OpusCaementiciumViaAppiaAntica.jpg"
+   }
   },
   {
    "sira": 0,
@@ -97,7 +129,15 @@
    "buyuk": "HÂLÂ AYAKTA",
    "metin": "Aynı ustalık Roma'daki Pantheon'un dev beton kubbesini de bugüne taşıdı.",
    "model": "kristal",
-   "renk": "#ffd23f"
+   "renk": "#ffd23f",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Roma_Pantheon_001.jpg/1280px-Roma_Pantheon_001.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Roma Pantheon 001",
+    "yazar": "German Ramos",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Roma_Pantheon_001.jpg"
+   }
   }
  ],
  "kapanis": {

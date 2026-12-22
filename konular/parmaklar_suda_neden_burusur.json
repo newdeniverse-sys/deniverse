@@ -29,7 +29,15 @@
    "buyuk": "ŞİŞME DEĞİL",
    "metin": "Uzun süre derinin su emip şiştiği sanıldı.",
    "model": "kristal",
-   "renk": "#ff5d5d"
+   "renk": "#ff5d5d",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Soaked_hands.jpg/1280px-Soaked_hands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Soaked hands",
+    "yazar": "Brenderous",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Soaked_hands.jpg"
+   }
   },
   {
    "sira": 0,
@@ -46,7 +54,15 @@
    "buyuk": "İLK İPUCU",
    "metin": "Ama 1930'larda fark edildi: siniri hasarlı parmaklar suda buruşmuyor.",
    "model": "kristal",
-   "renk": "#ff9f1c"
+   "renk": "#ff9f1c",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Sobo_1909_723.png/1280px-Sobo_1909_723.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Sobo 1909 723",
+    "yazar": "Dr. Johannes Sobotta",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Sobo_1909_723.png"
+   }
   },
   {
    "sira": 0,
@@ -63,7 +79,15 @@
    "buyuk": "DARALIYOR",
    "metin": "Meğer sinirler parmak ucundaki damarları daraltıyor, deri içe çekilip kıvrılıyor. Vücudun Sırları için abone ol!",
    "model": "kristal",
-   "renk": "#38d9a9"
+   "renk": "#38d9a9",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Radial%26UlnarArteries%40Wrist%26Hand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Radial&UlnarArteries@Wrist&Hand",
+    "yazar": "George A. Piersol",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Radial%26UlnarArteries@Wrist%26Hand.jpg"
+   }
   },
   {
    "sira": 0,
@@ -81,7 +105,15 @@
    "buyuk": "GİBİ Mİ?",
    "metin": "Bir deneyde buruşuk parmaklar ıslak bilyeleri daha hızlı taşıdı. Lastik dişi gibi.",
    "model": "kristal",
-   "renk": "#4cc9f0"
+   "renk": "#4cc9f0",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Studless_tire_2.jpg/1280px-Studless_tire_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Studless tire 2",
+    "yazar": "Lombroso",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Studless_tire_2.jpg"
+   }
   },
   {
    "sira": 0,
@@ -98,7 +130,15 @@
    "buyuk": "SÜRÜYOR",
    "metin": "Başka bir deney aynı farkı bulamadı. Yani neden buruştuğu hâlâ tartışılıyor.",
    "model": "kristal",
-   "renk": "#c77dff"
+   "renk": "#c77dff",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Child_washes_hands_under_running_water_in_modern_kitchen_sink.jpg/1280px-Child_washes_hands_under_running_water_in_modern_kitchen_sink.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Child washes hands under running water in modern kitchen sink",
+    "yazar": "Shixart1985",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Child_washes_hands_under_running_water_in_modern_kitchen_sink.jpg"
+   }
   }
  ],
  "kapanis": {
