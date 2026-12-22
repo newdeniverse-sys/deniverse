@@ -1,7 +1,7 @@
 name: gorsel-tara
 # Elle çalıştırılır: bekleyen senaryolar için fotoğraf adaylarını toplar. Video üretmez, yayınlamaz, yapay zekâ kullanmaz.
 on: workflow_dispatch
-permissions: {contents: read}
+permissions: {contents: write}
 jobs:
   tara:
     runs-on: ubuntu-latest
@@ -12,5 +12,9 @@ jobs:
         with: {python-version: '3.12'}
       - run: pip install -r requirements.txt pillow
       - run: python gorsel_tara.py
-      - uses: actions/upload-artifact@v4
-        with: {name: tara, path: cikti/tara/, retention-days: 7}
+      - name: Sonucu geçici 'tara' dalına yaz (main'e dokunmaz)
+        run: |
+          cd cikti/tara && git init -q -b tara && git config user.name video-bot && git config user.email bot@users.noreply.github.com
+          git add . && git commit -qm "fotograf adaylari"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" tara
+        env: {GH_TOKEN: "${{ github.token }}"}
