@@ -10,7 +10,14 @@
   "buyuk": "UZAKTA",
   "metin": "Voyager 1 artık öyle uzak ki, sinyali bize yaklaşık bir günde geliyor.",
   "model": "kristal",
-  "renk": "#7b61ff"
+  "renk": "#7b61ff",
+  "gorsel": "cikti/_gorsel/voyager_1_gunesten_bu_kadar_uzakta_enerjiyi_nerede/03.jpg",
+  "kolaj": [
+   "cikti/_gorsel/voyager_1_gunesten_bu_kadar_uzakta_enerjiyi_nerede/03.jpg",
+   "cikti/_gorsel/voyager_1_gunesten_bu_kadar_uzakta_enerjiyi_nerede/04.jpg",
+   "cikti/_gorsel/voyager_1_gunesten_bu_kadar_uzakta_enerjiyi_nerede/05.jpg",
+   "cikti/_gorsel/voyager_1_gunesten_bu_kadar_uzakta_enerjiyi_nerede/01.png"
+  ]
  },
  "sahneler": [
   {
@@ -27,7 +34,10 @@
    "buyuk": "HÂLÂ ÇALIŞIYOR",
    "metin": "1977'de fırlatıldı ve hâlâ veri gönderiyor. Peki elektriği nereden?",
    "model": "kristal",
-   "renk": "#7b61ff"
+   "renk": "#7b61ff",
+   "gorsel": "cikti/_gorsel/voyager_1_gunesten_bu_kadar_uzakta_enerjiyi_nerede/01.png",
+   "hareket": false,
+   "cizim": true
   },
   {
    "sira": 0,
@@ -43,7 +53,10 @@
    "buyuk": "İŞE YARAMAZ",
    "metin": "Orada Güneş öyle sönük ki, güneş paneli işe yaramaz.",
    "model": "kristal",
-   "renk": "#4cc9f0"
+   "renk": "#4cc9f0",
+   "gorsel": "cikti/_gorsel/voyager_1_gunesten_bu_kadar_uzakta_enerjiyi_nerede/02.png",
+   "hareket": true,
+   "cizim": true
   },
   {
    "sira": 0,
@@ -59,7 +72,15 @@
    "buyuk": "NÜKLEER PİL VAR",
    "metin": "Bu yüzden içinde plütonyum var. Bozunurken ısı yayıyor, ısı da elektriğe dönüşüyor. Uzayın Tuhaflıkları için abone ol!",
    "model": "kristal",
-   "renk": "#ff5d8f"
+   "renk": "#ff5d8f",
+   "gorsel": "cikti/_gorsel/voyager_1_gunesten_bu_kadar_uzakta_enerjiyi_nerede/03.jpg",
+   "kaynak": {
+    "ad": "Plutonium-238 pellet",
+    "yazar": "Plutonium_pellet.jpg : DOE Photo derivative work: ",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=10950168"
+   }
   },
   {
    "sira": 0,
@@ -75,7 +96,15 @@
    "buyuk": "4 WATT EKSİK",
    "metin": "Ama pil her yıl yaklaşık 4 watt zayıflıyor. NASA cihazları tek tek kapatıyor.",
    "model": "kristal",
-   "renk": "#ffd23f"
+   "renk": "#ffd23f",
+   "gorsel": "cikti/_gorsel/voyager_1_gunesten_bu_kadar_uzakta_enerjiyi_nerede/04.jpg",
+   "kaynak": {
+    "ad": "Voyager Program - spacecraft diagram",
+    "yazar": "NASA/JPL",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=12618054"
+   }
   },
   {
    "sira": 0,
@@ -91,7 +120,15 @@
    "buyuk": "HÂLÂ DİNLİYOR",
    "metin": "Dünya'daki dev antenler o cılız sesi hâlâ duyuyor.",
    "model": "kristal",
-   "renk": "#38d9a9"
+   "renk": "#38d9a9",
+   "gorsel": "cikti/_gorsel/voyager_1_gunesten_bu_kadar_uzakta_enerjiyi_nerede/05.jpg",
+   "kaynak": {
+    "ad": "NASA Deep Space Network’s New Goldstone Antenna Goes Online (PIA26778)",
+    "yazar": "NASA/JPL-Caltech",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/?curid=198483740"
+   }
   }
  ],
  "kapanis": {
@@ -99,7 +136,14 @@
   "buyuk": "NE OLSUN?",
   "metin": "Voyager'a son bir mesaj gönderebilsen ne yazardın?",
   "model": "kristal",
-  "renk": "#4cc9f0"
+  "renk": "#4cc9f0",
+  "gorsel": "cikti/_gorsel/voyager_1_gunesten_bu_kadar_uzakta_enerjiyi_nerede/03.jpg",
+  "kolaj": [
+   "cikti/_gorsel/voyager_1_gunesten_bu_kadar_uzakta_enerjiyi_nerede/03.jpg",
+   "cikti/_gorsel/voyager_1_gunesten_bu_kadar_uzakta_enerjiyi_nerede/04.jpg",
+   "cikti/_gorsel/voyager_1_gunesten_bu_kadar_uzakta_enerjiyi_nerede/05.jpg",
+   "cikti/_gorsel/voyager_1_gunesten_bu_kadar_uzakta_enerjiyi_nerede/01.png"
+  ]
  },
  "yt": {
   "baslik": "Voyager 1 enerjisini nereden buluyor?",

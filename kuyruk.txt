@@ -56,7 +56,7 @@
 # yapıldı: Derin Deniz: Güneş görmeyen karanlıkta kendi avını neon ışıklarla cezbeden 6 dip balığı
 # yapıldı: Derin Deniz: Mariana Çukuru'nun devasa basıncına meydan okuyan 6 esnek kabuklu organizma
 # iptal (benzer konu): Tarihin Gizemleri: Üzerindeki semboller hala çözülememiş 6 kilden yapılmış antik mühürlü tablet
-Voyager 1 Güneşten bu kadar uzakta enerjiyi nereden buluyor
+# yapıldı: Voyager 1 Güneşten bu kadar uzakta enerjiyi nereden buluyor
 Roma betonu denizin içinde nasıl iki bin yıldır ayakta
 Parmaklar suda neden buruşur
 Dev bir tekerlek tekneleri nasıl 24 metre yukarı kaldırıyor
