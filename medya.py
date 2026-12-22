@@ -17,12 +17,21 @@ def al(url,**kw):
         time.sleep(5*(i+1))
     r.raise_for_status(); return r
 WIKI='https://en.wikipedia.org/w/api.php'
+def wiki(url,params):
+    """Wikimedia API çağrısı. Yoğunlukta 200 koduyla 'error' döner; bu 'sonuç yok' DEĞİLDİR: beklenip yeniden denenir."""
+    for bekle in (3,6,12,20,30,45,0):
+        d=al(url,params=params).json()
+        if not d.get('error'): time.sleep(1); return d
+        kod=str(d['error'].get('code'))
+        if not re.search(r'busy|ratelimit|maxlag|readonly|internal|timeout|backend',kod): break
+        if bekle: print(f'Wikimedia yoğun ({kod}), {bekle} sn bekleniyor',flush=True); time.sleep(bekle)
+    raise ValueError(f'Wikimedia araması yanıt vermedi: {kod}')
 def madde_gorseli(sorgu):
     """İngilizce Vikipedi'de bulunan maddenin ana görseli: en güvenilir eşleşme."""
-    d=al(WIKI,params={'action':'query','format':'json','generator':'search','gsrsearch':sorgu,'gsrlimit':1,'prop':'pageimages','piprop':'name'}).json()
+    d=wiki(WIKI,{'action':'query','format':'json','generator':'search','gsrsearch':sorgu,'gsrlimit':1,'prop':'pageimages','piprop':'name'})
     for s in d.get('query',{}).get('pages',{}).values():
         if s.get('pageimage'):
-            r=coz(al(API,params={'action':'query','format':'json','titles':'File:'+s['pageimage'],**BILGI}).json())
+            r=coz(wiki(API,{'action':'query','format':'json','titles':'File:'+s['pageimage'],**BILGI}))
             for a in r: a['madde']=s.get('title','')
             return r
     return []
@@ -32,7 +41,7 @@ def ara(sorgu,adet=50):
     p={'action':'query','format':'json','generator':'search','gsrsearch':sorgu+' filetype:bitmap','gsrnamespace':6,'gsrlimit':adet,**BILGI}
     sayfalar={}; ek={}
     for _ in range(12):
-        d=al(API,params={**p,**ek}).json()
+        d=wiki(API,{**p,**ek})
         for no,s in d.get('query',{}).get('pages',{}).items(): sayfalar.setdefault(no,{}).update(s)
         ek=d.get('continue') or {}
         if not ek or 'gsroffset' in ek and 'iicontinue' not in ek and 'iistart' not in ek: break
