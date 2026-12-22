@@ -5,6 +5,17 @@ from PIL import Image,ImageDraw
 import medya
 KOK=pathlib.Path(__file__).resolve().parent; C=KOK/'cikti'/'tara'; C.mkdir(parents=True,exist_ok=True)
 def dosya(konu): return re.sub(r'[^a-z0-9]+','_',konu.lower().translate(str.maketrans('çğıöşü','cgiosu'))).strip('_')[:50]
+if len(sys.argv)>1:      # teşhis: python gorsel_tara.py teshis
+    for q in ('Mars sunset','Hagia Sophia interior','Falkirk Wheel boat','Helicobacter pylori'):
+        p={'action':'query','format':'json','generator':'search','gsrsearch':q+' filetype:bitmap','gsrnamespace':6,'gsrlimit':50,**medya.BILGI}; ek={}
+        for n in range(6):
+            r=medya.al(medya.API,params={**p,**ek}); d=r.json(); pg=d.get('query',{}).get('pages',{}).values()
+            ii=[s['imageinfo'][0] for s in pg if s.get('imageinfo')]
+            print(q,n,'durum',r.status_code,'sayfa',len(pg),'bilgi',len(ii),'ext',sum('extmetadata' in x for x in ii),'thumb',sum('thumburl' in x for x in ii),'devam',d.get('continue'),'hata',d.get('error'),'uyari',str(d.get('warnings'))[:200],flush=True)
+            if n==0: print('   lisans',sorted({x.get('extmetadata',{}).get('LicenseShortName',{}).get('value','YOK') for x in ii}),{x['mime'] for x in ii})
+            ek=d.get('continue') or {}
+            if not ek: break
+    sys.exit()
 EN,BOY,N=230,175,16
 hepsi={}
 for konu in [s.strip() for s in (KOK/'kuyruk.txt').read_text(encoding='utf-8').splitlines() if s.strip() and not s.startswith('#')]:
