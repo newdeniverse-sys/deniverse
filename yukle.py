@@ -130,8 +130,8 @@ def main():
     durum={'ok':False}
     def hemen(kimlik):      # izleyici videoyu gördüğünde ilk yorum hazır olsun
         print('Yüklendi:',s['title'],'| https://youtu.be/'+kimlik,flush=True)
-        if yorum: durum['ok']=yorum_yaz(kimlik,yorum)
         if k.get('seri'): listeye_ekle(kimlik,k['seri'])
+        if yorum: time.sleep(90); durum['ok']=yorum_yaz(kimlik,yorum)      # yayından ~1,5 dakika sonra
     v=yukle(video,s,os.getenv('YT_GIZLILIK') or 'private',KOK/'cikti'/(yol.stem+'.jpg'),hemen)
     link='https://youtu.be/'+v['id']; ok=durum['ok'] or (yorum_yaz(v['id'],yorum) if yorum else False)   # ilk deneme olmadıysa bekleme sonrası bir kez daha
     msg=f"✅ Video yüklendi: {s['title']}\n{link}\n"+("💬 İlk yorum yazıldı. Sabitle: Yorumlar → ⋮ → Sabitle" if ok else f"💬 Yorum otomatik yazılamadı. Şunu yapıştırıp sabitle:\n{yorum}")
