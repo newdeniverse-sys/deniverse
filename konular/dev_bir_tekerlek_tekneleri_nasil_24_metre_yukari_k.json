@@ -10,7 +10,14 @@
   "buyuk": "TEKERLEK KALDIRIYOR",
   "metin": "Bu dev tekerlek, tekneyi suyuyla birlikte 24 metre yukarı kaldırıyor.",
   "model": "kristal",
-  "renk": "#ff9f1c"
+  "renk": "#ff9f1c",
+  "gorsel": "cikti/_gorsel/dev_bir_tekerlek_tekneleri_nasil_24_metre_yukari_k/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/dev_bir_tekerlek_tekneleri_nasil_24_metre_yukari_k/01.jpg",
+   "cikti/_gorsel/dev_bir_tekerlek_tekneleri_nasil_24_metre_yukari_k/02.jpg",
+   "cikti/_gorsel/dev_bir_tekerlek_tekneleri_nasil_24_metre_yukari_k/03.jpg",
+   "cikti/_gorsel/dev_bir_tekerlek_tekneleri_nasil_24_metre_yukari_k/04.jpg"
+  ]
  },
  "sahneler": [
   {
@@ -34,6 +41,14 @@
     "lisans": "CC BY 2.5",
     "lisans_url": "https://creativecommons.org/licenses/by/2.5",
     "sayfa": "https://commons.wikimedia.org/wiki/File:FalkirkWheelSide_2004_SeanMcClean.jpg"
+   },
+   "gorsel": "cikti/_gorsel/dev_bir_tekerlek_tekneleri_nasil_24_metre_yukari_k/01.jpg",
+   "kaynak": {
+    "ad": "FalkirkWheelSide 2004 SeanMcClean",
+    "yazar": "Sean Mack",
+    "lisans": "CC BY 2.5",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.5",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:FalkirkWheelSide_2004_SeanMcClean.jpg"
    }
   },
   {
@@ -52,6 +67,14 @@
    "renk": "#2ec4b6",
    "secili": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Falkirk_Wheel_%2817272988469%29.jpg/1280px-Falkirk_Wheel_%2817272988469%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Falkirk Wheel (17272988469)",
+    "yazar": "S. Alexander Gilmour",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Falkirk_Wheel_(17272988469).jpg"
+   },
+   "gorsel": "cikti/_gorsel/dev_bir_tekerlek_tekneleri_nasil_24_metre_yukari_k/02.jpg",
+   "kaynak": {
     "ad": "Falkirk Wheel (17272988469)",
     "yazar": "S. Alexander Gilmour",
     "lisans": "CC BY 2.0",
@@ -81,6 +104,14 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Falkirk_half_way_round.jpg"
+   },
+   "gorsel": "cikti/_gorsel/dev_bir_tekerlek_tekneleri_nasil_24_metre_yukari_k/03.jpg",
+   "kaynak": {
+    "ad": "Falkirk half way round",
+    "yazar": "Lowattboy at English Wikipedia",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Falkirk_half_way_round.jpg"
    }
   },
   {
@@ -100,6 +131,14 @@
    "renk": "#4cc9f0",
    "secili": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Cog_mechanism_falkirk.jpg/1280px-Cog_mechanism_falkirk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Cog mechanism falkirk",
+    "yazar": "Lowattboy at English Wikipedia",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Cog_mechanism_falkirk.jpg"
+   },
+   "gorsel": "cikti/_gorsel/dev_bir_tekerlek_tekneleri_nasil_24_metre_yukari_k/04.jpg",
+   "kaynak": {
     "ad": "Cog mechanism falkirk",
     "yazar": "Lowattboy at English Wikipedia",
     "lisans": "Public domain",
@@ -131,6 +170,14 @@
     "lisans": "CC BY 2.0",
     "lisans_url": "https://creativecommons.org/licenses/by/2.0",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Fort_William,_Westliche_Schleusenkette_des_Caledonian_Canal_(38560554856).jpg"
+   },
+   "gorsel": "cikti/_gorsel/dev_bir_tekerlek_tekneleri_nasil_24_metre_yukari_k/05.jpg",
+   "kaynak": {
+    "ad": "Fort William, Westliche Schleusenkette des Caledonian Canal (38560554856)",
+    "yazar": "Herbert Frank from Wien (Vienna), AT",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Fort_William,_Westliche_Schleusenkette_des_Caledonian_Canal_(38560554856).jpg"
    }
   }
  ],
@@ -139,7 +186,14 @@
   "buyuk": "BİNER MİYDİN?",
   "metin": "Bu çarkın tepesine tekneyle çıkmak ister miydin?",
   "model": "kristal",
-  "renk": "#2ec4b6"
+  "renk": "#2ec4b6",
+  "gorsel": "cikti/_gorsel/dev_bir_tekerlek_tekneleri_nasil_24_metre_yukari_k/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/dev_bir_tekerlek_tekneleri_nasil_24_metre_yukari_k/01.jpg",
+   "cikti/_gorsel/dev_bir_tekerlek_tekneleri_nasil_24_metre_yukari_k/02.jpg",
+   "cikti/_gorsel/dev_bir_tekerlek_tekneleri_nasil_24_metre_yukari_k/03.jpg",
+   "cikti/_gorsel/dev_bir_tekerlek_tekneleri_nasil_24_metre_yukari_k/04.jpg"
+  ]
  },
  "yt": {
   "baslik": "Bu tekerlek tekneleri nasıl 24 metre kaldırıyor?",
