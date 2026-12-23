@@ -10,7 +10,14 @@
   "buyuk": "DEĞİL",
   "metin": "Parmakların suda şiştiği için buruşmuyor. Bunu sinir sistemin yapıyor.",
   "model": "kristal",
-  "renk": "#ff5d5d"
+  "renk": "#ff5d5d",
+  "gorsel": "cikti/_gorsel/parmaklar_suda_neden_burusur/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/parmaklar_suda_neden_burusur/01.jpg",
+   "cikti/_gorsel/parmaklar_suda_neden_burusur/02.jpg",
+   "cikti/_gorsel/parmaklar_suda_neden_burusur/03.jpg",
+   "cikti/_gorsel/parmaklar_suda_neden_burusur/04.jpg"
+  ]
  },
  "sahneler": [
   {
@@ -32,6 +39,14 @@
    "renk": "#ff5d5d",
    "secili": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Soaked_hands.jpg/1280px-Soaked_hands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Soaked hands",
+    "yazar": "Brenderous",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Soaked_hands.jpg"
+   },
+   "gorsel": "cikti/_gorsel/parmaklar_suda_neden_burusur/01.jpg",
+   "kaynak": {
     "ad": "Soaked hands",
     "yazar": "Brenderous",
     "lisans": "CC BY 2.0",
@@ -62,6 +77,14 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Sobo_1909_723.png"
+   },
+   "gorsel": "cikti/_gorsel/parmaklar_suda_neden_burusur/02.jpg",
+   "kaynak": {
+    "ad": "Sobo 1909 723",
+    "yazar": "Dr. Johannes Sobotta",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Sobo_1909_723.png"
    }
   },
   {
@@ -82,6 +105,14 @@
    "renk": "#38d9a9",
    "secili": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Radial%26UlnarArteries%40Wrist%26Hand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Radial&UlnarArteries@Wrist&Hand",
+    "yazar": "George A. Piersol",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Radial%26UlnarArteries@Wrist%26Hand.jpg"
+   },
+   "gorsel": "cikti/_gorsel/parmaklar_suda_neden_burusur/03.jpg",
+   "kaynak": {
     "ad": "Radial&UlnarArteries@Wrist&Hand",
     "yazar": "George A. Piersol",
     "lisans": "Public domain",
@@ -113,6 +144,14 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Studless_tire_2.jpg"
+   },
+   "gorsel": "cikti/_gorsel/parmaklar_suda_neden_burusur/04.jpg",
+   "kaynak": {
+    "ad": "Studless tire 2",
+    "yazar": "Lombroso",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Studless_tire_2.jpg"
    }
   },
   {
@@ -138,6 +177,14 @@
     "lisans": "CC BY 2.0",
     "lisans_url": "https://creativecommons.org/licenses/by/2.0",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Child_washes_hands_under_running_water_in_modern_kitchen_sink.jpg"
+   },
+   "gorsel": "cikti/_gorsel/parmaklar_suda_neden_burusur/05.jpg",
+   "kaynak": {
+    "ad": "Child washes hands under running water in modern kitchen sink",
+    "yazar": "Shixart1985",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Child_washes_hands_under_running_water_in_modern_kitchen_sink.jpg"
    }
   }
  ],
@@ -146,7 +193,14 @@
   "buyuk": "KAÇ DAKİKADA?",
   "metin": "Senin parmakların suda kaç dakikada buruşuyor?",
   "model": "kristal",
-  "renk": "#ff9f1c"
+  "renk": "#ff9f1c",
+  "gorsel": "cikti/_gorsel/parmaklar_suda_neden_burusur/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/parmaklar_suda_neden_burusur/01.jpg",
+   "cikti/_gorsel/parmaklar_suda_neden_burusur/02.jpg",
+   "cikti/_gorsel/parmaklar_suda_neden_burusur/03.jpg",
+   "cikti/_gorsel/parmaklar_suda_neden_burusur/04.jpg"
+  ]
  },
  "yt": {
   "baslik": "Parmakların suda neden buruşuyor?",

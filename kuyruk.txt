@@ -58,7 +58,7 @@
 # iptal (benzer konu): Tarihin Gizemleri: Üzerindeki semboller hala çözülememiş 6 kilden yapılmış antik mühürlü tablet
 # yapıldı: Voyager 1 Güneşten bu kadar uzakta enerjiyi nereden buluyor
 # yapıldı: Roma betonu denizin içinde nasıl iki bin yıldır ayakta
-Parmaklar suda neden buruşur
+# yapıldı: Parmaklar suda neden buruşur
 Dev bir tekerlek tekneleri nasıl 24 metre yukarı kaldırıyor
 Marsta gün batımı neden mavi
 Mide kendini neden sindirmez
