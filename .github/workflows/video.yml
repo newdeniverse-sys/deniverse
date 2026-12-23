@@ -23,7 +23,7 @@ jobs:
     needs: karar
     if: needs.karar.outputs.calis == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 110
     steps:
       - uses: actions/checkout@v4
         with: {ref: "${{ github.ref_name }}"}
@@ -42,7 +42,7 @@ jobs:
         timeout-minutes: 15
         run: pip install -r requirements.txt && playwright install --with-deps chromium
       - run: python otomatik.py
-        timeout-minutes: 40   # takılırsa 90 dakika bekleme; hata ver, sonraki kontrol yeniden denesin
+        timeout-minutes: 65   # kalite kontrol en çok 2 kez yeniden ürettirebilir; takılırsa hata ver, sonraki kontrol yeniden denesin
         env:
           GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

@@ -261,17 +261,20 @@ def resim_uret(s,konu,dosya):
         print('illüstrasyon yanıtında görsel yok'); return False
     except (requests.RequestException,KeyError,ValueError,TypeError,AttributeError,IndexError,SystemExit) as e:
         print('illüstrasyon hatası:',type(e).__name__,str(e)[:150]); return False
-def hazirla(k,ad):
-    """k içindeki her sahneye 'gorsel' (dosya yolu veya boş) ve 'kaynak' ekler."""
+def hazirla(k,ad,koru=(),yasak=()):
+    """k içindeki her sahneye 'gorsel' (dosya yolu veya boş) ve 'kaynak' ekler.
+    Kalite düzeltmesinde: koru = dokunulmayacak sahne sıraları, yasak = bir daha kullanılmayacak fotoğraf sayfaları."""
     klasor=KOK/'cikti'/'_gorsel'/ad; klasor.mkdir(parents=True,exist_ok=True)
     try: ar=[[] for _ in otomatik.metinler(k)] if all(s.get('secili') for s in k['sahneler']) else sorgular(k)   # hepsi elle seçilmişse yapay zekâ çağrısı gerekmez
     except (AssertionError,KeyError,ValueError,TypeError,SystemExit) as e:
         print('arama ifadeleri alınamadı:',e); ar=[[s.get('latin') or s.get('ad') or k['baslik'], s.get('ad') or k['baslik']] for s in otomatik.metinler(k)]
-    kullanilan=set(); liste=otomatik.metinler(k); gemini_kesinti=0   # Gemini art arda yanıt vermezse konu atlanmaz, çalışma durur ve sonra yeniden denenir
+    kullanilan=set(yasak); liste=otomatik.metinler(k); gemini_kesinti=0   # Gemini art arda yanıt vermezse konu atlanmaz, çalışma durur ve sonra yeniden denenir
+    kullanilan|={liste[i]['kaynak']['sayfa'] for i in koru if liste[i].get('kaynak')}
     for i,s in enumerate(liste):
+        if i in koru and s in k['sahneler'] and s.get('gorsel'): continue
         s['gorsel']=''; s.pop('kolaj',None); s.pop('kaynak',None); s.pop('cizim',None); s.pop('hareket',None); s.pop('parcalar',None); s['model']='kristal'
         if s is k['kanca'] or s is k['kapanis']: continue
-        if s.get('secili'):      # ekibin elle seçtiği fotoğraf: arama ve yapay zekâ kontrolü gerekmez
+        if s.get('secili') and s['secili'].get('sayfa') not in yasak:      # ekibin elle seçtiği fotoğraf: arama ve yapay zekâ kontrolü gerekmez
             try:
                 a=s['secili']; veri=al(a['url']).content; dosya=klasor/f'{i:02}.jpg'; dosya.write_bytes(veri)
                 s['gorsel']=dosya.relative_to(KOK).as_posix(); s['kaynak']={x:a[x] for x in ('ad','yazar','lisans','lisans_url','sayfa')}; kullanilan.add(a['sayfa'])

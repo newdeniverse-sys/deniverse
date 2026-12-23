@@ -135,5 +135,7 @@ def main():
     v=yukle(video,s,os.getenv('YT_GIZLILIK') or 'private',KOK/'cikti'/(yol.stem+'.jpg'),hemen)
     link='https://youtu.be/'+v['id']; ok=durum['ok'] or (yorum_yaz(v['id'],yorum) if yorum else False)   # ilk deneme olmadıysa bekleme sonrası bir kez daha
     msg=f"✅ Video yüklendi: {s['title']}\n{link}\n"+("💬 İlk yorum yazıldı. Sabitle: Yorumlar → ⋮ → Sabitle" if ok else f"💬 Yorum otomatik yazılamadı. Şunu yapıştırıp sabitle:\n{yorum}")
+    kf=KOK/'cikti'/'kalite.txt'
+    if kf.exists(): msg+='\n'+kf.read_text(encoding='utf-8')
     (KOK/'cikti'/'bildirim.txt').write_text(msg,encoding='utf-8')
 if __name__=='__main__': main()

@@ -1,9 +1,11 @@
 """Google Cloud Text-to-Speech (REST). GOOGLE_TTS_API_KEY ortam değişkeni gerekir."""
 import os, base64, hashlib, subprocess, pathlib, requests, numpy as np
 SR=48000
+def ayar(): return os.getenv('TTS_SES','tr-TR-Chirp3-HD-Charon'),float(os.getenv('TTS_HIZ','1.12'))
+def yol(metin,onbellek):
+    ses,hiz=ayar(); return pathlib.Path(onbellek)/(hashlib.sha1(f'{ses}{hiz}{metin}'.encode()).hexdigest()+'.wav')
 def seslendir(metin,onbellek):
-    ses=os.getenv('TTS_SES','tr-TR-Chirp3-HD-Charon'); hiz=float(os.getenv('TTS_HIZ','1.12'))
-    p=pathlib.Path(onbellek)/(hashlib.sha1(f'{ses}{hiz}{metin}'.encode()).hexdigest()+'.wav')
+    ses,hiz=ayar(); p=yol(metin,onbellek)
     if not p.exists():
         r=requests.post('https://texttospeech.googleapis.com/v1/text:synthesize',
             headers={'X-Goog-Api-Key':os.environ['GOOGLE_TTS_API_KEY']},timeout=60,

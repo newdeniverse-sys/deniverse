@@ -36,6 +36,10 @@ def main():
         if s.get('kolaj'): s['kolajfoto']=[veri_url(g) for g in s['kolaj']]
         if s.get('gorsel'):
             s['foto']=veri_url(s['gorsel'])
+    bas=0; rapor=[]      # kalite kontrolün bakacağı ölçüler
+    for s,v in zip(sahneler,sesler):
+        rapor.append({'bas':bas,'dur':s['dur'],'metin':s['metin'],'konusma':len(v)/ses.SR if v is not None else 0,'guc':float((v**2).mean()**.5) if v is not None and len(v) else 0}); bas+=s['dur']
+    (is_/'rapor.json').write_text(json.dumps(rapor,ensure_ascii=False),encoding='utf-8')
     toplam=sum(s['dur'] for s in sahneler); print(f'süre: {toplam:.1f} sn, sahne: {len(sahneler)}',flush=True)
     with sync_playwright() as p:
         b=p.chromium.launch(args=['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'])
