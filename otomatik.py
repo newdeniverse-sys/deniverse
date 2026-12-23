@@ -149,7 +149,7 @@ def main():
     kuyruk=KOK/'kuyruk.txt'; satirlar=kuyruk.read_text(encoding='utf-8').splitlines()
     if not any(s.strip() and not s.startswith('#') for s in satirlar):
         satirlar=konu_ekle(satirlar); kuyruk.write_text('\n'.join(satirlar)+'\n',encoding='utf-8')
-    atlanan=0
+    atlanan=0; notlar=[]
     for i,konu in enumerate(satirlar):
         if not konu.strip() or konu.startswith('#'): continue
         ad=re.sub(r'[^a-z0-9]+','_',konu.lower().translate(str.maketrans('çğıöşü','cgiosu'))).strip('_')[:50]
@@ -174,7 +174,16 @@ def main():
             if atlanan>=3: sys.exit('Art arda 3 konu üretilemedi (görsel ya da bilgi)')
             continue
         yol.write_text(json.dumps(k,ensure_ascii=False,indent=1),encoding='utf-8')
-        subprocess.run([sys.executable,str(KOK/'uret.py'),str(yol)],check=True)
+        import kalite  # yayından önce izle ve dinle; sorunluysa düzeltip yeniden üret
+        gecti,n=kalite.uret_kontrollu(yol,ad); notlar.append(n)
+        (KOK/'cikti'/'kalite.txt').write_text('\n'.join(notlar),encoding='utf-8')
+        if not gecti:
+            print('::warning::Kalite kontrolden geçemedi, sıradaki konuya geçiliyor: '+konu,flush=True)
+            satirlar[i]='# atlandı (kalite): '+konu; kuyruk.write_text('\n'.join(satirlar)+'\n',encoding='utf-8')
+            for f in (KOK/'cikti').glob(ad+'.*'): f.unlink()
+            atlanan+=1
+            if atlanan>=3: sys.exit('Art arda 3 konu üretilemedi (kalite)')
+            continue
         (KOK/'cikti').mkdir(exist_ok=True); (KOK/'cikti'/'son.txt').write_text(ad,encoding='utf-8')
         import yukle  # her video için başlık, açıklama ve küçük resim zorunlu
         yukle.paketle(json.loads(yol.read_text(encoding='utf-8')),ad)
