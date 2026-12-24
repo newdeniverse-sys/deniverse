@@ -61,7 +61,7 @@
 # yapıldı: Parmaklar suda neden buruşur
 # yapıldı: Dev bir tekerlek tekneleri nasıl 24 metre yukarı kaldırıyor
 # yapıldı: Marsta gün batımı neden mavi
-Mide kendini neden sindirmez
+# yapıldı: Mide kendini neden sindirmez
 Ayasofyanın dev kubbesi nasıl havada duruyor
 Webb teleskobu Güneş altında nasıl buz gibi kalıyor
 Derinkuyu yeraltı şehrinde insanlar nasıl nefes alıyordu

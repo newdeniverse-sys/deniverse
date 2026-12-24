@@ -10,7 +10,14 @@
   "buyuk": "AŞINDIRAN ASİT",
   "metin": "Midende metali aşındırabilecek kadar güçlü bir asit var. Peki seni neden yakmıyor?",
   "model": "kristal",
-  "renk": "#ff5d5d"
+  "renk": "#ff5d5d",
+  "gorsel": "cikti/_gorsel/mide_kendini_neden_sindirmez/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/mide_kendini_neden_sindirmez/01.jpg",
+   "cikti/_gorsel/mide_kendini_neden_sindirmez/02.jpg",
+   "cikti/_gorsel/mide_kendini_neden_sindirmez/03.jpg",
+   "cikti/_gorsel/mide_kendini_neden_sindirmez/04.jpg"
+  ]
  },
  "sahneler": [
   {
@@ -30,6 +37,14 @@
    "renk": "#ff5d5d",
    "secili": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/2414_Stomach.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "2414 Stomach",
+    "yazar": "OpenStax College",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:2414_Stomach.jpg"
+   },
+   "gorsel": "cikti/_gorsel/mide_kendini_neden_sindirmez/01.jpg",
+   "kaynak": {
     "ad": "2414 Stomach",
     "yazar": "OpenStax College",
     "lisans": "CC BY 3.0",
@@ -60,6 +75,14 @@
     "lisans": "CC BY 3.0",
     "lisans_url": "https://creativecommons.org/licenses/by/3.0",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Histology_of_normal_antral_mucosa.png"
+   },
+   "gorsel": "cikti/_gorsel/mide_kendini_neden_sindirmez/02.jpg",
+   "kaynak": {
+    "ad": "Histology of normal antral mucosa",
+    "yazar": "Carrasco G, Corvalan AH",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Histology_of_normal_antral_mucosa.png"
    }
   },
   {
@@ -80,6 +103,14 @@
    "renk": "#38d9a9",
    "secili": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Parietal_cells.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Parietal cells",
+    "yazar": "Jpogi at English Wikipedia",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Parietal_cells.jpg"
+   },
+   "gorsel": "cikti/_gorsel/mide_kendini_neden_sindirmez/03.jpg",
+   "kaynak": {
     "ad": "Parietal cells",
     "yazar": "Jpogi at English Wikipedia",
     "lisans": "Public domain",
@@ -109,6 +140,14 @@
     "lisans": "CC BY 3.0",
     "lisans_url": "https://creativecommons.org/licenses/by/3.0",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Histology_of_normal_fundic_mucosa.png"
+   },
+   "gorsel": "cikti/_gorsel/mide_kendini_neden_sindirmez/04.jpg",
+   "kaynak": {
+    "ad": "Histology of normal fundic mucosa",
+    "yazar": "Carrasco G, Corvalan AH",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Histology_of_normal_fundic_mucosa.png"
    }
   },
   {
@@ -133,6 +172,14 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Ulcer-causing_Bacterium_(H.Pylori)_Crossing_Mucus_Layer_of_Stomach.jpg"
+   },
+   "gorsel": "cikti/_gorsel/mide_kendini_neden_sindirmez/05.jpg",
+   "kaynak": {
+    "ad": "Ulcer-causing Bacterium (H.Pylori) Crossing Mucus Layer of Stomach",
+    "yazar": "Illustration Credit: Zina Deretsky, National Scien",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Ulcer-causing_Bacterium_(H.Pylori)_Crossing_Mucus_Layer_of_Stomach.jpg"
    }
   }
  ],
@@ -141,7 +188,14 @@
   "buyuk": "HANGİ ORGAN?",
   "metin": "Sırada hangi organın sırrı olsun?",
   "model": "kristal",
-  "renk": "#ff9f1c"
+  "renk": "#ff9f1c",
+  "gorsel": "cikti/_gorsel/mide_kendini_neden_sindirmez/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/mide_kendini_neden_sindirmez/01.jpg",
+   "cikti/_gorsel/mide_kendini_neden_sindirmez/02.jpg",
+   "cikti/_gorsel/mide_kendini_neden_sindirmez/03.jpg",
+   "cikti/_gorsel/mide_kendini_neden_sindirmez/04.jpg"
+  ]
  },
  "yt": {
   "baslik": "Mide neden kendi kendini sindirmiyor?",
