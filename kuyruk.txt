@@ -60,7 +60,7 @@
 # yapıldı: Roma betonu denizin içinde nasıl iki bin yıldır ayakta
 # yapıldı: Parmaklar suda neden buruşur
 # yapıldı: Dev bir tekerlek tekneleri nasıl 24 metre yukarı kaldırıyor
-Marsta gün batımı neden mavi
+# yapıldı: Marsta gün batımı neden mavi
 Mide kendini neden sindirmez
 Ayasofyanın dev kubbesi nasıl havada duruyor
 Webb teleskobu Güneş altında nasıl buz gibi kalıyor

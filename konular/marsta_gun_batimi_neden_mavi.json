@@ -10,7 +10,14 @@
   "buyuk": "MAVİ GÜN BATIMI",
   "metin": "Kızıl gezegende gün batımı kızıl değil, mavi.",
   "model": "kristal",
-  "renk": "#7b61ff"
+  "renk": "#7b61ff",
+  "gorsel": "cikti/_gorsel/marsta_gun_batimi_neden_mavi/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/marsta_gun_batimi_neden_mavi/01.jpg",
+   "cikti/_gorsel/marsta_gun_batimi_neden_mavi/02.jpg",
+   "cikti/_gorsel/marsta_gun_batimi_neden_mavi/03.jpg",
+   "cikti/_gorsel/marsta_gun_batimi_neden_mavi/04.jpg"
+  ]
  },
  "sahneler": [
   {
@@ -36,6 +43,14 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:MarsSunset.jpg"
+   },
+   "gorsel": "cikti/_gorsel/marsta_gun_batimi_neden_mavi/01.jpg",
+   "kaynak": {
+    "ad": "MarsSunset",
+    "yazar": "NASA/JPL/Texas A&M/Cornell",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:MarsSunset.jpg"
    }
   },
   {
@@ -55,6 +70,14 @@
    "renk": "#4cc9f0",
    "secili": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Fiery_sunset_clouds_over_city_silhouette.jpg/1280px-Fiery_sunset_clouds_over_city_silhouette.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Fiery sunset clouds over city silhouette",
+    "yazar": "Imad Saddik",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Fiery_sunset_clouds_over_city_silhouette.jpg"
+   },
+   "gorsel": "cikti/_gorsel/marsta_gun_batimi_neden_mavi/02.jpg",
+   "kaynak": {
     "ad": "Fiery sunset clouds over city silhouette",
     "yazar": "Imad Saddik",
     "lisans": "CC BY 4.0",
@@ -85,6 +108,14 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:PIA03170_fig1duststroms.jpg"
+   },
+   "gorsel": "cikti/_gorsel/marsta_gun_batimi_neden_mavi/03.jpg",
+   "kaynak": {
+    "ad": "PIA03170 fig1duststroms",
+    "yazar": "Jim Secosky picked out this NASA image NASA/JPL/MS",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:PIA03170_fig1duststroms.jpg"
    }
   },
   {
@@ -105,6 +136,14 @@
    "renk": "#ffd23f",
    "secili": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Marsrover_Perseverance_Navcam_Sol_548_%2852869886673%29.jpg/1280px-Marsrover_Perseverance_Navcam_Sol_548_%2852869886673%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Marsrover Perseverance Navcam Sol 548 (52869886673)",
+    "yazar": "semeion.photo",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Marsrover_Perseverance_Navcam_Sol_548_(52869886673).jpg"
+   },
+   "gorsel": "cikti/_gorsel/marsta_gun_batimi_neden_mavi/04.jpg",
+   "kaynak": {
     "ad": "Marsrover Perseverance Navcam Sol 548 (52869886673)",
     "yazar": "semeion.photo",
     "lisans": "CC BY 2.0",
@@ -135,6 +174,14 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:676029main_pia16052-color-full_full.jpg"
+   },
+   "gorsel": "cikti/_gorsel/marsta_gun_batimi_neden_mavi/05.jpg",
+   "kaynak": {
+    "ad": "676029main pia16052-color-full full",
+    "yazar": "NASA/JPL-Caltech/MSSS",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:676029main_pia16052-color-full_full.jpg"
    }
   }
  ],
@@ -143,7 +190,14 @@
   "buyuk": "DAHA GÜZEL?",
   "metin": "Sence hangisi daha güzel: mavi mi, kızıl mı?",
   "model": "kristal",
-  "renk": "#4cc9f0"
+  "renk": "#4cc9f0",
+  "gorsel": "cikti/_gorsel/marsta_gun_batimi_neden_mavi/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/marsta_gun_batimi_neden_mavi/01.jpg",
+   "cikti/_gorsel/marsta_gun_batimi_neden_mavi/02.jpg",
+   "cikti/_gorsel/marsta_gun_batimi_neden_mavi/03.jpg",
+   "cikti/_gorsel/marsta_gun_batimi_neden_mavi/04.jpg"
+  ]
  },
  "yt": {
   "baslik": "Mars'ta gün batımı neden mavi?",
