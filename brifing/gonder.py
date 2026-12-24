@@ -1,7 +1,7 @@
-"""Şifreli brifingi çözer, YouTube kanal özetini ekler, Orus sesiyle seslendirir, Telegram'a yollar.
+"""Şifreli brifingi çözer, YouTube kanal özetini ekler, Leda sesiyle seslendirir, Telegram'a yollar.
 Metnin içeriğini asla yazdırmaz (depo ve günlükler herkese açık)."""
 import os, re, base64, subprocess, datetime, requests
-SES='tr-TR-Chirp3-HD-Orus'; HIZ=1.0
+SES='tr-TR-Chirp3-HD-Leda'; HIZ=1.0
 tok=os.environ['TELEGRAM_BOT_TOKEN']; sohbet=os.environ['TELEGRAM_CHAT_ID']
 def tg_mesaj(t):
     for i in range(0,len(t),3900):
@@ -56,7 +56,7 @@ except Exception as e:
 gun=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3))).strftime('%d.%m.%Y')
 if mp3:
     t=requests.post(f'https://api.telegram.org/bot{tok}/sendAudio',timeout=120,
-        data={'chat_id':sohbet,'title':f'Sabah brifingi {gun}','performer':'Claude · Orus','caption':f'☀️ Sabah brifingi – {gun}'},
+        data={'chat_id':sohbet,'title':f'Sabah brifingi {gun}','performer':'Claude · Leda','caption':f'☀️ Sabah brifingi – {gun}'},
         files={'audio':(f'brifing_{gun}.mp3',mp3,'audio/mpeg')})
     print('Ses gönderildi' if t.ok else f'Telegram ses hatası {t.status_code}')
 else:

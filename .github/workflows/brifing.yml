@@ -1,5 +1,5 @@
 name: sabah-brifingi
-# Claude'un her sabah şifreleyip bıraktığı brifing metnini Google TTS (Orus) ile seslendirip Telegram'a gönderir.
+# Claude'un her sabah şifreleyip bıraktığı brifing metnini Google TTS (Leda) ile seslendirip Telegram'a gönderir.
 # Metin depoda yalnızca şifreli durur (depo herkese açık). İçerik günlüklere yazılmaz.
 on:
   push:
