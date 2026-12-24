@@ -1,0 +1,28 @@
+name: sabah-brifingi
+# Claude'un her sabah şifreleyip bıraktığı brifing metnini Google TTS (Orus) ile seslendirip Telegram'a gönderir.
+# Metin depoda yalnızca şifreli durur (depo herkese açık). İçerik günlüklere yazılmaz.
+on:
+  push:
+    branches: [brifing]
+    paths: ['brifing/metin.enc']
+  workflow_dispatch:
+permissions: {contents: read}
+concurrency: {group: brifing, cancel-in-progress: false}
+jobs:
+  seslendir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Brifingi çöz, seslendir, gönder
+        env:
+          BRIFING_SIFRE: ${{ secrets.BRIFING_SIFRE }}
+          GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          pip install -q requests
+          python3 brifing/gonder.py
