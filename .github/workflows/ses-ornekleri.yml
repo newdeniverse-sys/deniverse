@@ -1,0 +1,41 @@
+name: ses-ornekleri
+# Sabah brifingi için Türkçe Google TTS ses örneklerini Telegram'a gönderir. Video sistemine dokunmaz.
+on:
+  push:
+    branches: [ses-ornekleri]
+  workflow_dispatch:
+permissions: {contents: read}
+jobs:
+  ornek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Örnekleri üret ve gönder
+        env:
+          GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          pip install -q requests
+          python3 - <<'PY'
+          import os, base64, requests
+          METIN=("Günaydın Cenk Bey. Bugün takviminizde iki toplantı var, ilki saat onda. "
+                 "Gelen kutunuzda yanıt bekleyen üç önemli e-posta bulunuyor. "
+                 "Piyasalarda dolar güne yatay başladı. İyi bir gün dilerim.")
+          SESLER=[("Charon","erkek - şu an videolarda kullanılan"),("Orus","erkek"),("Fenrir","erkek"),
+                  ("Kore","kadın"),("Aoede","kadın"),("Leda","kadın")]
+          tok=os.environ['TELEGRAM_BOT_TOKEN']; sohbet=os.environ['TELEGRAM_CHAT_ID']
+          requests.post(f'https://api.telegram.org/bot{tok}/sendMessage',timeout=20,
+              data={'chat_id':sohbet,'text':'🎙 Sabah brifingi için ses örnekleri geliyor. Beğendiğinin adını Claude\'a yaz.'})
+          for i,(ad,aciklama) in enumerate(SESLER,1):
+              r=requests.post('https://texttospeech.googleapis.com/v1/text:synthesize',timeout=60,
+                  headers={'X-Goog-Api-Key':os.environ['GOOGLE_TTS_API_KEY']},
+                  json={'input':{'text':METIN},'voice':{'languageCode':'tr-TR','name':f'tr-TR-Chirp3-HD-{ad}'},
+                        'audioConfig':{'audioEncoding':'MP3','speakingRate':1.0}})
+              if not r.ok: print(ad,'HATA',r.status_code,r.text[:300]); continue
+              mp3=base64.b64decode(r.json()['audioContent'])
+              t=requests.post(f'https://api.telegram.org/bot{tok}/sendAudio',timeout=60,
+                  data={'chat_id':sohbet,'title':f'{i}. {ad}','performer':'Google TTS','caption':f'{i}. {ad} ({aciklama})'},
+                  files={'audio':(f'{i}_{ad}.mp3',mp3,'audio/mpeg')})
+              print(ad,'gönderildi' if t.ok else f'Telegram hatası {t.status_code}')
+          PY
