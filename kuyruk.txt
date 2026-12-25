@@ -62,7 +62,7 @@
 # yapıldı: Dev bir tekerlek tekneleri nasıl 24 metre yukarı kaldırıyor
 # yapıldı: Marsta gün batımı neden mavi
 # yapıldı: Mide kendini neden sindirmez
-Ayasofyanın dev kubbesi nasıl havada duruyor
+# yapıldı: Ayasofyanın dev kubbesi nasıl havada duruyor
 Webb teleskobu Güneş altında nasıl buz gibi kalıyor
 Derinkuyu yeraltı şehrinde insanlar nasıl nefes alıyordu
 Kendini neden gıdıklayamazsın

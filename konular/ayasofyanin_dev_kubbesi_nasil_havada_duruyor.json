@@ -10,7 +10,14 @@
   "buyuk": "BİR KEZ ÇÖKTÜ",
   "metin": "Ayasofya'nın ilk kubbesi 558'de çöktü. Bugünkünü ayakta tutan ne?",
   "model": "kristal",
-  "renk": "#ff9f1c"
+  "renk": "#ff9f1c",
+  "gorsel": "cikti/_gorsel/ayasofyanin_dev_kubbesi_nasil_havada_duruyor/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/ayasofyanin_dev_kubbesi_nasil_havada_duruyor/01.jpg",
+   "cikti/_gorsel/ayasofyanin_dev_kubbesi_nasil_havada_duruyor/02.jpg",
+   "cikti/_gorsel/ayasofyanin_dev_kubbesi_nasil_havada_duruyor/03.jpg",
+   "cikti/_gorsel/ayasofyanin_dev_kubbesi_nasil_havada_duruyor/04.jpg"
+  ]
  },
  "sahneler": [
   {
@@ -31,6 +38,14 @@
    "renk": "#ff9f1c",
    "secili": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Aya_Sofia%2C_Constantinople_%28BM_1889%2C0603.120%29.jpg/1280px-Aya_Sofia%2C_Constantinople_%28BM_1889%2C0603.120%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Aya Sofia, Constantinople (BM 1889,0603.120)",
+    "yazar": "Print made by: Louis Haghe After: Gaspard Fossati",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Aya_Sofia,_Constantinople_(BM_1889,0603.120).jpg"
+   },
+   "gorsel": "cikti/_gorsel/ayasofyanin_dev_kubbesi_nasil_havada_duruyor/01.jpg",
+   "kaynak": {
     "ad": "Aya Sofia, Constantinople (BM 1889,0603.120)",
     "yazar": "Print made by: Louis Haghe After: Gaspard Fossati",
     "lisans": "Public domain",
@@ -61,6 +76,14 @@
     "lisans": "PD",
     "lisans_url": "",
     "sayfa": "https://en.wikipedia.org/wiki/File:Pendentives.jpg"
+   },
+   "gorsel": "cikti/_gorsel/ayasofyanin_dev_kubbesi_nasil_havada_duruyor/02.jpg",
+   "kaynak": {
+    "ad": "Pendentives",
+    "yazar": "FreeT ( talk )",
+    "lisans": "PD",
+    "lisans_url": "",
+    "sayfa": "https://en.wikipedia.org/wiki/File:Pendentives.jpg"
    }
   },
   {
@@ -86,6 +109,14 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Gaspare_Fossati_-_Louis_Haghe_-_Vue_g%C3%A9n%C3%A9rale_de_la_grande_nef,_en_regardant_l%27occident_(Hagia_Sophia_-_Ayasofya_Mosque_nave).jpg"
+   },
+   "gorsel": "cikti/_gorsel/ayasofyanin_dev_kubbesi_nasil_havada_duruyor/03.jpg",
+   "kaynak": {
+    "ad": "Gaspare Fossati - Louis Haghe - Vue générale de la grande nef, en regardant l'occident (Hagia Sophia - Ayasofya Mosque nave)",
+    "yazar": "Gaspare Fossati (artist, 1809-1883) Louis Haghe (l",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Gaspare_Fossati_-_Louis_Haghe_-_Vue_g%C3%A9n%C3%A9rale_de_la_grande_nef,_en_regardant_l%27occident_(Hagia_Sophia_-_Ayasofya_Mosque_nave).jpg"
    }
   },
   {
@@ -105,6 +136,14 @@
    "renk": "#4cc9f0",
    "secili": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/AYA_SOFYA2026-01-01_at_16.49.52_%282%29.jpg/1280px-AYA_SOFYA2026-01-01_at_16.49.52_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "AYA SOFYA2026-01-01 at 16.49.52 (2)",
+    "yazar": "RramazanŞahin",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:AYA_SOFYA2026-01-01_at_16.49.52_(2).jpg"
+   },
+   "gorsel": "cikti/_gorsel/ayasofyanin_dev_kubbesi_nasil_havada_duruyor/04.jpg",
+   "kaynak": {
     "ad": "AYA SOFYA2026-01-01 at 16.49.52 (2)",
     "yazar": "RramazanŞahin",
     "lisans": "CC0",
@@ -135,6 +174,14 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Church_of_St._Sophia_-_DPLA_-_819badb39389878fb7d648a2f13b9e53.jpg"
+   },
+   "gorsel": "cikti/_gorsel/ayasofyanin_dev_kubbesi_nasil_havada_duruyor/05.jpg",
+   "kaynak": {
+    "ad": "Church of St. Sophia - DPLA - 819badb39389878fb7d648a2f13b9e53",
+    "yazar": "Catsimpoolas, Nicholas",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Church_of_St._Sophia_-_DPLA_-_819badb39389878fb7d648a2f13b9e53.jpg"
    }
   }
  ],
@@ -143,7 +190,14 @@
   "buyuk": "GÖRDÜN MÜ?",
   "metin": "Ayasofya'nın altında durup yukarı baktın mı?",
   "model": "kristal",
-  "renk": "#2ec4b6"
+  "renk": "#2ec4b6",
+  "gorsel": "cikti/_gorsel/ayasofyanin_dev_kubbesi_nasil_havada_duruyor/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/ayasofyanin_dev_kubbesi_nasil_havada_duruyor/01.jpg",
+   "cikti/_gorsel/ayasofyanin_dev_kubbesi_nasil_havada_duruyor/02.jpg",
+   "cikti/_gorsel/ayasofyanin_dev_kubbesi_nasil_havada_duruyor/03.jpg",
+   "cikti/_gorsel/ayasofyanin_dev_kubbesi_nasil_havada_duruyor/04.jpg"
+  ]
  },
  "yt": {
   "baslik": "Ayasofya'nın kubbesi nasıl havada duruyor?",
