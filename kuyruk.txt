@@ -63,7 +63,7 @@
 # yapıldı: Marsta gün batımı neden mavi
 # yapıldı: Mide kendini neden sindirmez
 # yapıldı: Ayasofyanın dev kubbesi nasıl havada duruyor
-Webb teleskobu Güneş altında nasıl buz gibi kalıyor
+# yapıldı: Webb teleskobu Güneş altında nasıl buz gibi kalıyor
 Derinkuyu yeraltı şehrinde insanlar nasıl nefes alıyordu
 Kendini neden gıdıklayamazsın
 Köprü ayaklarını suyun altına nasıl kuruyorlar

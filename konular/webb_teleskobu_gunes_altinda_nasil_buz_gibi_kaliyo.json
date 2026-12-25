@@ -10,7 +10,14 @@
   "buyuk": "DİĞERİ EKSİ 233",
   "metin": "Bu teleskobun bir yanı 85 derece, öbür yanı eksi 233.",
   "model": "kristal",
-  "renk": "#7b61ff"
+  "renk": "#7b61ff",
+  "gorsel": "cikti/_gorsel/webb_teleskobu_gunes_altinda_nasil_buz_gibi_kaliyo/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/webb_teleskobu_gunes_altinda_nasil_buz_gibi_kaliyo/01.jpg",
+   "cikti/_gorsel/webb_teleskobu_gunes_altinda_nasil_buz_gibi_kaliyo/02.jpg",
+   "cikti/_gorsel/webb_teleskobu_gunes_altinda_nasil_buz_gibi_kaliyo/03.jpg",
+   "cikti/_gorsel/webb_teleskobu_gunes_altinda_nasil_buz_gibi_kaliyo/04.jpg"
+  ]
  },
  "sahneler": [
   {
@@ -29,6 +36,14 @@
    "renk": "#7b61ff",
    "secili": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/JWST_Full_Mirror.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "JWST Full Mirror",
+    "yazar": "NASA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:JWST_Full_Mirror.jpg"
+   },
+   "gorsel": "cikti/_gorsel/webb_teleskobu_gunes_altinda_nasil_buz_gibi_kaliyo/01.jpg",
+   "kaynak": {
     "ad": "JWST Full Mirror",
     "yazar": "NASA",
     "lisans": "Public domain",
@@ -58,6 +73,14 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:James_Webb_telescope_sunshield.jpg"
+   },
+   "gorsel": "cikti/_gorsel/webb_teleskobu_gunes_altinda_nasil_buz_gibi_kaliyo/02.jpg",
+   "kaynak": {
+    "ad": "James Webb telescope sunshield",
+    "yazar": "Chris Gunn",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:James_Webb_telescope_sunshield.jpg"
    }
   },
   {
@@ -77,6 +100,14 @@
    "renk": "#ff5d8f",
    "secili": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Final_Sunshield_Layer_Completed_for_NASA%E2%80%99s_James_Webb_Space_Telescope_%2830692697265%29.jpg/1280px-Final_Sunshield_Layer_Completed_for_NASA%E2%80%99s_James_Webb_Space_Telescope_%2830692697265%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Final Sunshield Layer Completed for NASA’s James Webb Space Telescope (30692697265)",
+    "yazar": "NASA Goddard Space Flight Center from Greenbelt, M",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Final_Sunshield_Layer_Completed_for_NASA%E2%80%99s_James_Webb_Space_Telescope_(30692697265).jpg"
+   },
+   "gorsel": "cikti/_gorsel/webb_teleskobu_gunes_altinda_nasil_buz_gibi_kaliyo/03.jpg",
+   "kaynak": {
     "ad": "Final Sunshield Layer Completed for NASA’s James Webb Space Telescope (30692697265)",
     "yazar": "NASA Goddard Space Flight Center from Greenbelt, M",
     "lisans": "Public domain",
@@ -107,6 +138,14 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:The_James_Webb_Space_Telescope_in_the_Cleanroom_at_the_Launch_Site_(51604442070).jpg"
+   },
+   "gorsel": "cikti/_gorsel/webb_teleskobu_gunes_altinda_nasil_buz_gibi_kaliyo/04.jpg",
+   "kaynak": {
+    "ad": "The James Webb Space Telescope in the Cleanroom at the Launch Site (51604442070)",
+    "yazar": "Chris Gunn",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:The_James_Webb_Space_Telescope_in_the_Cleanroom_at_the_Launch_Site_(51604442070).jpg"
    }
   },
   {
@@ -131,6 +170,14 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field_(adjusted).jpg"
+   },
+   "gorsel": "cikti/_gorsel/webb_teleskobu_gunes_altinda_nasil_buz_gibi_kaliyo/05.jpg",
+   "kaynak": {
+    "ad": "Webb's First Deep Field (adjusted)",
+    "yazar": "NASA, ESA, CSA, and STScI",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field_(adjusted).jpg"
    }
   }
  ],
@@ -139,7 +186,14 @@
   "buyuk": "BAKSIN?",
   "metin": "Webb'i bir gece kullanabilsen nereye bakardın?",
   "model": "kristal",
-  "renk": "#4cc9f0"
+  "renk": "#4cc9f0",
+  "gorsel": "cikti/_gorsel/webb_teleskobu_gunes_altinda_nasil_buz_gibi_kaliyo/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/webb_teleskobu_gunes_altinda_nasil_buz_gibi_kaliyo/01.jpg",
+   "cikti/_gorsel/webb_teleskobu_gunes_altinda_nasil_buz_gibi_kaliyo/02.jpg",
+   "cikti/_gorsel/webb_teleskobu_gunes_altinda_nasil_buz_gibi_kaliyo/03.jpg",
+   "cikti/_gorsel/webb_teleskobu_gunes_altinda_nasil_buz_gibi_kaliyo/04.jpg"
+  ]
  },
  "yt": {
   "baslik": "Webb teleskobu Güneş altında nasıl buz gibi kalıyor?",
