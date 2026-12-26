@@ -65,7 +65,7 @@
 # yapıldı: Ayasofyanın dev kubbesi nasıl havada duruyor
 # yapıldı: Webb teleskobu Güneş altında nasıl buz gibi kalıyor
 # yapıldı: Derinkuyu yeraltı şehrinde insanlar nasıl nefes alıyordu
-Kendini neden gıdıklayamazsın
+# yapıldı: Kendini neden gıdıklayamazsın
 Köprü ayaklarını suyun altına nasıl kuruyorlar
 Venüs Güneşe daha yakın olan Merkürden neden daha sıcak
 Gözündeki kör noktayı neden fark etmiyorsun
