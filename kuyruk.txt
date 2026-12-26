@@ -64,7 +64,7 @@
 # yapıldı: Mide kendini neden sindirmez
 # yapıldı: Ayasofyanın dev kubbesi nasıl havada duruyor
 # yapıldı: Webb teleskobu Güneş altında nasıl buz gibi kalıyor
-Derinkuyu yeraltı şehrinde insanlar nasıl nefes alıyordu
+# yapıldı: Derinkuyu yeraltı şehrinde insanlar nasıl nefes alıyordu
 Kendini neden gıdıklayamazsın
 Köprü ayaklarını suyun altına nasıl kuruyorlar
 Venüs Güneşe daha yakın olan Merkürden neden daha sıcak
