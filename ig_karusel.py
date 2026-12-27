@@ -25,7 +25,8 @@ def sec_konu():
         ad=dosya(s[len('# yapıldı: '):]); y=KOK/'konular'/f'{ad}.json'
         if ad in yapilan or not y.exists(): continue
         k=json.loads(y.read_text(encoding='utf-8'))
-        if k.get('bicim')=='soru' and all((x.get('secili') or {}).get('url') for x in k['sahneler']): return ad,k
+        # yalnızca kaynak denetiminden geçmiş (yt.kaynaklar dolu) senaryolar: karusel yeni bilgi eklemez, senaryonun metnini kullanır
+        if k.get('bicim')=='soru' and (k.get('yt') or {}).get('kaynaklar') and all((x.get('secili') or {}).get('url') for x in k['sahneler']): return ad,k
     return None,None
 def indir(url):
     for i in range(3):
@@ -51,7 +52,7 @@ def yaz_blok(d,satirlar,f,x,y,renk,ara=1.18):
     return y
 def temiz(m):
     m=m.split(' Sıradaki soru: ')[0]
-    return re.sub(r'\s*\S+(?: \S+)? serisi için abone ol!\s*$','',m).strip()
+    return re.sub(r'\s*[^.!?]*için abone ol!\s*$','',m).strip()   # videodaki abone çağrısı karuselde yok (yerine son slayttaki takip çağrısı)
 def slayt_sahne(foto,s,no,toplam):
     im=Image.new('RGB',(W,H),'#101018'); im.paste(kapla(foto,W,760),(0,0)); d=ImageDraw.Draw(im)
     renk=s.get('renk','#ff9f1c'); y=800
@@ -115,7 +116,7 @@ def main():
     print('Karusel:',k['baslik'],flush=True)
     fotolar=[indir(s['secili']['url']) for s in k['sahneler']]
     n=len(k['sahneler'])+2
-    slaytlar=[slayt_kapak(fotolar[0],k,n)]+[slayt_sahne(f,s,i+2,n) for i,(f,s) in enumerate(zip(fotolar,k['sahneler']))]+[slayt_kapanis(fotolar[-1],k,n)]
+    slaytlar=[slayt_kapak(fotolar[0],k,n)]+[slayt_sahne(f,s,i+2,n) for i,(f,s) in enumerate(zip(fotolar,k['sahneler']))]+[slayt_kapanis(fotolar[0],k,n)]
     c=KOK/'cikti'/'karusel'; c.mkdir(parents=True,exist_ok=True); yollar=[]
     for i,s in enumerate(slaytlar): p=c/f'{i+1:02}.jpg'; s.save(p,quality=90); yollar.append(p)
     metin=aciklama(k)
