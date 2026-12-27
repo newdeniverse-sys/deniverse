@@ -10,7 +10,14 @@
   "buyuk": "AMA DAHA SICAK",
   "metin": "Güneş'e en yakın gezegen Merkür. Ama en sıcağı o değil.",
   "model": "kristal",
-  "renk": "#7b61ff"
+  "renk": "#7b61ff",
+  "gorsel": "cikti/_gorsel/venus_gunese_daha_yakin_olan_merkurden_neden_daha_/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/venus_gunese_daha_yakin_olan_merkurden_neden_daha_/01.jpg",
+   "cikti/_gorsel/venus_gunese_daha_yakin_olan_merkurden_neden_daha_/02.jpg",
+   "cikti/_gorsel/venus_gunese_daha_yakin_olan_merkurden_neden_daha_/03.jpg",
+   "cikti/_gorsel/venus_gunese_daha_yakin_olan_merkurden_neden_daha_/04.jpg"
+  ]
  },
  "sahneler": [
   {
@@ -29,6 +36,14 @@
    "renk": "#7b61ff",
    "secili": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Venus_-_December_23_2016.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Venus - December 23 2016",
+    "yazar": "Kevin M. Gill",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Venus_-_December_23_2016.png"
+   },
+   "gorsel": "cikti/_gorsel/venus_gunese_daha_yakin_olan_merkurden_neden_daha_/01.jpg",
+   "kaynak": {
     "ad": "Venus - December 23 2016",
     "yazar": "Kevin M. Gill",
     "lisans": "CC BY 2.0",
@@ -57,6 +72,14 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Mercury_in_true_color.jpg"
+   },
+   "gorsel": "cikti/_gorsel/venus_gunese_daha_yakin_olan_merkurden_neden_daha_/02.jpg",
+   "kaynak": {
+    "ad": "Mercury in true color",
+    "yazar": "NASA/Johns Hopkins University Applied Physics Labo",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Mercury_in_true_color.jpg"
    }
   },
   {
@@ -76,6 +99,14 @@
    "renk": "#ff5d8f",
    "secili": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Global_view_uvi_Venus_%28Akatsuki%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Global view uvi Venus (Akatsuki)",
+    "yazar": "Meli thev",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Global_view_uvi_Venus_(Akatsuki).jpg"
+   },
+   "gorsel": "cikti/_gorsel/venus_gunese_daha_yakin_olan_merkurden_neden_daha_/03.jpg",
+   "kaynak": {
     "ad": "Global view uvi Venus (Akatsuki)",
     "yazar": "Meli thev",
     "lisans": "CC BY 4.0",
@@ -106,6 +137,14 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Venus_-_3D_Perspective_View_of_Maat_Mons.jpg"
+   },
+   "gorsel": "cikti/_gorsel/venus_gunese_daha_yakin_olan_merkurden_neden_daha_/04.jpg",
+   "kaynak": {
+    "ad": "Venus - 3D Perspective View of Maat Mons",
+    "yazar": "This image or video was catalogued by Jet Propulsi",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Venus_-_3D_Perspective_View_of_Maat_Mons.jpg"
    }
   },
   {
@@ -131,6 +170,14 @@
     "lisans": "CC BY 4.0",
     "lisans_url": "https://creativecommons.org/licenses/by/4.0",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Venera_9_Space_Probe_01.jpg"
+   },
+   "gorsel": "cikti/_gorsel/venus_gunese_daha_yakin_olan_merkurden_neden_daha_/05.jpg",
+   "kaynak": {
+    "ad": "Venera 9 Space Probe 01",
+    "yazar": "Stolbovsky",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Venera_9_Space_Probe_01.jpg"
    }
   }
  ],
@@ -139,7 +186,14 @@
   "buyuk": "HANGİSİ?",
   "metin": "Bir gün geçirmek zorunda olsan: Venüs mü, Merkür mü?",
   "model": "kristal",
-  "renk": "#4cc9f0"
+  "renk": "#4cc9f0",
+  "gorsel": "cikti/_gorsel/venus_gunese_daha_yakin_olan_merkurden_neden_daha_/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/venus_gunese_daha_yakin_olan_merkurden_neden_daha_/01.jpg",
+   "cikti/_gorsel/venus_gunese_daha_yakin_olan_merkurden_neden_daha_/02.jpg",
+   "cikti/_gorsel/venus_gunese_daha_yakin_olan_merkurden_neden_daha_/03.jpg",
+   "cikti/_gorsel/venus_gunese_daha_yakin_olan_merkurden_neden_daha_/04.jpg"
+  ]
  },
  "yt": {
   "baslik": "Venüs neden Merkür'den daha sıcak?",

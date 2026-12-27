@@ -67,7 +67,7 @@
 # yapıldı: Derinkuyu yeraltı şehrinde insanlar nasıl nefes alıyordu
 # yapıldı: Kendini neden gıdıklayamazsın
 # yapıldı: Köprü ayaklarını suyun altına nasıl kuruyorlar
-Venüs Güneşe daha yakın olan Merkürden neden daha sıcak
+# yapıldı: Venüs Güneşe daha yakın olan Merkürden neden daha sıcak
 Gözündeki kör noktayı neden fark etmiyorsun
 Yerçekimi varken astronotlar neden süzülüyor
 Göbeklitepenin dev taşlarını metal olmadan nasıl oydular
