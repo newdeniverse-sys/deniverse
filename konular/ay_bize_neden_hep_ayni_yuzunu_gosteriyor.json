@@ -1,0 +1,128 @@
+{
+ "baslik": "Ay bize neden hep aynı yüzünü gösteriyor?",
+ "seri": "Uzayın Tuhaflıkları",
+ "no": 6,
+ "bicim": "soru",
+ "etiket": "Uzayın Tuhaflıkları",
+ "olcek": "",
+ "kanca": {
+  "ust": "AY DA",
+  "buyuk": "KENDİ ETRAFINDA",
+  "metin": "Ay kendi etrafında dönüyor ama biz yine de hep aynı yüzünü görüyoruz.",
+  "model": "kristal",
+  "renk": "#ff9f1c"
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Dolunay",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Full moon",
+    "Moon"
+   ],
+   "ust": "TEK TUR",
+   "buyuk": "27 GÜN",
+   "metin": "Ay, Dünya'nın çevresini yaklaşık 27 günde dolanıyor. Kendi etrafındaki turu da aynı süre.",
+   "model": "kristal",
+   "renk": "#2ec4b6"
+  },
+  {
+   "sira": 0,
+   "ad": "Ay ve Dünya",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Earth-Moon system",
+    "Tidal locking",
+    "Moon"
+   ],
+   "ust": "DÜNYA ÇEKTİ",
+   "buyuk": "AY HAFİF UZADI",
+   "metin": "Dünya'nın çekimi Ay'ı hafifçe uzattı ve bu şişkinliği hep kendine doğru çekti.",
+   "model": "kristal",
+   "renk": "#e76f51"
+  },
+  {
+   "sira": 0,
+   "ad": "Ay yüzeyi",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Near side of the Moon",
+    "Lunar mare"
+   ],
+   "ust": "FREN ETKİSİ",
+   "buyuk": "DÖNÜŞ YAVAŞLADI",
+   "metin": "Bu çekim fren gibi çalıştı, Ay'ın dönüşü yörüngesine eşitlenene kadar yavaşladı. Uzayın Tuhaflıkları serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#4cc9f0"
+  },
+  {
+   "sira": 0,
+   "ad": "Ayın arka yüzü",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Far side of the Moon",
+    "Lunar farside"
+   ],
+   "ust": "ARKA YÜZ",
+   "buyuk": "KARANLIK DEĞİL",
+   "metin": "Görmediğimiz arka yüz karanlık değil. O da sırası gelince güneş alıyor.",
+   "model": "kristal",
+   "renk": "#ffd23f"
+  },
+  {
+   "sira": 0,
+   "ad": "Jüpiter uyduları",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Galilean moons",
+    "Io (moon)",
+    "Europa (moon)"
+   ],
+   "ust": "TEK DEĞİL",
+   "buyuk": "BÜYÜK UYDULAR",
+   "metin": "Güneş Sistemi'ndeki büyük uyduların çoğu da gezegenlerine hep aynı yüzünü gösteriyor.",
+   "model": "kristal",
+   "renk": "#ff5d5d"
+  }
+ ],
+ "kapanis": {
+  "ust": "SENCE",
+  "buyuk": "KAÇ GÜN?",
+  "metin": "Ay kendi etrafında bir turu kaç günde atıyor?",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Ay bize neden hep aynı yüzünü gösteriyor?",
+  "aciklama": "Ay kendi ekseni etrafında, Dünya'yı dolandığı sürede, yaklaşık 27,3 günde döner. Dünya'nın kütleçekimi Ay'ın dönüşünü zamanla yavaşlatıp yörüngesine kilitledi. Ay'ın arka yüzü de güneş alır.",
+  "etiketler": [
+   "ay",
+   "kütleçekimsel kilitlenme",
+   "uzay",
+   "astronomi",
+   "uzayın tuhaflıkları",
+   "gökyüzü",
+   "ilginç bilgiler"
+  ],
+  "yorum": "Ay kendi etrafında bir turu kaç günde atıyor? Sayıyla yaz 👇",
+  "kapak": {
+   "rozet": "NEDEN?",
+   "ust": "AYIN",
+   "vurgu": "ARKA YÜZÜ",
+   "alt": "HEP GİZLİ",
+   "serit": "AY DA DÖNÜYOR"
+  },
+  "kaynaklar": "NASA (Tidal Locking), Space.com, BBC Sky at Night Magazine"
+ }
+}

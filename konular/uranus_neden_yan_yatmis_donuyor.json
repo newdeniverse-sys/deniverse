@@ -1,0 +1,126 @@
+{
+ "baslik": "Uranüs neden yan yatmış dönüyor?",
+ "seri": "Uzayın Tuhaflıkları",
+ "no": 8,
+ "bicim": "soru",
+ "etiket": "Uzayın Tuhaflıkları",
+ "olcek": "",
+ "kanca": {
+  "ust": "YAN YATMIŞ",
+  "buyuk": "BİR GEZEGEN",
+  "metin": "Uranüs, kendi ekseni yaklaşık 98 derece eğik, yani yan yatmış dönüyor.",
+  "model": "kristal",
+  "renk": "#ff9f1c"
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Uranüs",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Uranus",
+    "Uranus (planet)"
+   ],
+   "ust": "EKSEN",
+   "buyuk": "98 DERECE",
+   "metin": "Uranüs'ün ekseni neredeyse 98 derece eğik. Gezegen adeta yuvarlanarak dönüyor.",
+   "model": "kristal",
+   "renk": "#2ec4b6"
+  },
+  {
+   "sira": 0,
+   "ad": "Uranüs yörüngesi",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Uranus",
+    "Orbit of Uranus"
+   ],
+   "ust": "BİR YILI",
+   "buyuk": "84 DÜNYA YILI",
+   "metin": "Uranüs Güneş'in çevresini yaklaşık 84 Dünya yılında dolanıyor.",
+   "model": "kristal",
+   "renk": "#e76f51"
+  },
+  {
+   "sira": 0,
+   "ad": "Uranüs kutbu",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Uranus",
+    "Voyager 2 Uranus"
+   ],
+   "ust": "KIŞ",
+   "buyuk": "21 YIL KARANLIK",
+   "metin": "Bu yüzden bir kutbu Güneş'e dönükken öteki yarısı 21 yıllık karanlık bir kışa giriyor. Uzayın Tuhaflıkları serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#4cc9f0"
+  },
+  {
+   "sira": 0,
+   "ad": "Uranüs halkaları",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Rings of Uranus",
+    "Uranus"
+   ],
+   "ust": "NEDEN?",
+   "buyuk": "DEV ÇARPIŞMA",
+   "metin": "En yaygın açıklama: çok eskiden Dünya büyüklüğünde bir cisim ona çarpmış olabilir.",
+   "model": "kristal",
+   "renk": "#ffd23f"
+  },
+  {
+   "sira": 0,
+   "ad": "Uranüs Webb",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Uranus",
+    "James Webb Space Telescope"
+   ],
+   "ust": "AMA",
+   "buyuk": "KESİN DEĞİL",
+   "metin": "Bazı bilim insanları başka açıklamalar öneriyor. Konu hâlâ tartışılıyor.",
+   "model": "kristal",
+   "renk": "#ff5d5d"
+  }
+ ],
+ "kapanis": {
+  "ust": "TAHMİN ET",
+  "buyuk": "KAÇ YIL?",
+  "metin": "Uranüs'te bir kış kaç Dünya yılı sürüyor?",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Uranüs neden yan yatmış dönüyor?",
+  "aciklama": "Uranüs'ün ekseni yaklaşık 98 derece eğiktir. Güneş çevresindeki bir turu 84 Dünya yılı sürer ve kutuplarında 21 yıllık karanlık kışlar yaşanır. Eğimin nedeni dev bir çarpışma olabilir ama konu hâlâ tartışmalıdır.",
+  "etiketler": [
+   "uranüs",
+   "gezegen",
+   "uzay",
+   "astronomi",
+   "uzayın tuhaflıkları",
+   "güneş sistemi",
+   "ilginç bilgiler"
+  ],
+  "yorum": "Uranüs'te bir kış kaç Dünya yılı sürüyor? Sayıyla yaz 👇",
+  "kapak": {
+   "rozet": "NEDEN?",
+   "ust": "98 DERECE",
+   "vurgu": "URANÜS",
+   "alt": "YAN YATMIŞ",
+   "serit": "21 YILLIK KIŞ"
+  },
+  "kaynaklar": "NASA (Uranus Facts), Space.com, EarthSky"
+ }
+}

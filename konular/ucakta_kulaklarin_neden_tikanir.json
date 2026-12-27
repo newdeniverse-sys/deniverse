@@ -1,0 +1,127 @@
+{
+ "baslik": "Uçakta kulakların neden tıkanır?",
+ "seri": "Vücudun Sırları",
+ "no": 7,
+ "bicim": "soru",
+ "etiket": "Vücudun Sırları",
+ "olcek": "",
+ "kanca": {
+  "ust": "KULAK ZARIN",
+  "buyuk": "İKİ YANDAN İTİLİR",
+  "metin": "Uçak inip kalkarken kulak zarının iki yanındaki hava basıncı farklılaşıyor.",
+  "model": "kristal",
+  "renk": "#ff9f1c"
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Kulak zarı",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Eardrum",
+    "Tympanic membrane"
+   ],
+   "ust": "ZARIN ARKASI",
+   "buyuk": "ORTA KULAK",
+   "metin": "Kulak zarının arkasında hava dolu küçük bir boşluk var: orta kulak.",
+   "model": "kristal",
+   "renk": "#2ec4b6"
+  },
+  {
+   "sira": 0,
+   "ad": "Östaki borusu",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Eustachian tube",
+    "Middle ear"
+   ],
+   "ust": "İNCE BİR KANAL",
+   "buyuk": "ÖSTAKİ BORUSU",
+   "metin": "Östaki borusu denen ince bir kanal orta kulağı burnun ve boğazın arkasına bağlıyor.",
+   "model": "kristal",
+   "renk": "#e76f51"
+  },
+  {
+   "sira": 0,
+   "ad": "Uçak inişi",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Airliner",
+    "Landing",
+    "Airplane"
+   ],
+   "ust": "İNİŞTE",
+   "buyuk": "BASINÇ DEĞİŞİR",
+   "metin": "Uçak inip kalkarken basınç hızla değişiyor, kanal ona yetişemiyor. Vücudun Sırları serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#4cc9f0"
+  },
+  {
+   "sira": 0,
+   "ad": "Yutkunma",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Swallowing",
+    "Yawn"
+   ],
+   "ust": "ÇÖZÜM",
+   "buyuk": "YUTKUN",
+   "metin": "Yutkunmak ya da esnemek bu kanalı açıyor, hava geçince kulağın açılıyor.",
+   "model": "kristal",
+   "renk": "#ffd23f"
+  },
+  {
+   "sira": 0,
+   "ad": "Sakız",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Chewing gum",
+    "Bubble gum"
+   ],
+   "ust": "BU YÜZDEN",
+   "buyuk": "SAKIZ ÇİĞNE",
+   "metin": "Sakız çiğnemek ya da şeker emmek sık yutkunmanı sağlıyor.",
+   "model": "kristal",
+   "renk": "#ff5d5d"
+  }
+ ],
+ "kapanis": {
+  "ust": "SEN",
+  "buyuk": "NE YAPIYORSUN?",
+  "metin": "Uçakta kulağın tıkanınca sakız mı, su mu?",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Uçakta kulakların neden tıkanır?",
+  "aciklama": "Uçak inip kalkarken hava basıncı hızla değişir; orta kulağı boğaza bağlayan östaki borusu yetişemeyince kulak tıkanır. Yutkunmak, esnemek ve sakız çiğnemek borunun açılmasına yardım eder. Bilgi amaçlıdır.",
+  "etiketler": [
+   "kulak tıkanması",
+   "uçak",
+   "östaki borusu",
+   "insan vücudu",
+   "vücudun sırları",
+   "basınç",
+   "ilginç bilgiler"
+  ],
+  "yorum": "Uçakta kulağın tıkanınca ne yaparsın? Sakız mı, su mu? 👇",
+  "kapak": {
+   "rozet": "NEDEN?",
+   "ust": "UÇAKTA",
+   "vurgu": "KULAK",
+   "alt": "TIKANIYOR",
+   "serit": "YUTKUN, AÇILSIN"
+  },
+  "kaynaklar": "Mayo Clinic, MedlinePlus (ABD Ulusal Tıp Kütüphanesi)"
+ }
+}

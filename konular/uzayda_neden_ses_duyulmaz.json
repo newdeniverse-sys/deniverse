@@ -1,0 +1,128 @@
+{
+ "baslik": "Uzayda neden ses duyulmaz?",
+ "seri": "Uzayın Tuhaflıkları",
+ "no": 10,
+ "bicim": "soru",
+ "etiket": "Uzayın Tuhaflıkları",
+ "olcek": "",
+ "kanca": {
+  "ust": "YAN YANA AMA",
+  "buyuk": "TELSİZLE KONUŞUR",
+  "metin": "Uzay yürüyüşündeki iki astronot yan yana olsa bile telsizle konuşuyor.",
+  "model": "kristal",
+  "renk": "#ff9f1c"
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Ses dalgası",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Sound",
+    "Sound wave",
+    "Longitudinal wave"
+   ],
+   "ust": "SES NEDİR?",
+   "buyuk": "ÇARPIŞAN TANECİK",
+   "metin": "Ses, havadaki taneciklerin birbirine çarpa çarpa titreşimi taşımasıyla yol alır.",
+   "model": "kristal",
+   "renk": "#2ec4b6"
+  },
+  {
+   "sira": 0,
+   "ad": "Uzay boşluğu",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Outer space",
+    "Vacuum",
+    "Interplanetary medium"
+   ],
+   "ust": "UZAYDA",
+   "buyuk": "NEREDEYSE BOŞLUK",
+   "metin": "Uzay neredeyse boş. Titreşimi taşıyacak tanecik çok az.",
+   "model": "kristal",
+   "renk": "#e76f51"
+  },
+  {
+   "sira": 0,
+   "ad": "Uzay yürüyüşü",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Extravehicular activity",
+    "Spacewalk"
+   ],
+   "ust": "SONUÇ",
+   "buyuk": "SES TAŞINMAZ",
+   "metin": "Bu yüzden astronotun kaskındaki sesi dışarıdaki arkadaşı duyamıyor. Uzayın Tuhaflıkları serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#4cc9f0"
+  },
+  {
+   "sira": 0,
+   "ad": "Uzay giysisi",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Extravehicular Mobility Unit",
+    "Space suit"
+   ],
+   "ust": "ÇÖZÜM",
+   "buyuk": "TELSİZ",
+   "metin": "Giysinin sırt çantasında iki yönlü bir telsiz var. Konuşmalar sesle değil, telsizle gidiyor.",
+   "model": "kristal",
+   "renk": "#ffd23f"
+  },
+  {
+   "sira": 0,
+   "ad": "Snoopy başlığı",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Snoopy cap",
+    "Extravehicular Mobility Unit"
+   ],
+   "ust": "KASKIN ALTINDA",
+   "buyuk": "KULAKLIK",
+   "metin": "Kaskın altındaki iletişim başlığında kulaklık ve mikrofon var. Ona Snoopy başlığı deniyor.",
+   "model": "kristal",
+   "renk": "#ff5d5d"
+  }
+ ],
+ "kapanis": {
+  "ust": "SORU",
+  "buyuk": "EVET Mİ?",
+  "metin": "Uzayda bir patlama olsa sesini duyar mıydın? Evet mi, hayır mı?",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Uzayda neden ses duyulmaz?",
+  "aciklama": "Ses, taneciklerin birbirine çarpmasıyla yayılır; uzay neredeyse boş olduğu için ses taşınmaz. Astronotlar uzay yürüyüşünde giysideki telsizle, kaskın altındaki kulaklık ve mikrofonla konuşur.",
+  "etiketler": [
+   "uzayda ses",
+   "uzay",
+   "astronot",
+   "fizik",
+   "uzayın tuhaflıkları",
+   "nasa",
+   "ilginç bilgiler"
+  ],
+  "yorum": "Uzayda bir patlama olsa sesini duyar mıydın? Evet / Hayır yaz 👇",
+  "kapak": {
+   "rozet": "NEDEN?",
+   "ust": "UZAYDA",
+   "vurgu": "SES YOK",
+   "alt": "TELSİZ ŞART",
+   "serit": "BOŞLUKTA SESSİZ"
+  },
+  "kaynaklar": "NASA (Spacewalk Spacesuit Basics), Smithsonian Ulusal Hava ve Uzay Müzesi, Scientific American, Indianapolis Çocuk Müzesi, Wikipedia (Snoopy cap)"
+ }
+}

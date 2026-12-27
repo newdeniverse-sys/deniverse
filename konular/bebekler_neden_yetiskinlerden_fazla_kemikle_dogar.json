@@ -1,0 +1,127 @@
+{
+ "baslik": "Bebekler neden daha fazla kemikle doğar?",
+ "seri": "Vücudun Sırları",
+ "no": 8,
+ "bicim": "soru",
+ "etiket": "Vücudun Sırları",
+ "olcek": "",
+ "kanca": {
+  "ust": "BEBEKKEN",
+  "buyuk": "DAHA ÇOK KEMİK",
+  "metin": "Doğduğunda vücudunda 300'e yakın kemik vardı. Şimdi 206 tane.",
+  "model": "kristal",
+  "renk": "#ff9f1c"
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Yenidoğan",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Infant",
+    "Newborn"
+   ],
+   "ust": "DOĞUŞTA",
+   "buyuk": "300'E YAKIN",
+   "metin": "Yenidoğan bir bebekte yaklaşık 275 ile 300 arasında kemik bulunuyor.",
+   "model": "kristal",
+   "renk": "#2ec4b6"
+  },
+  {
+   "sira": 0,
+   "ad": "Kıkırdak",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Cartilage",
+    "Hyaline cartilage"
+   ],
+   "ust": "ÇOĞU",
+   "buyuk": "KIKIRDAK",
+   "metin": "Bu kemiklerin birçoğu başta yumuşak kıkırdaktan oluşuyor.",
+   "model": "kristal",
+   "renk": "#e76f51"
+  },
+  {
+   "sira": 0,
+   "ad": "Kemikleşme",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Ossification",
+    "Bone"
+   ],
+   "ust": "ZAMANLA",
+   "buyuk": "KEMİKLER KAYNAŞIR",
+   "metin": "Büyüdükçe kıkırdak sertleşiyor, küçük kemikler birleşip büyük kemikler oluyor. Vücudun Sırları serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#4cc9f0"
+  },
+  {
+   "sira": 0,
+   "ad": "Bebek kafatası",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Fontanelle",
+    "Infant skull",
+    "Skull"
+   ],
+   "ust": "ÖRNEK",
+   "buyuk": "BINGILDAK",
+   "metin": "Bebeğin kafatasındaki yumuşak bıngıldak da kemikler birleştikçe ilk yıllarda kapanıyor.",
+   "model": "kristal",
+   "renk": "#ffd23f"
+  },
+  {
+   "sira": 0,
+   "ad": "İnsan iskeleti",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Human skeleton",
+    "Skeleton"
+   ],
+   "ust": "SONUÇ",
+   "buyuk": "206 KEMİK",
+   "metin": "Kaynaşma ergenlik sonrasına dek sürüyor. Yetişkinde çoğunlukla 206 kemik kalıyor.",
+   "model": "kristal",
+   "renk": "#ff5d5d"
+  }
+ ],
+ "kapanis": {
+  "ust": "SORU",
+  "buyuk": "KAÇ KEMİK?",
+  "metin": "Bir yetişkinde kaç kemik var? Sayıyla yaz.",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Bebekler neden daha fazla kemikle doğar?",
+  "aciklama": "Bebekler yaklaşık 275-300 kemikle doğar; bunların çoğu kıkırdaktır. Büyüdükçe kemikleşme ile bazı kemikler kaynaşır ve yetişkinlerde çoğunlukla 206 kemik kalır.",
+  "etiketler": [
+   "kemik",
+   "bebek",
+   "iskelet",
+   "insan vücudu",
+   "vücudun sırları",
+   "biyoloji",
+   "ilginç bilgiler"
+  ],
+  "yorum": "Bir yetişkinde kaç kemik var? Sayıyla yaz 👇",
+  "kapak": {
+   "rozet": "NEDEN?",
+   "ust": "BEBEKLERDE",
+   "vurgu": "300 KEMİK",
+   "alt": "SONRA 206",
+   "serit": "KEMİKLER BİRLEŞİR"
+  },
+  "kaynaklar": "Cleveland Clinic, Healthline"
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "baslik": "Hıçkırık neden olur?",
+ "seri": "Vücudun Sırları",
+ "no": 5,
+ "bicim": "soru",
+ "etiket": "Vücudun Sırları",
+ "olcek": "",
+ "kanca": {
+  "ust": "O SES",
+  "buyuk": "GIRTLAKTAN",
+  "metin": "Hıçkırığın o \"hık\" sesi aslında ses tellerinin aniden kapanmasından çıkıyor.",
+  "model": "kristal",
+  "renk": "#ff9f1c"
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Diyafram",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Thoracic diaphragm",
+    "Diaphragm (anatomy)"
+   ],
+   "ust": "BAŞLANGIÇ",
+   "buyuk": "DİYAFRAM",
+   "metin": "Ciğerlerinin hemen altında diyafram denen büyük bir kas var.",
+   "model": "kristal",
+   "renk": "#2ec4b6"
+  },
+  {
+   "sira": 0,
+   "ad": "Diyafram kasılması",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Hiccup",
+    "Thoracic diaphragm"
+   ],
+   "ust": "ANİDEN",
+   "buyuk": "İSTEMSİZ KASILMA",
+   "metin": "Hıçkırıkta bu kas sen istemeden aniden kasılıyor. Buna spazm deniyor.",
+   "model": "kristal",
+   "renk": "#e76f51"
+  },
+  {
+   "sira": 0,
+   "ad": "Ses telleri",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Vocal folds",
+    "Larynx",
+    "Glottis"
+   ],
+   "ust": "SONRA",
+   "buyuk": "SES TELLERİ",
+   "metin": "Hemen ardından ses tellerin hızla kapanıyor ve o ses çıkıyor. Vücudun Sırları serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#4cc9f0"
+  },
+  {
+   "sira": 0,
+   "ad": "Gazlı içecek",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Carbonated water",
+    "Soft drink",
+    "Carbonated drink"
+   ],
+   "ust": "TETİKLEYİCİ",
+   "buyuk": "GAZLI İÇECEK",
+   "metin": "Gazlı içecek, fazla yemek ya da heyecan bu kasılmayı tetikleyebiliyor.",
+   "model": "kristal",
+   "renk": "#ffd23f"
+  },
+  {
+   "sira": 0,
+   "ad": "Bir bardak su",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Glass of water",
+    "Drinking water"
+   ],
+   "ust": "GENELDE",
+   "buyuk": "DAKİKALAR",
+   "metin": "Çoğu hıçkırık birkaç dakikada kendiliğinden geçiyor. Uzun sürerse doktora danışmak gerekiyor.",
+   "model": "kristal",
+   "renk": "#ff5d5d"
+  }
+ ],
+ "kapanis": {
+  "ust": "SEN",
+  "buyuk": "KAÇ DAKİKA?",
+  "metin": "Senin en uzun hıçkırığın kaç dakika sürdü?",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Hıçkırık neden olur?",
+  "aciklama": "Hıçkırık, diyaframın istemsiz kasılması ve ardından ses tellerinin hızla kapanmasıyla oluşur. Gazlı içecek, fazla yemek ya da heyecan tetikleyebilir. Çoğu birkaç dakikada geçer; uzun sürerse doktora danış. Bilgi amaçlıdır.",
+  "etiketler": [
+   "hıçkırık",
+   "diyafram",
+   "insan vücudu",
+   "sağlık",
+   "vücudun sırları",
+   "ses telleri",
+   "ilginç bilgiler"
+  ],
+  "yorum": "Senin en uzun hıçkırığın kaç dakika sürdü? 👇",
+  "kapak": {
+   "rozet": "NEDEN?",
+   "ust": "HIÇKIRIK",
+   "vurgu": "SESİ",
+   "alt": "NEREDEN GELİYOR",
+   "serit": "DİYAFRAM KASILDI"
+  },
+  "kaynaklar": "Mayo Clinic, MedlinePlus (ABD Ulusal Tıp Kütüphanesi)"
+ }
+}

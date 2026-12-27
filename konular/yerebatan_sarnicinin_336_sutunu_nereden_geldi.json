@@ -1,0 +1,127 @@
+{
+ "baslik": "Yerebatan Sarnıcı'nın 336 sütunu nereden geldi?",
+ "seri": "Nasıl Yapmışlar?",
+ "no": 7,
+ "bicim": "soru",
+ "etiket": "Nasıl Yapmışlar?",
+ "olcek": "",
+ "kanca": {
+  "ust": "YERİN ALTINDA",
+  "buyuk": "336 SÜTUN",
+  "metin": "İstanbul'un altında, suyun içinde 336 mermer sütunluk bir orman duruyor.",
+  "model": "kristal",
+  "renk": "#ff9f1c"
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Yerebatan Sarnıcı",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Basilica Cistern",
+    "Justinian I"
+   ],
+   "ust": "İMPARATOR",
+   "buyuk": "JUSTİNİANOS",
+   "metin": "Sarnıcı 532 yılı civarında Bizans İmparatoru Justinianos yaptırdı.",
+   "model": "kristal",
+   "renk": "#2ec4b6"
+  },
+  {
+   "sira": 0,
+   "ad": "Sarnıç sütunları",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Basilica Cistern",
+    "Basilica Cistern columns"
+   ],
+   "ust": "DEV DEPO",
+   "buyuk": "80 BİN METREKÜP",
+   "metin": "Burası yaklaşık 80 bin metreküp su alıyordu. Sütunlar 9 metre boyunda.",
+   "model": "kristal",
+   "renk": "#e76f51"
+  },
+  {
+   "sira": 0,
+   "ad": "Farklı başlıklar",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Basilica Cistern",
+    "Corinthian order",
+    "Spolia"
+   ],
+   "ust": "SIR",
+   "buyuk": "ESKİ YAPILARDAN",
+   "metin": "Sütunların çoğu yıkılmış eski yapılardan getirilip yeniden kullanıldı. Nasıl Yapmışlar serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#4cc9f0"
+  },
+  {
+   "sira": 0,
+   "ad": "Medusa başı",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Medusa heads in the Basilica Cistern",
+    "Basilica Cistern"
+   ],
+   "ust": "KANIT",
+   "buyuk": "MEDUSA BAŞLARI",
+   "metin": "İki sütunun altında Medusa başları var. Biri ters, öteki yan konmuş.",
+   "model": "kristal",
+   "renk": "#ffd23f"
+  },
+  {
+   "sira": 0,
+   "ad": "Sarnıç içi",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Basilica Cistern",
+    "Istanbul"
+   ],
+   "ust": "BUGÜN",
+   "buyuk": "HÂLÂ AYAKTA",
+   "metin": "Yani bu yeraltı sarayı, eski yapıların parçalarıyla kurulmuş dev bir su deposu.",
+   "model": "kristal",
+   "renk": "#ff5d5d"
+  }
+ ],
+ "kapanis": {
+  "ust": "SEN",
+  "buyuk": "GİTTİN Mİ?",
+  "metin": "Yerebatan Sarnıcı'na hiç gittin mi? Evet mi, hayır mı?",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Yerebatan Sarnıcı'nın 336 sütunu nereden geldi?",
+  "aciklama": "İstanbul'daki Yerebatan Sarnıcı 532 civarında İmparator Justinianos döneminde yapıldı. 336 mermer sütununun çoğu eski yapılardan getirildi; iki sütunun altında biri ters, biri yan duran Medusa başları var.",
+  "etiketler": [
+   "yerebatan sarnıcı",
+   "istanbul",
+   "bizans",
+   "medusa",
+   "nasıl yapmışlar",
+   "türkiye",
+   "ilginç bilgiler"
+  ],
+  "yorum": "Yerebatan Sarnıcı'na hiç gittin mi? Evet / Hayır yaz 👇",
+  "kapak": {
+   "rozet": "NASIL?",
+   "ust": "336 SÜTUN",
+   "vurgu": "YEREBATAN",
+   "alt": "NEREDEN GELDİ",
+   "serit": "SUYUN ALTINDA"
+  },
+  "kaynaklar": "Livius.org, History Hit, Daily Sabah"
+ }
+}

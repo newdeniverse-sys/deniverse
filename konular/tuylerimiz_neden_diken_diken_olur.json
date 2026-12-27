@@ -1,0 +1,127 @@
+{
+ "baslik": "Tüylerimiz neden diken diken olur?",
+ "seri": "Vücudun Sırları",
+ "no": 6,
+ "bicim": "soru",
+ "etiket": "Vücudun Sırları",
+ "olcek": "",
+ "kanca": {
+  "ust": "HER TÜYÜN",
+  "buyuk": "KENDİ KASI VAR",
+  "metin": "Vücudundaki her tüyün dibinde onu dikleştiren minicik bir kas var.",
+  "model": "kristal",
+  "renk": "#ff9f1c"
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Kaz derisi",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Goose bumps",
+    "Piloerection"
+   ],
+   "ust": "ÜŞÜYÜNCE",
+   "buyuk": "KASLAR KASILIYOR",
+   "metin": "Üşüdüğünde sinirler bu kaslara sinyal yolluyor, kaslar kasılıp tüyü dikiyor.",
+   "model": "kristal",
+   "renk": "#2ec4b6"
+  },
+  {
+   "sira": 0,
+   "ad": "Tüylü hayvan",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Piloerection",
+    "Cat",
+    "Fur"
+   ],
+   "ust": "HAYVANLARDA",
+   "buyuk": "TÜY KABARIYOR",
+   "metin": "Tüylü hayvanlarda kabaran tüyler arasında hava tutuluyor ve bu onları ısıtıyor.",
+   "model": "kristal",
+   "renk": "#e76f51"
+  },
+  {
+   "sira": 0,
+   "ad": "Kol tüyleri",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Body hair",
+    "Hair follicle"
+   ],
+   "ust": "BİZDE İSE",
+   "buyuk": "ISITMIYOR",
+   "metin": "Bizde tüy az olduğu için bu tepki bizi ısıtmıyor. Vücudun Sırları serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#4cc9f0"
+  },
+  {
+   "sira": 0,
+   "ad": "Arrector pili kası",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Arrector pili muscle",
+    "Hair follicle"
+   ],
+   "ust": "2020 ARAŞTIRMASI",
+   "buyuk": "GİZLİ GÖREV",
+   "metin": "2020'de Harvard'da farelerle yapılan bir araştırma bu kasın başka bir işini buldu.",
+   "model": "kristal",
+   "renk": "#ffd23f"
+  },
+  {
+   "sira": 0,
+   "ad": "Kıl kökü",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Hair follicle",
+    "Stem cell"
+   ],
+   "ust": "SİNİR VE KAS",
+   "buyuk": "YENİ TÜY",
+   "metin": "Farelerde bu kas siniri kıl köküne bağlıyor, sinir de kök hücreleri uyarıp yeni tüy büyütüyor.",
+   "model": "kristal",
+   "renk": "#ff5d5d"
+  }
+ ],
+ "kapanis": {
+  "ust": "SENDE",
+  "buyuk": "EN ÇOK NE?",
+  "metin": "Tüylerini en çok ne diken diken ediyor: soğuk mu, müzik mi?",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Tüylerimiz neden diken diken olur?",
+  "aciklama": "Tüylerin diken diken olması, her kılın dibindeki minik arrector pili kasının kasılmasıyla olur. Tüylü hayvanları ısıtır, bizi ısıtmaz. Harvard'ın 2020'de farelerde yaptığı araştırma bu kasın sinirle birlikte yeni tüy büyümesine yardım ettiğini gösterdi.",
+  "etiketler": [
+   "tüylerin diken diken olması",
+   "kaz derisi",
+   "insan vücudu",
+   "biyoloji",
+   "vücudun sırları",
+   "harvard",
+   "ilginç bilgiler"
+  ],
+  "yorum": "Tüylerini en çok ne diken diken ediyor? Soğuk mu, müzik mi? 👇",
+  "kapak": {
+   "rozet": "NEDEN?",
+   "ust": "TÜYLERİMİZ",
+   "vurgu": "DİKEN DİKEN",
+   "alt": "MİNİK BİR KAS",
+   "serit": "GİZLİ GÖREVİ VAR"
+  },
+  "kaynaklar": "NIH Research Matters (2020), Harvard HSCRB (2020), Live Science"
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "baslik": "Satürn neden suda yüzebilir?",
+ "seri": "Uzayın Tuhaflıkları",
+ "no": 7,
+ "bicim": "soru",
+ "etiket": "Uzayın Tuhaflıkları",
+ "olcek": "",
+ "kanca": {
+  "ust": "DEV AMA",
+  "buyuk": "SUDAN HAFİF",
+  "metin": "Dünya'dan 95 kat ağır olan Satürn, ortalamada sudan daha hafif.",
+  "model": "kristal",
+  "renk": "#ff9f1c"
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Satürn",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Saturn",
+    "Saturn (planet)"
+   ],
+   "ust": "KÜTLESİ",
+   "buyuk": "95 DÜNYA",
+   "metin": "Satürn'ün kütlesi Dünya'nın 95 katı. Ama bu kütle dev bir hacme yayılmış.",
+   "model": "kristal",
+   "renk": "#2ec4b6"
+  },
+  {
+   "sira": 0,
+   "ad": "Hidrojen ve helyum",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Atmosphere of Saturn",
+    "Saturn"
+   ],
+   "ust": "İÇİNDE",
+   "buyuk": "HİDROJEN HELYUM",
+   "metin": "Gezegen çoğunlukla en hafif iki gaz, hidrojen ve helyumdan oluşuyor.",
+   "model": "kristal",
+   "renk": "#e76f51"
+  },
+  {
+   "sira": 0,
+   "ad": "Satürn yoğunluğu",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Saturn",
+    "Cassini–Huygens"
+   ],
+   "ust": "YOĞUNLUK",
+   "buyuk": "SUDAN AZ",
+   "metin": "Bu yüzden ortalama yoğunluğu sudan yaklaşık yüzde 30 daha düşük. Uzayın Tuhaflıkları serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#4cc9f0"
+  },
+  {
+   "sira": 0,
+   "ad": "Satürn halkaları",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Rings of Saturn",
+    "Saturn"
+   ],
+   "ust": "YANİ",
+   "buyuk": "YÜZERDİ",
+   "metin": "Onu alacak kadar büyük bir okyanus olsaydı Satürn batmaz, yüzerdi.",
+   "model": "kristal",
+   "renk": "#ffd23f"
+  },
+  {
+   "sira": 0,
+   "ad": "Satürn Cassini",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Cassini–Huygens",
+    "Saturn"
+   ],
+   "ust": "AMA",
+   "buyuk": "KÜVET YOK",
+   "metin": "Tabii o büyüklükte bir küvet yok. Bu yalnızca yoğunluğu anlatan bir düşünce deneyi.",
+   "model": "kristal",
+   "renk": "#ff5d5d"
+  }
+ ],
+ "kapanis": {
+  "ust": "TAHMİN ET",
+  "buyuk": "KAÇ DÜNYA?",
+  "metin": "Satürn'ün kütlesi kaç Dünya ediyor?",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Satürn neden suda yüzebilir?",
+  "aciklama": "Satürn'ün kütlesi Dünya'nın 95 katı ama ortalama yoğunluğu yaklaşık 0,69 g/cm³, yani sudan düşük. Gezegen çoğunlukla hidrojen ve helyumdan oluşur; dev bir okyanusta yüzmesi bir düşünce deneyidir.",
+  "etiketler": [
+   "satürn",
+   "gezegen",
+   "uzay",
+   "astronomi",
+   "uzayın tuhaflıkları",
+   "yoğunluk",
+   "ilginç bilgiler"
+  ],
+  "yorum": "Satürn'ün kütlesi kaç Dünya ediyor? Sayıyla yaz 👇",
+  "kapak": {
+   "rozet": "NEDEN?",
+   "ust": "DEV GEZEGEN",
+   "vurgu": "SATÜRN",
+   "alt": "SUDA YÜZERDİ",
+   "serit": "SUDAN HAFİF"
+  },
+  "kaynaklar": "NASA Goddard, BBC Sky at Night Magazine, Museum of Science (Boston)"
+ }
+}

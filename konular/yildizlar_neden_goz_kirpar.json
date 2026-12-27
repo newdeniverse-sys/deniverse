@@ -1,0 +1,127 @@
+{
+ "baslik": "Yıldızlar neden göz kırpar?",
+ "seri": "Uzayın Tuhaflıkları",
+ "no": 9,
+ "bicim": "soru",
+ "etiket": "Uzayın Tuhaflıkları",
+ "olcek": "",
+ "kanca": {
+  "ust": "UZAYDAN BAKSAN",
+  "buyuk": "HİÇ KIRPMIYOR",
+  "metin": "Yıldızlar aslında göz kırpmıyor. Uzaydan bakınca sabit parlıyorlar.",
+  "model": "kristal",
+  "renk": "#ff9f1c"
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Yıldızlı gökyüzü",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Night sky",
+    "Milky Way"
+   ],
+   "ust": "IŞIĞIN YOLU",
+   "buyuk": "HAVA KATMANLARI",
+   "metin": "Yıldızın ışığı gözüne gelmeden önce kilometrelerce hava katmanından geçiyor.",
+   "model": "kristal",
+   "renk": "#2ec4b6"
+  },
+  {
+   "sira": 0,
+   "ad": "Atmosfer",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Atmosphere of Earth",
+    "Scintillation (astronomy)"
+   ],
+   "ust": "HAVA",
+   "buyuk": "IŞIĞI BÜKÜYOR",
+   "metin": "Sıcaklığı farklı hava katmanları ışığı her an biraz başka yöne büküyor.",
+   "model": "kristal",
+   "renk": "#e76f51"
+  },
+  {
+   "sira": 0,
+   "ad": "Tek yıldız",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Sirius",
+    "Star"
+   ],
+   "ust": "NOKTA GİBİ",
+   "buyuk": "TİTREŞİYOR",
+   "metin": "Yıldız o kadar uzak ki tek bir nokta gibi. Bu yüzden ışığı titreşiyor. Uzayın Tuhaflıkları serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#4cc9f0"
+  },
+  {
+   "sira": 0,
+   "ad": "Jüpiter ve Venüs",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Venus",
+    "Jupiter",
+    "Conjunction (astronomy)"
+   ],
+   "ust": "GEZEGENLER",
+   "buyuk": "DAHA SABİT",
+   "metin": "Gezegenler bize küçük bir disk gibi geldiği için titreşmeleri birbirini dengeliyor.",
+   "model": "kristal",
+   "renk": "#ffd23f"
+  },
+  {
+   "sira": 0,
+   "ad": "Hubble",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Hubble Space Telescope",
+    "Space telescope"
+   ],
+   "ust": "UZAYDA",
+   "buyuk": "KIRPMA YOK",
+   "metin": "Atmosferin üstündeki Hubble teleskobu bu yüzden yıldızları net görüyor.",
+   "model": "kristal",
+   "renk": "#ff5d5d"
+  }
+ ],
+ "kapanis": {
+  "ust": "SORU",
+  "buyuk": "HANGİSİ?",
+  "metin": "Gökte kırpmadan parlayan bir nokta: yıldız mı, gezegen mi?",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Yıldızlar neden göz kırpar?",
+  "aciklama": "Yıldızların göz kırpması, ışıklarının Dünya atmosferindeki sıcaklığı farklı hava katmanlarında bükülmesinden olur. Gezegenler küçük disk gibi göründüğü için daha sabit parlar. Atmosferin dışında yıldızlar kırpmaz.",
+  "etiketler": [
+   "yıldızlar",
+   "göz kırpma",
+   "atmosfer",
+   "astronomi",
+   "uzayın tuhaflıkları",
+   "hubble",
+   "ilginç bilgiler"
+  ],
+  "yorum": "Kırpmadan parlayan bir nokta: yıldız mı, gezegen mi? 👇",
+  "kapak": {
+   "rozet": "NEDEN?",
+   "ust": "YILDIZLAR",
+   "vurgu": "GÖZ KIRPIYOR",
+   "alt": "SUÇLU HAVA",
+   "serit": "UZAYDA KIRPMAZ"
+  },
+  "kaynaklar": "Scientific American, EarthSky, Hong Kong Gözlemevi"
+ }
+}

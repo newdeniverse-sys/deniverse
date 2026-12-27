@@ -1,0 +1,128 @@
+{
+ "baslik": "Göbeklitepe'nin dev taşları metalsiz nasıl oyuldu?",
+ "seri": "Nasıl Yapmışlar?",
+ "no": 6,
+ "bicim": "soru",
+ "etiket": "Nasıl Yapmışlar?",
+ "olcek": "",
+ "kanca": {
+  "ust": "11 BİN YIL ÖNCE",
+  "buyuk": "METAL YOKTU",
+  "metin": "Göbeklitepe'deki dev taş sütunlar, ortada hiç metal alet yokken dikildi.",
+  "model": "kristal",
+  "renk": "#ff9f1c"
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Göbeklitepe sütunları",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Göbekli Tepe",
+    "Göbekli Tepe pillars"
+   ],
+   "ust": "BOYU",
+   "buyuk": "5,5 METRE",
+   "metin": "En büyük T biçimli sütunlar 5,5 metreye ulaşıyor ve tonlarca ağırlıkta.",
+   "model": "kristal",
+   "renk": "#2ec4b6"
+  },
+  {
+   "sira": 0,
+   "ad": "Kireçtaşı plato",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Göbekli Tepe",
+    "Germuş Mountains",
+    "Şanlıurfa"
+   ],
+   "ust": "MALZEME",
+   "buyuk": "KİREÇTAŞI",
+   "metin": "Sütunlar tek parça kireçtaşından oyulup T biçimine getirildi.",
+   "model": "kristal",
+   "renk": "#e76f51"
+  },
+  {
+   "sira": 0,
+   "ad": "Çakmaktaşı alet",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Flint",
+    "Neolithic tools",
+    "Stone tools"
+   ],
+   "ust": "TEK ARAÇ",
+   "buyuk": "TAŞ ALETLER",
+   "metin": "Ustaların elinde yalnızca taş aletler vardı. Nasıl Yapmışlar serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#4cc9f0"
+  },
+  {
+   "sira": 0,
+   "ad": "Göbeklitepe kazı alanı",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Göbekli Tepe",
+    "Göbekli Tepe excavation"
+   ],
+   "ust": "ÜSTELİK",
+   "buyuk": "ÇOK DAHA ESKİ",
+   "metin": "Bu yapılar Stonehenge'den binlerce yıl daha eski. Yaklaşık MÖ 9600'den kalma.",
+   "model": "kristal",
+   "renk": "#ffd23f"
+  },
+  {
+   "sira": 0,
+   "ad": "Avcı toplayıcılar",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Göbekli Tepe",
+    "Şanlıurfa Archaeology and Mosaic Museum"
+   ],
+   "ust": "YAPANLAR",
+   "buyuk": "AVCI TOPLAYICI",
+   "metin": "Bunu Şanlıurfa yakınlarında yaşayan avcı toplayıcı topluluklar başardı.",
+   "model": "kristal",
+   "renk": "#ff5d5d"
+  }
+ ],
+ "kapanis": {
+  "ust": "SENCE",
+  "buyuk": "KAÇ YIL SÜRDÜ?",
+  "metin": "Sence bu sütunları dikmek kaç yıl sürdü? Bir sayı yaz.",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Göbeklitepe'nin dev taşları metalsiz nasıl oyuldu?",
+  "aciklama": "Şanlıurfa yakınındaki Göbeklitepe yaklaşık MÖ 9600-8200 arasına tarihleniyor. Avcı toplayıcılar 5,5 metreye varan T biçimli kireçtaşı sütunları taş aletlerle oydu.",
+  "etiketler": [
+   "göbeklitepe",
+   "şanlıurfa",
+   "arkeoloji",
+   "tarih öncesi",
+   "nasıl yapmışlar",
+   "türkiye",
+   "ilginç bilgiler"
+  ],
+  "yorum": "Sence bu sütunları dikmek kaç yıl sürdü? Tahminini yaz 👇",
+  "kapak": {
+   "rozet": "NASIL?",
+   "ust": "11 BİN YILLIK",
+   "vurgu": "GÖBEKLİTEPE",
+   "alt": "METAL YOKTU",
+   "serit": "TAŞLA OYDULAR"
+  },
+  "kaynaklar": "UNESCO Dünya Mirası aday dosyası (2017), History.com, World History Encyclopedia"
+ }
+}
