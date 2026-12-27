@@ -1,0 +1,23 @@
+name: tiktok-yetki
+# Tek seferlik: TikTok yetki kodunu refresh token'a çevirir, TT_CLIENT_SECRET ile şifreleyip tiktok_jeton.enc olarak kaydeder.
+on:
+  workflow_dispatch:
+    inputs:
+      kod: {description: 'newdeniverse-sys.github.io/deniverse sayfasında gösterilen yetki kodu', required: true}
+permissions: {contents: write}
+jobs:
+  yetki:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install requests
+      - run: python tiktok.py yetki "$KOD"
+        env:
+          KOD: ${{ inputs.kod }}
+          TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}
+          TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
+      - run: |
+          git config user.name video-bot; git config user.email bot@users.noreply.github.com
+          git add tiktok_jeton.enc && git commit -m "tiktok jetonu kaydedildi (şifreli)" && git pull --rebase && git push

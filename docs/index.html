@@ -1,5 +1,22 @@
 <!DOCTYPE html>
-<html lang="tr"><head><meta charset="utf-8"><title>NewDeniverse</title></head><body style="font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px">
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NewDeniverse</title>
+<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;line-height:1.6;color:#222}
+input,textarea{width:100%;font-size:16px;padding:8px;box-sizing:border-box}button,a.b{display:inline-block;margin-top:8px;padding:10px 16px;font-size:16px;background:#fe2c55;color:#fff;border:0;border-radius:6px;text-decoration:none;cursor:pointer}
+.kutu{background:#f4f4f6;padding:16px;border-radius:8px;margin:16px 0}</style></head><body>
 <h1>NewDeniverse</h1><p>Türkçe kısa bilgi videoları: Nasıl Yapmışlar?, Vücudun Sırları, Uzayın Tuhaflıkları.</p>
+<div class="kutu" id="adim1"><b>TikTok bağlantısı – 1. adım</b><br>TikTok uygulamasının (Sandbox) Client key'ini yaz ve izin ver:
+<input id="key" placeholder="Client key"><button onclick="git()">TikTok'ta izin ver</button></div>
+<div class="kutu" id="adim2" style="display:none"><b>2. adım</b> – Kod alındı. Kopyala, sonra GitHub'daki <i>tiktok-yetki</i> iş akışında "Run workflow" deyip kutuya yapıştır (5 dakika içinde):
+<textarea id="kod" rows="3" readonly></textarea><button onclick="kopya()">Kodu kopyala</button>
+<a class="b" href="https://github.com/newdeniverse-sys/deniverse/actions/workflows/tiktok_yetki.yml" target="_blank">İş akışını aç</a></div>
 <p><a href="gizlilik.html">Privacy Policy / Gizlilik</a> · <a href="sartlar.html">Terms of Service / Şartlar</a></p>
+<script>
+const R='https://newdeniverse-sys.github.io/deniverse/';
+function git(){const k=document.getElementById('key').value.trim();if(!k)return;
+location.href='https://www.tiktok.com/v2/auth/authorize/?client_key='+encodeURIComponent(k)+'&scope=user.info.basic,video.publish&response_type=code&redirect_uri='+encodeURIComponent(R)+'&state=nd';}
+function kopya(){const t=document.getElementById('kod');t.select();navigator.clipboard.writeText(t.value);}
+const q=new URLSearchParams(location.search);
+if(q.get('code')){document.getElementById('adim2').style.display='block';document.getElementById('kod').value=q.get('code');}
+else if(q.get('error')){document.getElementById('adim1').insertAdjacentHTML('beforeend','<p style="color:#c00">TikTok hata verdi: '+q.get('error')+' '+(q.get('error_description')||'')+'</p>');}
+</script>
 </body></html>

@@ -1,21 +1,47 @@
 #!/usr/bin/env python3
 """Son üretilen Shorts'u TikTok'a da gönderir (TikTok Content Posting API, Direct Post, dosya yükleme).
-Ortam: TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN ; isteğe bağlı TT_GIZLILIK (varsayılan PUBLIC_TO_EVERYONE)
+Ortam: TT_CLIENT_KEY, TT_CLIENT_SECRET ; refresh token TT_REFRESH_TOKEN sırrında ya da repoda şifreli
+tiktok_jeton.enc dosyasında (TT_CLIENT_SECRET ile AES-256 şifreli) durur ; isteğe bağlı TT_GIZLILIK (varsayılan PUBLIC_TO_EVERYONE)
+İlk yetki: python tiktok.py yetki KOD  (tiktok_yetki.yml iş akışı bunu yapar ve şifreli dosyayı kaydeder)
 Anahtarlar yoksa sessizce atlar. Hata verirse YouTube akışını etkilemez (workflow'da continue-on-error).
 Not: TikTok, denetimden (audit) geçmemiş uygulamaların yalnızca gizli (SELF_ONLY) paylaşım yapmasına izin verir.
 Denetim bitene kadar Actions değişkeni TT_GIZLILIK=SELF_ONLY yapılmalı."""
-import os, sys, json, time, pathlib, requests
+import os, sys, json, time, pathlib, subprocess, requests
 KOK=pathlib.Path(__file__).resolve().parent
 A='https://open.tiktokapis.com/v2/'
-def jeton():
+JETON=KOK/'tiktok_jeton.enc'
+def _ssl(arg,veri):
+    r=subprocess.run(['openssl','enc','-aes-256-cbc','-pbkdf2','-salt','-a','-A',*arg,'-pass','env:TT_CLIENT_SECRET'],input=veri,capture_output=True,text=True)
+    if r.returncode: sys.exit('TikTok jeton dosyası işlenemedi: '+r.stderr[:200])
+    return r.stdout
+def sakla(t,gonder=False):
+    """Refresh token'ı TT_CLIENT_SECRET ile şifreleyip repoya yazar (herkese açık repoda düz metin durmaz)."""
+    JETON.write_text(_ssl([],t)+'\n',encoding='utf-8')
+    if gonder:      # token yenilendiyse kaydı main'e gönder (başarısız olursa eski token bir süre daha geçerli)
+        g=lambda *a: subprocess.run(['git',*a],cwd=KOK,capture_output=True)
+        g('config','user.name','video-bot'); g('config','user.email','bot@users.noreply.github.com')
+        g('add',JETON.name); g('commit','-m','tiktok jetonu yenilendi'); g('pull','--rebase'); g('push')
+def yenileme():
+    if os.getenv('TT_REFRESH_TOKEN'): return os.environ['TT_REFRESH_TOKEN']
+    if JETON.exists(): return _ssl(['-d'],JETON.read_text(encoding='utf-8').strip()+'\n').strip()
+    return ''
+def istek(veri):
     r=requests.post(A+'oauth/token/',timeout=60,headers={'Content-Type':'application/x-www-form-urlencoded'},data={
-        'client_key':os.environ['TT_CLIENT_KEY'],'client_secret':os.environ['TT_CLIENT_SECRET'],
-        'grant_type':'refresh_token','refresh_token':os.environ['TT_REFRESH_TOKEN']})
+        'client_key':os.environ['TT_CLIENT_KEY'],'client_secret':os.environ['TT_CLIENT_SECRET'],**veri})
     j=r.json()
-    if not r.ok or 'access_token' not in j: sys.exit(f'TikTok yetkisi alınamadı ({r.status_code}): {str(j)[:300]}')
-    if j.get('refresh_token') and j['refresh_token']!=os.environ['TT_REFRESH_TOKEN']:
-        print('::warning::TikTok yeni bir refresh token verdi; TT_REFRESH_TOKEN sırrını güncelleyin (eskisi bir süre daha çalışır).')
+    if not r.ok or 'access_token' not in j: sys.exit(f'TikTok yetkisi alınamadı ({r.status_code}): {j.get("error")} {j.get("error_description")}')
+    return j
+def jeton():
+    eski=yenileme(); j=istek({'grant_type':'refresh_token','refresh_token':eski})
+    if j.get('refresh_token') and j['refresh_token']!=eski:
+        if os.getenv('TT_REFRESH_TOKEN'): print('::warning::TikTok yeni bir refresh token verdi; TT_REFRESH_TOKEN sırrını silin, şifreli dosya kullanılacak.')
+        sakla(j['refresh_token'],gonder=True)
     return j['access_token']
+def yetki(kod):
+    """Tek seferlik: TikTok'un verdiği yetki kodunu refresh token'a çevirip şifreli saklar. Gizli değer yazdırmaz."""
+    from urllib.parse import unquote
+    j=istek({'grant_type':'authorization_code','code':unquote(kod.strip()),'redirect_uri':'https://newdeniverse-sys.github.io/deniverse/'})
+    sakla(j['refresh_token']); print('TikTok yetkisi alındı, şifreli jeton kaydedildi. Kapsam:',j.get('scope'))
 def metin(ad):
     """Başlık + açıklama (görsel lisans atıfları dahil), TikTok sınırı 2200 karakter."""
     y=KOK/'cikti'/f'{ad}.yt.json'
@@ -26,7 +52,7 @@ def metin(ad):
     t=t.replace('#shorts','').replace('#Shorts','')
     return t[:2200]
 def main():
-    if not all(os.getenv(x) for x in ('TT_CLIENT_KEY','TT_CLIENT_SECRET','TT_REFRESH_TOKEN')):
+    if not (os.getenv('TT_CLIENT_KEY') and os.getenv('TT_CLIENT_SECRET') and yenileme()):
         print('TikTok anahtarları yok, TikTok atlandı.'); return
     ad=(KOK/'cikti'/'son.txt').read_text(encoding='utf-8').strip(); video=KOK/'cikti'/f'{ad}.mp4'
     h={'Authorization':'Bearer '+jeton(),'Content-Type':'application/json; charset=UTF-8'}
@@ -52,4 +78,5 @@ def main():
         if durum=='PUBLISH_COMPLETE': print('TikTok yayınlandı:',ad); return
         if durum=='FAILED': sys.exit('TikTok yayını başarısız: '+str(d.get('fail_reason')))
     print('::warning::TikTok yayını henüz tamamlanmadı; TikTok uygulamasından kontrol edin.')
-if __name__=='__main__': main()
+if __name__=='__main__':
+    yetki(sys.argv[2]) if sys.argv[1:2]==['yetki'] else main()
