@@ -1,0 +1,26 @@
+name: tiktok-dene
+# Elle çalıştırılır: en son üretilen videoyu (son artifact) TikTok'a yeniden göndermeyi dener. YouTube'a ve Instagram'a dokunmaz.
+on: {workflow_dispatch: {}}
+permissions: {contents: write, actions: read}
+concurrency: {group: video, cancel-in-progress: false}
+jobs:
+  dene:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install requests
+      - name: Son videoyu indir
+        run: |
+          ID=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=50" -q '[.artifacts[]|select(.expired==false and (.name|startswith("video-")))][0].id')
+          mkdir -p cikti && gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$ID/zip" > a.zip && unzip -o -q a.zip -d cikti
+          M=$(ls cikti/*.mp4 | grep -v seslendirmesiz | head -1); basename "$M" .mp4 > cikti/son.txt; echo "Video: $(cat cikti/son.txt)"
+        env: {GH_TOKEN: "${{ github.token }}"}
+      - run: python tiktok.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}
+          TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
+          TT_REFRESH_TOKEN: ${{ secrets.TT_REFRESH_TOKEN }}
+          TT_GIZLILIK: ${{ vars.TT_GIZLILIK }}
