@@ -1,0 +1,35 @@
+name: ig-karusel
+# Elle çalıştırılır (onaydan sonra her gün TR 15:40): en son yayınlanan soru videosundan Instagram kaydırmalı gönderisi (7 slayt) üretip yayınlar.
+on:
+  # schedule: (Cenk onaylayınca açılacak) - cron: '40 12 * * *'
+  workflow_dispatch:
+    inputs:
+      deneme: {description: 'evet = yayınlamadan slaytları üret (artifact olarak indir)', default: 'hayir'}
+permissions: {contents: write}
+concurrency: {group: ig-karusel, cancel-in-progress: false}
+jobs:
+  karusel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install requests pillow
+      - run: python ig_karusel.py
+        env:
+          DENEME: ${{ inputs.deneme || 'hayir' }}
+          GH_TOKEN: ${{ github.token }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - if: inputs.deneme == 'evet'
+        uses: actions/upload-artifact@v4
+        with: {name: karusel-deneme, path: cikti/karusel, retention-days: 7}
+      - name: Durumu kaydet
+        if: inputs.deneme != 'evet'
+        run: |
+          git config user.name video-bot; git config user.email bot@users.noreply.github.com
+          git add ig_karusel_durum.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "ig karusel durum" && git pull --rebase && git push)
