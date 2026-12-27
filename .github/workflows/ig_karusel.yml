@@ -1,7 +1,8 @@
 name: ig-karusel
-# Elle çalıştırılır (onaydan sonra her gün TR 15:40): en son yayınlanan soru videosundan Instagram kaydırmalı gönderisi (7 slayt) üretip yayınlar.
+# Her gün TR 15:40: en son yayınlanan soru videosundan Instagram kaydırmalı gönderisi (7 slayt) üretip yayınlar.
 on:
-  # schedule: (Cenk onaylayınca açılacak) - cron: '40 12 * * *'
+  schedule:
+    - cron: '40 12 * * *'   # TR 15:40 (Cenk 27 Aralık 2026'da onayladı)
   workflow_dispatch:
     inputs:
       deneme: {description: 'evet = yayınlamadan slaytları üret (artifact olarak indir)', default: 'hayir'}
