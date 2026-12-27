@@ -27,7 +27,15 @@
    "buyuk": "HAVA KATMANLARI",
    "metin": "Yıldızın ışığı gözüne gelmeden önce kilometrelerce hava katmanından geçiyor.",
    "model": "kristal",
-   "renk": "#2ec4b6"
+   "renk": "#2ec4b6",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Starry_Night_at_La_Silla.jpg/1280px-Starry_Night_at_La_Silla.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Starry Night at La Silla",
+    "yazar": "ESO/H. Dahle",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Starry_Night_at_La_Silla.jpg"
+   }
   },
   {
    "sira": 0,
@@ -43,7 +51,15 @@
    "buyuk": "IŞIĞI BÜKÜYOR",
    "metin": "Sıcaklığı farklı hava katmanları ışığı her an biraz başka yöne büküyor.",
    "model": "kristal",
-   "renk": "#e76f51"
+   "renk": "#e76f51",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Top_of_Atmosphere.jpg/1280px-Top_of_Atmosphere.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Top of Atmosphere",
+    "yazar": "NASA Earth Observatory",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Top_of_Atmosphere.jpg"
+   }
   },
   {
    "sira": 0,
@@ -59,7 +75,15 @@
    "buyuk": "TİTREŞİYOR",
    "metin": "Yıldız o kadar uzak ki tek bir nokta gibi. Bu yüzden ışığı titreşiyor. Uzayın Tuhaflıkları serisi için abone ol!",
    "model": "kristal",
-   "renk": "#4cc9f0"
+   "renk": "#4cc9f0",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Close-up_of_Sirius.jpg/1280px-Close-up_of_Sirius.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Close-up of Sirius",
+    "yazar": "Hubble European Space Agency Credit: Akira Fujii",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Close-up_of_Sirius.jpg"
+   }
   },
   {
    "sira": 0,
@@ -76,7 +100,15 @@
    "buyuk": "DAHA SABİT",
    "metin": "Gezegenler bize küçük bir disk gibi geldiği için titreşmeleri birbirini dengeliyor.",
    "model": "kristal",
-   "renk": "#ffd23f"
+   "renk": "#ffd23f",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Venus_-_December_23_2016.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Venus - December 23 2016",
+    "yazar": "Kevin M. Gill",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Venus_-_December_23_2016.png"
+   }
   },
   {
    "sira": 0,
@@ -92,7 +124,15 @@
    "buyuk": "KIRPMA YOK",
    "metin": "Atmosferin üstündeki Hubble teleskobu bu yüzden yıldızları net görüyor.",
    "model": "kristal",
-   "renk": "#ff5d5d"
+   "renk": "#ff5d5d",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/1990_s31_IMAX_view_of_HST_release.jpg/1280px-1990_s31_IMAX_view_of_HST_release.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "1990 s31 IMAX view of HST release",
+    "yazar": "NASA/IMAX",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:1990_s31_IMAX_view_of_HST_release.jpg"
+   }
   }
  ],
  "kapanis": {

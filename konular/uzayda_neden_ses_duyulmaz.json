@@ -28,7 +28,15 @@
    "buyuk": "ÇARPIŞAN TANECİK",
    "metin": "Ses, havadaki taneciklerin birbirine çarpa çarpa titreşimi taşımasıyla yol alır.",
    "model": "kristal",
-   "renk": "#2ec4b6"
+   "renk": "#2ec4b6",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/FA-18_Hornet_breaking_sound_barrier_%287_July_1999%29.jpg/1280px-FA-18_Hornet_breaking_sound_barrier_%287_July_1999%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "FA-18 Hornet breaking sound barrier (7 July 1999)",
+    "yazar": "Ensign John Gay, U.S. Navy",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:FA-18_Hornet_breaking_sound_barrier_(7_July_1999).jpg"
+   }
   },
   {
    "sira": 0,
@@ -45,7 +53,15 @@
    "buyuk": "NEREDEYSE BOŞLUK",
    "metin": "Uzay neredeyse boş. Titreşimi taşıyacak tanecik çok az.",
    "model": "kristal",
-   "renk": "#e76f51"
+   "renk": "#e76f51",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/ISS-44_Milky_Way.jpg/1280px-ISS-44_Milky_Way.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "ISS-44 Milky Way",
+    "yazar": "NASA/Scott Kelly",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:ISS-44_Milky_Way.jpg"
+   }
   },
   {
    "sira": 0,
@@ -61,7 +77,15 @@
    "buyuk": "SES TAŞINMAZ",
    "metin": "Bu yüzden astronotun kaskındaki sesi dışarıdaki arkadaşı duyamıyor. Uzayın Tuhaflıkları serisi için abone ol!",
    "model": "kristal",
-   "renk": "#4cc9f0"
+   "renk": "#4cc9f0",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/STS-116_spacewalk_1.jpg/1280px-STS-116_spacewalk_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "STS-116 spacewalk 1",
+    "yazar": "NASA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:STS-116_spacewalk_1.jpg"
+   }
   },
   {
    "sira": 0,
@@ -77,7 +101,15 @@
    "buyuk": "TELSİZ",
    "metin": "Giysinin sırt çantasında iki yönlü bir telsiz var. Konuşmalar sesle değil, telsizle gidiyor.",
    "model": "kristal",
-   "renk": "#ffd23f"
+   "renk": "#ffd23f",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/STS-118_EVA_EMU_Suit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "STS-118 EVA EMU Suit",
+    "yazar": "NASA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:STS-118_EVA_EMU_Suit.jpg"
+   }
   },
   {
    "sira": 0,
@@ -93,7 +125,15 @@
    "buyuk": "KULAKLIK",
    "metin": "Kaskın altındaki iletişim başlığında kulaklık ve mikrofon var. Ona Snoopy başlığı deniyor.",
    "model": "kristal",
-   "renk": "#ff5d5d"
+   "renk": "#ff5d5d",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Astronaut_Michael_J._Massimino_%2827411574623%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Astronaut Michael J. Massimino (27411574623)",
+    "yazar": "NASA Hubble Space Telescope",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Astronaut_Michael_J._Massimino_(27411574623).jpg"
+   }
   }
  ],
  "kapanis": {

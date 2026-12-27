@@ -27,7 +27,15 @@
    "buyuk": "ORTA KULAK",
    "metin": "Kulak zarının arkasında hava dolu küçük bir boşluk var: orta kulak.",
    "model": "kristal",
-   "renk": "#2ec4b6"
+   "renk": "#2ec4b6",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Blausen_0330_EarAnatomy_MiddleEar.png/1280px-Blausen_0330_EarAnatomy_MiddleEar.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Blausen 0330 EarAnatomy MiddleEar",
+    "yazar": "BruceBlaus . When using this image in external sou",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Blausen_0330_EarAnatomy_MiddleEar.png"
+   }
   },
   {
    "sira": 0,
@@ -43,7 +51,15 @@
    "buyuk": "ÖSTAKİ BORUSU",
    "metin": "Östaki borusu denen ince bir kanal orta kulağı burnun ve boğazın arkasına bağlıyor.",
    "model": "kristal",
-   "renk": "#e76f51"
+   "renk": "#e76f51",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Eustachian_Tube_%28PSF%29.png/1280px-Eustachian_Tube_%28PSF%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Eustachian Tube (PSF)",
+    "yazar": "Pearson Scott Foresman",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Eustachian_Tube_(PSF).png"
+   }
   },
   {
    "sira": 0,
@@ -60,7 +76,15 @@
    "buyuk": "BASINÇ DEĞİŞİR",
    "metin": "Uçak inip kalkarken basınç hızla değişiyor, kanal ona yetişemiyor. Vücudun Sırları serisi için abone ol!",
    "model": "kristal",
-   "renk": "#4cc9f0"
+   "renk": "#4cc9f0",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Aviacionavion.png/1280px-Aviacionavion.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Aviacionavion",
+    "yazar": "Turkmenistan.airlines.frontview.arp.jpg : elfuser ",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Aviacionavion.png"
+   }
   },
   {
    "sira": 0,
@@ -76,7 +100,15 @@
    "buyuk": "YUTKUN",
    "metin": "Yutkunmak ya da esnemek bu kanalı açıyor, hava geçince kulağın açılıyor.",
    "model": "kristal",
-   "renk": "#ffd23f"
+   "renk": "#ffd23f",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Joseph_Ducreux_%28French%29_-_Self-Portrait%2C_Yawning_-_Google_Art_Project.jpg/1280px-Joseph_Ducreux_%28French%29_-_Self-Portrait%2C_Yawning_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Joseph Ducreux (French - Self-Portrait, Yawning - Google Art Project",
+    "yazar": "Joseph Ducreux",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Joseph_Ducreux_(French)_-_Self-Portrait,_Yawning_-_Google_Art_Project.jpg"
+   }
   },
   {
    "sira": 0,
@@ -92,7 +124,15 @@
    "buyuk": "SAKIZ ÇİĞNE",
    "metin": "Sakız çiğnemek ya da şeker emmek sık yutkunmanı sağlıyor.",
    "model": "kristal",
-   "renk": "#ff5d5d"
+   "renk": "#ff5d5d",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Blowing_bubble_gum.jpg/1280px-Blowing_bubble_gum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Blowing bubble gum",
+    "yazar": "Jim McCluskey from Everett, Washington, United Sta",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Blowing_bubble_gum.jpg"
+   }
   }
  ],
  "kapanis": {

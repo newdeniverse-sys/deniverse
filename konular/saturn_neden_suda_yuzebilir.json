@@ -27,7 +27,15 @@
    "buyuk": "95 DÜNYA",
    "metin": "Satürn'ün kütlesi Dünya'nın 95 katı. Ama bu kütle dev bir hacme yayılmış.",
    "model": "kristal",
-   "renk": "#2ec4b6"
+   "renk": "#2ec4b6",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Saturn_compared_to_Earth_and_the_Moon.png/1280px-Saturn_compared_to_Earth_and_the_Moon.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Saturn compared to Earth and the Moon",
+    "yazar": "NASA/JPL",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Saturn_compared_to_Earth_and_the_Moon.png"
+   }
   },
   {
    "sira": 0,
@@ -43,7 +51,15 @@
    "buyuk": "HİDROJEN HELYUM",
    "metin": "Gezegen çoğunlukla en hafif iki gaz, hidrojen ve helyumdan oluşuyor.",
    "model": "kristal",
-   "renk": "#e76f51"
+   "renk": "#e76f51",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Saturn_-_July_24_2013_%2848594309686%29.jpg/1280px-Saturn_-_July_24_2013_%2848594309686%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Saturn - July 24 2013 (48594309686)",
+    "yazar": "Kevin Gill from Los Angeles, CA, United States",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Saturn_-_July_24_2013_(48594309686).jpg"
+   }
   },
   {
    "sira": 0,
@@ -59,7 +75,15 @@
    "buyuk": "SUDAN AZ",
    "metin": "Bu yüzden ortalama yoğunluğu sudan yaklaşık yüzde 30 daha düşük. Uzayın Tuhaflıkları serisi için abone ol!",
    "model": "kristal",
-   "renk": "#4cc9f0"
+   "renk": "#4cc9f0",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Saturn_global_view_from_Cassini%2C_rings_open_Better_Colour.png/1280px-Saturn_global_view_from_Cassini%2C_rings_open_Better_Colour.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Saturn global view from Cassini, rings open Better Colour",
+    "yazar": "NASA / JPL-Caltech / SSI / color composite by Gord",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png"
+   }
   },
   {
    "sira": 0,
@@ -75,7 +99,15 @@
    "buyuk": "YÜZERDİ",
    "metin": "Onu alacak kadar büyük bir okyanus olsaydı Satürn batmaz, yüzerdi.",
    "model": "kristal",
-   "renk": "#ffd23f"
+   "renk": "#ffd23f",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Saturn_in_natural_colors_%28captured_by_the_Hubble_Space_Telescope%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Saturn in natural colors (captured by the Hubble Space Telescope)",
+    "yazar": "Hubble Heritage Team (AURA/STScI/NASA/ESA)",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Saturn_in_natural_colors_(captured_by_the_Hubble_Space_Telescope).jpg"
+   }
   },
   {
    "sira": 0,
@@ -91,7 +123,15 @@
    "buyuk": "KÜVET YOK",
    "metin": "Tabii o büyüklükte bir küvet yok. Bu yalnızca yoğunluğu anlatan bir düşünce deneyi.",
    "model": "kristal",
-   "renk": "#ff5d5d"
+   "renk": "#ff5d5d",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Saturn_eclipse.jpg/1280px-Saturn_eclipse.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Saturn eclipse",
+    "yazar": "NASA/JPL/Space Science Institute",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Saturn_eclipse.jpg"
+   }
   }
  ],
  "kapanis": {

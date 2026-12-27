@@ -27,7 +27,15 @@
    "buyuk": "KASLAR KASILIYOR",
    "metin": "Üşüdüğünde sinirler bu kaslara sinyal yolluyor, kaslar kasılıp tüyü dikiyor.",
    "model": "kristal",
-   "renk": "#2ec4b6"
+   "renk": "#2ec4b6",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Goose_bumps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Goose bumps",
+    "yazar": "EverJean",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Goose_bumps.jpg"
+   }
   },
   {
    "sira": 0,
@@ -44,7 +52,15 @@
    "buyuk": "TÜY KABARIYOR",
    "metin": "Tüylü hayvanlarda kabaran tüyler arasında hava tutuluyor ve bu onları ısıtıyor.",
    "model": "kristal",
-   "renk": "#e76f51"
+   "renk": "#e76f51",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Gato_enervado_pola_presencia_dun_can.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "GAto",
+    "yazar": "Luis Miguel Bugallo Sánchez from Santiago de Compo",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Gato_enervado_pola_presencia_dun_can.jpg"
+   }
   },
   {
    "sira": 0,
@@ -60,7 +76,15 @@
    "buyuk": "ISITMIYOR",
    "metin": "Bizde tüy az olduğu için bu tepki bizi ısıtmıyor. Vücudun Sırları serisi için abone ol!",
    "model": "kristal",
-   "renk": "#4cc9f0"
+   "renk": "#4cc9f0",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Forearm_hairs.JPG/1280px-Forearm_hairs.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Forearm hairs",
+    "yazar": "Benreis",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Forearm_hairs.JPG"
+   }
   },
   {
    "sira": 0,
@@ -76,7 +100,15 @@
    "buyuk": "GİZLİ GÖREV",
    "metin": "2020'de Harvard'da farelerle yapılan bir araştırma bu kasın başka bir işini buldu.",
    "model": "kristal",
-   "renk": "#ffd23f"
+   "renk": "#ffd23f",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Blausen_0438_HairFollicleAnatomy_02.png/1280px-Blausen_0438_HairFollicleAnatomy_02.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Blausen 0438 HairFollicleAnatomy 02",
+    "yazar": "BruceBlaus . When using this image in external sou",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Blausen_0438_HairFollicleAnatomy_02.png"
+   }
   },
   {
    "sira": 0,
@@ -92,7 +124,15 @@
    "buyuk": "YENİ TÜY",
    "metin": "Farelerde bu kas siniri kıl köküne bağlıyor, sinir de kök hücreleri uyarıp yeni tüy büyütüyor.",
    "model": "kristal",
-   "renk": "#ff5d5d"
+   "renk": "#ff5d5d",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Cartoons_of_two_distinct_hair_cycle_stages_%28telogen_and_anagen%29_showing_SCs_%28greenish_cells%29_and_their_relative_positions.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Cartoons of two distinct hair cycle stages (telogen and anagen) showing SCs (greenish cells) and their relative positions",
+    "yazar": "Cancedda R and Mastrogiacomo M",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Cartoons_of_two_distinct_hair_cycle_stages_(telogen_and_anagen)_showing_SCs_(greenish_cells)_and_their_relative_positions.jpg"
+   }
   }
  ],
  "kapanis": {

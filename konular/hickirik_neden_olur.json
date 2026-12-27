@@ -27,7 +27,15 @@
    "buyuk": "DİYAFRAM",
    "metin": "Ciğerlerinin hemen altında diyafram denen büyük bir kas var.",
    "model": "kristal",
-   "renk": "#2ec4b6"
+   "renk": "#2ec4b6",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/1113_The_Diaphragm.jpg/1280px-1113_The_Diaphragm.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "1113 The Diaphragm",
+    "yazar": "OpenStax",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:1113_The_Diaphragm.jpg"
+   }
   },
   {
    "sira": 0,
@@ -43,7 +51,15 @@
    "buyuk": "İSTEMSİZ KASILMA",
    "metin": "Hıçkırıkta bu kas sen istemeden aniden kasılıyor. Buna spazm deniyor.",
    "model": "kristal",
-   "renk": "#e76f51"
+   "renk": "#e76f51",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Illustration_of_hiccup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Illustration of hiccup",
+    "yazar": "Bing Image Creator. Prompt by Theklan",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Illustration_of_hiccup.jpg"
+   }
   },
   {
    "sira": 0,
@@ -60,7 +76,15 @@
    "buyuk": "SES TELLERİ",
    "metin": "Hemen ardından ses tellerin hızla kapanıyor ve o ses çıkıyor. Vücudun Sırları serisi için abone ol!",
    "model": "kristal",
-   "renk": "#4cc9f0"
+   "renk": "#4cc9f0",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Laryngospasm2021.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Laryngospasm2021",
+    "yazar": "Prejun",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Laryngospasm2021.png"
+   }
   },
   {
    "sira": 0,
@@ -77,7 +101,15 @@
    "buyuk": "GAZLI İÇECEK",
    "metin": "Gazlı içecek, fazla yemek ya da heyecan bu kasılmayı tetikleyebiliyor.",
    "model": "kristal",
-   "renk": "#ffd23f"
+   "renk": "#ffd23f",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Carbonated_water_from_above.jpg/1280px-Carbonated_water_from_above.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Carbonated water from above",
+    "yazar": "BrunoBrunan from Brasil",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Carbonated_water_from_above.jpg"
+   }
   },
   {
    "sira": 0,
@@ -93,7 +125,15 @@
    "buyuk": "DAKİKALAR",
    "metin": "Çoğu hıçkırık birkaç dakikada kendiliğinden geçiyor. Uzun sürerse doktora danışmak gerekiyor.",
    "model": "kristal",
-   "renk": "#ff5d5d"
+   "renk": "#ff5d5d",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Boy_drinks_water_from_glass_in_a_cozy_home_environment.jpg/1280px-Boy_drinks_water_from_glass_in_a_cozy_home_environment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Boy drinks water from glass in a cozy home environment",
+    "yazar": "Shixart1985",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Boy_drinks_water_from_glass_in_a_cozy_home_environment.jpg"
+   }
   }
  ],
  "kapanis": {

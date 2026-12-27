@@ -27,7 +27,15 @@
    "buyuk": "300'E YAKIN",
    "metin": "Yenidoğan bir bebekte yaklaşık 275 ile 300 arasında kemik bulunuyor.",
    "model": "kristal",
-   "renk": "#2ec4b6"
+   "renk": "#2ec4b6",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Newborn_baby%2C_Newborn_infant%2C_Moscow%2C_Russia.jpg/1280px-Newborn_baby%2C_Newborn_infant%2C_Moscow%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Newborn baby, Newborn infant, Moscow, Russia",
+    "yazar": "Vyacheslav Argenberg",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Newborn_baby,_Newborn_infant,_Moscow,_Russia.jpg"
+   }
   },
   {
    "sira": 0,
@@ -43,7 +51,15 @@
    "buyuk": "KIKIRDAK",
    "metin": "Bu kemiklerin birçoğu başta yumuşak kıkırdaktan oluşuyor.",
    "model": "kristal",
-   "renk": "#e76f51"
+   "renk": "#e76f51",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Cartilage_polarised.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Cartilage polarised",
+    "yazar": "Emmanuelm at en.wikipedia",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Cartilage_polarised.jpg"
+   }
   },
   {
    "sira": 0,
@@ -59,7 +75,15 @@
    "buyuk": "KEMİKLER KAYNAŞIR",
    "metin": "Büyüdükçe kıkırdak sertleşiyor, küçük kemikler birleşip büyük kemikler oluyor. Vücudun Sırları serisi için abone ol!",
    "model": "kristal",
-   "renk": "#4cc9f0"
+   "renk": "#4cc9f0",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Epiphyseal_growth_plate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Epiphyseal growth plate",
+    "yazar": "Veronika Šromová, Dinara Sobola, and Pavel Kaspar",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Epiphyseal_growth_plate.jpg"
+   }
   },
   {
    "sira": 0,
@@ -76,7 +100,15 @@
    "buyuk": "BINGILDAK",
    "metin": "Bebeğin kafatasındaki yumuşak bıngıldak da kemikler birleştikçe ilk yıllarda kapanıyor.",
    "model": "kristal",
-   "renk": "#ffd23f"
+   "renk": "#ffd23f",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Cranium_-_baby%2C_fontanel.jpg/1280px-Cranium_-_baby%2C_fontanel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Cranium - baby, fontanel",
+    "yazar": "MAKY.OREL",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Cranium_-_baby,_fontanel.jpg"
+   }
   },
   {
    "sira": 0,
@@ -92,7 +124,15 @@
    "buyuk": "206 KEMİK",
    "metin": "Kaynaşma ergenlik sonrasına dek sürüyor. Yetişkinde çoğunlukla 206 kemik kalıyor.",
    "model": "kristal",
-   "renk": "#ff5d5d"
+   "renk": "#ff5d5d",
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Human-Skeleton.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Human-Skeleton",
+    "yazar": "Sklmsta",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Human-Skeleton.jpg"
+   }
   }
  ],
  "kapanis": {

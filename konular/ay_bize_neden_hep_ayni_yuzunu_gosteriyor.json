@@ -27,7 +27,15 @@
    "buyuk": "27 GÜN",
    "metin": "Ay, Dünya'nın çevresini yaklaşık 27 günde dolanıyor. Kendi etrafındaki turu da aynı süre.",
    "model": "kristal",
-   "renk": "#2ec4b6"
+   "renk": "#2ec4b6",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/2019-01-20_21-58MEZ_The_moon_in_true_colour.jpg/1280px-2019-01-20_21-58MEZ_The_moon_in_true_colour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "2019-01-20 21-58MEZ The moon in true colour",
+    "yazar": "User:Rolf-Hempel",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:2019-01-20_21-58MEZ_The_moon_in_true_colour.jpg"
+   }
   },
   {
    "sira": 0,
@@ -44,7 +52,15 @@
    "buyuk": "AY HAFİF UZADI",
    "metin": "Dünya'nın çekimi Ay'ı hafifçe uzattı ve bu şişkinliği hep kendine doğru çekti.",
    "model": "kristal",
-   "renk": "#e76f51"
+   "renk": "#e76f51",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Earth-moon.jpg/1280px-Earth-moon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Earth-moon",
+    "yazar": "Apollo 8 crewmember Bill Anders",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Earth-moon.jpg"
+   }
   },
   {
    "sira": 0,
@@ -60,7 +76,15 @@
    "buyuk": "DÖNÜŞ YAVAŞLADI",
    "metin": "Bu çekim fren gibi çalıştı, Ay'ın dönüşü yörüngesine eşitlenene kadar yavaşladı. Uzayın Tuhaflıkları serisi için abone ol!",
    "model": "kristal",
-   "renk": "#4cc9f0"
+   "renk": "#4cc9f0",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Moon_nearside_LRO.jpg/1280px-Moon_nearside_LRO.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Moon nearside LRO",
+    "yazar": "NASA/GSFC/Arizona State University",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Moon_nearside_LRO.jpg"
+   }
   },
   {
    "sira": 0,
@@ -76,7 +100,15 @@
    "buyuk": "KARANLIK DEĞİL",
    "metin": "Görmediğimiz arka yüz karanlık değil. O da sırası gelince güneş alıyor.",
    "model": "kristal",
-   "renk": "#ffd23f"
+   "renk": "#ffd23f",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Dark_side_of_the_Moon.jpg/1280px-Dark_side_of_the_Moon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Dark side of the Moon",
+    "yazar": "NASA/EPIC",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Dark_side_of_the_Moon.jpg"
+   }
   },
   {
    "sira": 0,
@@ -93,7 +125,15 @@
    "buyuk": "BÜYÜK UYDULAR",
    "metin": "Güneş Sistemi'ndeki büyük uyduların çoğu da gezegenlerine hep aynı yüzünü gösteriyor.",
    "model": "kristal",
-   "renk": "#ff5d5d"
+   "renk": "#ff5d5d",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Galilean_satellite_triple_conjunction_2015-01-24.jpg/1280px-Galilean_satellite_triple_conjunction_2015-01-24.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Galilean satellite triple conjunction 2015-01-24",
+    "yazar": "NASA, ESA, and the Hubble Heritage Team (STScI/AUR",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Galilean_satellite_triple_conjunction_2015-01-24.jpg"
+   }
   }
  ],
  "kapanis": {

@@ -27,7 +27,15 @@
    "buyuk": "JUSTİNİANOS",
    "metin": "Sarnıcı 532 yılı civarında Bizans İmparatoru Justinianos yaptırdı.",
    "model": "kristal",
-   "renk": "#2ec4b6"
+   "renk": "#2ec4b6",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Basilica_Cistern_in_%C4%B0stanbul_23.10.2023_01.jpg/1280px-Basilica_Cistern_in_%C4%B0stanbul_23.10.2023_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Basilica Cistern in İstanbul 23.10.2023 01",
+    "yazar": "Wiki leylek",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Basilica_Cistern_in_%C4%B0stanbul_23.10.2023_01.jpg"
+   }
   },
   {
    "sira": 0,
@@ -43,7 +51,15 @@
    "buyuk": "80 BİN METREKÜP",
    "metin": "Burası yaklaşık 80 bin metreküp su alıyordu. Sütunlar 9 metre boyunda.",
    "model": "kristal",
-   "renk": "#e76f51"
+   "renk": "#e76f51",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Basilica_Cistern_in_%C4%B0stanbul_23.10.2023_03.jpg/1280px-Basilica_Cistern_in_%C4%B0stanbul_23.10.2023_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Basilica Cistern in İstanbul 23.10.2023 03",
+    "yazar": "Wiki leylek",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Basilica_Cistern_in_%C4%B0stanbul_23.10.2023_03.jpg"
+   }
   },
   {
    "sira": 0,
@@ -60,7 +76,15 @@
    "buyuk": "ESKİ YAPILARDAN",
    "metin": "Sütunların çoğu yıkılmış eski yapılardan getirilip yeniden kullanıldı. Nasıl Yapmışlar serisi için abone ol!",
    "model": "kristal",
-   "renk": "#4cc9f0"
+   "renk": "#4cc9f0",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Basilica_Cistern2.jpg/1280px-Basilica_Cistern2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Basilica Cistern2",
+    "yazar": "Dmitry Kolesnikov",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Basilica_Cistern2.jpg"
+   }
   },
   {
    "sira": 0,
@@ -76,7 +100,15 @@
    "buyuk": "MEDUSA BAŞLARI",
    "metin": "İki sütunun altında Medusa başları var. Biri ters, öteki yan konmuş.",
    "model": "kristal",
-   "renk": "#ffd23f"
+   "renk": "#ffd23f",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Basilica_Cistern_in_%C4%B0stanbul_23.10.2023_06.jpg/1280px-Basilica_Cistern_in_%C4%B0stanbul_23.10.2023_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Basilica Cistern in İstanbul 23.10.2023 06",
+    "yazar": "Wiki leylek",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Basilica_Cistern_in_%C4%B0stanbul_23.10.2023_06.jpg"
+   }
   },
   {
    "sira": 0,
@@ -92,7 +124,15 @@
    "buyuk": "HÂLÂ AYAKTA",
    "metin": "Yani bu yeraltı sarayı, eski yapıların parçalarıyla kurulmuş dev bir su deposu.",
    "model": "kristal",
-   "renk": "#ff5d5d"
+   "renk": "#ff5d5d",
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Basilica_Cistern_in_%C4%B0stanbul_23.10.2023_05.jpg/1280px-Basilica_Cistern_in_%C4%B0stanbul_23.10.2023_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Basilica Cistern in İstanbul 23.10.2023 05",
+    "yazar": "Wiki leylek",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Basilica_Cistern_in_%C4%B0stanbul_23.10.2023_05.jpg"
+   }
   }
  ],
  "kapanis": {
