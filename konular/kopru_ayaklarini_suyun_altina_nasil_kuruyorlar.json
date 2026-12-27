@@ -10,7 +10,14 @@
   "buyuk": "KURU BİR ODA",
   "metin": "Brooklyn Köprüsü'nün ayakları için işçiler nehrin dibinde kazı yaptı. Hem de kuru zeminde.",
   "model": "kristal",
-  "renk": "#ff9f1c"
+  "renk": "#ff9f1c",
+  "gorsel": "cikti/_gorsel/kopru_ayaklarini_suyun_altina_nasil_kuruyorlar/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/kopru_ayaklarini_suyun_altina_nasil_kuruyorlar/01.jpg",
+   "cikti/_gorsel/kopru_ayaklarini_suyun_altina_nasil_kuruyorlar/02.jpg",
+   "cikti/_gorsel/kopru_ayaklarini_suyun_altina_nasil_kuruyorlar/03.jpg",
+   "cikti/_gorsel/kopru_ayaklarini_suyun_altina_nasil_kuruyorlar/04.jpg"
+  ]
  },
  "sahneler": [
   {
@@ -29,6 +36,14 @@
    "renk": "#ff9f1c",
    "secili": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Currier_and_Ives_Brooklyn_Bridge2.jpg/1280px-Currier_and_Ives_Brooklyn_Bridge2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Currier and Ives Brooklyn Bridge2",
+    "yazar": "Currier and Ives",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Currier_and_Ives_Brooklyn_Bridge2.jpg"
+   },
+   "gorsel": "cikti/_gorsel/kopru_ayaklarini_suyun_altina_nasil_kuruyorlar/01.jpg",
+   "kaynak": {
     "ad": "Currier and Ives Brooklyn Bridge2",
     "yazar": "Currier and Ives",
     "lisans": "Public domain",
@@ -59,6 +74,14 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:AmCyc_Caisson_-_Caisson_of_East_River_Bridge.jpg"
+   },
+   "gorsel": "cikti/_gorsel/kopru_ayaklarini_suyun_altina_nasil_kuruyorlar/02.jpg",
+   "kaynak": {
+    "ad": "AmCyc Caisson - Caisson of East River Bridge",
+    "yazar": "unknown artist/W. A. Roebling, engineer",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:AmCyc_Caisson_-_Caisson_of_East_River_Bridge.jpg"
    }
   },
   {
@@ -79,6 +102,14 @@
    "renk": "#e76f51",
    "secili": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Die_Gartenlaube_%281881%29_b_797.jpg/1280px-Die_Gartenlaube_%281881%29_b_797.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Die Gartenlaube (1881) b 797",
+    "yazar": "various",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Die_Gartenlaube_(1881)_b_797.jpg"
+   },
+   "gorsel": "cikti/_gorsel/kopru_ayaklarini_suyun_altina_nasil_kuruyorlar/03.jpg",
+   "kaynak": {
     "ad": "Die Gartenlaube (1881) b 797",
     "yazar": "various",
     "lisans": "Public domain",
@@ -109,6 +140,14 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:WashingtonAugustusRoebling.jpg"
+   },
+   "gorsel": "cikti/_gorsel/kopru_ayaklarini_suyun_altina_nasil_kuruyorlar/04.jpg",
+   "kaynak": {
+    "ad": "WashingtonAugustusRoebling",
+    "yazar": "bilinmiyor",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:WashingtonAugustusRoebling.jpg"
    }
   },
   {
@@ -132,6 +171,14 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Portrait_of_Emily_Warren_Roebling_-_Charles-%C3%89mile-Auguste_Carolus-Duran_(cropped).jpg"
+   },
+   "gorsel": "cikti/_gorsel/kopru_ayaklarini_suyun_altina_nasil_kuruyorlar/05.jpg",
+   "kaynak": {
+    "ad": "Brooklyn Museum - Portrait of Emily Warren Roebling - Charles-Émile-Auguste Carolus-Duran (cropped)",
+    "yazar": "Carolus-Duran",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Portrait_of_Emily_Warren_Roebling_-_Charles-%C3%89mile-Auguste_Carolus-Duran_(cropped).jpg"
    }
   }
  ],
@@ -140,7 +187,14 @@
   "buyuk": "İNER MİYDİN?",
   "metin": "O kutunun içine girip çalışır mıydın?",
   "model": "kristal",
-  "renk": "#2ec4b6"
+  "renk": "#2ec4b6",
+  "gorsel": "cikti/_gorsel/kopru_ayaklarini_suyun_altina_nasil_kuruyorlar/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/kopru_ayaklarini_suyun_altina_nasil_kuruyorlar/01.jpg",
+   "cikti/_gorsel/kopru_ayaklarini_suyun_altina_nasil_kuruyorlar/02.jpg",
+   "cikti/_gorsel/kopru_ayaklarini_suyun_altina_nasil_kuruyorlar/03.jpg",
+   "cikti/_gorsel/kopru_ayaklarini_suyun_altina_nasil_kuruyorlar/04.jpg"
+  ]
  },
  "yt": {
   "baslik": "Köprü ayaklarını suyun altına nasıl kurdular?",
