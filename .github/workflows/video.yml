@@ -1,6 +1,6 @@
 name: gunluk-video
 on:
-  schedule:               # UTC 06-20 = TR 09-23; asıl hedef TR 13, 19 (plan.py)
+  schedule:               # UTC 06-20 = TR 09-23; asıl hedef TR 13, 19, 21 (plan.py)
     - cron: '7,37 6-20 * * *'   # yarım saatte bir kontrol; eksik video varsa üretir
   workflow_dispatch:
     inputs:
@@ -81,6 +81,15 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - name: TikTok (anahtar yoksa atlar; hata verirse YouTube akışını bozmaz)
+        continue-on-error: true
+        timeout-minutes: 15
+        run: python tiktok.py
+        env:
+          TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}
+          TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
+          TT_REFRESH_TOKEN: ${{ secrets.TT_REFRESH_TOKEN }}
+          TT_GIZLILIK: ${{ vars.TT_GIZLILIK }}
       - name: Telegram - başarılı
         if: success()
         run: python bildir.py basari

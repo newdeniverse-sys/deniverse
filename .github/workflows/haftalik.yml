@@ -1,0 +1,39 @@
+name: haftalik-derleme
+# Her pazar TR 16:30: son 7 günün Shorts videolarını tek yatay videoda birleştirip yükler (bölümler, kaynaklar, görsel atıfları açıklamada).
+on:
+  schedule:
+    - cron: '30 13 * * 0'
+  workflow_dispatch:
+    inputs:
+      gun: {description: 'Kaç günlük video derlensin', default: '7'}
+      deneme: {description: 'evet = yüklemeden yalnızca üret (artifact olarak indir)', default: 'hayir'}
+permissions: {contents: read, actions: read}
+concurrency: {group: haftalik, cancel-in-progress: false}
+jobs:
+  derle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: ffmpeg kur
+        timeout-minutes: 12
+        run: |
+          for i in 1 2 3; do sudo apt-get update && sudo apt-get install -y ffmpeg && break; sleep 15; done
+      - run: pip install -r requirements.txt
+      - run: python haftalik.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GUN: ${{ inputs.gun || '7' }}
+          DENEME: ${{ inputs.deneme || 'hayir' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_GIZLILIK: ${{ vars.YT_GIZLILIK }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - if: inputs.deneme == 'evet'
+        uses: actions/upload-artifact@v4
+        with: {name: haftalik-deneme, path: cikti/haftalik.mp4, retention-days: 7}

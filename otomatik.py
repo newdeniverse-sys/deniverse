@@ -145,6 +145,19 @@ def konu_ekle(satirlar):
         if len(ekle)>=6: break
     if not ekle: sys.exit('Yeni konu üretilemedi')
     return satirlar+ekle
+ISARET=' Sıradaki soru: '
+def sonraki_soru(k,satirlar,i):
+    """Kapanışın sonuna sıradaki videonun sorusunu ekler (izleyiciye abone olmak için sebep). Yalnızca senaryosu hazır konu
+    duyurulur; yoksa bir şey eklenmez. Yeniden üretimde iki kez eklenmesin diye önceki duyuru silinir."""
+    s=k['kapanis']; s['metin']=s['metin'].split(ISARET)[0].rstrip()
+    for konu in satirlar[i+1:]:
+        if not konu.strip() or konu.startswith('#'): continue
+        ad=re.sub(r'[^a-z0-9]+','_',konu.lower().translate(str.maketrans('çğıöşü','cgiosu'))).strip('_')[:50]
+        y=KOK/'konular'/f'{ad}.json'
+        try: b=json.loads(y.read_text(encoding='utf-8'))['baslik'].strip()
+        except (OSError,ValueError,KeyError): return
+        if b and len(b)<=70: s['metin']+=f"{ISARET}{b.rstrip('?')}? Kaçırmamak için abone ol!"
+        return
 def main():
     kuyruk=KOK/'kuyruk.txt'; satirlar=kuyruk.read_text(encoding='utf-8').splitlines()
     if not any(s.strip() and not s.startswith('#') for s in satirlar):
@@ -173,6 +186,7 @@ def main():
             atlanan+=1
             if atlanan>=3: sys.exit('Art arda 3 konu üretilemedi (görsel ya da bilgi)')
             continue
+        sonraki_soru(k,satirlar,i)
         yol.write_text(json.dumps(k,ensure_ascii=False,indent=1),encoding='utf-8')
         import kalite  # yayından önce izle ve dinle; sorunluysa düzeltip yeniden üret
         gecti,n=kalite.uret_kontrollu(yol,ad); notlar.append(n)
