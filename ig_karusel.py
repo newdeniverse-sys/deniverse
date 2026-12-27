@@ -26,7 +26,7 @@ def sec_konu():
         if ad in yapilan or not y.exists(): continue
         k=json.loads(y.read_text(encoding='utf-8'))
         # yalnızca kaynak denetiminden geçmiş (yt.kaynaklar dolu) senaryolar: karusel yeni bilgi eklemez, senaryonun metnini kullanır
-        if k.get('bicim')=='soru' and (k.get('yt') or {}).get('kaynaklar') and all((x.get('secili') or {}).get('url') for x in k['sahneler']): return ad,k
+        if k.get('bicim')=='soru' and len(re.split(r',| ve ',(k.get('yt') or {}).get('kaynaklar','')))>=2 and all((x.get('secili') or {}).get('url') for x in k['sahneler']): return ad,k
     return None,None
 def indir(url):
     for i in range(3):
