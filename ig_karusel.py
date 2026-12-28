@@ -11,9 +11,9 @@ DURUM=KOK/'ig_karusel_durum.json'
 W,H=1080,1350
 DAL='ig-karusel-gecici'
 UA={'User-Agent':'NewDeniverseBot/1.0 (https://newdeniverse-sys.github.io/deniverse/)'}
-def font(boy):
+def font(boy,kalin='Black'):
     f=ImageFont.truetype(str(KOK/'motor'/'Montserrat.ttf'),boy)
-    try: f.set_variation_by_name('Black')
+    try: f.set_variation_by_name(kalin)
     except Exception: pass
     return f
 def dosya(konu): return re.sub(r'[^a-z0-9]+','_',konu.lower().translate(str.maketrans('çğıöşü','cgiosu'))).strip('_')[:50]
@@ -25,8 +25,8 @@ def sec_konu():
         ad=dosya(s[len('# yapıldı: '):]); y=KOK/'konular'/f'{ad}.json'
         if ad in yapilan or not y.exists(): continue
         k=json.loads(y.read_text(encoding='utf-8'))
-        # yalnızca kaynak denetiminden geçmiş (yt.kaynaklar dolu) senaryolar: karusel yeni bilgi eklemez, senaryonun metnini kullanır
-        if k.get('bicim')=='soru' and len(re.split(r',| ve ',(k.get('yt') or {}).get('kaynaklar','')))>=2 and all((x.get('secili') or {}).get('url') for x in k['sahneler']): return ad,k
+        # okunmak için yazılmış 'karusel' metni şart: seslendirme cümleleri slaytta yarım kalıyor. Ayrıca yalnızca kaynak denetiminden geçmiş (yt.kaynaklar dolu) senaryolar: karusel yeni bilgi eklemez, senaryonun metnini kullanır
+        if k.get('bicim')=='soru' and len(re.split(r',| ve ',(k.get('yt') or {}).get('kaynaklar','')))>=2 and all((x.get('secili') or {}).get('url') and x.get('karusel') for x in k['sahneler']) and k['kanca'].get('karusel'): return ad,k
     return None,None
 def indir(url):
     for i in range(3):
@@ -54,11 +54,11 @@ def temiz(m):
     m=m.split(' Sıradaki soru: ')[0]
     return re.sub(r'\s*[^.!?]*için abone ol!\s*$','',m).strip()   # videodaki abone çağrısı karuselde yok (yerine son slayttaki takip çağrısı)
 def slayt_sahne(foto,s,no,toplam):
-    im=Image.new('RGB',(W,H),'#101018'); im.paste(kapla(foto,W,760),(0,0)); d=ImageDraw.Draw(im)
-    renk=s.get('renk','#ff9f1c'); y=800
-    d.text((60,y),s['ust'],font=font(38),fill=renk); y+=58
-    y=yaz_blok(d,sar(d,s['buyuk'],font(78),W-120),font(78),60,y,'#ffffff',1.05)+20
-    y=yaz_blok(d,sar(d,temiz(s['metin']),font(42),W-120),font(42),60,y,'#d8d8e0',1.3)
+    im=Image.new('RGB',(W,H),'#101018'); im.paste(kapla(foto,W,700),(0,0)); d=ImageDraw.Draw(im)
+    renk=s.get('renk','#ff9f1c'); d.rectangle((0,700,W,708),fill=renk); y=756; c=s['karusel']
+    y=yaz_blok(d,sar(d,c['baslik'],font(62),W-120),font(62),60,y,renk,1.12)+22
+    y=yaz_blok(d,sar(d,c['metin'],font(42,'SemiBold'),W-120),font(42,'SemiBold'),60,y,'#f2f2f7',1.36)
+    assert y<H-70,'slayt metni sığmıyor: '+c['baslik']
     d.text((W-60,H-50),f'{no}/{toplam}',font=font(30),fill='#8888a0',anchor='rs')
     return im
 def slayt_kapak(foto,k,toplam):
@@ -66,7 +66,7 @@ def slayt_kapak(foto,k,toplam):
     d.text((60,90),k.get('seri','').upper(),font=font(40),fill='#ff9f1c')
     sat=sar(d,k['baslik'],font(92),W-120); y=300
     y=yaz_blok(d,sat,font(92),60,y,'#ffffff',1.12)+40
-    yaz_blok(d,sar(d,k['kanca']['metin'],font(46),W-120),font(46),60,y,'#ffd23f',1.3)   # en şaşırtıcı gerçek: kaydırma sebebi
+    yaz_blok(d,sar(d,k['kanca']['karusel'],font(46,'SemiBold'),W-120),font(46,'SemiBold'),60,y,'#ffffff',1.34)   # en şaşırtıcı gerçek: kaydırma sebebi
     d.text((60,H-140),'Cevap için kaydır →',font=font(48),fill='#ffd23f')
     d.text((W-60,H-50),f'1/{toplam}',font=font(30),fill='#c0c0d0',anchor='rs')
     return im

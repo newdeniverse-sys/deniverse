@@ -17,7 +17,8 @@
    "cikti/_gorsel/yercekimi_varken_astronotlar_neden_suzuluyor/02.jpg",
    "cikti/_gorsel/yercekimi_varken_astronotlar_neden_suzuluyor/03.jpg",
    "cikti/_gorsel/yercekimi_varken_astronotlar_neden_suzuluyor/04.jpg"
-  ]
+  ],
+  "karusel": "Uzay istasyonunda yerçekimi var. Hem de yeryüzündekinin yaklaşık yüzde 90'ı kadar."
  },
  "sahneler": [
   {
@@ -51,6 +52,10 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:ISS-50_Peggy_Whitson_on_the_Fluids_System_Servicer_in_the_Columbus_module.jpg"
+   },
+   "karusel": {
+    "baslik": "Yerçekimi varsa neden süzülüyorlar?",
+    "metin": "Astronotların havada süzülmesi, orada yerçekimi olmadığını düşündürür. Oysa sebep bambaşka."
    }
   },
   {
@@ -82,6 +87,10 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:STS-130_Endeavour_flyaround_5.jpg"
+   },
+   "karusel": {
+    "baslik": "Çünkü sürekli düşüyorlar",
+    "metin": "Uzay istasyonu ve içindeki astronotlar aynı anda, aynı hızla düşer. Birlikte düştükleri için astronotlar havada asılı gibi görünür."
    }
   },
   {
@@ -115,6 +124,10 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:ISS-36_HTV-4_berthing_2.jpg"
+   },
+   "karusel": {
+    "baslik": "Peki neden yere çarpmıyorlar?",
+    "metin": "İstasyon düşerken yana doğru da saatte 28 bin kilometre hızla gider. Dünya yuvarlak olduğu için, o düştükçe yer de altından kıvrılır."
    }
   },
   {
@@ -148,6 +161,10 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Freefall_moviepark.png"
+   },
+   "karusel": {
+    "baslik": "Bu hissi sen de yaşayabilirsin",
+    "metin": "Lunaparktaki serbest düşüş kulesinde midenin havalandığı anı düşün. Astronotlar o hissi sürekli yaşar."
    }
   },
   {
@@ -181,6 +198,10 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Cupola_above_the_darkened_Earth.jpg"
+   },
+   "karusel": {
+    "baslik": "Günde 16 gün doğumu",
+    "metin": "İstasyon bu hızla Dünya'nın çevresini günde yaklaşık 16 kez dolanır. Astronotlar da her gün yaklaşık 16 kez gün doğumu görür."
    }
   }
  ],

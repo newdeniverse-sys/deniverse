@@ -17,7 +17,8 @@
    "cikti/_gorsel/gozundeki_kor_noktayi_neden_fark_etmiyorsun/02.jpg",
    "cikti/_gorsel/gozundeki_kor_noktayi_neden_fark_etmiyorsun/03.jpg",
    "cikti/_gorsel/gozundeki_kor_noktayi_neden_fark_etmiyorsun/04.jpg"
-  ]
+  ],
+  "karusel": "İki gözünde de hiçbir şey görmeyen birer nokta var, ama sen bunu fark etmiyorsun."
  },
  "sahneler": [
   {
@@ -51,6 +52,10 @@
     "lisans": "CC BY 3.0",
     "lisans_url": "https://creativecommons.org/licenses/by/3.0",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Blausen_0388_EyeAnatomy_01.png"
+   },
+   "karusel": {
+    "baslik": "Kör nokta nedir?",
+    "metin": "Görme siniri gözden çıkarken ağ tabakada küçük bir boşluk bırakır. Orada ışığı algılayan hücre olmadığı için o noktayla hiçbir şey göremezsin."
    }
   },
   {
@@ -84,6 +89,10 @@
     "lisans": "CC0",
     "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Fundus_photograph_of_normal_left_eye.jpg"
+   },
+   "karusel": {
+    "baslik": "Kör nokta neye benziyor?",
+    "metin": "Göz doktorunun çektiği bu fotoğraftaki parlak daire, görme sinirinin gözden çıktığı yer. Yani senin kör noktan."
    }
   },
   {
@@ -117,6 +126,10 @@
     "lisans": "CC0",
     "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "sayfa": "https://commons.wikimedia.org/wiki/File:A_Hazel.jpg"
+   },
+   "karusel": {
+    "baslik": "İki göz birbirini tamamlar",
+    "metin": "Bir gözünün göremediği yeri diğer gözün görür. Bu yüzden iki gözün açıkken eksik bir şey fark etmezsin."
    }
   },
   {
@@ -150,6 +163,10 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Gray726_occipital_lobe.png"
+   },
+   "karusel": {
+    "baslik": "Beyin boşluğu doldurur",
+    "metin": "Tek gözünü kapattığında da siyah bir leke görmezsin. Çünkü beynin, boşluğun çevresine bakıp orayı tahminle tamamlar."
    }
   },
   {
@@ -184,6 +201,10 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Graneledone_boreopacifica_(white_background).jpg"
+   },
+   "karusel": {
+    "baslik": "Ahtapotta kör nokta yok",
+    "metin": "Ahtapotun görme siniri ağ tabakanın arkasından çıkar. Görüntüde boşluk oluşmadığı için onun kör noktası da yoktur."
    }
   }
  ],

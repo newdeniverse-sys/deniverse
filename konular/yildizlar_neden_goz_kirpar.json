@@ -10,7 +10,8 @@
   "buyuk": "HİÇ KIRPMIYOR",
   "metin": "Yıldızlar aslında göz kırpmıyor. Uzaydan bakınca sabit parlıyorlar.",
   "model": "kristal",
-  "renk": "#ff9f1c"
+  "renk": "#ff9f1c",
+  "karusel": "Yıldızlar aslında göz kırpmıyor. Uzaydan bakıldığında ışıkları sabit görünüyor."
  },
  "sahneler": [
   {
@@ -35,6 +36,10 @@
     "lisans": "CC BY 4.0",
     "lisans_url": "https://creativecommons.org/licenses/by/4.0",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Starry_Night_at_La_Silla.jpg"
+   },
+   "karusel": {
+    "baslik": "Işık önce havadan geçiyor",
+    "metin": "Bir yıldızın ışığı gözüne ulaşmadan önce Dünya'yı saran kilometrelerce kalınlıktaki hava katmanından geçer."
    }
   },
   {
@@ -59,6 +64,10 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Top_of_Atmosphere.jpg"
+   },
+   "karusel": {
+    "baslik": "Hava ışığı büküyor",
+    "metin": "Atmosferde sıcaklığı farklı hava katmanları vardır. Işık bunlardan geçerken yönü her an biraz değişir."
    }
   },
   {
@@ -83,6 +92,10 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Close-up_of_Sirius.jpg"
+   },
+   "karusel": {
+    "baslik": "Bu yüzden titriyor gibi görünüyor",
+    "metin": "Yıldızlar çok uzakta olduğu için gözümüze tek bir nokta gibi görünür. Işığın yönü azıcık değişse bile yıldız titriyormuş gibi olur."
    }
   },
   {
@@ -108,6 +121,10 @@
     "lisans": "CC BY 2.0",
     "lisans_url": "https://creativecommons.org/licenses/by/2.0",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Venus_-_December_23_2016.png"
+   },
+   "karusel": {
+    "baslik": "Gezegenler neden kırpmıyor?",
+    "metin": "Gezegenler bize daha yakın olduğu için küçük bir daire gibi görünür. Dairenin farklı yerlerinden gelen titreşimler birbirini dengeler."
    }
   },
   {
@@ -132,6 +149,10 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:1990_s31_IMAX_view_of_HST_release.jpg"
+   },
+   "karusel": {
+    "baslik": "Hubble neden uzayda?",
+    "metin": "Hubble teleskobu atmosferin üstünde dolanır. Arada ışığı büken hava olmadığı için yıldızları çok daha net görür."
    }
   }
  ],

@@ -34,7 +34,17 @@ def dogrula(k):
         s['tehlike']=max(1,min(10,int(s['tehlike']))); s['sira']=int(s['sira'] or 0)
     n=sum(len(s['metin']) for s in [k['kanca'],*k['sahneler'],k['kapanis']])
     assert 330<=n<=820,f'metin uzunluğu {n}; 330-820 karakter olmalı'
+    if k.get('yt'): karusel_dogrula(k)   # ekibin yazdığı senaryolar (üretim sırasında çağrılmaz, videoyu durdurmaz)
     return k
+def karusel_dogrula(k):
+    """Instagram karuseli OKUNUR, dinlenmez: her slaytın kendi başına anlaşılan ayrı metni olmalı (Cenk, 28 Aralık 2026: "düşük cümle gibi olmuş")."""
+    kural=('KARUSEL METNİ EKSİK/HATALI: kanca.karusel = tek tam cümle (30-120 karakter); her sahnede karusel = {"baslik": 8-42 karakter, anlamlı kısa cümle ya da soru, "metin": 1-3 TAM cümle, 60-200 karakter}. '
+        'Seslendirme metnini kopyalama. Her slayt önceki slaytı ve başlığı bilmeyen birine de anlaşılır olsun: özne ve yüklem açık yazılsın, "bu, o, orada" neyi gösterdiği belli değilse kullanılmasın, sebep-sonuç bağlansın. Senaryoda olmayan bilgi ekleme. Örnek: konular/ay_bize_neden_hep_ayni_yuzunu_gosteriyor.json. Sorun: ')
+    m=k['kanca'].get('karusel'); assert isinstance(m,str) and 30<=len(m)<=120 and m[-1] in '.!?',kural+'kanca'
+    for i,s in enumerate(k['sahneler'],1):
+        c=s.get('karusel') or {}; b,m=c.get('baslik',''),c.get('metin','')
+        assert 8<=len(b)<=42 and 60<=len(m)<=200 and m[-1] in '.!?',kural+f'{i}. sahne ({len(b)}/{len(m)} karakter)'
+        assert 'abone' not in m.lower(),kural+f'{i}. sahnede abone çağrısı'
 def metinler(k): return [k['kanca'],*k['sahneler'],k['kapanis']]
 def uzunluk(k): return sum(len(s['metin']) for s in metinler(k))
 def kisalt(k):

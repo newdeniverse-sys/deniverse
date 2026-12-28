@@ -10,7 +10,8 @@
   "buyuk": "SUDAN HAFİF",
   "metin": "Dünya'dan 95 kat ağır olan Satürn, ortalamada sudan daha hafif.",
   "model": "kristal",
-  "renk": "#ff9f1c"
+  "renk": "#ff9f1c",
+  "karusel": "Satürn, Dünya'dan 95 kat ağır. Ama aynı hacimdeki sudan daha hafif."
  },
  "sahneler": [
   {
@@ -35,6 +36,10 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Saturn_compared_to_Earth_and_the_Moon.png"
+   },
+   "karusel": {
+    "baslik": "Satürn çok ağır ama çok da büyük",
+    "metin": "Satürn'ün kütlesi Dünya'nınkinin 95 katıdır. Ama bu kütle devasa bir hacme yayıldığı için gezegen büyüklüğüne göre hafif kalır."
    }
   },
   {
@@ -59,6 +64,10 @@
     "lisans": "CC BY 2.0",
     "lisans_url": "https://creativecommons.org/licenses/by/2.0",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Saturn_-_July_24_2013_(48594309686).jpg"
+   },
+   "karusel": {
+    "baslik": "Neyden oluşuyor?",
+    "metin": "Satürn'ün büyük bölümü hidrojen ve helyumdan oluşur. Bunlar evrendeki en hafif iki elementtir."
    }
   },
   {
@@ -83,6 +92,10 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png"
+   },
+   "karusel": {
+    "baslik": "Sudan daha az yoğun",
+    "metin": "Bu hafif yapı yüzünden Satürn'ün ortalama yoğunluğu, suyun yoğunluğundan yaklaşık yüzde 30 daha düşüktür."
    }
   },
   {
@@ -107,6 +120,10 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Saturn_in_natural_colors_(captured_by_the_Hubble_Space_Telescope).jpg"
+   },
+   "karusel": {
+    "baslik": "Bu ne anlama geliyor?",
+    "metin": "Satürn'ü içine alacak kadar büyük bir okyanus olsaydı, gezegen dibe batmaz, suyun üstünde kalırdı."
    }
   },
   {
@@ -131,6 +148,10 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Saturn_eclipse.jpg"
+   },
+   "karusel": {
+    "baslik": "Bu yalnızca bir düşünce deneyi",
+    "metin": "Gerçekte o büyüklükte bir okyanus yok. Bu örnek, Satürn'ün yoğunluğunun ne kadar düşük olduğunu anlatmak için kullanılır."
    }
   }
  ],

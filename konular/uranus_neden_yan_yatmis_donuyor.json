@@ -10,7 +10,8 @@
   "buyuk": "BİR GEZEGEN",
   "metin": "Uranüs, kendi ekseni yaklaşık 98 derece eğik, yani yan yatmış dönüyor.",
   "model": "kristal",
-  "renk": "#ff9f1c"
+  "renk": "#ff9f1c",
+  "karusel": "Uranüs, Güneş'in çevresinde adeta yan yatmış hâlde dönen bir gezegen."
  },
  "sahneler": [
   {
@@ -35,6 +36,10 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Outer_Uranian_rings.jpg"
+   },
+   "karusel": {
+    "baslik": "Uranüs ne kadar eğik?",
+    "metin": "Uranüs'ün dönme ekseni yaklaşık 98 derece eğiktir. Bu yüzden gezegen, yörüngesinde adeta yuvarlanarak ilerler."
    }
   },
   {
@@ -59,6 +64,10 @@
     "lisans": "CC0",
     "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Uranus_Voyager2_color_calibrated.png"
+   },
+   "karusel": {
+    "baslik": "Bir yılı 84 Dünya yılı",
+    "metin": "Uranüs, Güneş'in çevresindeki bir turunu yaklaşık 84 Dünya yılında tamamlar."
    }
   },
   {
@@ -83,6 +92,10 @@
     "lisans": "CC BY 4.0",
     "lisans_url": "https://creativecommons.org/licenses/by/4.0",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Alien_aurorae_on_Uranus_(remastered).jpg"
+   },
+   "karusel": {
+    "baslik": "Kışı 21 yıl sürüyor",
+    "metin": "Gezegen yan yattığı için, bir kutbu Güneş'e bakarken diğer yarısı karanlıkta kalır. Bu karanlık kış yaklaşık 21 Dünya yılı sürer."
    }
   },
   {
@@ -107,6 +120,10 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Uranus,_Earth_size_comparison_2.jpg"
+   },
+   "karusel": {
+    "baslik": "Peki neden yan yattı?",
+    "metin": "En yaygın açıklamaya göre, çok eskiden Dünya büyüklüğünde bir gök cismi Uranüs'e çarptı ve onu yana devirdi."
    }
   },
   {
@@ -131,6 +148,10 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Uranus_Dark_spot.jpg"
+   },
+   "karusel": {
+    "baslik": "Henüz kesin değil",
+    "metin": "Bazı bilim insanları farklı açıklamalar öneriyor. Uranüs'ün neden yan yattığı hâlâ tartışılıyor."
    }
   }
  ],

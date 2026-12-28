@@ -10,7 +10,8 @@
   "buyuk": "DAHA ÇOK KEMİK",
   "metin": "Doğduğunda vücudunda 300'e yakın kemik vardı. Şimdi 206 tane.",
   "model": "kristal",
-  "renk": "#ff9f1c"
+  "renk": "#ff9f1c",
+  "karusel": "Doğduğunda vücudunda 300'e yakın kemik vardı. Yetişkin bir insanda ise 206 kemik var."
  },
  "sahneler": [
   {
@@ -35,6 +36,10 @@
     "lisans": "CC BY 4.0",
     "lisans_url": "https://creativecommons.org/licenses/by/4.0",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Newborn_baby,_Newborn_infant,_Moscow,_Russia.jpg"
+   },
+   "karusel": {
+    "baslik": "Bebeğin kaç kemiği var?",
+    "metin": "Yeni doğan bir bebeğin vücudunda yaklaşık 275 ile 300 arasında kemik bulunur."
    }
   },
   {
@@ -59,6 +64,10 @@
     "lisans": "CC BY 3.0",
     "lisans_url": "https://creativecommons.org/licenses/by/3.0",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Cartilage_polarised.jpg"
+   },
+   "karusel": {
+    "baslik": "Çoğu henüz sertleşmemiş",
+    "metin": "Bebeğin kemiklerinin birçoğu, doğduğunda büyük ölçüde kıkırdaktan oluşur. Kıkırdak, kemikten daha yumuşak ve esnek bir dokudur."
    }
   },
   {
@@ -83,6 +92,10 @@
     "lisans": "CC BY 4.0",
     "lisans_url": "https://creativecommons.org/licenses/by/4.0",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Epiphyseal_growth_plate.jpg"
+   },
+   "karusel": {
+    "baslik": "Kemikler nereye gidiyor?",
+    "metin": "Aslında kaybolmuyorlar. Bebek büyüdükçe kıkırdak sertleşir, küçük kemikler de birleşerek daha büyük kemikleri oluşturur."
    }
   },
   {
@@ -108,6 +121,10 @@
     "lisans": "CC0",
     "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Cranium_-_baby,_fontanel.jpg"
+   },
+   "karusel": {
+    "baslik": "En bilinen örnek: bıngıldak",
+    "metin": "Bebeğin başındaki yumuşak bölgeye bıngıldak denir. Kafatası kemikleri birleştikçe bu bölge ilk yıllarda kapanır."
    }
   },
   {
@@ -132,6 +149,10 @@
     "lisans": "CC0",
     "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Human-Skeleton.jpg"
+   },
+   "karusel": {
+    "baslik": "Sonunda 206 kemik kalıyor",
+    "metin": "Kemiklerin birleşmesi ergenlik sonrasına kadar sürer. Bu süreç bittiğinde çoğu yetişkinde 206 kemik kalır."
    }
   }
  ],

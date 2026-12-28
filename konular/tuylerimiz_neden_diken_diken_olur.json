@@ -10,7 +10,8 @@
   "buyuk": "KENDİ KASI VAR",
   "metin": "Vücudundaki her tüyün dibinde onu dikleştiren minicik bir kas var.",
   "model": "kristal",
-  "renk": "#ff9f1c"
+  "renk": "#ff9f1c",
+  "karusel": "Vücudundaki kılların dibinde, onları dikleştiren minicik kaslar var."
  },
  "sahneler": [
   {
@@ -35,6 +36,10 @@
     "lisans": "CC BY 2.0",
     "lisans_url": "https://creativecommons.org/licenses/by/2.0",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Goose_bumps.jpg"
+   },
+   "karusel": {
+    "baslik": "Üşüyünce ne oluyor?",
+    "metin": "Üşüdüğünde sinirlerin bu minik kaslara sinyal gönderir. Kaslar kasılınca tüylerin dikleşir."
    }
   },
   {
@@ -60,6 +65,10 @@
     "lisans": "CC BY 2.0",
     "lisans_url": "https://creativecommons.org/licenses/by/2.0",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Gato_enervado_pola_presencia_dun_can.jpg"
+   },
+   "karusel": {
+    "baslik": "Hayvanları sıcak tutuyor",
+    "metin": "Kedi gibi tüylü hayvanlarda, kabaran tüylerin arasında hava kalır. Bu hava hayvanın ısınmasına yardım eder."
    }
   },
   {
@@ -84,6 +93,10 @@
     "lisans": "CC BY 3.0",
     "lisans_url": "https://creativecommons.org/licenses/by/3.0",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Forearm_hairs.JPG"
+   },
+   "karusel": {
+    "baslik": "Bizi neden ısıtmıyor?",
+    "metin": "İnsanların vücut tüyleri çok seyrek. Bu yüzden tüylerimiz dikleşse de aralarında bizi ısıtacak kadar hava tutamaz."
    }
   },
   {
@@ -108,6 +121,10 @@
     "lisans": "CC BY 3.0",
     "lisans_url": "https://creativecommons.org/licenses/by/3.0",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Blausen_0438_HairFollicleAnatomy_02.png"
+   },
+   "karusel": {
+    "baslik": "Bu kasın başka bir görevi daha var",
+    "metin": "Harvard'lı araştırmacılar 2020'de farelerle yaptıkları bir çalışmada, aynı kasın başka bir işe daha yaradığını buldu."
    }
   },
   {
@@ -132,6 +149,10 @@
     "lisans": "CC BY 4.0",
     "lisans_url": "https://creativecommons.org/licenses/by/4.0",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Cartoons_of_two_distinct_hair_cycle_stages_(telogen_and_anagen)_showing_SCs_(greenish_cells)_and_their_relative_positions.jpg"
+   },
+   "karusel": {
+    "baslik": "Yeni tüy çıkmasına yardım ediyor",
+    "metin": "Farelerde bu kas, siniri kıl köküne bağlıyor. Sinir de oradaki kök hücreleri uyararak yeni tüy büyümesini sağlıyor."
    }
   }
  ],
