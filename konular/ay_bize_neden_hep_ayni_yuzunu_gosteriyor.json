@@ -11,7 +11,14 @@
   "metin": "Ay kendi etrafında dönüyor ama biz yine de hep aynı yüzünü görüyoruz.",
   "model": "kristal",
   "renk": "#ff9f1c",
-  "karusel": "Ay kendi etrafında dönüyor. Buna rağmen Dünya'dan baktığımızda hep aynı yüzünü görüyoruz."
+  "karusel": "Ay kendi etrafında dönüyor. Buna rağmen Dünya'dan baktığımızda hep aynı yüzünü görüyoruz.",
+  "gorsel": "cikti/_gorsel/ay_bize_neden_hep_ayni_yuzunu_gosteriyor/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/ay_bize_neden_hep_ayni_yuzunu_gosteriyor/01.jpg",
+   "cikti/_gorsel/ay_bize_neden_hep_ayni_yuzunu_gosteriyor/02.jpg",
+   "cikti/_gorsel/ay_bize_neden_hep_ayni_yuzunu_gosteriyor/03.jpg",
+   "cikti/_gorsel/ay_bize_neden_hep_ayni_yuzunu_gosteriyor/04.jpg"
+  ]
  },
  "sahneler": [
   {
@@ -40,6 +47,14 @@
    "karusel": {
     "baslik": "İki dönüş aynı sürüyor",
     "metin": "Ay, Dünya'nın çevresini yaklaşık 27 günde dolanır. Kendi etrafında bir kez dönmesi de aynı süreyi alır. Bu yüzden bize hep aynı yüzü bakar."
+   },
+   "gorsel": "cikti/_gorsel/ay_bize_neden_hep_ayni_yuzunu_gosteriyor/01.jpg",
+   "kaynak": {
+    "ad": "2019-01-20 21-58MEZ The moon in true colour",
+    "yazar": "User:Rolf-Hempel",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:2019-01-20_21-58MEZ_The_moon_in_true_colour.jpg"
    }
   },
   {
@@ -69,6 +84,14 @@
    "karusel": {
     "baslik": "Bu bir tesadüf değil",
     "metin": "Dünya'nın çekimi, Ay'ın biçimini hafifçe uzattı. Sonra da bu çıkıntılı tarafı sürekli kendine doğru çekti."
+   },
+   "gorsel": "cikti/_gorsel/ay_bize_neden_hep_ayni_yuzunu_gosteriyor/02.jpg",
+   "kaynak": {
+    "ad": "Earth-moon",
+    "yazar": "Apollo 8 crewmember Bill Anders",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Earth-moon.jpg"
    }
   },
   {
@@ -97,6 +120,14 @@
    "karusel": {
     "baslik": "Ay'ın dönüşü yavaşladı",
     "metin": "Bu çekim zamanla fren etkisi yaptı. Ay'ın kendi etrafındaki dönüşü, Dünya'yı dolanma süresine eşitlenene kadar yavaşladı."
+   },
+   "gorsel": "cikti/_gorsel/ay_bize_neden_hep_ayni_yuzunu_gosteriyor/03.jpg",
+   "kaynak": {
+    "ad": "Moon nearside LRO",
+    "yazar": "NASA/GSFC/Arizona State University",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Moon_nearside_LRO.jpg"
    }
   },
   {
@@ -125,6 +156,14 @@
    "karusel": {
     "baslik": "Arka yüzü karanlık değil",
     "metin": "Ay'ın Dünya'dan göremediğimiz arka yüzü sanılanın aksine karanlık değildir. O taraf da düzenli olarak güneş ışığı alır."
+   },
+   "gorsel": "cikti/_gorsel/ay_bize_neden_hep_ayni_yuzunu_gosteriyor/04.jpg",
+   "kaynak": {
+    "ad": "Dark side of the Moon",
+    "yazar": "NASA/EPIC",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Dark_side_of_the_Moon.jpg"
    }
   },
   {
@@ -154,15 +193,30 @@
    "karusel": {
     "baslik": "Başka uydular da böyle",
     "metin": "Bu durum yalnızca Ay'a özgü değil. Güneş Sistemi'ndeki büyük uyduların çoğu da gezegenine hep aynı yüzünü gösterir."
+   },
+   "gorsel": "cikti/_gorsel/ay_bize_neden_hep_ayni_yuzunu_gosteriyor/05.jpg",
+   "kaynak": {
+    "ad": "Galilean satellite triple conjunction 2015-01-24",
+    "yazar": "NASA, ESA, and the Hubble Heritage Team (STScI/AUR",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Galilean_satellite_triple_conjunction_2015-01-24.jpg"
    }
   }
  ],
  "kapanis": {
   "ust": "SENCE",
   "buyuk": "KAÇ GÜN?",
-  "metin": "Ay kendi etrafında bir turu kaç günde atıyor?",
+  "metin": "Ay kendi etrafında bir turu kaç günde atıyor? Sıradaki soru: Hıçkırık neden olur? Kaçırmamak için abone ol!",
   "model": "kristal",
-  "renk": "#2ec4b6"
+  "renk": "#2ec4b6",
+  "gorsel": "cikti/_gorsel/ay_bize_neden_hep_ayni_yuzunu_gosteriyor/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/ay_bize_neden_hep_ayni_yuzunu_gosteriyor/01.jpg",
+   "cikti/_gorsel/ay_bize_neden_hep_ayni_yuzunu_gosteriyor/02.jpg",
+   "cikti/_gorsel/ay_bize_neden_hep_ayni_yuzunu_gosteriyor/03.jpg",
+   "cikti/_gorsel/ay_bize_neden_hep_ayni_yuzunu_gosteriyor/04.jpg"
+  ]
  },
  "yt": {
   "baslik": "Ay bize neden hep aynı yüzünü gösteriyor?",

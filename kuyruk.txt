@@ -71,7 +71,7 @@
 # yapıldı: Gözündeki kör noktayı neden fark etmiyorsun
 # yapıldı: Yerçekimi varken astronotlar neden süzülüyor
 # yapıldı: Göbeklitepenin dev taşlarını metal olmadan nasıl oydular
-Ay bize neden hep aynı yüzünü gösteriyor
+# yapıldı: Ay bize neden hep aynı yüzünü gösteriyor
 Hıçkırık neden olur
 Satürn neden suda yüzebilir
 Yerebatan Sarnıcının 336 sütunu nereden geldi
