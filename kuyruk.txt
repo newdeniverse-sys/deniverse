@@ -70,7 +70,7 @@
 # yapıldı: Venüs Güneşe daha yakın olan Merkürden neden daha sıcak
 # yapıldı: Gözündeki kör noktayı neden fark etmiyorsun
 # yapıldı: Yerçekimi varken astronotlar neden süzülüyor
-Göbeklitepenin dev taşlarını metal olmadan nasıl oydular
+# yapıldı: Göbeklitepenin dev taşlarını metal olmadan nasıl oydular
 Ay bize neden hep aynı yüzünü gösteriyor
 Hıçkırık neden olur
 Satürn neden suda yüzebilir

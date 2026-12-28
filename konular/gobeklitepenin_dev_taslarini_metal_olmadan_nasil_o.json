@@ -11,7 +11,14 @@
   "metin": "Göbeklitepe'deki dev taş sütunlar, ortada hiç metal alet yokken dikildi.",
   "model": "kristal",
   "renk": "#ff9f1c",
-  "karusel": "Göbeklitepe'nin dev taş sütunları, insanların henüz metal alet kullanmadığı bir dönemde dikildi."
+  "karusel": "Göbeklitepe'nin dev taş sütunları, insanların henüz metal alet kullanmadığı bir dönemde dikildi.",
+  "gorsel": "cikti/_gorsel/gobeklitepenin_dev_taslarini_metal_olmadan_nasil_o/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/gobeklitepenin_dev_taslarini_metal_olmadan_nasil_o/01.jpg",
+   "cikti/_gorsel/gobeklitepenin_dev_taslarini_metal_olmadan_nasil_o/02.jpg",
+   "cikti/_gorsel/gobeklitepenin_dev_taslarini_metal_olmadan_nasil_o/03.jpg",
+   "cikti/_gorsel/gobeklitepenin_dev_taslarini_metal_olmadan_nasil_o/04.jpg"
+  ]
  },
  "sahneler": [
   {
@@ -40,6 +47,14 @@
    "karusel": {
     "baslik": "Sütunlar ne kadar büyük?",
     "metin": "Göbeklitepe'deki en büyük T biçimli sütunların boyu 5,5 metreye ulaşıyor. Her biri tonlarca ağırlıkta."
+   },
+   "gorsel": "cikti/_gorsel/gobeklitepenin_dev_taslarini_metal_olmadan_nasil_o/01.jpg",
+   "kaynak": {
+    "ad": "Two central pillars inside a stone-walled enclosure, Göbekli Tepe, Şanlıurfa Province, Turkey, 2024",
+    "yazar": "Middle East Minorities",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Two_central_pillars_inside_a_stone-walled_enclosure,_G%C3%B6bekli_Tepe,_%C5%9Eanl%C4%B1urfa_Province,_Turkey,_2024.jpg"
    }
   },
   {
@@ -69,6 +84,14 @@
    "karusel": {
     "baslik": "Hangi taştan yapıldılar?",
     "metin": "Sütunların her biri tek parça kireçtaşından oyuldu ve T biçimine getirildi."
+   },
+   "gorsel": "cikti/_gorsel/gobeklitepenin_dev_taslarini_metal_olmadan_nasil_o/02.jpg",
+   "kaynak": {
+    "ad": "Standing T-shaped pillar with a relief in a stone wall, Göbekli Tepe, Şanlıurfa Province, Turkey, 2024",
+    "yazar": "Middle East Minorities",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Standing_T-shaped_pillar_with_a_relief_in_a_stone_wall,_G%C3%B6bekli_Tepe,_%C5%9Eanl%C4%B1urfa_Province,_Turkey,_2024.jpg"
    }
   },
   {
@@ -98,6 +121,14 @@
    "karusel": {
     "baslik": "Metal yoksa neyle oydular?",
     "metin": "Ustaların elinde yalnızca taştan yapılmış aletler vardı. Kireçtaşını bu taş aletlerle oyup biçimlendirdiler."
+   },
+   "gorsel": "cikti/_gorsel/gobeklitepenin_dev_taslarini_metal_olmadan_nasil_o/03.jpg",
+   "kaynak": {
+    "ad": "Göbekli Tepe (2)",
+    "yazar": "Radosław Botev",
+    "lisans": "CC BY 3.0 pl",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe_(2).jpg"
    }
   },
   {
@@ -126,6 +157,14 @@
    "karusel": {
     "baslik": "Stonehenge'den çok daha eski",
     "metin": "Göbeklitepe'nin yapımı yaklaşık MÖ 9600'e uzanıyor. Yani İngiltere'deki Stonehenge'den binlerce yıl daha eski."
+   },
+   "gorsel": "cikti/_gorsel/gobeklitepenin_dev_taslarini_metal_olmadan_nasil_o/04.jpg",
+   "kaynak": {
+    "ad": "Excavated stone enclosure with T-shaped pillars, Göbekli Tepe, Şanlıurfa Province, Turkey, 2024",
+    "yazar": "Middle East Minorities",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Excavated_stone_enclosure_with_T-shaped_pillars,_G%C3%B6bekli_Tepe,_%C5%9Eanl%C4%B1urfa_Province,_Turkey,_2024.jpg"
    }
   },
   {
@@ -154,15 +193,30 @@
    "karusel": {
     "baslik": "Bunu kimler yaptı?",
     "metin": "Bu dev sütunları, bugünkü Şanlıurfa yakınlarında yaşayan ve avcılık, toplayıcılıkla geçinen topluluklar yaptı."
+   },
+   "gorsel": "cikti/_gorsel/gobeklitepenin_dev_taslarini_metal_olmadan_nasil_o/05.jpg",
+   "kaynak": {
+    "ad": "Göbekli Tepe - landscape",
+    "yazar": "Radosław Botev",
+    "lisans": "CC BY 3.0 pl",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe_-_landscape.jpg"
    }
   }
  ],
  "kapanis": {
   "ust": "SENCE",
   "buyuk": "KAÇ YIL SÜRDÜ?",
-  "metin": "Sence bu sütunları dikmek kaç yıl sürdü? Bir sayı yaz.",
+  "metin": "Sence bu sütunları dikmek kaç yıl sürdü? Bir sayı yaz. Sıradaki soru: Ay bize neden hep aynı yüzünü gösteriyor? Kaçırmamak için abone ol!",
   "model": "kristal",
-  "renk": "#2ec4b6"
+  "renk": "#2ec4b6",
+  "gorsel": "cikti/_gorsel/gobeklitepenin_dev_taslarini_metal_olmadan_nasil_o/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/gobeklitepenin_dev_taslarini_metal_olmadan_nasil_o/01.jpg",
+   "cikti/_gorsel/gobeklitepenin_dev_taslarini_metal_olmadan_nasil_o/02.jpg",
+   "cikti/_gorsel/gobeklitepenin_dev_taslarini_metal_olmadan_nasil_o/03.jpg",
+   "cikti/_gorsel/gobeklitepenin_dev_taslarini_metal_olmadan_nasil_o/04.jpg"
+  ]
  },
  "yt": {
   "baslik": "Göbeklitepe'nin dev taşları metalsiz nasıl oyuldu?",
