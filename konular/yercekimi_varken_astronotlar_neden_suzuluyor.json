@@ -10,7 +10,14 @@
   "buyuk": "YERÇEKİMİ VAR",
   "metin": "Uzay istasyonunda yerçekimi var. Hem de yerdekinin yaklaşık yüzde 90'ı kadar.",
   "model": "kristal",
-  "renk": "#7b61ff"
+  "renk": "#7b61ff",
+  "gorsel": "cikti/_gorsel/yercekimi_varken_astronotlar_neden_suzuluyor/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/yercekimi_varken_astronotlar_neden_suzuluyor/01.jpg",
+   "cikti/_gorsel/yercekimi_varken_astronotlar_neden_suzuluyor/02.jpg",
+   "cikti/_gorsel/yercekimi_varken_astronotlar_neden_suzuluyor/03.jpg",
+   "cikti/_gorsel/yercekimi_varken_astronotlar_neden_suzuluyor/04.jpg"
+  ]
  },
  "sahneler": [
   {
@@ -36,6 +43,14 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:ISS-50_Peggy_Whitson_on_the_Fluids_System_Servicer_in_the_Columbus_module.jpg"
+   },
+   "gorsel": "cikti/_gorsel/yercekimi_varken_astronotlar_neden_suzuluyor/01.jpg",
+   "kaynak": {
+    "ad": "ISS-50 Peggy Whitson on the Fluids System Servicer in the Columbus module",
+    "yazar": "NASA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:ISS-50_Peggy_Whitson_on_the_Fluids_System_Servicer_in_the_Columbus_module.jpg"
    }
   },
   {
@@ -54,6 +69,14 @@
    "renk": "#4cc9f0",
    "secili": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/STS-130_Endeavour_flyaround_5.jpg/1280px-STS-130_Endeavour_flyaround_5.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "STS-130 Endeavour flyaround 5",
+    "yazar": "NASA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:STS-130_Endeavour_flyaround_5.jpg"
+   },
+   "gorsel": "cikti/_gorsel/yercekimi_varken_astronotlar_neden_suzuluyor/02.jpg",
+   "kaynak": {
     "ad": "STS-130 Endeavour flyaround 5",
     "yazar": "NASA",
     "lisans": "Public domain",
@@ -84,6 +107,14 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:ISS-36_HTV-4_berthing_2.jpg"
+   },
+   "gorsel": "cikti/_gorsel/yercekimi_varken_astronotlar_neden_suzuluyor/03.jpg",
+   "kaynak": {
+    "ad": "ISS-36 HTV-4 berthing 2",
+    "yazar": "NASA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:ISS-36_HTV-4_berthing_2.jpg"
    }
   },
   {
@@ -104,6 +135,14 @@
    "renk": "#ffd23f",
    "secili": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Freefall_moviepark.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Freefall moviepark",
+    "yazar": "Schue~commonswiki",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Freefall_moviepark.png"
+   },
+   "gorsel": "cikti/_gorsel/yercekimi_varken_astronotlar_neden_suzuluyor/04.jpg",
+   "kaynak": {
     "ad": "Freefall moviepark",
     "yazar": "Schue~commonswiki",
     "lisans": "Public domain",
@@ -134,15 +173,30 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Cupola_above_the_darkened_Earth.jpg"
+   },
+   "gorsel": "cikti/_gorsel/yercekimi_varken_astronotlar_neden_suzuluyor/05.jpg",
+   "kaynak": {
+    "ad": "Cupola above the darkened Earth",
+    "yazar": "NASA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Cupola_above_the_darkened_Earth.jpg"
    }
   }
  ],
  "kapanis": {
   "ust": "GİTMEK",
   "buyuk": "İSTER MİYDİN?",
-  "metin": "Bir hafta orada yaşamak ister miydin?",
+  "metin": "Bir hafta orada yaşamak ister miydin? Sıradaki soru: Göbeklitepe'nin dev taşları metalsiz nasıl oyuldu? Kaçırmamak için abone ol!",
   "model": "kristal",
-  "renk": "#4cc9f0"
+  "renk": "#4cc9f0",
+  "gorsel": "cikti/_gorsel/yercekimi_varken_astronotlar_neden_suzuluyor/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/yercekimi_varken_astronotlar_neden_suzuluyor/01.jpg",
+   "cikti/_gorsel/yercekimi_varken_astronotlar_neden_suzuluyor/02.jpg",
+   "cikti/_gorsel/yercekimi_varken_astronotlar_neden_suzuluyor/03.jpg",
+   "cikti/_gorsel/yercekimi_varken_astronotlar_neden_suzuluyor/04.jpg"
+  ]
  },
  "yt": {
   "baslik": "Yerçekimi varken astronotlar neden süzülüyor?",
