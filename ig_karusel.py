@@ -56,13 +56,15 @@ def temiz(m):
 def slayt_sahne(foto,s,no,toplam):
     im=Image.new('RGB',(W,H),'#101018'); im.paste(kapla(foto,W,700),(0,0)); d=ImageDraw.Draw(im)
     renk=s.get('renk','#ff9f1c'); d.rectangle((0,700,W,708),fill=renk); y=756; c=s['karusel']
-    y=yaz_blok(d,sar(d,c['baslik'],font(62),W-120),font(62),60,y,renk,1.12)+22
-    y=yaz_blok(d,sar(d,c['metin'],font(42,'SemiBold'),W-120),font(42,'SemiBold'),60,y,'#f2f2f7',1.36)
-    assert y<H-70,'slayt metni sığmıyor: '+c['baslik']
+    for bb,mb in ((68,52),(64,48),(60,44),(56,40)):      # sığan en büyük yazı
+        fb,fm=font(bb),font(mb,'SemiBold'); sb,sm=sar(d,c['baslik'],fb,W-120),sar(d,c['metin'],fm,W-120)
+        if y+len(sb)*int(bb*1.12)+26+len(sm)*int(mb*1.36)<H-80: break
+    else: raise ValueError('slayt metni sığmıyor: '+c['baslik'])
+    yaz_blok(d,sm,fm,60,yaz_blok(d,sb,fb,60,y,renk,1.12)+26,'#f2f2f7',1.36)
     d.text((W-60,H-50),f'{no}/{toplam}',font=font(30),fill='#8888a0',anchor='rs')
     return im
 def slayt_kapak(foto,k,toplam):
-    im=kapla(foto,W,H).filter(ImageFilter.GaussianBlur(3)); im=Image.blend(im,Image.new('RGB',(W,H),'#000000'),.55); d=ImageDraw.Draw(im)
+    im=kapla(foto,W,H).filter(ImageFilter.GaussianBlur(14)); im=Image.blend(im,Image.new('RGB',(W,H),'#000000'),.55); d=ImageDraw.Draw(im)
     d.text((60,90),k.get('seri','').upper(),font=font(40),fill='#ff9f1c')
     sat=sar(d,k['baslik'],font(92),W-120); y=300
     y=yaz_blok(d,sat,font(92),60,y,'#ffffff',1.12)+40
@@ -71,7 +73,7 @@ def slayt_kapak(foto,k,toplam):
     d.text((W-60,H-50),f'1/{toplam}',font=font(30),fill='#c0c0d0',anchor='rs')
     return im
 def slayt_kapanis(foto,k,toplam):
-    im=kapla(foto,W,H).filter(ImageFilter.GaussianBlur(6)); im=Image.blend(im,Image.new('RGB',(W,H),'#000000'),.65); d=ImageDraw.Draw(im)
+    im=kapla(foto,W,H).filter(ImageFilter.GaussianBlur(18)); im=Image.blend(im,Image.new('RGB',(W,H),'#000000'),.65); d=ImageDraw.Draw(im)
     sat=sar(d,temiz(k['kapanis']['metin']),font(80),W-120); y=(H-len(sat)*95)//2-120
     y=yaz_blok(d,sat,font(80),60,y,'#ffffff',1.15)+40
     d.text((60,y),'Cevabını yorumlara yaz',font=font(46),fill='#ffd23f')
