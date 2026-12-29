@@ -11,7 +11,14 @@
   "metin": "İstanbul'un altında, suyun içinde 336 mermer sütunluk bir orman duruyor.",
   "model": "kristal",
   "renk": "#ff9f1c",
-  "karusel": "İstanbul'un altındaki Yerebatan Sarnıcı'nda, suyun içinde yükselen 336 mermer sütun var."
+  "karusel": "İstanbul'un altındaki Yerebatan Sarnıcı'nda, suyun içinde yükselen 336 mermer sütun var.",
+  "gorsel": "cikti/_gorsel/yerebatan_sarnicinin_336_sutunu_nereden_geldi/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/yerebatan_sarnicinin_336_sutunu_nereden_geldi/01.jpg",
+   "cikti/_gorsel/yerebatan_sarnicinin_336_sutunu_nereden_geldi/02.jpg",
+   "cikti/_gorsel/yerebatan_sarnicinin_336_sutunu_nereden_geldi/03.jpg",
+   "cikti/_gorsel/yerebatan_sarnicinin_336_sutunu_nereden_geldi/04.jpg"
+  ]
  },
  "sahneler": [
   {
@@ -40,6 +47,14 @@
    "karusel": {
     "baslik": "Sarnıcı kim yaptırdı?",
     "metin": "Yerebatan Sarnıcı'nı, 532 yılı civarında Bizans İmparatoru Justinianos yaptırdı."
+   },
+   "gorsel": "cikti/_gorsel/yerebatan_sarnicinin_336_sutunu_nereden_geldi/01.jpg",
+   "kaynak": {
+    "ad": "Basilica Cistern in İstanbul 23.10.2023 01",
+    "yazar": "Wiki leylek",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Basilica_Cistern_in_%C4%B0stanbul_23.10.2023_01.jpg"
    }
   },
   {
@@ -68,6 +83,14 @@
    "karusel": {
     "baslik": "Ne kadar su alıyordu?",
     "metin": "Sarnıç yaklaşık 80 bin metreküp su depolayabiliyordu. Tavanını taşıyan sütunların her biri 9 metre boyunda."
+   },
+   "gorsel": "cikti/_gorsel/yerebatan_sarnicinin_336_sutunu_nereden_geldi/02.jpg",
+   "kaynak": {
+    "ad": "Basilica Cistern in İstanbul 23.10.2023 03",
+    "yazar": "Wiki leylek",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Basilica_Cistern_in_%C4%B0stanbul_23.10.2023_03.jpg"
    }
   },
   {
@@ -97,6 +120,14 @@
    "karusel": {
     "baslik": "Sütunlar nereden geldi?",
     "metin": "Sütunların çoğu bu sarnıç için yapılmadı. Daha eski yapılardan getirilip burada yeniden kullanıldılar."
+   },
+   "gorsel": "cikti/_gorsel/yerebatan_sarnicinin_336_sutunu_nereden_geldi/03.jpg",
+   "kaynak": {
+    "ad": "Basilica Cistern2",
+    "yazar": "Dmitry Kolesnikov",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Basilica_Cistern2.jpg"
    }
   },
   {
@@ -125,6 +156,14 @@
    "karusel": {
     "baslik": "Medusa başları neden burada?",
     "metin": "İki sütunun altında, yine eski yapılardan geldiği düşünülen Medusa başları var. Biri ters, diğeri yan duruyor."
+   },
+   "gorsel": "cikti/_gorsel/yerebatan_sarnicinin_336_sutunu_nereden_geldi/04.jpg",
+   "kaynak": {
+    "ad": "Basilica Cistern in İstanbul 23.10.2023 06",
+    "yazar": "Wiki leylek",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Basilica_Cistern_in_%C4%B0stanbul_23.10.2023_06.jpg"
    }
   },
   {
@@ -153,15 +192,30 @@
    "karusel": {
     "baslik": "Kısacası",
     "metin": "Yerebatan Sarnıcı, eski yapılardan toplanan parçalarla kurulmuş dev bir su deposu. Bugün hâlâ ayakta ve gezilebiliyor."
+   },
+   "gorsel": "cikti/_gorsel/yerebatan_sarnicinin_336_sutunu_nereden_geldi/05.jpg",
+   "kaynak": {
+    "ad": "Basilica Cistern in İstanbul 23.10.2023 05",
+    "yazar": "Wiki leylek",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Basilica_Cistern_in_%C4%B0stanbul_23.10.2023_05.jpg"
    }
   }
  ],
  "kapanis": {
   "ust": "SEN",
   "buyuk": "GİTTİN Mİ?",
-  "metin": "Yerebatan Sarnıcı'na hiç gittin mi? Evet mi, hayır mı?",
+  "metin": "Yerebatan Sarnıcı'na hiç gittin mi? Evet mi, hayır mı? Sıradaki soru: Tüylerimiz neden diken diken olur? Kaçırmamak için abone ol!",
   "model": "kristal",
-  "renk": "#2ec4b6"
+  "renk": "#2ec4b6",
+  "gorsel": "cikti/_gorsel/yerebatan_sarnicinin_336_sutunu_nereden_geldi/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/yerebatan_sarnicinin_336_sutunu_nereden_geldi/01.jpg",
+   "cikti/_gorsel/yerebatan_sarnicinin_336_sutunu_nereden_geldi/02.jpg",
+   "cikti/_gorsel/yerebatan_sarnicinin_336_sutunu_nereden_geldi/03.jpg",
+   "cikti/_gorsel/yerebatan_sarnicinin_336_sutunu_nereden_geldi/04.jpg"
+  ]
  },
  "yt": {
   "baslik": "Yerebatan Sarnıcı'nın 336 sütunu nereden geldi?",
