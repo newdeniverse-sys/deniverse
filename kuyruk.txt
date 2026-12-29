@@ -72,7 +72,7 @@
 # yapıldı: Yerçekimi varken astronotlar neden süzülüyor
 # yapıldı: Göbeklitepenin dev taşlarını metal olmadan nasıl oydular
 # yapıldı: Ay bize neden hep aynı yüzünü gösteriyor
-Hıçkırık neden olur
+# yapıldı: Hıçkırık neden olur
 Satürn neden suda yüzebilir
 Yerebatan Sarnıcının 336 sütunu nereden geldi
 Tüylerimiz neden diken diken olur

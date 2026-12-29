@@ -11,7 +11,14 @@
   "metin": "Hıçkırığın o \"hık\" sesi aslında ses tellerinin aniden kapanmasından çıkıyor.",
   "model": "kristal",
   "renk": "#ff9f1c",
-  "karusel": "Hıçkırırken çıkan o \"hık\" sesi, ses tellerinin aniden kapanmasından geliyor."
+  "karusel": "Hıçkırırken çıkan o \"hık\" sesi, ses tellerinin aniden kapanmasından geliyor.",
+  "gorsel": "cikti/_gorsel/hickirik_neden_olur/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/hickirik_neden_olur/01.jpg",
+   "cikti/_gorsel/hickirik_neden_olur/02.jpg",
+   "cikti/_gorsel/hickirik_neden_olur/03.jpg",
+   "cikti/_gorsel/hickirik_neden_olur/04.jpg"
+  ]
  },
  "sahneler": [
   {
@@ -40,6 +47,14 @@
    "karusel": {
     "baslik": "Her şey diyaframda başlar",
     "metin": "Diyafram, akciğerlerinin hemen altında duran büyük bir kastır. Hıçkırık bu kasta başlar."
+   },
+   "gorsel": "cikti/_gorsel/hickirik_neden_olur/01.jpg",
+   "kaynak": {
+    "ad": "1113 The Diaphragm",
+    "yazar": "OpenStax",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:1113_The_Diaphragm.jpg"
    }
   },
   {
@@ -68,6 +83,14 @@
    "karusel": {
     "baslik": "Kas aniden kasılır",
     "metin": "Hıçkırık sırasında diyafram, sen istemeden aniden kasılır. Bu ani ve istemsiz kasılmaya spazm denir."
+   },
+   "gorsel": "cikti/_gorsel/hickirik_neden_olur/02.jpg",
+   "kaynak": {
+    "ad": "Illustration of hiccup",
+    "yazar": "Bing Image Creator. Prompt by Theklan",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Illustration_of_hiccup.jpg"
    }
   },
   {
@@ -97,6 +120,14 @@
    "karusel": {
     "baslik": "\"Hık\" sesi nereden çıkar?",
     "metin": "Diyafram kasılır kasılmaz ses tellerin hızla kapanır. Duyduğun \"hık\" sesi bu kapanma sırasında çıkar."
+   },
+   "gorsel": "cikti/_gorsel/hickirik_neden_olur/03.jpg",
+   "kaynak": {
+    "ad": "Laryngospasm2021",
+    "yazar": "Prejun",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Laryngospasm2021.png"
    }
   },
   {
@@ -126,6 +157,14 @@
    "karusel": {
     "baslik": "Hıçkırığı ne başlatır?",
     "metin": "Gazlı içecek içmek, fazla yemek yemek ya da heyecanlanmak hıçkırığı tetikleyebilir."
+   },
+   "gorsel": "cikti/_gorsel/hickirik_neden_olur/04.jpg",
+   "kaynak": {
+    "ad": "Carbonated water from above",
+    "yazar": "BrunoBrunan from Brasil",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Carbonated_water_from_above.jpg"
    }
   },
   {
@@ -154,15 +193,30 @@
    "karusel": {
     "baslik": "Ne kadar sürer?",
     "metin": "Hıçkırık çoğunlukla birkaç dakika içinde kendiliğinden geçer. Uzun sürerse bir doktora danışmak gerekir."
+   },
+   "gorsel": "cikti/_gorsel/hickirik_neden_olur/05.jpg",
+   "kaynak": {
+    "ad": "Boy drinks water from glass in a cozy home environment",
+    "yazar": "Shixart1985",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Boy_drinks_water_from_glass_in_a_cozy_home_environment.jpg"
    }
   }
  ],
  "kapanis": {
   "ust": "SEN",
   "buyuk": "KAÇ DAKİKA?",
-  "metin": "Senin en uzun hıçkırığın kaç dakika sürdü?",
+  "metin": "Senin en uzun hıçkırığın kaç dakika sürdü? Sıradaki soru: Satürn neden suda yüzebilir? Kaçırmamak için abone ol!",
   "model": "kristal",
-  "renk": "#2ec4b6"
+  "renk": "#2ec4b6",
+  "gorsel": "cikti/_gorsel/hickirik_neden_olur/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/hickirik_neden_olur/01.jpg",
+   "cikti/_gorsel/hickirik_neden_olur/02.jpg",
+   "cikti/_gorsel/hickirik_neden_olur/03.jpg",
+   "cikti/_gorsel/hickirik_neden_olur/04.jpg"
+  ]
  },
  "yt": {
   "baslik": "Hıçkırık neden olur?",
