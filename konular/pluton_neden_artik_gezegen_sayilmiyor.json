@@ -1,0 +1,148 @@
+{
+ "baslik": "Plüton neden artık gezegen sayılmıyor?",
+ "seri": "Uzayın Tuhaflıkları",
+ "no": 13,
+ "bicim": "soru",
+ "etiket": "Uzayın Tuhaflıkları",
+ "olcek": "",
+ "kanca": {
+  "ust": "76 YIL GEZEGEN",
+  "buyuk": "SONRA ÇIKARILDI",
+  "metin": "Plüton 1930'da bulundu, 76 yıl gezegen sayıldı, sonra listeden çıkarıldı.",
+  "model": "kristal",
+  "renk": "#ff9f1c",
+  "karusel": "Plüton 1930'da bulundu ve 76 yıl gezegen sayıldı. Sonra gezegenler listesinden çıkarıldı."
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Oylama",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "International Astronomical Union",
+    "IAU definition of planet"
+   ],
+   "ust": "PRAG, 2006",
+   "buyuk": "BÜYÜK OYLAMA",
+   "metin": "2006'da Prag'da toplanan Uluslararası Astronomi Birliği gezegeni yeniden tanımladı.",
+   "model": "kristal",
+   "renk": "#ff9f1c",
+   "karusel": {
+    "baslik": "Gezegen yeniden tanımlandı",
+    "metin": "2006'da Prag'da toplanan Uluslararası Astronomi Birliği, gezegenin ne olduğunu yeniden tanımladı."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Üç şart",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Planet",
+    "Solar System"
+   ],
+   "ust": "3 ŞART",
+   "buyuk": "GEZEGEN OLMAK",
+   "metin": "Gezegen Güneş'in çevresinde dönmeli, yuvarlak olmalı ve yörüngesini temizlemeli.",
+   "model": "kristal",
+   "renk": "#2ec4b6",
+   "karusel": {
+    "baslik": "Gezegen olmanın üç şartı",
+    "metin": "Yeni tanıma göre gezegen Güneş'in çevresinde dönmeli, kendi çekimiyle yuvarlaklaşmalı ve yörüngesini temizlemeli."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Plüton",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Pluto",
+    "New Horizons"
+   ],
+   "ust": "PLÜTON",
+   "buyuk": "ŞARTI KARŞILAMADI",
+   "metin": "Plüton yörüngesini paylaşan buzlu cisimleri temizleyemiyor. Uzayın Tuhaflıkları serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#e76f51",
+   "karusel": {
+    "baslik": "Plüton bir şartı karşılamadı",
+    "metin": "Plüton, yörüngesini başka buzlu cisimlerle paylaşıyor. Yörüngesini temizleyemediği için üçüncü şartı karşılamıyor."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Cüce gezegenler",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Dwarf planet",
+    "Eris (dwarf planet)",
+    "Ceres (dwarf planet)"
+   ],
+   "ust": "YENİ SINIF",
+   "buyuk": "CÜCE GEZEGEN",
+   "metin": "Bu yüzden cüce gezegen oldu; Ceres ve Eris de bu gruba girdi.",
+   "model": "kristal",
+   "renk": "#4cc9f0",
+   "karusel": {
+    "baslik": "Plüton cüce gezegen oldu",
+    "metin": "Plüton yeni oluşturulan cüce gezegen sınıfına alındı. Ceres ve Eris de bu sınıftaki cisimlerden."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Sekiz gezegen",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Solar System",
+    "Planet"
+   ],
+   "ust": "GÜNEŞ SİSTEMİ",
+   "buyuk": "8 GEZEGEN",
+   "metin": "Böylece Güneş Sistemi'nde resmi olarak sekiz gezegen kaldı.",
+   "model": "kristal",
+   "renk": "#ffd23f",
+   "karusel": {
+    "baslik": "Geriye sekiz gezegen kaldı",
+    "metin": "Bu karardan sonra Güneş Sistemi'nde resmi olarak sekiz gezegen kaldı: Merkür'den Neptün'e kadar."
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "SENCE",
+  "buyuk": "GEZEGEN Mİ?",
+  "metin": "Sence Plüton yeniden gezegen sayılmalı mı? Evet mi, hayır mı?",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Plüton neden artık gezegen sayılmıyor?",
+  "aciklama": "Uluslararası Astronomi Birliği 2006'da Prag'da gezegen için üç şart koydu. Plüton yörüngesini çevresindeki cisimlerden temizleyemediği için cüce gezegen sınıfına alındı.",
+  "etiketler": [
+   "plüton",
+   "cüce gezegen",
+   "güneş sistemi",
+   "uzay",
+   "uzayın tuhaflıkları",
+   "astronomi",
+   "ilginç bilgiler"
+  ],
+  "yorum": "Plüton yeniden gezegen sayılmalı mı? Evet / Hayır yaz 👇",
+  "kapak": {
+   "rozet": "NEDEN?",
+   "ust": "PLÜTON",
+   "vurgu": "GEZEGEN DEĞİL",
+   "alt": "2006 KARARI",
+   "serit": "YÖRÜNGESİ TEMİZ DEĞİL"
+  },
+  "kaynaklar": "IAU, Nature (2006), PBS NewsHour"
+ }
+}

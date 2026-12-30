@@ -1,0 +1,147 @@
+{
+ "baslik": "Kuyruklu yıldızın kuyruğu neden Güneş'in tersine bakar?",
+ "seri": "Uzayın Tuhaflıkları",
+ "no": 12,
+ "bicim": "soru",
+ "etiket": "Uzayın Tuhaflıkları",
+ "olcek": "",
+ "kanca": {
+  "ust": "İKİ KUYRUK",
+  "buyuk": "GÜNEŞTEN KAÇAR",
+  "metin": "Kuyruklu yıldızların bir değil iki kuyruğu var ve ikisi de Güneş'in tersine uzanıyor.",
+  "model": "kristal",
+  "renk": "#ff9f1c",
+  "karusel": "Kuyruklu yıldızların bir değil iki kuyruğu var ve ikisi de Güneş'in ters yönüne uzanıyor."
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Kuyruklu yıldız",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Comet",
+    "Comet Hale–Bopp"
+   ],
+   "ust": "BUZLU ÇEKİRDEK",
+   "buyuk": "GÜNEŞE YAKLAŞIR",
+   "metin": "Kuyruklu yıldız Güneş'e yaklaşınca buzları buharlaşır, gaz ve toz saçılır.",
+   "model": "kristal",
+   "renk": "#ff9f1c",
+   "karusel": {
+    "baslik": "Güneş buzları buharlaştırır",
+    "metin": "Kuyruklu yıldız Güneş'e yaklaştıkça yüzeyindeki buzlar buharlaşır. Çevresine gaz ve toz saçılır."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Toz kuyruğu",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Comet tail",
+    "Comet NEOWISE"
+   ],
+   "ust": "1. KUYRUK",
+   "buyuk": "TOZ",
+   "metin": "Toz kuyruğunu Güneş ışığı iter, bu kuyruk hafifçe kıvrılır.",
+   "model": "kristal",
+   "renk": "#2ec4b6",
+   "karusel": {
+    "baslik": "Birinci kuyruk tozdan",
+    "metin": "Toz kuyruğu, Güneş ışığının tozu itmesiyle oluşur. Kuyruklu yıldız ilerledikçe bu kuyruk hafifçe kıvrılır."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "İyon kuyruğu",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Comet tail",
+    "Ion tail"
+   ],
+   "ust": "2. KUYRUK",
+   "buyuk": "İYON GAZI",
+   "metin": "İyon kuyruğunu ise Güneş rüzgârı neredeyse dümdüz Güneş'in tersine üfler. Uzayın Tuhaflıkları serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#e76f51",
+   "karusel": {
+    "baslik": "İkinci kuyruk gazdan",
+    "metin": "İyon kuyruğunu Güneş rüzgârı denen yüklü parçacıklar iter. Bu kuyruk neredeyse tam Güneş'in ters yönünü gösterir."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Kuyruk renkleri",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Comet Hale–Bopp",
+    "Comet tail"
+   ],
+   "ust": "RENKLER",
+   "buyuk": "MAVİ VE BEYAZ",
+   "metin": "İyon kuyruğu çoğu zaman mavimsi, toz kuyruğu ise beyazımsı görünür.",
+   "model": "kristal",
+   "renk": "#4cc9f0",
+   "karusel": {
+    "baslik": "Kuyrukların rengi farklı",
+    "metin": "İyon kuyruğu çoğu zaman mavimsi parlar. Toz kuyruğu ise genellikle beyazımsı görünür."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Uzun kuyruk",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Comet Hale–Bopp",
+    "Great Comet of 1997"
+   ],
+   "ust": "DEV KUYRUKLAR",
+   "buyuk": "MİLYONLARCA KM",
+   "metin": "Bu kuyruklar milyonlarca kilometre uzunluğa ulaşabilir.",
+   "model": "kristal",
+   "renk": "#ffd23f",
+   "karusel": {
+    "baslik": "Kuyruklar çok uzun",
+    "metin": "Kuyruklu yıldızların kuyrukları uzayda milyonlarca kilometre uzunluğa ulaşabilir."
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "SENCE",
+  "buyuk": "KAÇ KUYRUK?",
+  "metin": "Bir kuyruklu yıldızın kaç kuyruğu var? Sayıyla yaz.",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Kuyruklu yıldızın kuyruğu neden Güneş'in tersine bakar?",
+  "aciklama": "Kuyruklu yıldız Güneş'e yaklaşınca buzları buharlaşır. Güneş ışığının ittiği toz kuyruğu ve Güneş rüzgârının üflediği iyon kuyruğu, ikisi de Güneş'in ters yönüne uzanır.",
+  "etiketler": [
+   "kuyruklu yıldız",
+   "güneş rüzgarı",
+   "uzay",
+   "astronomi",
+   "uzayın tuhaflıkları",
+   "gökyüzü",
+   "ilginç bilgiler"
+  ],
+  "yorum": "Bir kuyruklu yıldızın kaç kuyruğu var? Sayıyla yaz 👇",
+  "kapak": {
+   "rozet": "NEDEN?",
+   "ust": "KUYRUK",
+   "vurgu": "TERS YÖNDE",
+   "alt": "İKİ KUYRUK VAR",
+   "serit": "GÜNEŞ RÜZGÂRI İTİYOR"
+  },
+  "kaynaklar": "ESA, UCLA (David Jewitt)"
+ }
+}

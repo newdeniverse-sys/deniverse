@@ -1,0 +1,147 @@
+{
+ "baslik": "Güneş'i neden 8 dakika geçmişten görüyoruz?",
+ "seri": "Uzayın Tuhaflıkları",
+ "no": 11,
+ "bicim": "soru",
+ "etiket": "Uzayın Tuhaflıkları",
+ "olcek": "",
+ "kanca": {
+  "ust": "ŞU AN GÖRDÜĞÜN",
+  "buyuk": "8 DAKİKA ÖNCESİ",
+  "metin": "Güneş'e baktığında onu şimdiki hâliyle değil, yaklaşık 8 dakika önceki hâliyle görürsün.",
+  "model": "kristal",
+  "renk": "#ff9f1c",
+  "karusel": "Güneş'e baktığında onu şimdiki hâliyle değil, yaklaşık 8 dakika önceki hâliyle görürsün."
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Güneş",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Sun",
+    "Solar Dynamics Observatory"
+   ],
+   "ust": "150 MİLYON KM",
+   "buyuk": "UZAKTA",
+   "metin": "Güneş, Dünya'dan ortalama 150 milyon kilometre uzakta.",
+   "model": "kristal",
+   "renk": "#ff9f1c",
+   "karusel": {
+    "baslik": "Güneş çok uzakta",
+    "metin": "Güneş, Dünya'dan ortalama 150 milyon kilometre uzaklıkta bulunuyor."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Işık hızı",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Speed of light",
+    "Sunlight"
+   ],
+   "ust": "IŞIĞIN HIZI",
+   "buyuk": "300 BİN KM/SN",
+   "metin": "Işık saniyede yaklaşık 300 bin kilometre yol alır.",
+   "model": "kristal",
+   "renk": "#2ec4b6",
+   "karusel": {
+    "baslik": "Işık çok hızlı",
+    "metin": "Işık saniyede yaklaşık 300 bin kilometre yol alır. Evrende bundan hızlı giden bir şey bilinmiyor."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Güneş ışığı",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Sunlight",
+    "Sunrise"
+   ],
+   "ust": "YOLCULUK",
+   "buyuk": "8 DK 20 SN",
+   "metin": "Bu hızla bile Güneş ışığının bize ulaşması ortalama 8 dakika 20 saniye sürer. Uzayın Tuhaflıkları serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#e76f51",
+   "karusel": {
+    "baslik": "Işık 8 dakikada geliyor",
+    "metin": "Bu müthiş hıza rağmen Güneş ışığının Dünya'ya ulaşması ortalama 8 dakika 20 saniye sürer."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Geçmişe bakış",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Sun",
+    "Light-time"
+   ],
+   "ust": "GEÇMİŞE BAKIŞ",
+   "buyuk": "IŞIK GECİKİR",
+   "metin": "Yani Güneş'i, ışığının yola çıktığı andaki hâliyle görürüz.",
+   "model": "kristal",
+   "renk": "#4cc9f0",
+   "karusel": {
+    "baslik": "Güneş'i geçmişte görüyoruz",
+    "metin": "Gördüğümüz ışık 8 dakikadan fazla önce yola çıktığı için Güneş'i o anki hâliyle görürüz."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Güneş patlaması",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Solar flare",
+    "Sun"
+   ],
+   "ust": "BİR DEĞİŞİM",
+   "buyuk": "8 DK SONRA",
+   "metin": "Güneş'te bir değişiklik olsa, onu ancak yaklaşık 8 dakika sonra görürdük.",
+   "model": "kristal",
+   "renk": "#ffd23f",
+   "karusel": {
+    "baslik": "Değişimi geç fark ederiz",
+    "metin": "Güneş'te bir değişiklik olsa, ışığı bize ulaşana kadar onu göremezdik. Bunu ancak yaklaşık 8 dakika sonra fark ederdik."
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "SENCE",
+  "buyuk": "KAÇ DAKİKA?",
+  "metin": "Güneş ışığı bize kaç dakikada ulaşıyor? Sayıyla yaz.",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Güneş'i neden 8 dakika geçmişten görüyoruz?",
+  "aciklama": "Güneş Dünya'dan ortalama 150 milyon km uzakta, ışık ise saniyede yaklaşık 300 bin km gidiyor. Bu yüzden Güneş ışığı bize ortalama 8 dakika 20 saniyede ulaşır ve Güneş'i yaklaşık 8 dakika önceki hâliyle görürüz.",
+  "etiketler": [
+   "güneş",
+   "ışık hızı",
+   "uzay",
+   "astronomi",
+   "uzayın tuhaflıkları",
+   "gökyüzü",
+   "ilginç bilgiler"
+  ],
+  "yorum": "Güneş ışığı bize kaç dakikada ulaşıyor? Sayıyla yaz 👇",
+  "kapak": {
+   "rozet": "NEDEN?",
+   "ust": "GÜNEŞ'İ",
+   "vurgu": "8 DK ÖNCE",
+   "alt": "GÖRÜYORUZ",
+   "serit": "IŞIK GECİKİYOR"
+  },
+  "kaynaklar": "Smithsonian (How Things Fly), BBC Sky at Night Magazine, PBS"
+ }
+}

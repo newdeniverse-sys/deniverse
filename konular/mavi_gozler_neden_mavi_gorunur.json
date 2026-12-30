@@ -1,0 +1,147 @@
+{
+ "baslik": "Mavi gözler neden mavi görünür?",
+ "seri": "Vücudun Sırları",
+ "no": 11,
+ "bicim": "soru",
+ "etiket": "Vücudun Sırları",
+ "olcek": "",
+ "kanca": {
+  "ust": "MAVİ GÖZDE",
+  "buyuk": "MAVİ BOYA YOK",
+  "metin": "Mavi gözlerde mavi bir boya maddesi yok, renk ışığın saçılmasından geliyor.",
+  "model": "kristal",
+  "renk": "#ff9f1c",
+  "karusel": "Mavi gözlerde mavi bir boya maddesi yok. Rengi ışığın saçılması oluşturuyor."
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "İris",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Iris (anatomy)",
+    "Eye color"
+   ],
+   "ust": "İRİS",
+   "buyuk": "ÖN KATMAN",
+   "metin": "Gözün renkli kısmı olan irisin ön katmanına stroma denir.",
+   "model": "kristal",
+   "renk": "#ff9f1c",
+   "karusel": {
+    "baslik": "İrisin ön katmanı",
+    "metin": "Gözün renkli kısmına iris denir. İrisin ön katmanının adı stromadır."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Kahverengi göz",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Eye color",
+    "Melanin"
+   ],
+   "ust": "MELANİN",
+   "buyuk": "KAHVERENGİ",
+   "metin": "Kahverengi gözlerde bu katmanda bol melanin pigmenti bulunur.",
+   "model": "kristal",
+   "renk": "#2ec4b6",
+   "karusel": {
+    "baslik": "Kahverengi gözde bol pigment",
+    "metin": "Kahverengi gözlerde irisin ön katmanında melanin adlı kahverengi pigment bol miktarda bulunur."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Mavi göz",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Eye color",
+    "Blue eye"
+   ],
+   "ust": "MAVİ GÖZ",
+   "buyuk": "AZ MELANİN",
+   "metin": "Mavi gözlerde ise bu ön katmanda melanin çok azdır. Vücudun Sırları serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#e76f51",
+   "karusel": {
+    "baslik": "Mavi gözde pigment azdır",
+    "metin": "Mavi gözlerde irisin ön katmanında melanin çok azdır, hatta neredeyse hiç yoktur."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Işık saçılması",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Eye color",
+    "Scattering"
+   ],
+   "ust": "IŞIK SAÇILIR",
+   "buyuk": "MAVİ GERİ DÖNER",
+   "metin": "Uzun dalgalı ışık emilir, kısa dalgalı mavi ışık saçılıp geri yansır.",
+   "model": "kristal",
+   "renk": "#4cc9f0",
+   "karusel": {
+    "baslik": "Mavi ışık geri döner",
+    "metin": "İrise giren uzun dalgalı ışık emilir. Kısa dalgalı mavi ışık ise saçılıp geri yansır, göz mavi görünür."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Gökyüzü",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Diffuse sky radiation",
+    "Sky"
+   ],
+   "ust": "GÖKYÜZÜ GİBİ",
+   "buyuk": "BENZER ETKİ",
+   "metin": "Bu, gökyüzünün ya da suyun mavi görünmesine benzer bir etki.",
+   "model": "kristal",
+   "renk": "#ffd23f",
+   "karusel": {
+    "baslik": "Gökyüzüne benzeyen bir etki",
+    "metin": "Mavi gözlerin rengi, gökyüzünün ya da suyun mavi görünmesine benzer biçimde ışığın saçılmasından doğar."
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "SENİN",
+  "buyuk": "GÖZÜN NE RENK?",
+  "metin": "Senin gözlerin ne renk? Tek kelimeyle yaz.",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Mavi gözler neden mavi görünür?",
+  "aciklama": "Mavi gözlerde mavi pigment yoktur. İrisin ön katmanında melanin çok az olduğu için kısa dalgalı mavi ışık saçılıp geri döner; kahverengi gözlerde ise bu katmanda bol melanin bulunur.",
+  "etiketler": [
+   "mavi göz",
+   "göz rengi",
+   "melanin",
+   "insan vücudu",
+   "vücudun sırları",
+   "göz",
+   "ilginç bilgiler"
+  ],
+  "yorum": "Senin gözlerin ne renk? Tek kelimeyle yaz 👇",
+  "kapak": {
+   "rozet": "NEDEN?",
+   "ust": "MAVİ GÖZDE",
+   "vurgu": "MAVİ YOK",
+   "alt": "IŞIK OYUNU",
+   "serit": "PİGMENT DEĞİL SAÇILMA"
+  },
+  "kaynaklar": "Amerikan Oftalmoloji Akademisi (AAO), Gale Encyclopedia of Medicine (Encyclopedia.com)"
+ }
+}

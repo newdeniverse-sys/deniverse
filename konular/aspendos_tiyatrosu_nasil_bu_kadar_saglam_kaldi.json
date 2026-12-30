@@ -1,0 +1,147 @@
+{
+ "baslik": "Aspendos Tiyatrosu nasıl bu kadar sağlam kaldı?",
+ "seri": "Nasıl Yapmışlar?",
+ "no": 9,
+ "bicim": "soru",
+ "etiket": "Nasıl Yapmışlar?",
+ "olcek": "",
+ "kanca": {
+  "ust": "ANTALYA",
+  "buyuk": "HÂLÂ SAHNEDE",
+  "metin": "Antalya'daki bu Roma tiyatrosu yaklaşık 1850 yıllık ama hâlâ gösterilere ev sahipliği yapıyor.",
+  "model": "kristal",
+  "renk": "#ff9f1c",
+  "karusel": "Antalya'daki Aspendos Tiyatrosu yaklaşık 1850 yıllık ama bugün hâlâ gösterilere ev sahipliği yapıyor."
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Aspendos tiyatrosu",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Roman Theatre of Aspendos",
+    "Aspendos"
+   ],
+   "ust": "MİMAR ZENON",
+   "buyuk": "2. YÜZYIL",
+   "metin": "Tiyatroyu Marcus Aurelius döneminde, Aspendoslu mimar Zenon yaptı.",
+   "model": "kristal",
+   "renk": "#ff9f1c",
+   "karusel": {
+    "baslik": "Tiyatroyu mimar Zenon yaptı",
+    "metin": "Aspendos Tiyatrosu, Roma İmparatoru Marcus Aurelius döneminde yapıldı. Mimarı, Aspendos doğumlu Zenon'du."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Oturma basamakları",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Roman Theatre of Aspendos",
+    "Cavea"
+   ],
+   "ust": "YAMACA YASLANDI",
+   "buyuk": "DOĞAL TEMEL",
+   "metin": "Oturma basamaklarının bir kısmı tepe yamacına oturtuldu, yükü toprak taşıdı.",
+   "model": "kristal",
+   "renk": "#2ec4b6",
+   "karusel": {
+    "baslik": "Basamaklar yamaca yaslandı",
+    "metin": "Seyirci basamaklarının bir kısmı tepenin yamacına oturtuldu. Yamaç, yapıya doğal bir temel oldu."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Selçuklu onarımı",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Aspendos",
+    "Sultanate of Rum"
+   ],
+   "ust": "SELÇUKLULAR",
+   "buyuk": "ONARDI",
+   "metin": "13. yüzyılda Selçuklular yapıyı kervansaray olarak kullanıp onardı. Nasıl Yapmışlar serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#e76f51",
+   "karusel": {
+    "baslik": "Selçuklular yapıyı onardı",
+    "metin": "Selçuklular tiyatroyu kervansaray olarak kullandı. 13. yüzyılda yapıyı onararak korunmasına katkı sağladı."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Sahne binası",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Roman Theatre of Aspendos",
+    "Scaenae frons"
+   ],
+   "ust": "SAHNE BİNASI",
+   "buyuk": "AYAKTA",
+   "metin": "İki katlı sahne binası bugün de ayakta; yapı en iyi korunan antik tiyatrolardan.",
+   "model": "kristal",
+   "renk": "#4cc9f0",
+   "karusel": {
+    "baslik": "Sahne binası hâlâ ayakta",
+    "metin": "Tiyatronun iki katlı sahne binası bugün de ayakta. Aspendos, en iyi korunmuş antik tiyatrolardan biri sayılıyor."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Opera festivali",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Roman Theatre of Aspendos",
+    "Aspendos"
+   ],
+   "ust": "BUGÜN",
+   "buyuk": "OPERA VE BALE",
+   "metin": "Her yıl burada uluslararası opera ve bale festivali düzenleniyor.",
+   "model": "kristal",
+   "renk": "#ffd23f",
+   "karusel": {
+    "baslik": "Tiyatro bugün de kullanılıyor",
+    "metin": "Aspendos Tiyatrosu her yıl uluslararası bir opera ve bale festivaline ev sahipliği yapıyor."
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "SENCE",
+  "buyuk": "İZLER MİSİN?",
+  "metin": "Bu antik tiyatroda bir gösteri izlemek ister misin? Evet mi, hayır mı?",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Aspendos Tiyatrosu nasıl bu kadar sağlam kaldı?",
+  "aciklama": "Antalya'daki Aspendos Tiyatrosu, Marcus Aurelius döneminde mimar Zenon tarafından yapıldı. Yamaca yaslanan basamakları, Selçuklu onarımı ve ayakta kalan sahne binasıyla en iyi korunan antik tiyatrolardan biri.",
+  "etiketler": [
+   "aspendos",
+   "antik tiyatro",
+   "antalya",
+   "roma",
+   "mimari",
+   "nasıl yapmışlar",
+   "ilginç bilgiler"
+  ],
+  "yorum": "Bu tiyatroda gösteri izlemek ister misin? Evet / Hayır yaz 👇",
+  "kapak": {
+   "rozet": "NASIL?",
+   "ust": "1850 YILLIK",
+   "vurgu": "TİYATRO",
+   "alt": "HÂLÂ SAHNEDE",
+   "serit": "ASPENDOS, ANTALYA"
+  },
+  "kaynaklar": "Wikipedia (Roman Theatre of Aspendos), History Hit, Atlas Obscura"
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "baslik": "Stonehenge'in dev taşı 700 km öteden nasıl geldi?",
+ "seri": "Nasıl Yapmışlar?",
+ "no": 12,
+ "bicim": "soru",
+ "etiket": "Nasıl Yapmışlar?",
+ "olcek": "",
+ "kanca": {
+  "ust": "6 TONLUK TAŞ",
+  "buyuk": "700 KM ÖTEDEN",
+  "metin": "Stonehenge'in ortasındaki 6 tonluk taş en az 700 kilometre uzaktan, İskoçya'dan geldi.",
+  "model": "kristal",
+  "renk": "#ff9f1c",
+  "karusel": "Stonehenge'in ortasındaki 6 tonluk Sunak Taşı en az 700 kilometre uzaktaki İskoçya'dan getirildi."
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Mavi taşlar",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Stonehenge",
+    "Preseli Hills"
+   ],
+   "ust": "MAVİ TAŞLAR",
+   "buyuk": "GALLER'DEN",
+   "metin": "Mavi taşların çoğu yaklaşık 225 kilometre ötedeki Galler'den getirildi.",
+   "model": "kristal",
+   "renk": "#ff9f1c",
+   "karusel": {
+    "baslik": "Mavi taşlar Galler'den geldi",
+    "metin": "Stonehenge'in mavi taş denen taşlarının çoğu, yaklaşık 225 kilometre batıdaki Galler'den getirildi."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Sunak Taşı",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Stonehenge",
+    "Altar Stone (Stonehenge)"
+   ],
+   "ust": "SUNAK TAŞI",
+   "buyuk": "GALLER Mİ?",
+   "metin": "Ortadaki Sunak Taşı'nın da uzun süre Galler'den geldiği sanılıyordu.",
+   "model": "kristal",
+   "renk": "#2ec4b6",
+   "karusel": {
+    "baslik": "Sunak Taşı'nın kaynağı",
+    "metin": "Anıtın ortasındaki Sunak Taşı'nın da uzun süre Galler'den geldiği düşünülüyordu."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Mineral analizi",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Zircon",
+    "Altar Stone (Stonehenge)"
+   ],
+   "ust": "MİNERAL İZİ",
+   "buyuk": "KAYNAK İSKOÇYA",
+   "metin": "2024'te taşın içindeki minik minerallerin yaşı ölçüldü, kaynak İskoçya çıktı. Nasıl Yapmışlar serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#e76f51",
+   "karusel": {
+    "baslik": "Mineraller kaynağı gösterdi",
+    "metin": "2024'te bilim insanları taşın içindeki minik minerallerin yaşını ve kimyasını inceledi. Sonuç, kaynağın İskoçya olduğunu gösterdi."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Orkney havzası",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Orcadian Basin",
+    "Old Red Sandstone"
+   ],
+   "ust": "KUZEYDOĞU",
+   "buyuk": "İSKOÇYA",
+   "metin": "Taş, kuzeydoğu İskoçya'daki Orkney havzasının kumtaşından geliyor.",
+   "model": "kristal",
+   "renk": "#4cc9f0",
+   "karusel": {
+    "baslik": "Taş İskoçya'nın kuzeyinden",
+    "metin": "Sunak Taşı, kuzeydoğu İskoçya'daki Orkney havzasının eski kırmızı kumtaşı katmanlarından geliyor."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Taşıma yolu",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Stonehenge",
+    "Neolithic British Isles"
+   ],
+   "ust": "KARADAN MI?",
+   "buyuk": "DENİZDEN Mİ?",
+   "metin": "Taşın nasıl taşındığı bilinmiyor; araştırmacılar deniz yolunu olası görüyor.",
+   "model": "kristal",
+   "renk": "#ffd23f",
+   "karusel": {
+    "baslik": "Taşıma yolu hâlâ bilinmiyor",
+    "metin": "Taşın nasıl taşındığı hâlâ bilinmiyor. Kara yolunda büyük engeller olduğu için araştırmacılar deniz yolunu olası görüyor."
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "SENCE",
+  "buyuk": "KARA MI DENİZ Mİ?",
+  "metin": "Sence bu taş karadan mı denizden mi taşındı? Tek kelimeyle yaz.",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Stonehenge'in dev taşı 700 km öteden nasıl geldi?",
+  "aciklama": "Nature dergisinde 2024'te yayımlanan çalışmaya göre Stonehenge'in 6 tonluk Sunak Taşı, en az 700 km uzaktaki kuzeydoğu İskoçya'dan geldi. Nasıl taşındığı hâlâ bilinmiyor.",
+  "etiketler": [
+   "stonehenge",
+   "arkeoloji",
+   "iskoçya",
+   "sunak taşı",
+   "tarih",
+   "nasıl yapmışlar",
+   "ilginç bilgiler"
+  ],
+  "yorum": "Taş karadan mı, denizden mi geldi? Tek kelimeyle yaz 👇",
+  "kapak": {
+   "rozet": "NASIL?",
+   "ust": "700 KM",
+   "vurgu": "TAŞ YOLU",
+   "alt": "STONEHENGE",
+   "serit": "İSKOÇYA'DAN GELDİ"
+  },
+  "kaynaklar": "UCL, Nature (Clarke ve ark., 2024), National Geographic, Science News"
+ }
+}

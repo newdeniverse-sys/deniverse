@@ -1,0 +1,146 @@
+{
+ "baslik": "Romalılar suyu 50 km boyunca pompasız nasıl taşıdı?",
+ "seri": "Nasıl Yapmışlar?",
+ "no": 13,
+ "bicim": "soru",
+ "etiket": "Nasıl Yapmışlar?",
+ "olcek": "",
+ "kanca": {
+  "ust": "50 KİLOMETRE",
+  "buyuk": "POMPASIZ",
+  "metin": "Romalılar suyu yaklaşık 50 kilometre boyunca pompa olmadan, hafif bir eğimle akıttı.",
+  "model": "kristal",
+  "renk": "#ff9f1c",
+  "karusel": "Romalılar suyu yaklaşık 50 kilometre boyunca pompa kullanmadan, yalnızca hafif bir eğimle akıttı."
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Su kanalı",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Pont du Gard",
+    "Nîmes aqueduct"
+   ],
+   "ust": "UZÈS'TEN NÎMES'E",
+   "buyuk": "SU KANALI",
+   "metin": "MS 1. yüzyılda Uzès yakınındaki kaynaktan Nîmes kentine bir su kanalı yapıldı.",
+   "model": "kristal",
+   "renk": "#ff9f1c",
+   "karusel": {
+    "baslik": "Uzès'ten Nîmes'e su yolu",
+    "metin": "Romalılar MS 1. yüzyılda Uzès yakınındaki kaynaktan Nîmes kentine yaklaşık 50 kilometrelik bir su kanalı yaptı."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Hafif eğim",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Nîmes aqueduct",
+    "Roman aqueduct"
+   ],
+   "ust": "ÇOK AZ EĞİM",
+   "buyuk": "KM'DE SANTİMLER",
+   "metin": "Kanal kilometrede yalnızca 25 ila 34 santim alçalıyor; kaynaklar farklı ölçüyor.",
+   "model": "kristal",
+   "renk": "#2ec4b6",
+   "karusel": {
+    "baslik": "Eğim çok az",
+    "metin": "Kanalın kilometre başına eğimi çok düşük. Kaynaklar bu eğim için kilometrede 25 ile 34 santim arasında farklı değerler veriyor."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Gardon vadisi",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Gardon",
+    "Pont du Gard"
+   ],
+   "ust": "GARDON VADİSİ",
+   "buyuk": "ENGEL",
+   "metin": "Yolda Gardon nehrinin vadisini aşmak gerekiyordu. Nasıl Yapmışlar serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#e76f51",
+   "karusel": {
+    "baslik": "Önlerinde bir vadi vardı",
+    "metin": "Su kanalının yolunda Gardon nehrinin vadisi vardı. Suyun akmaya devam etmesi için bu vadinin aşılması gerekiyordu."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Pont du Gard",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Pont du Gard"
+   ],
+   "ust": "PONT DU GARD",
+   "buyuk": "49 METRE",
+   "metin": "Romalılar vadiyi 49 metre yüksekliğinde, üç katlı kemerli bir köprüyle geçti.",
+   "model": "kristal",
+   "renk": "#4cc9f0",
+   "karusel": {
+    "baslik": "Üç katlı köprü",
+    "metin": "Romalılar vadiyi Pont du Gard adlı, 49 metre yüksekliğinde ve üç sıra kemerli bir köprüyle geçti."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Köprünün üst katı",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Pont du Gard",
+    "Roman aqueduct"
+   ],
+   "ust": "EN ÜST KAT",
+   "buyuk": "SU KANALI",
+   "metin": "Su, köprünün en üst katındaki kanaldan akarak Nîmes'e ulaştı.",
+   "model": "kristal",
+   "renk": "#ffd23f",
+   "karusel": {
+    "baslik": "Su en üst kattan aktı",
+    "metin": "Su, köprünün en üst katındaki kanaldan geçerek yoluna devam etti ve Nîmes kentine ulaştı."
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "SENCE",
+  "buyuk": "KAÇ YILDA?",
+  "metin": "Sence bu dev köprü kaç yılda yapıldı? Sayıyla yaz.",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Romalılar suyu 50 km boyunca pompasız nasıl taşıdı?",
+  "aciklama": "Pont du Gard, Uzès yakınındaki kaynaktan Nîmes'e yaklaşık 50 km su taşıyan Roma kanalının 49 metrelik köprüsü. Su hafif bir eğimle aktı; kilometredeki eğim için kaynaklar 25 ile 34 cm arasında farklı değerler veriyor.",
+  "etiketler": [
+   "pont du gard",
+   "roma su kemeri",
+   "antik roma",
+   "mühendislik",
+   "fransa",
+   "nasıl yapmışlar",
+   "ilginç bilgiler"
+  ],
+  "yorum": "Bu köprü kaç yılda yapıldı? Sayıyla yaz 👇",
+  "kapak": {
+   "rozet": "NASIL?",
+   "ust": "50 KM",
+   "vurgu": "POMPASIZ",
+   "alt": "ROMA SU YOLU",
+   "serit": "SADECE EĞİMLE AKTI"
+  },
+  "kaynaklar": "Pont du Gard resmi sitesi, France.fr, Livius.org, World History Encyclopedia"
+ }
+}

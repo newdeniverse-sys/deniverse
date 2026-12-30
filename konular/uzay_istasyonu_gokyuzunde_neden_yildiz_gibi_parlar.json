@@ -1,0 +1,146 @@
+{
+ "baslik": "Uzay istasyonu gökyüzünde neden yıldız gibi parlar?",
+ "seri": "Uzayın Tuhaflıkları",
+ "no": 16,
+ "bicim": "soru",
+ "etiket": "Uzayın Tuhaflıkları",
+ "olcek": "",
+ "kanca": {
+  "ust": "BU IŞIK",
+  "buyuk": "YILDIZ DEĞİL",
+  "metin": "Gökyüzünde hızla kayan, yanıp sönmeyen o parlak ışık Uluslararası Uzay İstasyonu olabilir.",
+  "model": "kristal",
+  "renk": "#ff9f1c",
+  "karusel": "Gece gökyüzünde hızla kayan ve yanıp sönmeyen parlak ışık Uluslararası Uzay İstasyonu olabilir."
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Uzay istasyonu",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "International Space Station"
+   ],
+   "ust": "KENDİ IŞIĞI YOK",
+   "buyuk": "YANSITIYOR",
+   "metin": "İstasyonun ışığı kendine ait değil; Ay gibi Güneş ışığını yansıtıyor.",
+   "model": "kristal",
+   "renk": "#ff9f1c",
+   "karusel": {
+    "baslik": "İstasyon ışığı yansıtır",
+    "metin": "Uzay istasyonu kendi ışığını üretmez. Tıpkı Ay gibi Güneş ışığını yansıttığı için görünür."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Güneş panelleri",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "International Space Station",
+    "Solar panels on spacecraft"
+   ],
+   "ust": "GÜNEŞ PANELLERİ",
+   "buyuk": "AYNA GİBİ",
+   "metin": "Parlak metal yüzeyleri ve geniş güneş panelleri ışığı güçlü yansıtıyor.",
+   "model": "kristal",
+   "renk": "#2ec4b6",
+   "karusel": {
+    "baslik": "Paneller ışığı yansıtır",
+    "metin": "İstasyonun parlak metal yüzeyleri ve geniş güneş panelleri Güneş ışığını güçlü biçimde yansıtır."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Alacakaranlık",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Twilight",
+    "International Space Station"
+   ],
+   "ust": "EN İYİ SAAT",
+   "buyuk": "ŞAFAK VE AKŞAM",
+   "metin": "En iyi şafakta ya da akşam karanlığında görünür; yer kararmışken istasyon güneş alır. Uzayın Tuhaflıkları serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#e76f51",
+   "karusel": {
+    "baslik": "En iyi zaman şafak ve akşam",
+    "metin": "İstasyon en iyi şafakta ya da akşam karanlığında görülür. O saatlerde yer kararmıştır ama istasyon hâlâ güneş alır."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Yörünge",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "International Space Station",
+    "Low Earth orbit"
+   ],
+   "ust": "ÇOK HIZLI",
+   "buyuk": "90 DAKİKADA TUR",
+   "metin": "Saatte 27 bin kilometreden hızlı gider, Dünya'yı 90 dakikada bir dolanır.",
+   "model": "kristal",
+   "renk": "#4cc9f0",
+   "karusel": {
+    "baslik": "İstasyon çok hızlı",
+    "metin": "Uzay istasyonu saatte 27 bin kilometreden hızlı gider ve Dünya'nın çevresini yaklaşık 90 dakikada bir dolanır."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Parlak geçiş",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "International Space Station",
+    "Night sky"
+   ],
+   "ust": "PARLAKLIK",
+   "buyuk": "AY'DAN SONRA",
+   "metin": "En parlak anında gece gökyüzünde yalnızca Ay'dan sönük kalabilir.",
+   "model": "kristal",
+   "renk": "#ffd23f",
+   "karusel": {
+    "baslik": "Gece gökyüzünün yıldızı",
+    "metin": "En parlak anlarında uzay istasyonu gece gökyüzünde yalnızca Ay'dan daha sönük kalabilir."
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "SEN",
+  "buyuk": "GÖRDÜN MÜ?",
+  "metin": "Uzay istasyonunu hiç gökyüzünde gördün mü? Evet mi, hayır mı?",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Uzay istasyonu gökyüzünde neden yıldız gibi parlar?",
+  "aciklama": "Uluslararası Uzay İstasyonu Güneş ışığını yansıttığı için çıplak gözle görülür. En iyi şafakta ve akşam karanlığında, yanıp sönmeyen hızlı bir ışık olarak görünür. NASA'nın Spot the Station hizmeti geçiş saatlerini gösterir.",
+  "etiketler": [
+   "uzay istasyonu",
+   "iss",
+   "gökyüzü",
+   "uzay",
+   "uzayın tuhaflıkları",
+   "astronomi",
+   "ilginç bilgiler"
+  ],
+  "yorum": "Uzay istasyonunu hiç gördün mü? Evet / Hayır yaz 👇",
+  "kapak": {
+   "rozet": "NEDEN?",
+   "ust": "O IŞIK",
+   "vurgu": "YILDIZ DEĞİL",
+   "alt": "UZAY İSTASYONU",
+   "serit": "GÜNEŞİ YANSITIYOR"
+  },
+  "kaynaklar": "NASA (Spot the Station), The Planetary Society, National Geographic"
+ }
+}

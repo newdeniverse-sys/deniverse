@@ -1,0 +1,147 @@
+{
+ "baslik": "Çinli ustalar harca neden pirinç kattı?",
+ "seri": "Nasıl Yapmışlar?",
+ "no": 11,
+ "bicim": "soru",
+ "etiket": "Nasıl Yapmışlar?",
+ "olcek": "",
+ "kanca": {
+  "ust": "600 YILLIK SUR",
+  "buyuk": "PİRİNÇLİ HARÇ",
+  "metin": "Çin'deki 600 yıllık bir sur duvarını bir arada tutan harçta pirinç lapası var.",
+  "model": "kristal",
+  "renk": "#ff9f1c",
+  "karusel": "Çin'deki 600 yıllık Nanjing surunun harcında yapışkan pirinç lapası bulunuyor."
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Pirinçli harç",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Sticky rice mortar",
+    "Glutinous rice"
+   ],
+   "ust": "1500 YIL ÖNCE",
+   "buyuk": "KİREÇ VE PİRİNÇ",
+   "metin": "Çinli ustalar en az 1500 yıl önce kireç harcına yapışkan pirinç lapası katmaya başladı.",
+   "model": "kristal",
+   "renk": "#ff9f1c",
+   "karusel": {
+    "baslik": "Harca pirinç katıldı",
+    "metin": "Çinli ustalar en az 1500 yıl önce kireç harcına yapışkan pirinçten yapılan lapa katmaya başladı."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Amilopektin",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Amylopectin",
+    "Sticky rice mortar"
+   ],
+   "ust": "GİZLİ MADDE",
+   "buyuk": "AMİLOPEKTİN",
+   "metin": "Pirinçteki amilopektin, harçtaki kalsiyum karbonat kristallerini küçük tuttu.",
+   "model": "kristal",
+   "renk": "#2ec4b6",
+   "karusel": {
+    "baslik": "Pirinçteki madde işe yaradı",
+    "metin": "Pirinçteki amilopektin adlı madde, harçta oluşan kalsiyum karbonat kristallerinin küçük kalmasını sağladı."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Sıkı harç",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Lime mortar",
+    "Sticky rice mortar"
+   ],
+   "ust": "SIKI DOKU",
+   "buyuk": "SUYA DAYANIKLI",
+   "metin": "Küçük kristaller daha sıkı ve suya dayanıklı bir harç oluşturdu. Nasıl Yapmışlar serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#e76f51",
+   "karusel": {
+    "baslik": "Harç sıkılaştı",
+    "metin": "Küçük kristaller daha sıkı bağlanan bir harç oluşturdu. Bu harç suya karşı da dayanıklıydı."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Nanjing suru",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Nanjing city wall",
+    "Ming dynasty"
+   ],
+   "ust": "MİNG DÖNEMİ",
+   "buyuk": "SURLAR, MEZARLAR",
+   "metin": "Bu harç köprülerde, tapınaklarda, mezarlarda ve şehir surlarında kullanıldı.",
+   "model": "kristal",
+   "renk": "#4cc9f0",
+   "karusel": {
+    "baslik": "Birçok yapıda kullanıldı",
+    "metin": "Pirinçli harç Çin'de köprülerde, tapınaklarda, mezarlarda ve şehir surlarında kullanıldı. Nanjing suru bunlardan biri."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Shouchang köprüsü",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Shouchang Bridge",
+    "Sticky rice mortar"
+   ],
+   "ust": "BUGÜN DE",
+   "buyuk": "ONARIMDA",
+   "metin": "Bugün bazı tarihi yapıların onarımında da bu tarif kullanılıyor.",
+   "model": "kristal",
+   "renk": "#ffd23f",
+   "karusel": {
+    "baslik": "Tarif bugün de işe yarıyor",
+    "metin": "Pirinçli harç tarifi bugün bazı tarihi yapıların onarımında kullanılıyor. Doğu Çin'deki Shouchang Köprüsü bunlardan biri."
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "SENCE",
+  "buyuk": "HANGİSİ GÜÇLÜ?",
+  "metin": "Pirinçli harç mı, modern çimento mu? Tek kelimeyle yaz.",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Çinli ustalar harca neden pirinç kattı?",
+  "aciklama": "Çinli ustalar en az 1500 yıldır kireç harcına yapışkan pirinç lapası katıyor. Zhejiang Üniversitesi'nin 2010 çalışmasına göre pirinçteki amilopektin, harcı daha sıkı ve suya dayanıklı yapıyor.",
+  "etiketler": [
+   "pirinçli harç",
+   "çin",
+   "antik mühendislik",
+   "harç",
+   "mühendislik",
+   "nasıl yapmışlar",
+   "ilginç bilgiler"
+  ],
+  "yorum": "Pirinçli harç mı, çimento mu? Tek kelimeyle yaz 👇",
+  "kapak": {
+   "rozet": "NASIL?",
+   "ust": "PİRİNÇLE",
+   "vurgu": "HARÇ",
+   "alt": "600 YILDIR AYAKTA",
+   "serit": "ÇİNLİ USTALARIN SIRRI"
+  },
+  "kaynaklar": "National Geographic (Zhejiang Üniversitesi, Accounts of Chemical Research 2010), American Ceramic Society"
+ }
+}

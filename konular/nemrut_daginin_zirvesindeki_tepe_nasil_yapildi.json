@@ -1,0 +1,148 @@
+{
+ "baslik": "Nemrut Dağı'nın zirvesindeki tepe nasıl yapıldı?",
+ "seri": "Nasıl Yapmışlar?",
+ "no": 8,
+ "bicim": "soru",
+ "etiket": "Nasıl Yapmışlar?",
+ "olcek": "",
+ "kanca": {
+  "ust": "NEMRUT DAĞI",
+  "buyuk": "ZİRVE YAPAY",
+  "metin": "Nemrut Dağı'nın zirvesindeki 50 metrelik tepe doğal değil, insan yapımı.",
+  "model": "kristal",
+  "renk": "#ff9f1c",
+  "karusel": "Nemrut Dağı'nın zirvesindeki yaklaşık 50 metrelik tepe doğal değil, insanlar tarafından yığıldı."
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Kommagene kralı",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Mount Nemrut",
+    "Antiochus I Theos of Commagene",
+    "Commagene"
+   ],
+   "ust": "MÖ 1. YÜZYIL",
+   "buyuk": "KRAL ANTİOKHOS",
+   "metin": "Kommagene Kralı I. Antiokhos, mezarı için 2150 metrelik dağın tepesini seçti.",
+   "model": "kristal",
+   "renk": "#ff9f1c",
+   "karusel": {
+    "baslik": "Kral mezar yerini seçti",
+    "metin": "Kommagene Kralı I. Antiokhos, MÖ 1. yüzyılda mezarı için 2150 metre yükseklikteki Nemrut Dağı'nın tepesini seçti."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Taş tümülüs",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Mount Nemrut",
+    "Tumulus"
+   ],
+   "ust": "TAŞ TAŞ ÜSTÜNE",
+   "buyuk": "50 METRE",
+   "metin": "Mezarın üstüne kırılmış kireçtaşı parçaları yığılarak dev bir tepe yapıldı.",
+   "model": "kristal",
+   "renk": "#2ec4b6",
+   "karusel": {
+    "baslik": "Tepe taşlardan yığıldı",
+    "metin": "Kralın mezarının üstüne kırılmış kireçtaşı parçaları yığıldı. Böylece yaklaşık 50 metre yüksekliğinde yapay bir tepe oluştu."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Gevşek taşlar",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Mount Nemrut",
+    "Tumulus"
+   ],
+   "ust": "GEVŞEK TAŞLAR",
+   "buyuk": "KAZI ZOR",
+   "metin": "Bu gevşek taş yığını kazıyı çok zorlaştırıyor. Nasıl Yapmışlar serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#e76f51",
+   "karusel": {
+    "baslik": "Gevşek taşlar kazıyı zorlaştırıyor",
+    "metin": "Tepeyi oluşturan gevşek taşlar kolayca kaldırılamıyor. Bu yüzden tepenin altına kazı yapmak çok zor."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Mezar odası",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Mount Nemrut",
+    "Antiochus I Theos of Commagene"
+   ],
+   "ust": "MEZAR ODASI",
+   "buyuk": "HÂLÂ KAYIP",
+   "metin": "Defalarca denense de kralın mezar odasına bugüne dek ulaşılamadı.",
+   "model": "kristal",
+   "renk": "#4cc9f0",
+   "karusel": {
+    "baslik": "Mezar odası hâlâ bulunamadı",
+    "metin": "Kralın tepenin altındaki bir odaya gömüldüğü düşünülüyor. Defalarca denenmesine rağmen bu mezar odasına bugüne dek ulaşılamadı."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Dev heykel başları",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Mount Nemrut",
+    "Commagene"
+   ],
+   "ust": "DEV HEYKELLER",
+   "buyuk": "BAŞLARI YERDE",
+   "metin": "Teraslardaki dev tanrı heykellerinin taş başları bugün yerde duruyor.",
+   "model": "kristal",
+   "renk": "#ffd23f",
+   "karusel": {
+    "baslik": "Heykellerin başları yerde",
+    "metin": "Tepenin teraslarında tahtlarda oturan dev tanrı heykelleri var. Bu heykellerin taş başları bugün gövdelerinden ayrı, yerde duruyor."
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "SENCE",
+  "buyuk": "BULUNUR MU?",
+  "metin": "Kralın mezarı bir gün bulunur mu? Evet mi, hayır mı?",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Nemrut Dağı'nın zirvesindeki tepe nasıl yapıldı?",
+  "aciklama": "Adıyaman'daki Nemrut Dağı'nın zirvesinde, Kommagene Kralı I. Antiokhos'un mezarının üstüne kırılmış kireçtaşı parçalarıyla yaklaşık 50 metrelik bir tepe yığıldı. Mezar odasına hâlâ ulaşılamadı.",
+  "etiketler": [
+   "nemrut dağı",
+   "kommagene",
+   "antiokhos",
+   "adıyaman",
+   "arkeoloji",
+   "nasıl yapmışlar",
+   "ilginç bilgiler"
+  ],
+  "yorum": "Kralın mezarı bir gün bulunur mu? Evet / Hayır yaz 👇",
+  "kapak": {
+   "rozet": "NASIL?",
+   "ust": "NEMRUT'UN",
+   "vurgu": "ZİRVESİ",
+   "alt": "İNSAN YAPIMI",
+   "serit": "MEZAR HÂLÂ KAYIP"
+  },
+  "kaynaklar": "T.C. Kültür ve Turizm Bakanlığı, World History Encyclopedia, Livius.org"
+ }
+}

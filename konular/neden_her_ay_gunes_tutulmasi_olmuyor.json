@@ -1,0 +1,147 @@
+{
+ "baslik": "Neden her ay Güneş tutulması olmuyor?",
+ "seri": "Uzayın Tuhaflıkları",
+ "no": 14,
+ "bicim": "soru",
+ "etiket": "Uzayın Tuhaflıkları",
+ "olcek": "",
+ "kanca": {
+  "ust": "HER AY",
+  "buyuk": "AY ARADA",
+  "metin": "Ay her ay Güneş ile Dünya'nın arasından geçiyor ama çoğu zaman tutulma olmuyor.",
+  "model": "kristal",
+  "renk": "#ff9f1c",
+  "karusel": "Ay her ay Güneş ile Dünya'nın arasından geçiyor ama çoğu zaman Güneş tutulması olmuyor."
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Yeni ay",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "New moon",
+    "Lunar phase"
+   ],
+   "ust": "YENİ AY",
+   "buyuk": "ARADA AMA",
+   "metin": "Yeni ay evresinde Ay, Güneş ile Dünya'nın arasına girer.",
+   "model": "kristal",
+   "renk": "#ff9f1c",
+   "karusel": {
+    "baslik": "Yeni ayda Ay arada",
+    "metin": "Yeni ay evresinde Ay, Güneş ile Dünya'nın arasına girer. Buna rağmen çoğu yeni ayda tutulma olmaz."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Ay yörüngesi",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Orbit of the Moon",
+    "Moon"
+   ],
+   "ust": "EĞİK YÖRÜNGE",
+   "buyuk": "HAFİF YAMUK",
+   "metin": "Ama Ay'ın yörüngesi, Dünya'nın Güneş çevresindeki yörüngesine göre eğik.",
+   "model": "kristal",
+   "renk": "#2ec4b6",
+   "karusel": {
+    "baslik": "Ay'ın yörüngesi eğik",
+    "metin": "Ay'ın Dünya çevresindeki yörüngesi, Dünya'nın Güneş çevresindeki yörüngesine göre biraz eğik duruyor."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Ay'ın gölgesi",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Solar eclipse",
+    "Umbra, penumbra and antumbra"
+   ],
+   "ust": "GÖLGE",
+   "buyuk": "ISKALIYOR",
+   "metin": "Bu yüzden Ay'ın gölgesi çoğu zaman Dünya'nın biraz üstünden ya da altından geçer. Uzayın Tuhaflıkları serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#e76f51",
+   "karusel": {
+    "baslik": "Gölge Dünya'yı ıskalar",
+    "metin": "Yörünge eğik olduğu için Ay'ın gölgesi çoğu zaman Dünya'nın biraz üstünden ya da altından geçip gider."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Doğru an",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Lunar node",
+    "Eclipse season"
+   ],
+   "ust": "DOĞRU AN",
+   "buyuk": "AYNI DÜZLEM",
+   "metin": "Tutulma için yeni ay, Ay Dünya'nın yörünge düzlemini keserken gelmeli.",
+   "model": "kristal",
+   "renk": "#4cc9f0",
+   "karusel": {
+    "baslik": "Zamanlama çok önemli",
+    "metin": "Tutulma olması için yeni ay, Ay'ın Dünya'nın yörünge düzlemini kestiği ana denk gelmeli."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Güneş tutulması",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Solar eclipse",
+    "Solar eclipse of August 21, 2017"
+   ],
+   "ust": "GÖLGE DÜŞER",
+   "buyuk": "TUTULMA",
+   "metin": "İşte o zaman gölge tam Dünya'ya düşer ve Güneş tutulması olur.",
+   "model": "kristal",
+   "renk": "#ffd23f",
+   "karusel": {
+    "baslik": "Gölge Dünya'ya düşer",
+    "metin": "Bu denk geldiğinde Ay'ın gölgesi Dünya'nın üzerine düşer ve Güneş tutulması gerçekleşir."
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "SEN",
+  "buyuk": "İZLEDİN Mİ?",
+  "metin": "Hiç Güneş tutulması izledin mi? Evet mi, hayır mı?",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Neden her ay Güneş tutulması olmuyor?",
+  "aciklama": "Ay her yeni ayda Güneş ile Dünya'nın arasına girer, ama yörüngesi eğik olduğu için gölgesi çoğu zaman Dünya'yı ıskalar. Tutulma, Ay yörünge düzlemini keserken yeni ay olduğunda gerçekleşir.",
+  "etiketler": [
+   "güneş tutulması",
+   "ay",
+   "yeni ay",
+   "uzay",
+   "uzayın tuhaflıkları",
+   "astronomi",
+   "ilginç bilgiler"
+  ],
+  "yorum": "Hiç Güneş tutulması izledin mi? Evet / Hayır yaz 👇",
+  "kapak": {
+   "rozet": "NEDEN?",
+   "ust": "HER AY",
+   "vurgu": "TUTULMA YOK",
+   "alt": "AY'IN SIRRI",
+   "serit": "YÖRÜNGE EĞİK"
+  },
+  "kaynaklar": "NASA Science, The Planetary Society (NASA SVS görseli)"
+ }
+}

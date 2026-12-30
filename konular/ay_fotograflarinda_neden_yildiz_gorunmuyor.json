@@ -1,0 +1,147 @@
+{
+ "baslik": "Ay fotoğraflarında neden yıldız görünmüyor?",
+ "seri": "Uzayın Tuhaflıkları",
+ "no": 15,
+ "bicim": "soru",
+ "etiket": "Uzayın Tuhaflıkları",
+ "olcek": "",
+ "kanca": {
+  "ust": "AY FOTOĞRAFI",
+  "buyuk": "YILDIZ YOK",
+  "metin": "Ay'da çekilen fotoğraflarda gökyüzü simsiyah ama tek bir yıldız bile görünmüyor.",
+  "model": "kristal",
+  "renk": "#ff9f1c",
+  "karusel": "Apollo astronotlarının Ay'da çektiği fotoğraflarda gökyüzü simsiyah ama yıldız görünmüyor."
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Ay yüzeyi",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Apollo 11",
+    "Apollo program"
+   ],
+   "ust": "PARLAK KONU",
+   "buyuk": "GÜNEŞ ALTINDA",
+   "metin": "Astronotlar güneşte parlayan Ay yüzeyini ve beyaz giysileri çekiyordu.",
+   "model": "kristal",
+   "renk": "#ff9f1c",
+   "karusel": {
+    "baslik": "Çekilen her şey parlaktı",
+    "metin": "Apollo astronotları güneş altında parlayan Ay yüzeyini ve beyaz uzay giysilerini fotoğrafladı."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Fotoğraf makinesi",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Apollo 11",
+    "Hasselblad"
+   ],
+   "ust": "KISA POZLAMA",
+   "buyuk": "AZ IŞIK",
+   "metin": "Parlak konu için makine çok kısa süre ışık alacak şekilde ayarlandı.",
+   "model": "kristal",
+   "renk": "#2ec4b6",
+   "karusel": {
+    "baslik": "Pozlama çok kısaydı",
+    "metin": "Parlak konular için fotoğraf makinesi çok kısa süre ışık alacak şekilde ayarlandı."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Sönük yıldızlar",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Apollo 15",
+    "Moon landing"
+   ],
+   "ust": "SÖNÜK YILDIZ",
+   "buyuk": "YETİŞEMEDİ",
+   "metin": "Bu kısa sürede yıldızların sönük ışığı fotoğrafa geçemedi. Uzayın Tuhaflıkları serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#e76f51",
+   "karusel": {
+    "baslik": "Yıldızlar kayda geçmedi",
+    "metin": "Pozlama çok kısa olduğu için yıldızların sönük ışığı fotoğrafa geçecek kadar birikemedi."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Pencere önü",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Silhouette",
+    "Backlighting (lighting design)"
+   ],
+   "ust": "PENCERE ÖNÜ",
+   "buyuk": "SİLÜET",
+   "metin": "Parlak bir pencerenin önünde çekilen birinin yüzünün karanlık çıkması gibi.",
+   "model": "kristal",
+   "renk": "#4cc9f0",
+   "karusel": {
+    "baslik": "Bir benzetme",
+    "metin": "Parlak bir pencerenin önünde çekilen birinin yüzü karanlık çıkar. Yıldızlar da parlak Ay yüzeyinin yanında böyle kaybolur."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Uzun pozlama",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Long-exposure photography",
+    "Milky Way"
+   ],
+   "ust": "UZUN POZLAMA",
+   "buyuk": "YILDIZLAR ÇIKAR",
+   "metin": "Yıldızlı gece fotoğrafları ise dakikalarca süren uzun pozlamayla çekilir.",
+   "model": "kristal",
+   "renk": "#ffd23f",
+   "karusel": {
+    "baslik": "Yıldızlar için uzun süre gerekir",
+    "metin": "Gökyüzü yıldızlarla dolu fotoğraflar uzun pozlamayla çekilir. Bu süre çoğu zaman dakikalarca sürer."
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "SEN",
+  "buyuk": "DENEDİN Mİ?",
+  "metin": "Telefonla yıldız fotoğrafı çekmeyi denedin mi? Evet mi, hayır mı?",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Ay fotoğraflarında neden yıldız görünmüyor?",
+  "aciklama": "Apollo fotoğrafları parlak Ay yüzeyine ve beyaz giysilere göre çok kısa pozlamayla çekildi. Bu sürede sönük yıldız ışığı kayda geçmedi; yıldızlı fotoğraflar uzun pozlama ister.",
+  "etiketler": [
+   "ay",
+   "apollo",
+   "uzay fotoğrafı",
+   "astronomi",
+   "uzayın tuhaflıkları",
+   "fotoğrafçılık",
+   "ilginç bilgiler"
+  ],
+  "yorum": "Telefonla yıldız çekmeyi denedin mi? Evet / Hayır yaz 👇",
+  "kapak": {
+   "rozet": "NEDEN?",
+   "ust": "AY'DA",
+   "vurgu": "YILDIZ YOK",
+   "alt": "FOTOĞRAF SIRRI",
+   "serit": "POZLAMA ÇOK KISA"
+  },
+  "kaynaklar": "The Planetary Society, NASA (Earth Matters)"
+ }
+}

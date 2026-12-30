@@ -1,0 +1,147 @@
+{
+ "baslik": "Mısırlılar dev taşları kumda nasıl kaydırdı?",
+ "seri": "Nasıl Yapmışlar?",
+ "no": 10,
+ "bicim": "soru",
+ "etiket": "Nasıl Yapmışlar?",
+ "olcek": "",
+ "kanca": {
+  "ust": "SIRRI BASİT",
+  "buyuk": "BİRAZ SU",
+  "metin": "Mısırlıların dev taşları çekerken kullandığı sır büyük olasılıkla birkaç kova suydu.",
+  "model": "kristal",
+  "renk": "#ff9f1c",
+  "karusel": "Araştırmacılara göre Mısırlılar dev taşları çekerken büyük olasılıkla kumu suyla ıslattı."
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Tahta kızak",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Sledge",
+    "Egyptian pyramid construction techniques"
+   ],
+   "ust": "TAHTA KIZAK",
+   "buyuk": "ÇÖL KUMU",
+   "metin": "Ağır taşlar ve heykeller tahta kızaklara konup kumun üstünde çekiliyordu.",
+   "model": "kristal",
+   "renk": "#ff9f1c",
+   "karusel": {
+    "baslik": "Taşlar kızakla çekiliyordu",
+    "metin": "Mısırlılar ağır taşları ve dev heykelleri tahta kızaklara yerleştirip kumun üzerinde çekiyordu."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Kuru kum",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Sand",
+    "Erg (landform)"
+   ],
+   "ust": "KURU KUM",
+   "buyuk": "ÖNDE YIĞILIR",
+   "metin": "Kuru kum kızağın önünde yığılıp çekmeyi zorlaştırıyordu.",
+   "model": "kristal",
+   "renk": "#2ec4b6",
+   "karusel": {
+    "baslik": "Kuru kum işi zorlaştırıyor",
+    "metin": "Kuru kumda kızak ilerledikçe önünde kum yığılıyor. Bu yığın kızağı çekmeyi zorlaştırıyor."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Islak kum deneyi",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Sand",
+    "Friction"
+   ],
+   "ust": "DOĞRU MİKTAR SU",
+   "buyuk": "KUVVET YARIYA",
+   "metin": "Deneyde kum doğru miktarda ıslatılınca gereken çekme kuvveti yaklaşık yarıya indi. Nasıl Yapmışlar serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#e76f51",
+   "karusel": {
+    "baslik": "Islak kumda kuvvet yarıya iniyor",
+    "metin": "2014'te yapılan deneyde kum doğru miktarda ıslatılınca kızağı çekmek için gereken kuvvet yaklaşık yarıya indi."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Kum taneleri",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Sand",
+    "Capillary action"
+   ],
+   "ust": "MİNİK KÖPRÜLER",
+   "buyuk": "KUM SERTLEŞİR",
+   "metin": "Su damlacıkları kum tanelerini birbirine bağlayıp zemini sertleştiriyor.",
+   "model": "kristal",
+   "renk": "#4cc9f0",
+   "karusel": {
+    "baslik": "Su kum tanelerini bağlıyor",
+    "metin": "Islak kumda küçük su damlacıkları taneleri birbirine bağlıyor. Zemin sertleşiyor ve kızağın önünde kum yığılmıyor."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Mezar resmi",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Djehutihotep",
+    "Tomb of Djehutihotep"
+   ],
+   "ust": "MEZAR RESMİ",
+   "buyuk": "SU DÖKEN İŞÇİ",
+   "metin": "Djehutihotep'in mezarındaki resimde de kızağın önüne su döken biri görülüyor.",
+   "model": "kristal",
+   "renk": "#ffd23f",
+   "karusel": {
+    "baslik": "Eski bir resim ipucu veriyor",
+    "metin": "Djehutihotep'in mezarındaki duvar resminde dev bir heykeli taşıyan kızağın önüne su döken bir kişi görülüyor."
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "SENCE",
+  "buyuk": "ISLAK MI KURU MU?",
+  "metin": "Sence hangisi daha kaygan, ıslak kum mu kuru kum mu? Tek kelimeyle yaz.",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Mısırlılar dev taşları kumda nasıl kaydırdı?",
+  "aciklama": "Amsterdam Üniversitesi'nin de yer aldığı 2014 deneyine göre doğru miktarda ıslatılan kum, kızağı çekmek için gereken kuvveti yaklaşık yarıya indiriyor. Djehutihotep'in mezar resmi, Mısırlıların bu yöntemi büyük olasılıkla kullandığını düşündürüyor.",
+  "etiketler": [
+   "antik mısır",
+   "piramitler",
+   "ıslak kum",
+   "sürtünme",
+   "mühendislik",
+   "nasıl yapmışlar",
+   "ilginç bilgiler"
+  ],
+  "yorum": "Islak kum mu, kuru kum mu daha kaygan? Tek kelimeyle yaz 👇",
+  "kapak": {
+   "rozet": "NASIL?",
+   "ust": "DEV TAŞLARIN",
+   "vurgu": "SIRRI",
+   "alt": "ISLAK KUM",
+   "serit": "KUVVET YARIYA İNDİ"
+  },
+  "kaynaklar": "Amsterdam Üniversitesi (Physical Review Letters, 2014), Physics World"
+ }
+}

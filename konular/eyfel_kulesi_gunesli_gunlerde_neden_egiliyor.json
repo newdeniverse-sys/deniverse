@@ -1,0 +1,146 @@
+{
+ "baslik": "Eyfel Kulesi güneşli günlerde neden eğiliyor?",
+ "seri": "Nasıl Yapmışlar?",
+ "no": 15,
+ "bicim": "soru",
+ "etiket": "Nasıl Yapmışlar?",
+ "olcek": "",
+ "kanca": {
+  "ust": "GÜNEŞLİ GÜN",
+  "buyuk": "KULE EĞİLİR",
+  "metin": "Eyfel Kulesi güneşli günlerde güneşten uzağa doğru hafifçe eğiliyor.",
+  "model": "kristal",
+  "renk": "#ff9f1c",
+  "karusel": "Eyfel Kulesi güneşli günlerde güneşin ters yönüne doğru hafifçe eğiliyor."
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Demir kule",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Eiffel Tower",
+    "Puddling (metallurgy)"
+   ],
+   "ust": "TEK MALZEME",
+   "buyuk": "DEMİR KULE",
+   "metin": "Kule pudlaj demirinden yapıldı ve bu metal ısındıkça genleşir.",
+   "model": "kristal",
+   "renk": "#ff9f1c",
+   "karusel": {
+    "baslik": "Kule demirden yapıldı",
+    "metin": "Eyfel Kulesi pudlaj demiri denen bir demirden yapıldı. Her metal gibi bu demir de ısındıkça genleşir."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Güneşli yüz",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Eiffel Tower"
+   ],
+   "ust": "TEK YÜZ ISINIR",
+   "buyuk": "GÜNEŞ TARAFI",
+   "metin": "Güneş kulenin dört yüzünden yalnızca birini ısıtır, o yüz daha çok uzar.",
+   "model": "kristal",
+   "renk": "#2ec4b6",
+   "karusel": {
+    "baslik": "Bir yüz daha çok ısınır",
+    "metin": "Güneş ışığı kulenin dört yüzünden yalnızca birine vurur. Isınan bu yüz diğerlerinden daha fazla uzar."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Eğilen kule",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Eiffel Tower",
+    "Thermal expansion"
+   ],
+   "ust": "SONUÇ",
+   "buyuk": "TERS YÖNE EĞİM",
+   "metin": "Uzayan yüz kuleyi güneşin tersine doğru iter. Nasıl Yapmışlar serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#e76f51",
+   "karusel": {
+    "baslik": "Kule güneşten uzaklaşır",
+    "metin": "Isınıp uzayan yüz, kuleyi güneşin ters yönüne doğru hafifçe iter ve kule o tarafa eğilir."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Kulenin tepesi",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Eiffel Tower",
+    "Champ de Mars"
+   ],
+   "ust": "GÜN BOYU",
+   "buyuk": "15 CM DAİRE",
+   "metin": "Gün boyunca kulenin tepesi yaklaşık 15 santimlik bir daire çizebiliyor.",
+   "model": "kristal",
+   "renk": "#4cc9f0",
+   "karusel": {
+    "baslik": "Tepe küçük bir daire çizer",
+    "metin": "Güneş gün boyunca yer değiştirdikçe kulenin tepesi de hareket eder ve yaklaşık 15 santimlik bir daire çizebilir."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Kış ve yaz",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Eiffel Tower",
+    "Thermal expansion"
+   ],
+   "ust": "MEVSİMLER",
+   "buyuk": "BOY DEĞİŞİR",
+   "metin": "Yazın sıcakta birkaç milimetre uzar, kışın soğukta birkaç milimetre kısalır.",
+   "model": "kristal",
+   "renk": "#ffd23f",
+   "karusel": {
+    "baslik": "Kulenin boyu da değişir",
+    "metin": "Eyfel Kulesi yazın sıcakta birkaç milimetre uzar, kışın soğukta ise birkaç milimetre kısalır."
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "SENCE",
+  "buyuk": "KAÇ METRE?",
+  "metin": "Eyfel Kulesi antenleriyle kaç metre? Sayıyla yaz.",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Eyfel Kulesi güneşli günlerde neden eğiliyor?",
+  "aciklama": "Eyfel Kulesi pudlaj demirinden yapıldı. Güneş yalnızca bir yüzünü ısıttığında o yüz genleşir ve kule güneşin tersine eğilir; tepesi gün boyunca yaklaşık 15 cm'lik bir daire çizebilir.",
+  "etiketler": [
+   "eyfel kulesi",
+   "paris",
+   "ısıl genleşme",
+   "demir",
+   "mühendislik",
+   "nasıl yapmışlar",
+   "ilginç bilgiler"
+  ],
+  "yorum": "Eyfel Kulesi antenleriyle kaç metre? Sayıyla yaz 👇",
+  "kapak": {
+   "rozet": "NEDEN?",
+   "ust": "EYFEL",
+   "vurgu": "EĞİLİYOR",
+   "alt": "GÜNEŞTEN KAÇIYOR",
+   "serit": "TEPESİ 15 CM DÖNER"
+  },
+  "kaynaklar": "Eyfel Kulesi resmi sitesi (toureiffel.paris), Sortiraparis"
+ }
+}

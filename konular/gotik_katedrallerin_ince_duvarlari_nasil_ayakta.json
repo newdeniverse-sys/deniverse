@@ -1,0 +1,146 @@
+{
+ "baslik": "Gotik katedrallerin ince duvarları nasıl ayakta?",
+ "seri": "Nasıl Yapmışlar?",
+ "no": 14,
+ "bicim": "soru",
+ "etiket": "Nasıl Yapmışlar?",
+ "olcek": "",
+ "kanca": {
+  "ust": "İNCE DUVAR",
+  "buyuk": "DEV PENCERE",
+  "metin": "Gotik katedrallerin ince duvarları, ağır taş tavanı dışarıdaki kemerlerin yardımıyla taşıyor.",
+  "model": "kristal",
+  "renk": "#ff9f1c",
+  "karusel": "Gotik katedrallerin ince duvarları, ağır taş tavanı dışarıdaki kemerli desteklerin yardımıyla taşıyor."
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "Taş tonoz",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Rib vault",
+    "Gothic architecture"
+   ],
+   "ust": "TAŞ TAVAN",
+   "buyuk": "DIŞA İTER",
+   "metin": "Taş tonozlu tavanlar ağırlıklarıyla duvarları dışarı doğru iter.",
+   "model": "kristal",
+   "renk": "#ff9f1c",
+   "karusel": {
+    "baslik": "Tavan duvarları iter",
+    "metin": "Gotik katedrallerdeki taş tonozlu tavanlar, ağırlıkları yüzünden duvarları sürekli dışarı doğru iter."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Uçan payanda",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Flying buttress"
+   ],
+   "ust": "UÇAN PAYANDA",
+   "buyuk": "DIŞ DESTEK",
+   "metin": "Ustalar duvarın dışına, havada uzanan kemerli taş destekler kurdu.",
+   "model": "kristal",
+   "renk": "#2ec4b6",
+   "karusel": {
+    "baslik": "Duvarın dışına destek",
+    "metin": "Ustalar duvarların dışına, havada uzanan kemerli taş destekler kurdu. Bunlara uçan payanda denir."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Payanda kemerleri",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Flying buttress",
+    "Notre-Dame de Paris"
+   ],
+   "ust": "YÜK DIŞARIDA",
+   "buyuk": "DUVAR RAHATLAR",
+   "metin": "Bu kemerler tavanın itmesini duvardan alıp dışarıdaki desteklere aktarıyor. Nasıl Yapmışlar serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#e76f51",
+   "karusel": {
+    "baslik": "Yük duvardan alınıyor",
+    "metin": "Uçan payandalar, tavanın yanlara doğru itmesini duvardan alıp dışarıdaki taş desteklere aktarıyor."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Yüksek duvarlar",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Gothic architecture",
+    "Gothic cathedrals and churches"
+   ],
+   "ust": "DUVARLAR",
+   "buyuk": "İNCELDİ",
+   "metin": "Yük azalınca duvarlar hem inceldi hem de yükseldi.",
+   "model": "kristal",
+   "renk": "#4cc9f0",
+   "karusel": {
+    "baslik": "Duvarlar inceldi",
+    "metin": "Duvarlara binen yük azalınca ustalar duvarları hem daha ince hem de daha yüksek yapabildi."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Vitray pencereler",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Stained glass",
+    "Chartres Cathedral"
+   ],
+   "ust": "VİTRAYLAR",
+   "buyuk": "DEV PENCERE",
+   "metin": "Taş duvarların yerini büyük renkli cam pencereler aldı.",
+   "model": "kristal",
+   "renk": "#ffd23f",
+   "karusel": {
+    "baslik": "Duvar yerine renkli cam",
+    "metin": "İnce duvarlarda taşın yerini büyük renkli cam pencereler aldı. İçeriden bakınca duvarlar kaybolmuş gibi görünür."
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "SENCE",
+  "buyuk": "KAÇ YÜZYIL?",
+  "metin": "Sence bu katedraller kaç yüzyıl daha ayakta kalır? Sayıyla yaz.",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Gotik katedrallerin ince duvarları nasıl ayakta?",
+  "aciklama": "Gotik katedrallerde uçan payandalar, taş tonozların duvarları dışarı iten yükünü dışarıdaki desteklere aktarır. Böylece duvarlar inceldi, yükseldi ve büyük vitray pencereler mümkün oldu.",
+  "etiketler": [
+   "gotik mimari",
+   "katedral",
+   "uçan payanda",
+   "vitray",
+   "mimari",
+   "nasıl yapmışlar",
+   "ilginç bilgiler"
+  ],
+  "yorum": "Bu katedraller kaç yüzyıl daha dayanır? Sayıyla yaz 👇",
+  "kapak": {
+   "rozet": "NASIL?",
+   "ust": "İNCE DUVARLI",
+   "vurgu": "KATEDRAL",
+   "alt": "UÇAN PAYANDA",
+   "serit": "YÜKÜ DIŞARI ATTI"
+  },
+  "kaynaklar": "World History Encyclopedia, Hanover College (Notre-Dame)"
+ }
+}

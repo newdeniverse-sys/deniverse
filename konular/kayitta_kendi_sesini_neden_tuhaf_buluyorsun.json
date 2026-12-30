@@ -1,0 +1,147 @@
+{
+ "baslik": "Kayıtta kendi sesini neden tuhaf buluyorsun?",
+ "seri": "Vücudun Sırları",
+ "no": 10,
+ "bicim": "soru",
+ "etiket": "Vücudun Sırları",
+ "olcek": "",
+ "kanca": {
+  "ust": "KAYITTAKİ SES",
+  "buyuk": "BAŞKALARI DUYAR",
+  "metin": "Kayıtta duyduğun ses, başkalarının seni duyduğu sese daha yakın olabilir.",
+  "model": "kristal",
+  "renk": "#ff9f1c",
+  "karusel": "Kayıtta duyduğun ses, başkalarının seni duyduğu sese daha yakın olabilir."
+ },
+ "sahneler": [
+  {
+   "sira": 0,
+   "ad": "İki yol",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Bone conduction",
+    "Ear"
+   ],
+   "ust": "İKİ YOL",
+   "buyuk": "HAVA VE KEMİK",
+   "metin": "Konuşurken sesini iki yoldan duyarsın: havadan ve kafatası kemiklerinden.",
+   "model": "kristal",
+   "renk": "#ff9f1c",
+   "karusel": {
+    "baslik": "Sesini iki yoldan duyarsın",
+    "metin": "Konuşurken kendi sesin kulağına iki yoldan ulaşır: havadan ve kafatası kemiklerinden geçerek."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Kemik iletimi",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Bone conduction",
+    "Skull"
+   ],
+   "ust": "KEMİK YOLU",
+   "buyuk": "KALIN SESLER",
+   "metin": "Kemikten gelen titreşimler sesinin kalın, düşük tonlarını güçlendirir.",
+   "model": "kristal",
+   "renk": "#2ec4b6",
+   "karusel": {
+    "baslik": "Kemik yolu sesi kalınlaştırır",
+    "metin": "Kemikler üzerinden gelen titreşimler sesinin kalın ve düşük tonlarını güçlendirir."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Mikrofon",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Microphone",
+    "Sound recording and reproduction"
+   ],
+   "ust": "KAYIT",
+   "buyuk": "SADECE HAVA",
+   "metin": "Kayıt ise yalnızca havadan gelen sesi yakalar, kemik yolu devreden çıkar. Vücudun Sırları serisi için abone ol!",
+   "model": "kristal",
+   "renk": "#e76f51",
+   "karusel": {
+    "baslik": "Kayıt yalnızca havayı duyar",
+    "metin": "Mikrofon yalnızca havadan gelen sesi kaydeder. Kafatasından gelen katkı kayıtta yer almaz."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "İnce ses",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Human voice",
+    "Vocal cords"
+   ],
+   "ust": "SONUÇ",
+   "buyuk": "DAHA İNCE SES",
+   "metin": "Bu yüzden kayıttaki sesin sana daha ince ve tiz gelir.",
+   "model": "kristal",
+   "renk": "#4cc9f0",
+   "karusel": {
+    "baslik": "Kayıtta ses inceliyor",
+    "metin": "Kemik katkısı olmadığı için kayıttaki sesin sana daha ince ve tiz gelir."
+   }
+  },
+  {
+   "sira": 0,
+   "ad": "Alışkanlık",
+   "latin": "",
+   "toksin": "",
+   "tehlike": 1,
+   "ara": [
+    "Human voice",
+    "Hearing"
+   ],
+   "ust": "ALIŞKANLIK",
+   "buyuk": "YABANCI SES",
+   "metin": "Beynin sesini hep kemik katkısıyla duymaya alışık olduğu için kaydı yadırgar.",
+   "model": "kristal",
+   "renk": "#ffd23f",
+   "karusel": {
+    "baslik": "Beynin alışık değil",
+    "metin": "Kendi sesini hep kemik katkısıyla duyduğun için kayıttaki sesi tanıdık bulmazsın ve yadırgarsın."
+   }
+  }
+ ],
+ "kapanis": {
+  "ust": "SEN",
+  "buyuk": "SEVİYOR MUSUN?",
+  "metin": "Kayıttaki sesini seviyor musun? Evet mi, hayır mı?",
+  "model": "kristal",
+  "renk": "#2ec4b6"
+ },
+ "yt": {
+  "baslik": "Kayıtta kendi sesini neden tuhaf buluyorsun?",
+  "aciklama": "Konuşurken sesini hem havadan hem kafatası kemiklerinden duyarsın; kemik yolu kalın tonları güçlendirir. Kayıt yalnızca havadan gelen sesi alır, bu yüzden sesin daha ince gelir.",
+  "etiketler": [
+   "ses",
+   "kemik iletimi",
+   "kulak",
+   "insan vücudu",
+   "vücudun sırları",
+   "beyin",
+   "ilginç bilgiler"
+  ],
+  "yorum": "Kayıttaki sesini seviyor musun? Evet / Hayır yaz 👇",
+  "kapak": {
+   "rozet": "NEDEN?",
+   "ust": "KAYITTA",
+   "vurgu": "SESİN TUHAF",
+   "alt": "KEMİK YOLU YOK",
+   "serit": "BAŞKALARI BÖYLE DUYUYOR"
+  },
+  "kaynaklar": "Scientific American (Washington Üniversitesi, St. Louis), The Conversation / Popular Science, WHYY (Michigan State Üniversitesi)"
+ }
+}
