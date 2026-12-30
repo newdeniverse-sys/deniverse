@@ -32,6 +32,14 @@
    "karusel": {
     "baslik": "Sesini iki yoldan duyarsın",
     "metin": "Konuşurken kendi sesin kulağına iki yoldan ulaşır: havadan ve kafatası kemiklerinden geçerek."
+   },
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Tidens_naturl%C3%A6re_fig40.png/1280px-Tidens_naturl%C3%A6re_fig40.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Tidens naturlære fig40",
+    "yazar": "Morten Bisgaard",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Tidens_naturl%C3%A6re_fig40.png"
    }
   },
   {
@@ -52,6 +60,14 @@
    "karusel": {
     "baslik": "Kemik yolu sesi kalınlaştırır",
     "metin": "Kemikler üzerinden gelen titreşimler sesinin kalın ve düşük tonlarını güçlendirir."
+   },
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Lateral_head_skull.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Lateral head skull",
+    "yazar": "Patrick J. Lynch, medical illustrator",
+    "lisans": "CC BY 2.5",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.5",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Lateral_head_skull.jpg"
    }
   },
   {
@@ -72,6 +88,14 @@
    "karusel": {
     "baslik": "Kayıt yalnızca havayı duyar",
     "metin": "Mikrofon yalnızca havadan gelen sesi kaydeder. Kafatasından gelen katkı kayıtta yer almaz."
+   },
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Pop_filter.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Pop filter",
+    "yazar": "midiman",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Pop_filter.jpg"
    }
   },
   {
@@ -92,6 +116,14 @@
    "karusel": {
     "baslik": "Kayıtta ses inceliyor",
     "metin": "Kemik katkısı olmadığı için kayıttaki sesin sana daha ince ve tiz gelir."
+   },
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Microphone_and_cover.JPG/1280px-Microphone_and_cover.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Microphone and cover",
+    "yazar": "Anonimski",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Microphone_and_cover.JPG"
    }
   },
   {
@@ -112,6 +144,14 @@
    "karusel": {
     "baslik": "Beynin alışık değil",
     "metin": "Kendi sesini hep kemik katkısıyla duyduğun için kayıttaki sesi tanıdık bulmazsın ve yadırgarsın."
+   },
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Sony-pcm-m10.jpg/1280px-Sony-pcm-m10.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Sony-pcm-m10",
+    "yazar": "Evan-Amos",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Sony-pcm-m10.jpg"
    }
   }
  ],

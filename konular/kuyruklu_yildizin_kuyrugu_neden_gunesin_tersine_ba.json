@@ -32,6 +32,14 @@
    "karusel": {
     "baslik": "Güneş buzları buharlaştırır",
     "metin": "Kuyruklu yıldız Güneş'e yaklaştıkça yüzeyindeki buzlar buharlaşır. Çevresine gaz ve toz saçılır."
+   },
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Hartley2jets2_epoxi_big.jpg/1280px-Hartley2jets2_epoxi_big.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Hartley2jets2 epoxi big",
+    "yazar": "NASA, JPL-Caltech, UMD, EPOXI Mission",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Hartley2jets2_epoxi_big.jpg"
    }
   },
   {
@@ -52,6 +60,14 @@
    "karusel": {
     "baslik": "Birinci kuyruk tozdan",
     "metin": "Toz kuyruğu, Güneş ışığının tozu itmesiyle oluşur. Kuyruklu yıldız ilerledikçe bu kuyruk hafifçe kıvrılır."
+   },
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Comet_McNaught_over_the_Atacama_Desert.jpg/1280px-Comet_McNaught_over_the_Atacama_Desert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Comet McNaught over the Atacama Desert",
+    "yazar": "G. Hüdepohl/ESO",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Comet_McNaught_over_the_Atacama_Desert.jpg"
    }
   },
   {
@@ -72,6 +88,14 @@
    "karusel": {
     "baslik": "İkinci kuyruk gazdan",
     "metin": "İyon kuyruğunu Güneş rüzgârı denen yüklü parçacıklar iter. Bu kuyruk neredeyse tam Güneş'in ters yönünü gösterir."
+   },
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Comet_Lemmon_Oct_30.png/1280px-Comet_Lemmon_Oct_30.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Comet Lemmon Oct 30",
+    "yazar": "Chuck Ayoub",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Comet_Lemmon_Oct_30.png"
    }
   },
   {
@@ -92,6 +116,14 @@
    "karusel": {
     "baslik": "Kuyrukların rengi farklı",
     "metin": "İyon kuyruğu çoğu zaman mavimsi parlar. Toz kuyruğu ise genellikle beyazımsı görünür."
+   },
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Comet_NEOWISE_2020.jpg/1280px-Comet_NEOWISE_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Comet NEOWISE 2020",
+    "yazar": "Benjamin Inouye ( Photo on photographer’s website ",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Comet_NEOWISE_2020.jpg"
    }
   },
   {
@@ -112,6 +144,14 @@
    "karusel": {
     "baslik": "Kuyruklar çok uzun",
     "metin": "Kuyruklu yıldızların kuyrukları uzayda milyonlarca kilometre uzunluğa ulaşabilir."
+   },
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Iss030e015472_Edit.jpg/1280px-Iss030e015472_Edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Iss030e015472 Edit",
+    "yazar": "NASA/Dan Burbank",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Iss030e015472_Edit.jpg"
    }
   }
  ],

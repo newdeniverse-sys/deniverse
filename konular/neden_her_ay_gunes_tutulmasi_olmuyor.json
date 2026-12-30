@@ -32,6 +32,14 @@
    "karusel": {
     "baslik": "Yeni ayda Ay arada",
     "metin": "Yeni ay evresinde Ay, Güneş ile Dünya'nın arasına girer. Buna rağmen çoğu yeni ayda tutulma olmaz."
+   },
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Moon_Orbit_%28PSF%29.png/1280px-Moon_Orbit_%28PSF%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Moon Orbit (PSF)",
+    "yazar": "Pearson Scott Foresman",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Moon_Orbit_(PSF).png"
    }
   },
   {
@@ -52,6 +60,14 @@
    "karusel": {
     "baslik": "Ay'ın yörüngesi eğik",
     "metin": "Ay'ın Dünya çevresindeki yörüngesi, Dünya'nın Güneş çevresindeki yörüngesine göre biraz eğik duruyor."
+   },
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Moon_Essentials-_Orbit_%28SVS5326_-_orbit_1352_print%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Moon Essentials- Orbit (SVS5326 - orbit 1352 print)",
+    "yazar": "NASA's Scientific Visualization Studio - USRA/Erni",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Moon_Essentials-_Orbit_(SVS5326_-_orbit_1352_print).jpg"
    }
   },
   {
@@ -72,6 +88,14 @@
    "karusel": {
     "baslik": "Gölge Dünya'yı ıskalar",
     "metin": "Yörünge eğik olduğu için Ay'ın gölgesi çoğu zaman Dünya'nın biraz üstünden ya da altından geçip gider."
+   },
+   "secili": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Moon_Essentials-_Orbit_%28SVS5326_-_simple_1351_print%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Moon Essentials- Orbit (SVS5326 - simple 1351 print)",
+    "yazar": "NASA's Scientific Visualization Studio - USRA/Erni",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Moon_Essentials-_Orbit_(SVS5326_-_simple_1351_print).jpg"
    }
   },
   {
@@ -92,6 +116,14 @@
    "karusel": {
     "baslik": "Zamanlama çok önemli",
     "metin": "Tutulma olması için yeni ay, Ay'ın Dünya'nın yörünge düzlemini kestiği ana denk gelmeli."
+   },
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/2008-08-01_Solar_eclipse_progression_with_timestamps.jpg/1280px-2008-08-01_Solar_eclipse_progression_with_timestamps.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "2008-08-01 Solar eclipse progression with timestamps",
+    "yazar": "User:Kalan",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:2008-08-01_Solar_eclipse_progression_with_timestamps.jpg"
    }
   },
   {
@@ -112,6 +144,14 @@
    "karusel": {
     "baslik": "Gölge Dünya'ya düşer",
     "metin": "Bu denk geldiğinde Ay'ın gölgesi Dünya'nın üzerine düşer ve Güneş tutulması gerçekleşir."
+   },
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Eclipse_fromISS_2006-03-29.jpg/1280px-Eclipse_fromISS_2006-03-29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Eclipse fromISS 2006-03-29",
+    "yazar": "NASA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Eclipse_fromISS_2006-03-29.jpg"
    }
   }
  ],

@@ -31,6 +31,14 @@
    "karusel": {
     "baslik": "İstasyon ışığı yansıtır",
     "metin": "Uzay istasyonu kendi ışığını üretmez. Tıpkı Ay gibi Güneş ışığını yansıttığı için görünür."
+   },
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/ISS-66_Prichal_and_Nauka_during_an_outfitting_spacewalk_%28cropped%29.jpg/1280px-ISS-66_Prichal_and_Nauka_during_an_outfitting_spacewalk_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "ISS-66 Prichal and Nauka during an outfitting spacewalk (cropped)",
+    "yazar": "NASA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:ISS-66_Prichal_and_Nauka_during_an_outfitting_spacewalk_(cropped).jpg"
    }
   },
   {
@@ -51,6 +59,14 @@
    "karusel": {
     "baslik": "Paneller ışığı yansıtır",
     "metin": "İstasyonun parlak metal yüzeyleri ve geniş güneş panelleri Güneş ışığını güçlü biçimde yansıtır."
+   },
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/ISS-52_Roll_Out_Solar_Array_%28ROSA%29_%284%29.jpg/1280px-ISS-52_Roll_Out_Solar_Array_%28ROSA%29_%284%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "ISS-52 Roll Out Solar Array (ROSA) (4)",
+    "yazar": "NASA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:ISS-52_Roll_Out_Solar_Array_(ROSA)_(4).jpg"
    }
   },
   {
@@ -71,6 +87,14 @@
    "karusel": {
     "baslik": "En iyi zaman şafak ve akşam",
     "metin": "İstasyon en iyi şafakta ya da akşam karanlığında görülür. O saatlerde yer kararmıştır ama istasyon hâlâ güneş alır."
+   },
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Twilight_December_30%2C_2016.jpg/1280px-Twilight_December_30%2C_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Twilight December 30, 2016",
+    "yazar": "diego_torres",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Twilight_December_30,_2016.jpg"
    }
   },
   {
@@ -91,6 +115,14 @@
    "karusel": {
     "baslik": "İstasyon çok hızlı",
     "metin": "Uzay istasyonu saatte 27 bin kilometreden hızlı gider ve Dünya'nın çevresini yaklaşık 90 dakikada bir dolanır."
+   },
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/ISS042-E-295982_-_View_of_Earth.jpg/1280px-ISS042-E-295982_-_View_of_Earth.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "ISS042-E-295982 - View of Earth",
+    "yazar": "Earth Science and Remote Sensing Unit , Lyndon B. ",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:ISS042-E-295982_-_View_of_Earth.jpg"
    }
   },
   {
@@ -111,6 +143,14 @@
    "karusel": {
     "baslik": "Gece gökyüzünün yıldızı",
     "metin": "En parlak anlarında uzay istasyonu gece gökyüzünde yalnızca Ay'dan daha sönük kalabilir."
+   },
+   "secili": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Earth_horizon_and_International_Space_Station_solar_panel_array_%28Expedition_17_crew%2C_August_2008%29.jpg/1280px-Earth_horizon_and_International_Space_Station_solar_panel_array_%28Expedition_17_crew%2C_August_2008%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Earth horizon and International Space Station solar panel array (Expedition 17 crew, August 2008)",
+    "yazar": "NASA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Earth_horizon_and_International_Space_Station_solar_panel_array_(Expedition_17_crew,_August_2008).jpg"
    }
   }
  ],
