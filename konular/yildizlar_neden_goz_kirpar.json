@@ -8,7 +8,7 @@
  "kanca": {
   "ust": "UZAYDAN BAKSAN",
   "buyuk": "HİÇ KIRPMIYOR",
-  "metin": "Yıldızlar aslında göz kırpmıyor. Uzaydan bakınca sabit parlıyorlar.",
+  "metin": "Yıldızlar aslında hiç göz kırpmıyor.",
   "model": "kristal",
   "renk": "#ff9f1c",
   "karusel": "Yıldızlar aslında göz kırpmıyor. Uzaydan bakıldığında ışıkları sabit görünüyor."
@@ -26,7 +26,7 @@
    ],
    "ust": "IŞIĞIN YOLU",
    "buyuk": "HAVA KATMANLARI",
-   "metin": "Yıldızın ışığı gözüne gelmeden önce kilometrelerce hava katmanından geçiyor.",
+   "metin": "Bize öyle geliyor, çünkü yıldızın ışığı gözüne ulaşmadan önce kilometrelerce kalın bir hava tabakasından geçmek zorunda.",
    "model": "kristal",
    "renk": "#2ec4b6",
    "secili": {
@@ -54,7 +54,7 @@
    ],
    "ust": "HAVA",
    "buyuk": "IŞIĞI BÜKÜYOR",
-   "metin": "Sıcaklığı farklı hava katmanları ışığı her an biraz başka yöne büküyor.",
+   "metin": "O havanın da kimi yeri sıcak, kimi yeri soğuk. Işık her birinden geçerken azıcık yön değiştiriyor.",
    "model": "kristal",
    "renk": "#e76f51",
    "secili": {
@@ -82,7 +82,7 @@
    ],
    "ust": "NOKTA GİBİ",
    "buyuk": "TİTREŞİYOR",
-   "metin": "Yıldız o kadar uzak ki tek bir nokta gibi. Bu yüzden ışığı titreşiyor. Uzayın Tuhaflıkları serisi için abone ol!",
+   "metin": "Yıldız o kadar uzakta ki gözümüze tek bir nokta gibi geliyor. Işığın en ufak oynaması bile onu titriyormuş gibi gösteriyor.",
    "model": "kristal",
    "renk": "#4cc9f0",
    "secili": {
@@ -111,7 +111,7 @@
    ],
    "ust": "GEZEGENLER",
    "buyuk": "DAHA SABİT",
-   "metin": "Gezegenler bize küçük bir disk gibi geldiği için titreşmeleri birbirini dengeliyor.",
+   "metin": "Gezegenlerde bunu pek görmezsin. Onlar bize küçük bir daire gibi göründüğü için titremeler birbirini dengeliyor.",
    "model": "kristal",
    "renk": "#ffd23f",
    "secili": {
@@ -139,7 +139,7 @@
    ],
    "ust": "UZAYDA",
    "buyuk": "KIRPMA YOK",
-   "metin": "Atmosferin üstündeki Hubble teleskobu bu yüzden yıldızları net görüyor.",
+   "metin": "Hubble teleskobunun uzayda olmasının bir güzelliği de bu: arada hava olmayınca yıldızlar tertemiz görünüyor.",
    "model": "kristal",
    "renk": "#ff5d5d",
    "secili": {
@@ -159,7 +159,7 @@
  "kapanis": {
   "ust": "SORU",
   "buyuk": "HANGİSİ?",
-  "metin": "Gökte kırpmadan parlayan bir nokta: yıldız mı, gezegen mi?",
+  "metin": "Hiç kırpmadan parlayan bir nokta görürsen: yıldız mı, gezegen mi?",
   "model": "kristal",
   "renk": "#2ec4b6"
  },

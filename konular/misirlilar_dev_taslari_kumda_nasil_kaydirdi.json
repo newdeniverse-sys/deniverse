@@ -8,7 +8,7 @@
  "kanca": {
   "ust": "SIRRI BASİT",
   "buyuk": "BİRAZ SU",
-  "metin": "Mısırlıların dev taşları çekerken kullandığı sır büyük olasılıkla birkaç kova suydu.",
+  "metin": "Mısırlıların sırrı büyük ihtimalle birkaç kova suydu.",
   "model": "kristal",
   "renk": "#ff9f1c",
   "karusel": "Araştırmacılara göre Mısırlılar dev taşları çekerken büyük olasılıkla kumu suyla ıslattı."
@@ -26,7 +26,7 @@
    ],
    "ust": "TAHTA KIZAK",
    "buyuk": "ÇÖL KUMU",
-   "metin": "Ağır taşlar ve heykeller tahta kızaklara konup kumun üstünde çekiliyordu.",
+   "metin": "Düşünsene, tonlarca ağırlıkta taşları ve heykelleri tahta kızaklara koyup çölün ortasında çekiyorlar.",
    "model": "kristal",
    "renk": "#ff9f1c",
    "karusel": {
@@ -46,7 +46,7 @@
    ],
    "ust": "KURU KUM",
    "buyuk": "ÖNDE YIĞILIR",
-   "metin": "Kuru kum kızağın önünde yığılıp çekmeyi zorlaştırıyordu.",
+   "metin": "Ama kuru kumda bu tam bir eziyet. Kum kızağın önünde yığıldıkça yığılıyor ve seni durduruyor.",
    "model": "kristal",
    "renk": "#2ec4b6",
    "karusel": {
@@ -74,7 +74,7 @@
    ],
    "ust": "DOĞRU MİKTAR SU",
    "buyuk": "KUVVET YARIYA",
-   "metin": "Deneyde kum doğru miktarda ıslatılınca gereken çekme kuvveti yaklaşık yarıya indi. Nasıl Yapmışlar serisi için abone ol!",
+   "metin": "Araştırmacılar bunu denemiş. Kumu tam kararında ıslatınca, kızağı çekmek için gereken kuvvet neredeyse yarıya inmiş.",
    "model": "kristal",
    "renk": "#e76f51",
    "karusel": {
@@ -102,7 +102,7 @@
    ],
    "ust": "MİNİK KÖPRÜLER",
    "buyuk": "KUM SERTLEŞİR",
-   "metin": "Su damlacıkları kum tanelerini birbirine bağlayıp zemini sertleştiriyor.",
+   "metin": "Çünkü su damlacıkları kum tanelerini birbirine tutturuyor. Zemin sertleşince kızak da batmadan kayıyor.",
    "model": "kristal",
    "renk": "#4cc9f0",
    "karusel": {
@@ -130,7 +130,7 @@
    ],
    "ust": "MEZAR RESMİ",
    "buyuk": "SU DÖKEN İŞÇİ",
-   "metin": "Djehutihotep'in mezarındaki resimde de kızağın önüne su döken biri görülüyor.",
+   "metin": "Üstelik elimizde bir de resim var. Eski bir Mısır mezarında, kızağın önüne su döken bir adam çizilmiş.",
    "model": "kristal",
    "renk": "#ffd23f",
    "karusel": {
@@ -150,7 +150,7 @@
  "kapanis": {
   "ust": "SENCE",
   "buyuk": "ISLAK MI KURU MU?",
-  "metin": "Sence hangisi daha kaygan, ıslak kum mu kuru kum mu? Tek kelimeyle yaz.",
+  "metin": "Peki sence hangisi daha kaygan: ıslak kum mu, kuru kum mu?",
   "model": "kristal",
   "renk": "#2ec4b6"
  },

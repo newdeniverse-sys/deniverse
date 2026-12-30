@@ -8,7 +8,7 @@
  "kanca": {
   "ust": "SOĞAN",
   "buyuk": "MADDE SALAR",
-  "metin": "Soğanı kestiğin anda havaya göz yaşartan uçucu bir madde yayılır.",
+  "metin": "Seni ağlatan soğan değil, onun havaya saldığı bir gaz.",
   "model": "kristal",
   "renk": "#ff9f1c",
   "karusel": "Soğanı kestiğin anda havaya gözlerini yaşartan uçucu bir madde yayılır."
@@ -26,7 +26,7 @@
    ],
    "ust": "HÜCRELER",
    "buyuk": "PARÇALANIR",
-   "metin": "Bıçak soğanın hücrelerini parçalayınca içlerindeki enzimler serbest kalır.",
+   "metin": "Soğan kendi hâlinde dururken sana hiçbir şey yapmıyor. Ama bıçağı vurduğun anda hücreleri parçalanıyor ve içindeki enzimler serbest kalıyor.",
    "model": "kristal",
    "renk": "#ff9f1c",
    "karusel": {
@@ -54,7 +54,7 @@
    ],
    "ust": "KİMYASAL ZİNCİR",
    "buyuk": "KÜKÜRTLÜ MADDE",
-   "metin": "Bu enzimler soğandaki kükürtlü maddeleri hızla başka bileşiklere dönüştürür.",
+   "metin": "O enzimler soğandaki kükürtlü maddelerle buluşunca hızlı bir kimyasal zincir başlıyor.",
    "model": "kristal",
    "renk": "#2ec4b6",
    "karusel": {
@@ -82,7 +82,7 @@
    ],
    "ust": "SON ÜRÜN",
    "buyuk": "UÇUCU MADDE",
-   "metin": "Sonunda propantial-S-oksit adlı uçucu bir madde oluşur ve havaya karışır. Vücudun Sırları serisi için abone ol!",
+   "metin": "Bu zincirin sonunda uçucu bir madde ortaya çıkıyor ve havaya karışıp doğruca yüzüne doğru yükseliyor.",
    "model": "kristal",
    "renk": "#e76f51",
    "karusel": {
@@ -110,7 +110,7 @@
    ],
    "ust": "GÖZE ULAŞIR",
    "buyuk": "SİNİRLER UYARILIR",
-   "metin": "Bu madde gözlerine ulaşınca sinirleri uyarır ve gözyaşı bezleri çalışır.",
+   "metin": "Gözüne değdiğinde sinirlerin hemen alarm veriyor. Gözyaşı bezlerin de bu maddeyi yıkamak için çalışmaya başlıyor.",
    "model": "kristal",
    "renk": "#4cc9f0",
    "karusel": {
@@ -138,7 +138,7 @@
    ],
    "ust": "2002 KEŞFİ",
    "buyuk": "JAPON ARAŞTIRMA",
-   "metin": "Bu maddeyi üreten enzimi 2002'de Japon bilim insanları Nature dergisinde tanıttı.",
+   "metin": "İşin ilginci, bu maddeyi üreten enzim uzun süre bilinmiyordu. Onu 2002'de Japon bilim insanları tanıttı.",
    "model": "kristal",
    "renk": "#ffd23f",
    "karusel": {
@@ -158,7 +158,7 @@
  "kapanis": {
   "ust": "SEN",
   "buyuk": "AĞLIYOR MUSUN?",
-  "metin": "Sen soğan doğrarken ağlıyor musun? Evet mi, hayır mı?",
+  "metin": "Peki sen soğan doğrarken ağlıyor musun?",
   "model": "kristal",
   "renk": "#2ec4b6"
  },

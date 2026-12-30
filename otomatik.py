@@ -34,8 +34,26 @@ def dogrula(k):
         s['tehlike']=max(1,min(10,int(s['tehlike']))); s['sira']=int(s['sira'] or 0)
     n=sum(len(s['metin']) for s in [k['kanca'],*k['sahneler'],k['kapanis']])
     assert 330<=n<=820,f'metin uzunluğu {n}; 330-820 karakter olmalı'
-    if k.get('yt'): karusel_dogrula(k)   # ekibin yazdığı senaryolar (üretim sırasında çağrılmaz, videoyu durdurmaz)
+    if k.get('yt'): anlatim_dogrula(k); karusel_dogrula(k)   # ekibin yazdığı senaryolar (üretim sırasında çağrılmaz, videoyu durdurmaz)
     return k
+ANLATIM="""ANLATIM KURALI (Cenk, 31 Aralık 2026: "donuk, kopuk kopuk cümleler oluyor; birine anlatır gibi olsun"):
+1. Kanca: konuyu başlık gibi söyleyen TEK kısa cümle, en çok 60 karakter. Örnek: "Yıldızlar aslında hiç göz kırpmıyor."
+2. Sonra bir arkadaşına anlatır gibi devam et. Beş sahne tek bir akan hikâye olsun: her sahne öncekinin bıraktığı yerden "peki, çünkü, ama, o yüzden, yani, üstelik, işte" gibi doğal bağlarla sürsün. Aynı bağı üst üste kullanma, her cümleye zorla bağ takma.
+3. Ansiklopedi dili yok ("-mektedir", "gerçekleşir", "bulunur"); günlük konuşma dili, -yor'lu anlatım, izleyiciye "sen". Bilgiyi insanın hayatından bir an ya da benzetmeyle canlandır. Telgraf gibi yarım cümle ve art arda üç kısa cümle yazma.
+4. Sahne başına 1-3 cümle, 50-150 karakter; toplam 500-720 karakter.
+5. Sahnelerde abone çağrısı YOK (kapanışa üretim ekler). Kapanış: konuya bağlı, kolay yanıtlanan samimi tek soru, en çok 75 karakter; ekrandaki kapanis.ust/buyuk ve yt.yorum ile aynı soruyu sorsun.
+6. Yazdıktan sonra baştan sona sesli okur gibi oku; bir insanın ağzından çıkmayacak cümleyi değiştir. Akıcılık için bilgi uydurma: kesin olmayanı kesinmiş gibi söyleme.
+Örnek dosyalar: konular/kayitta_kendi_sesini_neden_tuhaf_buluyorsun.json, konular/pluton_neden_artik_gezegen_sayilmiyor.json"""
+def anlatim_dogrula(k):
+    m=[s['metin'] for s in metinler(k)]; n=sum(map(len,m)); h=[]
+    if len(m[0])>60: h.append(f'kanca {len(m[0])} karakter')
+    for i,x in enumerate(m[1:-1],1):
+        if not 45<=len(x)<=150: h.append(f'{i}. sahne {len(x)} karakter')
+        if 'abone' in x.lower(): h.append(f'{i}. sahnede abone çağrısı')
+        if re.search(r'm[ae]kte(dir)?\b',x): h.append(f'{i}. sahnede ansiklopedi dili')
+    if len(m[-1])>75: h.append('kapanış uzun')
+    if not 500<=n<=720: h.append(f'toplam {n} karakter')
+    assert not h,ANLATIM+'\nSORUN: '+', '.join(h)
 def karusel_dogrula(k):
     """Instagram karuseli OKUNUR, dinlenmez: her slaytın kendi başına anlaşılan ayrı metni olmalı (Cenk, 28 Aralık 2026: "düşük cümle gibi olmuş")."""
     kural=('KARUSEL METNİ EKSİK/HATALI: kanca.karusel = tek tam cümle (30-120 karakter); her sahnede karusel = {"baslik": 8-42 karakter, anlamlı kısa cümle ya da soru, "metin": 1-3 TAM cümle, 60-200 karakter}. '
@@ -51,11 +69,11 @@ def kisalt(k):
     """Uzun senaryoyu reddetmek yerine metinleri kısalttırır (hedef yaklaşık 40 sn)."""
     for deneme in range(3):
         n=uzunluk(k)
-        if n<=700: return
+        if n<=780: return
         print(f'metin {n} karakter, kısaltılıyor',flush=True)
         eski=[s['metin'] for s in metinler(k)]
         try:
-            y=gemini(f'Aşağıdaki Türkçe video seslendirme cümlelerini kısalt. Toplam şu an {n} karakter; toplam en çok 640 olmalı, her cümle en çok 75 karakter. '
+            y=gemini(f'Aşağıdaki Türkçe video seslendirme cümlelerini kısalt. Toplam şu an {n} karakter; toplam en çok 700 olmalı. Anlatım bir arkadaşa anlatır gibi akıcı kalsın, cümleler arası bağlar kopmasın. '
                 'Sayı sırası, anlam ve bilgiler korunsun, yeni bilgi ekleme. Yalnızca {"metinler":[...]} JSON döndür; aynı sayıda ve sırada.\n'+json.dumps(eski,ensure_ascii=False),hafif=True)['metinler']
             assert len(y)==len(eski) and all(isinstance(m,str) and m.strip() for m in y),'kısaltma yanıtı hatalı'
             if 330<=sum(map(len,y))<n:
@@ -86,9 +104,8 @@ def yaz(konu):
 Liste ya da geri sayım yapma. Her sahne bir öncekinden doğsun: ipucu, sebep, kanıt, sonuç. İzleyici cevabı parça parça öğrensin.
 Yalnızca JSON döndür: {{"baslik":"en çok 60 karakter, soru, ana arama kelimesi başta","seri":"{' | '.join(SERILER)} seçeneklerinden en uygunu","kanca":{{"ust":"en çok 16 karakter","buyuk":"en çok 16 karakter","metin":"...","renk":"#rrggbb"}},
 "sahneler":[tam {SAHNE} öğe: {{"ad":"fotoğrafı aranacak somut şey","ust":"en çok 16 karakter","buyuk":"en çok 16 karakter","metin":"...","renk":"#rrggbb (canlı)","ara":["Wikimedia Commons için İngilizce arama","ikinci arama"]}}],"kapanis":{{"ust":"...","buyuk":"...","metin":"...","renk":"#rrggbb"}}}}
-Kanca: en şaşırtıcı tek somut gerçek ya da çelişki, en çok 75 karakter. "Biliyor muydun", "gördün mü", "hazır mısın" ve "zifiri karanlık" kullanma.
-Sahne metni: özne ve yüklemi olan 1-2 kısa cümle, en çok 90 karakter, konuşur gibi, izleyiciye hep "sen" de. Kapanış: konuya özgü, tek sözcükle ya da sayıyla yanıtlanabilen soru, en çok 60 karakter; "şaşırttı" sözcüğünü ve abone çağrısını yazma.
-Toplam 380-560 karakter.
+{ANLATIM}
+"Biliyor muydun", "gördün mü", "hazır mısın", "şaşırttı" ve "zifiri karanlık" kullanma.
 Doğruluk her şeyden önemli: yalnızca ders kitabı, NASA ya da müze düzeyinde yerleşik bilgi kullan. Emin olmadığın sayı ve örneği yazma, uydurma. Tartışmalı bilgiyi "olabilir" diye ver. "Asla, tek, yalnızca, en" sözcüklerini ancak kesinse kullan. Zarar vermeye yarayacak bilgi verme."""
     k=gemini(istem)
     assert isinstance(k,dict) and k.get('seri') in SERILER,'seri hatalı'
@@ -98,7 +115,6 @@ Doğruluk her şeyden önemli: yalnızca ders kitabı, NASA ya da müze düzeyin
         s['model']='kristal'; s.pop('parcalar',None)
         assert s.get('ust') and s.get('buyuk'),'ekran başlığı eksik'
     kisalt(k); dogrula(json.loads(json.dumps(k))); denetle(k)
-    s=k['sahneler'][2]; s['metin']=s['metin'].rstrip()+f" {k['seri'].rstrip('?')} serisi için abone ol!"
     return dogrula(k)
 DUSUNME_YOK=set()   # düşünme ayarını reddeden modeller: bir daha denenmez
 def gemini(istem,hafif=False,resimler=(),en_cok=None,azalt=False):
@@ -166,7 +182,7 @@ def sonraki_soru(k,satirlar,i):
         y=KOK/'konular'/f'{ad}.json'
         try: b=json.loads(y.read_text(encoding='utf-8'))['baslik'].strip()
         except (OSError,ValueError,KeyError): return
-        if b and len(b)<=70: s['metin']+=f"{ISARET}{b.rstrip('?')}? Kaçırmamak için abone ol!"
+        if b and len(b)<=70: s['metin']+=f"{ISARET}{b.rstrip('?')}? Merak ediyorsan abone ol, kaçırma."
         return
 def main():
     kuyruk=KOK/'kuyruk.txt'; satirlar=kuyruk.read_text(encoding='utf-8').splitlines()

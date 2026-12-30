@@ -8,7 +8,7 @@
  "kanca": {
   "ust": "BEBEKKEN",
   "buyuk": "DAHA ÇOK KEMİK",
-  "metin": "Doğduğunda vücudunda 300'e yakın kemik vardı. Şimdi 206 tane.",
+  "metin": "Doğduğunda şimdikinden daha çok kemiğin vardı.",
   "model": "kristal",
   "renk": "#ff9f1c",
   "karusel": "Doğduğunda vücudunda 300'e yakın kemik vardı. Yetişkin bir insanda ise 206 kemik var."
@@ -26,7 +26,7 @@
    ],
    "ust": "DOĞUŞTA",
    "buyuk": "300'E YAKIN",
-   "metin": "Yenidoğan bir bebekte yaklaşık 275 ile 300 arasında kemik bulunuyor.",
+   "metin": "Yeni doğmuş bir bebeğin vücudunda 300'e yakın kemik bulunuyor. Senin vücudunda ise büyük ihtimalle 206 tane var.",
    "model": "kristal",
    "renk": "#2ec4b6",
    "secili": {
@@ -54,7 +54,7 @@
    ],
    "ust": "ÇOĞU",
    "buyuk": "KIKIRDAK",
-   "metin": "Bu kemiklerin birçoğu başta yumuşak kıkırdaktan oluşuyor.",
+   "metin": "Peki aradaki kemikler nereye gitti? Aslında hiçbir yere. Bebeklerin kemiklerinin çoğu, başta yumuşacık bir kıkırdak hâlinde.",
    "model": "kristal",
    "renk": "#e76f51",
    "secili": {
@@ -82,7 +82,7 @@
    ],
    "ust": "ZAMANLA",
    "buyuk": "KEMİKLER KAYNAŞIR",
-   "metin": "Büyüdükçe kıkırdak sertleşiyor, küçük kemikler birleşip büyük kemikler oluyor. Vücudun Sırları serisi için abone ol!",
+   "metin": "Sen büyüdükçe o kıkırdak sertleşti, küçük parçalar da birbirine kaynayıp daha büyük kemiklere dönüştü.",
    "model": "kristal",
    "renk": "#4cc9f0",
    "secili": {
@@ -111,7 +111,7 @@
    ],
    "ust": "ÖRNEK",
    "buyuk": "BINGILDAK",
-   "metin": "Bebeğin kafatasındaki yumuşak bıngıldak da kemikler birleştikçe ilk yıllarda kapanıyor.",
+   "metin": "Bunun en bilinen örneği bıngıldak. Bebeğin başındaki o yumuşak yer, kafatası kemikleri birleştikçe ilk yıllarda kapanıyor.",
    "model": "kristal",
    "renk": "#ffd23f",
    "secili": {
@@ -139,7 +139,7 @@
    ],
    "ust": "SONUÇ",
    "buyuk": "206 KEMİK",
-   "metin": "Kaynaşma ergenlik sonrasına dek sürüyor. Yetişkinde çoğunlukla 206 kemik kalıyor.",
+   "metin": "Bu birleşme ergenlikten sonra bile bir süre devam ediyor ve sonunda çoğumuzda 206 kemik kalıyor.",
    "model": "kristal",
    "renk": "#ff5d5d",
    "secili": {
@@ -159,7 +159,7 @@
  "kapanis": {
   "ust": "SORU",
   "buyuk": "KAÇ KEMİK?",
-  "metin": "Bir yetişkinde kaç kemik var? Sayıyla yaz.",
+  "metin": "Peki bir yetişkinde kaç kemik vardı, hatırladın mı?",
   "model": "kristal",
   "renk": "#2ec4b6"
  },

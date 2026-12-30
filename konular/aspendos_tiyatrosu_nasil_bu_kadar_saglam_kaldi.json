@@ -8,7 +8,7 @@
  "kanca": {
   "ust": "ANTALYA",
   "buyuk": "HÂLÂ SAHNEDE",
-  "metin": "Antalya'daki bu Roma tiyatrosu yaklaşık 1850 yıllık ama hâlâ gösterilere ev sahipliği yapıyor.",
+  "metin": "Antalya'da 1850 yıllık bir tiyatro hâlâ ayakta.",
   "model": "kristal",
   "renk": "#ff9f1c",
   "karusel": "Antalya'daki Aspendos Tiyatrosu yaklaşık 1850 yıllık ama bugün hâlâ gösterilere ev sahipliği yapıyor."
@@ -26,7 +26,7 @@
    ],
    "ust": "MİMAR ZENON",
    "buyuk": "2. YÜZYIL",
-   "metin": "Tiyatroyu Marcus Aurelius döneminde, Aspendoslu mimar Zenon yaptı.",
+   "metin": "Adı Aspendos. Roma İmparatoru Marcus Aurelius zamanında, Zenon adında buralı bir mimar yapmış.",
    "model": "kristal",
    "renk": "#ff9f1c",
    "karusel": {
@@ -54,7 +54,7 @@
    ],
    "ust": "YAMACA YASLANDI",
    "buyuk": "DOĞAL TEMEL",
-   "metin": "Oturma basamaklarının bir kısmı tepe yamacına oturtuldu, yükü toprak taşıdı.",
+   "metin": "Bu kadar sağlam kalmasının bir sebebi yeri. Oturma sıralarının bir kısmı tepenin yamacına yaslanıyor, yani yükü toprak da taşıyor.",
    "model": "kristal",
    "renk": "#2ec4b6",
    "karusel": {
@@ -74,7 +74,7 @@
    ],
    "ust": "SELÇUKLULAR",
    "buyuk": "ONARDI",
-   "metin": "13. yüzyılda Selçuklular yapıyı kervansaray olarak kullanıp onardı. Nasıl Yapmışlar serisi için abone ol!",
+   "metin": "İkinci sebep ise boş bırakılmaması. 13. yüzyılda Selçuklular burayı kervansaray olarak kullanmış, kullanırken de onarmış.",
    "model": "kristal",
    "renk": "#e76f51",
    "karusel": {
@@ -102,7 +102,7 @@
    ],
    "ust": "SAHNE BİNASI",
    "buyuk": "AYAKTA",
-   "metin": "İki katlı sahne binası bugün de ayakta; yapı en iyi korunan antik tiyatrolardan.",
+   "metin": "Bu sayede iki katlı sahne binası bile bugüne ulaşmış. Dünyanın en iyi korunmuş antik tiyatrolarından biri sayılıyor.",
    "model": "kristal",
    "renk": "#4cc9f0",
    "karusel": {
@@ -130,7 +130,7 @@
    ],
    "ust": "BUGÜN",
    "buyuk": "OPERA VE BALE",
-   "metin": "Her yaz burada opera ve bale gösterileri düzenleniyor.",
+   "metin": "Üstelik emekliye ayrılmış da değil. Bugün hâlâ opera ve bale gösterilerine ev sahipliği yapıyor.",
    "model": "kristal",
    "renk": "#ffd23f",
    "karusel": {
@@ -142,7 +142,7 @@
  "kapanis": {
   "ust": "SENCE",
   "buyuk": "İZLER MİSİN?",
-  "metin": "Bu antik tiyatroda bir gösteri izlemek ister misin? Evet mi, hayır mı?",
+  "metin": "Sen burada bir gösteri izlemek ister miydin?",
   "model": "kristal",
   "renk": "#2ec4b6"
  },

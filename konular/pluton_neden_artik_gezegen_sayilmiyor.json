@@ -8,7 +8,7 @@
  "kanca": {
   "ust": "76 YIL GEZEGEN",
   "buyuk": "SONRA ÇIKARILDI",
-  "metin": "Plüton 1930'da bulundu, 76 yıl gezegen sayıldı, sonra listeden çıkarıldı.",
+  "metin": "Plüton 76 yıl boyunca bir gezegendi.",
   "model": "kristal",
   "renk": "#ff9f1c",
   "karusel": "Plüton 1930'da bulundu ve 76 yıl gezegen sayıldı. Sonra gezegenler listesinden çıkarıldı."
@@ -26,7 +26,7 @@
    ],
    "ust": "PRAG, 2006",
    "buyuk": "BÜYÜK OYLAMA",
-   "metin": "2006'da Prag'da toplanan Uluslararası Astronomi Birliği gezegeni yeniden tanımladı.",
+   "metin": "1930'da keşfedildi, okul kitaplarına dokuzuncu gezegen olarak girdi. Ta ki 2006'da gökbilimciler Prag'da toplanana kadar.",
    "model": "kristal",
    "renk": "#ff9f1c",
    "karusel": {
@@ -54,7 +54,7 @@
    ],
    "ust": "3 ŞART",
    "buyuk": "GEZEGEN OLMAK",
-   "metin": "Gezegen Güneş'in çevresinde dönmeli, yuvarlak olmalı ve yörüngesini temizlemeli.",
+   "metin": "Orada gezegen olmanın üç şartı belirlendi: Güneş'in etrafında dönmek, yuvarlak olmak ve yörüngesini temizlemiş olmak.",
    "model": "kristal",
    "renk": "#2ec4b6",
    "karusel": {
@@ -82,7 +82,7 @@
    ],
    "ust": "PLÜTON",
    "buyuk": "ŞARTI KARŞILAMADI",
-   "metin": "Plüton yörüngesini paylaşan buzlu cisimleri temizleyemiyor. Uzayın Tuhaflıkları serisi için abone ol!",
+   "metin": "Plüton ilk ikisini geçti ama üçüncüde takıldı. Çünkü yörüngesini hâlâ bir sürü buzlu cisimle paylaşıyor.",
    "model": "kristal",
    "renk": "#e76f51",
    "karusel": {
@@ -111,7 +111,7 @@
    ],
    "ust": "YENİ SINIF",
    "buyuk": "CÜCE GEZEGEN",
-   "metin": "Bu yüzden cüce gezegen oldu; Ceres ve Eris de bu gruba girdi.",
+   "metin": "Böylece ona yeni bir isim bulundu: cüce gezegen. Bu grupta yalnız da değil, yanında Ceres ve Eris gibi komşuları var.",
    "model": "kristal",
    "renk": "#4cc9f0",
    "karusel": {
@@ -139,7 +139,7 @@
    ],
    "ust": "GÜNEŞ SİSTEMİ",
    "buyuk": "8 GEZEGEN",
-   "metin": "Böylece Güneş Sistemi'nde resmi olarak sekiz gezegen kaldı.",
+   "metin": "Güneş Sistemi'nde de geriye sekiz gezegen kaldı.",
    "model": "kristal",
    "renk": "#ffd23f",
    "karusel": {
@@ -159,7 +159,7 @@
  "kapanis": {
   "ust": "SENCE",
   "buyuk": "GEZEGEN Mİ?",
-  "metin": "Sence Plüton yeniden gezegen sayılmalı mı? Evet mi, hayır mı?",
+  "metin": "Sence Plüton yeniden gezegen sayılmalı mı?",
   "model": "kristal",
   "renk": "#2ec4b6"
  },

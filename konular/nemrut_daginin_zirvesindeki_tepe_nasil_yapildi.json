@@ -8,7 +8,7 @@
  "kanca": {
   "ust": "NEMRUT DAĞI",
   "buyuk": "ZİRVE YAPAY",
-  "metin": "Nemrut Dağı'nın zirvesindeki 50 metrelik tepe doğal değil, insan yapımı.",
+  "metin": "Nemrut Dağı'nın zirvesi aslında insan yapımı.",
   "model": "kristal",
   "renk": "#ff9f1c",
   "karusel": "Nemrut Dağı'nın zirvesindeki yaklaşık 50 metrelik tepe doğal değil, insanlar tarafından yığıldı."
@@ -27,7 +27,7 @@
    ],
    "ust": "MÖ 1. YÜZYIL",
    "buyuk": "KRAL ANTİOKHOS",
-   "metin": "Kommagene Kralı I. Antiokhos, mezarı için 2150 metrelik dağın tepesini seçti.",
+   "metin": "Her şey iki bin yıl kadar önce, Kommagene Kralı Antiokhos'un mezarı için 2150 metrelik bu dağın tepesini seçmesiyle başlıyor.",
    "model": "kristal",
    "renk": "#ff9f1c",
    "karusel": {
@@ -55,7 +55,7 @@
    ],
    "ust": "TAŞ TAŞ ÜSTÜNE",
    "buyuk": "50 METRE",
-   "metin": "Mezarın üstüne sayısız kireçtaşı parçası yığılarak dev bir tepe yapıldı.",
+   "metin": "Mezarın üstüne sayısız kireçtaşı parçası yığdırıyor. Sonunda dağın tepesinde yaklaşık 50 metrelik ikinci bir tepe oluşuyor.",
    "model": "kristal",
    "renk": "#2ec4b6",
    "karusel": {
@@ -83,7 +83,7 @@
    ],
    "ust": "GEVŞEK TAŞLAR",
    "buyuk": "KAZI ZOR",
-   "metin": "Bu gevşek taş yığını kazıyı çok zorlaştırıyor. Nasıl Yapmışlar serisi için abone ol!",
+   "metin": "Bu taşlar birbirine tutturulmuş değil, öylece yığılı duruyor. O yüzden kazmaya kalktığında işler çok zorlaşıyor.",
    "model": "kristal",
    "renk": "#e76f51",
    "karusel": {
@@ -111,7 +111,7 @@
    ],
    "ust": "MEZAR ODASI",
    "buyuk": "HÂLÂ KAYIP",
-   "metin": "Tepeye tüneller açılsa da kralın mezar odası bugüne dek bulunamadı.",
+   "metin": "Nitekim tepeye tüneller açılmış, yıllarca aranmış ama kralın mezar odası bugüne kadar bulunamamış.",
    "model": "kristal",
    "renk": "#4cc9f0",
    "karusel": {
@@ -139,7 +139,7 @@
    ],
    "ust": "DEV HEYKELLER",
    "buyuk": "BAŞLARI YERDE",
-   "metin": "Teraslardaki dev tanrı heykellerinin taş başları bugün yerde duruyor.",
+   "metin": "Kralın yaptırdığı dev tanrı heykelleri ise hâlâ orada. Başları gövdelerinden ayrılmış, yerde duruyor.",
    "model": "kristal",
    "renk": "#ffd23f",
    "karusel": {
@@ -159,7 +159,7 @@
  "kapanis": {
   "ust": "SENCE",
   "buyuk": "BULUNUR MU?",
-  "metin": "Kralın mezarı bir gün bulunur mu? Evet mi, hayır mı?",
+  "metin": "Sence o mezar odası bir gün bulunur mu?",
   "model": "kristal",
   "renk": "#2ec4b6"
  },

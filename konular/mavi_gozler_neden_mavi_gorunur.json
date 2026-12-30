@@ -8,7 +8,7 @@
  "kanca": {
   "ust": "MAVİ GÖZDE",
   "buyuk": "MAVİ BOYA YOK",
-  "metin": "Mavi gözlerde mavi bir boya maddesi yok, renk ışığın saçılmasından geliyor.",
+  "metin": "Mavi gözlerde aslında hiç mavi boya yok.",
   "model": "kristal",
   "renk": "#ff9f1c",
   "karusel": "Mavi gözlerde mavi bir boya maddesi yok. Rengi ışığın saçılması oluşturuyor."
@@ -26,7 +26,7 @@
    ],
    "ust": "İRİS",
    "buyuk": "ÖN KATMAN",
-   "metin": "Gözün renkli kısmı olan irisin ön katmanına stroma denir.",
+   "metin": "Gözün renkli kısmına iris deniyor. Rengi belirleyen şey de irisin ön katmanında ne kadar melanin olduğu.",
    "model": "kristal",
    "renk": "#ff9f1c",
    "karusel": {
@@ -54,7 +54,7 @@
    ],
    "ust": "MELANİN",
    "buyuk": "KAHVERENGİ",
-   "metin": "Kahverengi gözlerde bu katmanda bol melanin pigmenti bulunur.",
+   "metin": "Melanin kahverengi bir boya maddesi. Kahverengi gözlerde bu katman onunla dolu.",
    "model": "kristal",
    "renk": "#2ec4b6",
    "karusel": {
@@ -82,7 +82,7 @@
    ],
    "ust": "MAVİ GÖZ",
    "buyuk": "AZ MELANİN",
-   "metin": "Mavi gözlerde ise bu ön katmanda melanin çok azdır. Vücudun Sırları serisi için abone ol!",
+   "metin": "Mavi gözlerde ise neredeyse hiç yok. Peki o zaman bu mavi nereden geliyor?",
    "model": "kristal",
    "renk": "#e76f51",
    "karusel": {
@@ -110,7 +110,7 @@
    ],
    "ust": "IŞIK SAÇILIR",
    "buyuk": "MAVİ GERİ DÖNER",
-   "metin": "Uzun dalgalı ışık emilir, kısa dalgalı mavi ışık saçılıp geri yansır.",
+   "metin": "Işıktan geliyor. Göze giren ışığın bir kısmı içeride emiliyor, mavi kısmı ise saçılıp dışarı geri dönüyor.",
    "model": "kristal",
    "renk": "#4cc9f0",
    "karusel": {
@@ -138,7 +138,7 @@
    ],
    "ust": "GÖKYÜZÜ GİBİ",
    "buyuk": "BENZER ETKİ",
-   "metin": "Bu, gökyüzünün ya da suyun mavi görünmesine benzer bir etki.",
+   "metin": "Gökyüzünün mavi görünmesi de buna çok benziyor. Orada da mavi bir boya yok, yalnızca saçılan ışık var.",
    "model": "kristal",
    "renk": "#ffd23f",
    "karusel": {
@@ -158,7 +158,7 @@
  "kapanis": {
   "ust": "SENİN",
   "buyuk": "GÖZÜN NE RENK?",
-  "metin": "Senin gözlerin ne renk? Tek kelimeyle yaz.",
+  "metin": "Senin gözlerin ne renk?",
   "model": "kristal",
   "renk": "#2ec4b6"
  },

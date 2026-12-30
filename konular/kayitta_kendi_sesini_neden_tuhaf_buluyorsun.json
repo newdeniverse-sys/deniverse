@@ -8,7 +8,7 @@
  "kanca": {
   "ust": "KAYITTAKİ SES",
   "buyuk": "BAŞKALARI DUYAR",
-  "metin": "Kayıtta duyduğun ses, başkalarının seni duyduğu sese daha yakın olabilir.",
+  "metin": "Kayıttaki o tuhaf ses gerçekten senin sesin.",
   "model": "kristal",
   "renk": "#ff9f1c",
   "karusel": "Kayıtta duyduğun ses, başkalarının seni duyduğu sese daha yakın olabilir."
@@ -26,7 +26,7 @@
    ],
    "ust": "İKİ YOL",
    "buyuk": "HAVA VE KEMİK",
-   "metin": "Konuşurken sesini iki yoldan duyarsın: havadan ve kafatası kemiklerinden.",
+   "metin": "Şimdi yüksek sesle bir şey söyle. Az önce kendi sesini iki ayrı yoldan duydun: biri hava, öteki kafatasının kemikleri.",
    "model": "kristal",
    "renk": "#ff9f1c",
    "karusel": {
@@ -54,7 +54,7 @@
    ],
    "ust": "KEMİK YOLU",
    "buyuk": "KALIN SESLER",
-   "metin": "Kemikten gelen titreşimler sesinin kalın, düşük tonlarını güçlendirir.",
+   "metin": "Kemiklerden gelen titreşim sesindeki kalın tonları güçlendiriyor. Bu yüzden kendi sesin sana daha tok geliyor.",
    "model": "kristal",
    "renk": "#2ec4b6",
    "karusel": {
@@ -82,7 +82,7 @@
    ],
    "ust": "KAYIT",
    "buyuk": "SADECE HAVA",
-   "metin": "Kayıt ise yalnızca havadan gelen sesi yakalar, kemik yolu devreden çıkar. Vücudun Sırları serisi için abone ol!",
+   "metin": "Telefonun kaydı ise yalnızca havadan gelen sesi alıyor. Kemiklerden gelen kısım kayıtta hiç yok.",
    "model": "kristal",
    "renk": "#e76f51",
    "karusel": {
@@ -110,7 +110,7 @@
    ],
    "ust": "SONUÇ",
    "buyuk": "DAHA İNCE SES",
-   "metin": "Bu yüzden kayıttaki sesin sana daha ince ve tiz gelir.",
+   "metin": "O kalın tonlar gidince de sesin kulağına ince, hatta biraz tiz geliyor.",
    "model": "kristal",
    "renk": "#4cc9f0",
    "karusel": {
@@ -138,7 +138,7 @@
    ],
    "ust": "ALIŞKANLIK",
    "buyuk": "YABANCI SES",
-   "metin": "Beynin sesini hep kemik katkısıyla duymaya alışık olduğu için kaydı yadırgar.",
+   "metin": "Beynin yıllardır öteki hâline alıştığı için de bu sesi yadırgıyor. Oysa başkaları seni aşağı yukarı böyle duyuyor.",
    "model": "kristal",
    "renk": "#ffd23f",
    "karusel": {
@@ -158,7 +158,7 @@
  "kapanis": {
   "ust": "SEN",
   "buyuk": "SEVİYOR MUSUN?",
-  "metin": "Kayıttaki sesini seviyor musun? Evet mi, hayır mı?",
+  "metin": "Sen kayıttaki sesini seviyor musun?",
   "model": "kristal",
   "renk": "#2ec4b6"
  },
