@@ -11,7 +11,14 @@
   "metin": "Uranüs, kendi ekseni yaklaşık 98 derece eğik, yani yan yatmış dönüyor.",
   "model": "kristal",
   "renk": "#ff9f1c",
-  "karusel": "Uranüs, Güneş'in çevresinde adeta yan yatmış hâlde dönen bir gezegen."
+  "karusel": "Uranüs, Güneş'in çevresinde adeta yan yatmış hâlde dönen bir gezegen.",
+  "gorsel": "cikti/_gorsel/uranus_neden_yan_yatmis_donuyor/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/uranus_neden_yan_yatmis_donuyor/01.jpg",
+   "cikti/_gorsel/uranus_neden_yan_yatmis_donuyor/02.jpg",
+   "cikti/_gorsel/uranus_neden_yan_yatmis_donuyor/03.jpg",
+   "cikti/_gorsel/uranus_neden_yan_yatmis_donuyor/04.jpg"
+  ]
  },
  "sahneler": [
   {
@@ -40,6 +47,14 @@
    "karusel": {
     "baslik": "Uranüs ne kadar eğik?",
     "metin": "Uranüs'ün dönme ekseni yaklaşık 98 derece eğiktir. Bu yüzden gezegen, yörüngesinde adeta yuvarlanarak ilerler."
+   },
+   "gorsel": "cikti/_gorsel/uranus_neden_yan_yatmis_donuyor/01.jpg",
+   "kaynak": {
+    "ad": "Outer Uranian rings",
+    "yazar": "NASA, ESA, and M. Showalter (SETI Institute)",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Outer_Uranian_rings.jpg"
    }
   },
   {
@@ -68,6 +83,14 @@
    "karusel": {
     "baslik": "Bir yılı 84 Dünya yılı",
     "metin": "Uranüs, Güneş'in çevresindeki bir turunu yaklaşık 84 Dünya yılında tamamlar."
+   },
+   "gorsel": "cikti/_gorsel/uranus_neden_yan_yatmis_donuyor/02.jpg",
+   "kaynak": {
+    "ad": "Uranus Voyager2 color calibrated",
+    "yazar": "Ardenau4",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Uranus_Voyager2_color_calibrated.png"
    }
   },
   {
@@ -96,6 +119,14 @@
    "karusel": {
     "baslik": "Kışı 21 yıl sürüyor",
     "metin": "Gezegen yan yattığı için, bir kutbu Güneş'e bakarken diğer yarısı karanlıkta kalır. Bu karanlık kış yaklaşık 21 Dünya yılı sürer."
+   },
+   "gorsel": "cikti/_gorsel/uranus_neden_yan_yatmis_donuyor/03.jpg",
+   "kaynak": {
+    "ad": "Alien aurorae on Uranus (remastered)",
+    "yazar": "ESA/Hubble & NASA, L. Lam",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Alien_aurorae_on_Uranus_(remastered).jpg"
    }
   },
   {
@@ -124,6 +155,14 @@
    "karusel": {
     "baslik": "Peki neden yan yattı?",
     "metin": "En yaygın açıklamaya göre, çok eskiden gezegen büyüklüğünde bir gök cismi Uranüs'e çarpmış ve onu yana devirmiş olabilir."
+   },
+   "gorsel": "cikti/_gorsel/uranus_neden_yan_yatmis_donuyor/04.jpg",
+   "kaynak": {
+    "ad": "Uranus, Earth size comparison 2",
+    "yazar": "NASA (image modified by Jcpag2012 )",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Uranus,_Earth_size_comparison_2.jpg"
    }
   },
   {
@@ -152,15 +191,30 @@
    "karusel": {
     "baslik": "Henüz kesin değil",
     "metin": "Bazı bilim insanları farklı açıklamalar öneriyor. Uranüs'ün neden yan yattığı hâlâ tartışılıyor."
+   },
+   "gorsel": "cikti/_gorsel/uranus_neden_yan_yatmis_donuyor/05.jpg",
+   "kaynak": {
+    "ad": "Uranus Dark spot",
+    "yazar": "The original uploader was Ruslik0 at English Wikip",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Uranus_Dark_spot.jpg"
    }
   }
  ],
  "kapanis": {
   "ust": "TAHMİN ET",
   "buyuk": "KAÇ YIL?",
-  "metin": "Uranüs'te bir kış kaç Dünya yılı sürüyor?",
+  "metin": "Uranüs'te bir kış kaç Dünya yılı sürüyor? Sıradaki soru: Uçakta kulakların neden tıkanır? Kaçırmamak için abone ol!",
   "model": "kristal",
-  "renk": "#2ec4b6"
+  "renk": "#2ec4b6",
+  "gorsel": "cikti/_gorsel/uranus_neden_yan_yatmis_donuyor/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/uranus_neden_yan_yatmis_donuyor/01.jpg",
+   "cikti/_gorsel/uranus_neden_yan_yatmis_donuyor/02.jpg",
+   "cikti/_gorsel/uranus_neden_yan_yatmis_donuyor/03.jpg",
+   "cikti/_gorsel/uranus_neden_yan_yatmis_donuyor/04.jpg"
+  ]
  },
  "yt": {
   "baslik": "Uranüs neden yan yatmış dönüyor?",

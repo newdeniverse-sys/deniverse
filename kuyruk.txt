@@ -76,7 +76,7 @@
 # yapıldı: Satürn neden suda yüzebilir
 # yapıldı: Yerebatan Sarnıcının 336 sütunu nereden geldi
 # yapıldı: Tüylerimiz neden diken diken olur
-Uranüs neden yan yatmış dönüyor
+# yapıldı: Uranüs neden yan yatmış dönüyor
 Uçakta kulakların neden tıkanır
 Yıldızlar neden göz kırpar
 Bebekler neden yetişkinlerden fazla kemikle doğar
