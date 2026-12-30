@@ -11,7 +11,14 @@
   "metin": "Uçak inip kalkarken kulak zarının iki yanındaki hava basıncı farklılaşıyor.",
   "model": "kristal",
   "renk": "#ff9f1c",
-  "karusel": "Uçak inip kalkarken kulak zarının iki yanındaki hava basıncı birbirinden farklı olur."
+  "karusel": "Uçak inip kalkarken kulak zarının iki yanındaki hava basıncı birbirinden farklı olur.",
+  "gorsel": "cikti/_gorsel/ucakta_kulaklarin_neden_tikanir/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/ucakta_kulaklarin_neden_tikanir/01.jpg",
+   "cikti/_gorsel/ucakta_kulaklarin_neden_tikanir/02.jpg",
+   "cikti/_gorsel/ucakta_kulaklarin_neden_tikanir/03.jpg",
+   "cikti/_gorsel/ucakta_kulaklarin_neden_tikanir/04.jpg"
+  ]
  },
  "sahneler": [
   {
@@ -40,6 +47,14 @@
    "karusel": {
     "baslik": "Kulak zarının arkasında ne var?",
     "metin": "Kulak zarının hemen arkasında, içi hava dolu küçük bir boşluk bulunur. Buraya orta kulak denir."
+   },
+   "gorsel": "cikti/_gorsel/ucakta_kulaklarin_neden_tikanir/01.jpg",
+   "kaynak": {
+    "ad": "Blausen 0330 EarAnatomy MiddleEar",
+    "yazar": "BruceBlaus . When using this image in external sou",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Blausen_0330_EarAnatomy_MiddleEar.png"
    }
   },
   {
@@ -68,6 +83,14 @@
    "karusel": {
     "baslik": "Basıncı dengeleyen kanal",
     "metin": "Orta kulak, östaki borusu denen ince bir kanalla burnun ve boğazın arkasına bağlıdır. Basınç bu kanal sayesinde dengelenir."
+   },
+   "gorsel": "cikti/_gorsel/ucakta_kulaklarin_neden_tikanir/02.jpg",
+   "kaynak": {
+    "ad": "Eustachian Tube (PSF)",
+    "yazar": "Pearson Scott Foresman",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Eustachian_Tube_(PSF).png"
    }
   },
   {
@@ -97,6 +120,14 @@
    "karusel": {
     "baslik": "Uçakta neden tıkanıyor?",
     "metin": "Uçak inip kalkarken hava basıncı hızla değişir. Östaki borusu bu değişime yetişemeyince kulağın tıkanır."
+   },
+   "gorsel": "cikti/_gorsel/ucakta_kulaklarin_neden_tikanir/03.jpg",
+   "kaynak": {
+    "ad": "Aviacionavion",
+    "yazar": "Turkmenistan.airlines.frontview.arp.jpg : elfuser ",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Aviacionavion.png"
    }
   },
   {
@@ -125,6 +156,14 @@
    "karusel": {
     "baslik": "Yutkunmak neden işe yarıyor?",
     "metin": "Yutkunduğunda ya da esnediğinde östaki borusu açılır. İçinden hava geçince basınç dengelenir ve kulağın açılır."
+   },
+   "gorsel": "cikti/_gorsel/ucakta_kulaklarin_neden_tikanir/04.jpg",
+   "kaynak": {
+    "ad": "Joseph Ducreux (French - Self-Portrait, Yawning - Google Art Project",
+    "yazar": "Joseph Ducreux",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Joseph_Ducreux_(French)_-_Self-Portrait,_Yawning_-_Google_Art_Project.jpg"
    }
   },
   {
@@ -153,15 +192,30 @@
    "karusel": {
     "baslik": "Bir sonraki uçuşta dene",
     "metin": "Sakız çiğnemek ya da şeker emmek daha sık yutkunmanı sağlar. Bu da kulağının açılmasına yardım eder."
+   },
+   "gorsel": "cikti/_gorsel/ucakta_kulaklarin_neden_tikanir/05.jpg",
+   "kaynak": {
+    "ad": "Blowing bubble gum",
+    "yazar": "Jim McCluskey from Everett, Washington, United Sta",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Blowing_bubble_gum.jpg"
    }
   }
  ],
  "kapanis": {
   "ust": "SEN",
   "buyuk": "NE YAPIYORSUN?",
-  "metin": "Uçakta kulağın tıkanınca sakız mı, su mu?",
+  "metin": "Uçakta kulağın tıkanınca sakız mı, su mu? Sıradaki soru: Yıldızlar neden göz kırpar? Kaçırmamak için abone ol!",
   "model": "kristal",
-  "renk": "#2ec4b6"
+  "renk": "#2ec4b6",
+  "gorsel": "cikti/_gorsel/ucakta_kulaklarin_neden_tikanir/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/ucakta_kulaklarin_neden_tikanir/01.jpg",
+   "cikti/_gorsel/ucakta_kulaklarin_neden_tikanir/02.jpg",
+   "cikti/_gorsel/ucakta_kulaklarin_neden_tikanir/03.jpg",
+   "cikti/_gorsel/ucakta_kulaklarin_neden_tikanir/04.jpg"
+  ]
  },
  "yt": {
   "baslik": "Uçakta kulakların neden tıkanır?",

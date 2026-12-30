@@ -77,7 +77,7 @@
 # yapıldı: Yerebatan Sarnıcının 336 sütunu nereden geldi
 # yapıldı: Tüylerimiz neden diken diken olur
 # yapıldı: Uranüs neden yan yatmış dönüyor
-Uçakta kulakların neden tıkanır
+# yapıldı: Uçakta kulakların neden tıkanır
 Yıldızlar neden göz kırpar
 Bebekler neden yetişkinlerden fazla kemikle doğar
 Uzayda neden ses duyulmaz
