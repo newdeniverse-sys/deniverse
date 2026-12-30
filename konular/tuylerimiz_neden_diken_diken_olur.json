@@ -11,7 +11,14 @@
   "metin": "Vücudundaki çoğu tüyün dibinde onu dikleştiren minicik bir kas var.",
   "model": "kristal",
   "renk": "#ff9f1c",
-  "karusel": "Vücudundaki çoğu kılın dibinde, onları dikleştiren minicik kaslar var."
+  "karusel": "Vücudundaki çoğu kılın dibinde, onları dikleştiren minicik kaslar var.",
+  "gorsel": "cikti/_gorsel/tuylerimiz_neden_diken_diken_olur/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/tuylerimiz_neden_diken_diken_olur/01.jpg",
+   "cikti/_gorsel/tuylerimiz_neden_diken_diken_olur/02.jpg",
+   "cikti/_gorsel/tuylerimiz_neden_diken_diken_olur/03.jpg",
+   "cikti/_gorsel/tuylerimiz_neden_diken_diken_olur/04.jpg"
+  ]
  },
  "sahneler": [
   {
@@ -40,6 +47,14 @@
    "karusel": {
     "baslik": "Üşüyünce ne oluyor?",
     "metin": "Üşüdüğünde sinirlerin bu minik kaslara sinyal gönderir. Kaslar kasılınca tüylerin dikleşir."
+   },
+   "gorsel": "cikti/_gorsel/tuylerimiz_neden_diken_diken_olur/01.jpg",
+   "kaynak": {
+    "ad": "Goose bumps",
+    "yazar": "EverJean",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Goose_bumps.jpg"
    }
   },
   {
@@ -69,6 +84,14 @@
    "karusel": {
     "baslik": "Hayvanları sıcak tutuyor",
     "metin": "Kedi gibi kalın kürklü hayvanlarda tüylerin kabarması, hayvanın sıcak kalmasına yardım eder."
+   },
+   "gorsel": "cikti/_gorsel/tuylerimiz_neden_diken_diken_olur/02.jpg",
+   "kaynak": {
+    "ad": "GAto",
+    "yazar": "Luis Miguel Bugallo Sánchez from Santiago de Compo",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Gato_enervado_pola_presencia_dun_can.jpg"
    }
   },
   {
@@ -97,6 +120,14 @@
    "karusel": {
     "baslik": "Bizi neden ısıtmıyor?",
     "metin": "İnsanların vücut tüyleri çok seyrek. Bu yüzden tüylerimiz dikleşse de bizi pek ısıtmaz."
+   },
+   "gorsel": "cikti/_gorsel/tuylerimiz_neden_diken_diken_olur/03.jpg",
+   "kaynak": {
+    "ad": "Forearm hairs",
+    "yazar": "Benreis",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Forearm_hairs.JPG"
    }
   },
   {
@@ -125,6 +156,14 @@
    "karusel": {
     "baslik": "Bu kasın başka bir görevi daha var",
     "metin": "Harvard'lı araştırmacılar 2020'de farelerle yaptıkları bir çalışmada, aynı kasın başka bir işe daha yaradığını buldu."
+   },
+   "gorsel": "cikti/_gorsel/tuylerimiz_neden_diken_diken_olur/04.jpg",
+   "kaynak": {
+    "ad": "Blausen 0438 HairFollicleAnatomy 02",
+    "yazar": "BruceBlaus . When using this image in external sou",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Blausen_0438_HairFollicleAnatomy_02.png"
    }
   },
   {
@@ -153,15 +192,30 @@
    "karusel": {
     "baslik": "Yeni tüy çıkmasına yardım ediyor",
     "metin": "Farelerde bu kas, siniri kıl köküne bağlıyor. Sinir de oradaki kök hücreleri uyararak yeni tüy büyümesini sağlıyor."
+   },
+   "gorsel": "cikti/_gorsel/tuylerimiz_neden_diken_diken_olur/05.jpg",
+   "kaynak": {
+    "ad": "Cartoons of two distinct hair cycle stages (telogen and anagen) showing SCs (greenish cells) and their relative positions",
+    "yazar": "Cancedda R and Mastrogiacomo M",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Cartoons_of_two_distinct_hair_cycle_stages_(telogen_and_anagen)_showing_SCs_(greenish_cells)_and_their_relative_positions.jpg"
    }
   }
  ],
  "kapanis": {
   "ust": "SENDE",
   "buyuk": "EN ÇOK NE?",
-  "metin": "Tüylerini en çok ne diken diken ediyor: soğuk mu, müzik mi?",
+  "metin": "Tüylerini en çok ne diken diken ediyor: soğuk mu, müzik mi? Sıradaki soru: Uranüs neden yan yatmış dönüyor? Kaçırmamak için abone ol!",
   "model": "kristal",
-  "renk": "#2ec4b6"
+  "renk": "#2ec4b6",
+  "gorsel": "cikti/_gorsel/tuylerimiz_neden_diken_diken_olur/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/tuylerimiz_neden_diken_diken_olur/01.jpg",
+   "cikti/_gorsel/tuylerimiz_neden_diken_diken_olur/02.jpg",
+   "cikti/_gorsel/tuylerimiz_neden_diken_diken_olur/03.jpg",
+   "cikti/_gorsel/tuylerimiz_neden_diken_diken_olur/04.jpg"
+  ]
  },
  "yt": {
   "baslik": "Tüylerimiz neden diken diken olur?",
