@@ -8,7 +8,7 @@
  "kanca": {
   "ust": "İKİ KUYRUK",
   "buyuk": "GÜNEŞTEN KAÇAR",
-  "metin": "Kuyruklu yıldızların bir değil iki kuyruğu var ve ikisi de Güneş'in tersine uzanıyor.",
+  "metin": "Kuyruklu yıldızların bir değil, iki kuyruğu var.",
   "model": "kristal",
   "renk": "#ff9f1c",
   "karusel": "Kuyruklu yıldızların bir değil iki kuyruğu var ve ikisi de Güneş'in ters yönüne uzanıyor."
@@ -26,7 +26,7 @@
    ],
    "ust": "BUZLU ÇEKİRDEK",
    "buyuk": "GÜNEŞE YAKLAŞIR",
-   "metin": "Kuyruklu yıldız Güneş'e yaklaşınca buzları buharlaşır, gaz ve toz saçılır.",
+   "metin": "Aslında yolun çoğunda kuyrukları yok gibidir. Güneş'e yaklaştıkça üzerlerindeki buz buharlaşıyor, etrafa gaz ve toz saçılıyor.",
    "model": "kristal",
    "renk": "#ff9f1c",
    "karusel": {
@@ -54,7 +54,7 @@
    ],
    "ust": "1. KUYRUK",
    "buyuk": "TOZ",
-   "metin": "Toz kuyruğunu Güneş ışığı iter, bu kuyruk hafifçe kıvrılır.",
+   "metin": "Güneş'in ışığı bu tozları yavaşça itiyor. Böylece hafifçe kıvrılan ilk kuyruk ortaya çıkıyor.",
    "model": "kristal",
    "renk": "#2ec4b6",
    "karusel": {
@@ -82,7 +82,7 @@
    ],
    "ust": "2. KUYRUK",
    "buyuk": "İYON GAZI",
-   "metin": "İyon kuyruğunu ise Güneş rüzgârı neredeyse dümdüz Güneş'in tersine üfler. Uzayın Tuhaflıkları serisi için abone ol!",
+   "metin": "İkincisi gazdan oluşuyor. Onu da Güneş rüzgârı üflüyor, hem de neredeyse cetvelle çizilmiş gibi dümdüz.",
    "model": "kristal",
    "renk": "#e76f51",
    "karusel": {
@@ -110,7 +110,7 @@
    ],
    "ust": "RENKLER",
    "buyuk": "MAVİ VE BEYAZ",
-   "metin": "İyon kuyruğu çoğu zaman mavimsi, toz kuyruğu ise beyazımsı görünür.",
+   "metin": "İkisini renginden ayırabilirsin: gaz kuyruğu çoğu zaman mavimsi, toz kuyruğu ise beyaza yakın görünüyor.",
    "model": "kristal",
    "renk": "#4cc9f0",
    "karusel": {
@@ -138,7 +138,7 @@
    ],
    "ust": "DEV KUYRUKLAR",
    "buyuk": "MİLYONLARCA KM",
-   "metin": "Bu kuyruklar milyonlarca kilometre uzunluğa ulaşabilir.",
+   "metin": "Yani kuyruk, sandığın gibi arkada kalan bir iz değil. Güneş'ten uzağa savrulan ve milyonlarca kilometre uzayabilen bir şerit.",
    "model": "kristal",
    "renk": "#ffd23f",
    "karusel": {
@@ -158,7 +158,7 @@
  "kapanis": {
   "ust": "SENCE",
   "buyuk": "KAÇ KUYRUK?",
-  "metin": "Bir kuyruklu yıldızın kaç kuyruğu var? Sayıyla yaz.",
+  "metin": "Peki bir kuyruklu yıldızın kaç kuyruğu vardı?",
   "model": "kristal",
   "renk": "#2ec4b6"
  },

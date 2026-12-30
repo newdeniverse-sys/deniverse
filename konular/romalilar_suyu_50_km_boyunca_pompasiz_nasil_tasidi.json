@@ -8,7 +8,7 @@
  "kanca": {
   "ust": "50 KİLOMETRE",
   "buyuk": "POMPASIZ",
-  "metin": "Romalılar suyu yaklaşık 50 kilometre boyunca pompa olmadan, hafif bir eğimle akıttı.",
+  "metin": "Romalılar suyu 50 kilometre öteye pompasız taşıdı.",
   "model": "kristal",
   "renk": "#ff9f1c",
   "karusel": "Romalılar suyu yaklaşık 50 kilometre boyunca pompa kullanmadan, yalnızca hafif bir eğimle akıttı."
@@ -26,7 +26,7 @@
    ],
    "ust": "UZÈS'TEN NÎMES'E",
    "buyuk": "SU KANALI",
-   "metin": "MS 1. yüzyılda Uzès yakınındaki kaynaktan Nîmes kentine bir su kanalı yapıldı.",
+   "metin": "Fransa'daki Nîmes kentine su lazımdı ama uygun kaynak uzaktaydı. Romalılar da araya koca bir su kanalı yaptı.",
    "model": "kristal",
    "renk": "#ff9f1c",
    "karusel": {
@@ -54,7 +54,7 @@
    ],
    "ust": "ÇOK AZ EĞİM",
    "buyuk": "KM'DE SANTİMLER",
-   "metin": "Kanal kilometrede yalnızca 25 ila 34 santim alçalıyor; kaynaklar farklı ölçüyor.",
+   "metin": "Bütün numara eğimde. Kanal her kilometrede yalnızca 30 santim kadar alçalıyor, su da kendi ağırlığıyla yavaş yavaş akıyor.",
    "model": "kristal",
    "renk": "#2ec4b6",
    "karusel": {
@@ -82,7 +82,7 @@
    ],
    "ust": "GARDON VADİSİ",
    "buyuk": "ENGEL",
-   "metin": "Yolda Gardon nehrinin vadisini aşmak gerekiyordu. Nasıl Yapmışlar serisi için abone ol!",
+   "metin": "Derken karşılarına bir vadi çıktı. Kanalı aşağı indirseler o incecik hesaplanmış eğim bozulacaktı.",
    "model": "kristal",
    "renk": "#e76f51",
    "karusel": {
@@ -109,7 +109,7 @@
    ],
    "ust": "PONT DU GARD",
    "buyuk": "49 METRE",
-   "metin": "Romalılar vadiyi 49 metre yüksekliğinde, üç katlı kemerli bir köprüyle geçti.",
+   "metin": "Çözümleri vadinin üstüne köprü kurmak oldu. Üç katlı, 49 metre yüksekliğindeki bu köprünün adı Pont du Gard.",
    "model": "kristal",
    "renk": "#4cc9f0",
    "karusel": {
@@ -137,7 +137,7 @@
    ],
    "ust": "EN ÜST KAT",
    "buyuk": "SU KANALI",
-   "metin": "Su, köprünün en üst katındaki kanaldan akarak Nîmes'e ulaştı.",
+   "metin": "Su, köprünün en üst katındaki kanaldan geçip yoluna devam etti ve şehre kadar ulaştı.",
    "model": "kristal",
    "renk": "#ffd23f",
    "karusel": {
@@ -157,7 +157,7 @@
  "kapanis": {
   "ust": "SENCE",
   "buyuk": "KAÇ YILDA?",
-  "metin": "Sence bu dev köprü kaç yılda yapıldı? Sayıyla yaz.",
+  "metin": "Sence bu köprüyü kaç yılda yapmışlardır?",
   "model": "kristal",
   "renk": "#2ec4b6"
  },

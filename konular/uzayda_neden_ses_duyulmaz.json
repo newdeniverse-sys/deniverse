@@ -8,7 +8,7 @@
  "kanca": {
   "ust": "YAN YANA AMA",
   "buyuk": "TELSİZLE KONUŞUR",
-  "metin": "Uzay yürüyüşündeki iki astronot yan yana olsa bile telsizle konuşuyor.",
+  "metin": "Uzayda bağırsan seni kimse duymaz.",
   "model": "kristal",
   "renk": "#ff9f1c",
   "karusel": "Uzay yürüyüşü yapan iki astronot yan yana dursa bile birbirini ancak telsizle duyabilir."
@@ -27,7 +27,7 @@
    ],
    "ust": "SES NEDİR?",
    "buyuk": "ÇARPIŞAN TANECİK",
-   "metin": "Ses, havadaki taneciklerin birbirine çarpa çarpa titreşimi taşımasıyla yol alır.",
+   "metin": "Çünkü sesin yol alabilmesi için havaya ihtiyacı var. Konuştuğunda havadaki tanecikler birbirine çarpıyor ve sesini böyle taşıyor.",
    "model": "kristal",
    "renk": "#2ec4b6",
    "secili": {
@@ -56,7 +56,7 @@
    ],
    "ust": "UZAYDA",
    "buyuk": "NEREDEYSE BOŞLUK",
-   "metin": "Uzay neredeyse boş. Titreşimi taşıyacak tanecik çok az.",
+   "metin": "Uzay ise neredeyse bomboş. Yani sesini alıp karşındakine götürecek tanecik yok denecek kadar az.",
    "model": "kristal",
    "renk": "#e76f51",
    "secili": {
@@ -84,7 +84,7 @@
    ],
    "ust": "SONUÇ",
    "buyuk": "SES TAŞINMAZ",
-   "metin": "Bu yüzden astronotun kaskındaki sesi dışarıdaki arkadaşı duyamıyor. Uzayın Tuhaflıkları serisi için abone ol!",
+   "metin": "O yüzden uzay yürüyüşündeki iki astronot yan yana dursa bile, biri kaskının içinde bağırdığında öteki onu duyamıyor.",
    "model": "kristal",
    "renk": "#4cc9f0",
    "secili": {
@@ -112,7 +112,7 @@
    ],
    "ust": "ÇÖZÜM",
    "buyuk": "TELSİZ",
-   "metin": "Giysinin sırt çantasında iki yönlü bir telsiz var. Konuşmalar sesle değil, telsizle gidiyor.",
+   "metin": "Peki nasıl anlaşıyorlar? Giysilerinin sırt çantasında bir telsiz var, bütün konuşmalar oradan geçiyor.",
    "model": "kristal",
    "renk": "#ffd23f",
    "secili": {
@@ -140,7 +140,7 @@
    ],
    "ust": "KASKIN ALTINDA",
    "buyuk": "KULAKLIK",
-   "metin": "Kaskın altındaki iletişim başlığında kulaklık ve mikrofon var. Ona Snoopy başlığı deniyor.",
+   "metin": "Kaskın altına da kulaklıklı, mikrofonlu bir başlık takıyorlar. Adı da çok sevimli: Snoopy başlığı.",
    "model": "kristal",
    "renk": "#ff5d5d",
    "secili": {
@@ -160,7 +160,7 @@
  "kapanis": {
   "ust": "SORU",
   "buyuk": "EVET Mİ?",
-  "metin": "Uzayda bir patlama olsa sesini duyar mıydın? Evet mi, hayır mı?",
+  "metin": "Peki uzayda bir patlama olsa sesini duyar mıydın?",
   "model": "kristal",
   "renk": "#2ec4b6"
  },

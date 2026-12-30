@@ -8,7 +8,7 @@
  "kanca": {
   "ust": "İNCE DUVAR",
   "buyuk": "DEV PENCERE",
-  "metin": "Gotik katedrallerin ince duvarları, ağır taş tavanı dışarıdaki kemerlerin yardımıyla taşıyor.",
+  "metin": "Bu katedrallerin asıl gücü dışarıda saklı.",
   "model": "kristal",
   "renk": "#ff9f1c",
   "karusel": "Gotik katedrallerin ince duvarları, ağır taş tavanı dışarıdaki kemerli desteklerin yardımıyla taşıyor."
@@ -26,7 +26,7 @@
    ],
    "ust": "TAŞ TAVAN",
    "buyuk": "DIŞA İTER",
-   "metin": "Taş tonozlu tavanlar ağırlıklarıyla duvarları dışarı doğru iter.",
+   "metin": "Tavana bak: tonlarca taş. Bu ağırlık yalnızca aşağı basmıyor, duvarları da yanlara doğru itiyor.",
    "model": "kristal",
    "renk": "#ff9f1c",
    "karusel": {
@@ -53,7 +53,7 @@
    ],
    "ust": "UÇAN PAYANDA",
    "buyuk": "DIŞ DESTEK",
-   "metin": "Ustalar duvarın dışına, havada uzanan kemerli taş destekler kurdu.",
+   "metin": "Normalde bunu tutmak için kalın duvarlar gerekir. Ama Gotik ustalar başka bir yol bulmuş: duvarın dışına kemerli destekler koymuşlar.",
    "model": "kristal",
    "renk": "#2ec4b6",
    "karusel": {
@@ -81,7 +81,7 @@
    ],
    "ust": "YÜK DIŞARIDA",
    "buyuk": "DUVAR RAHATLAR",
-   "metin": "Bu kemerler tavanın itmesini duvardan alıp dışarıdaki desteklere aktarıyor. Nasıl Yapmışlar serisi için abone ol!",
+   "metin": "Uçan payanda denen bu kemerler, tavanın itmesini duvardan alıp dışarıdaki ayaklara aktarıyor.",
    "model": "kristal",
    "renk": "#e76f51",
    "karusel": {
@@ -109,7 +109,7 @@
    ],
    "ust": "DUVARLAR",
    "buyuk": "İNCELDİ",
-   "metin": "Yük azalınca duvarlar hem inceldi hem de yükseldi.",
+   "metin": "Duvarların yükü hafifleyince de ustalar onları hem inceltebilmiş hem de göğe doğru yükseltebilmiş.",
    "model": "kristal",
    "renk": "#4cc9f0",
    "karusel": {
@@ -137,7 +137,7 @@
    ],
    "ust": "VİTRAYLAR",
    "buyuk": "DEV PENCERE",
-   "metin": "Taş duvarların yerini büyük renkli cam pencereler aldı.",
+   "metin": "Taşın yerini dev vitraylar almış. O rengârenk ışığı içeri sokan şey, dışarıdaki o kemerler.",
    "model": "kristal",
    "renk": "#ffd23f",
    "karusel": {
@@ -157,7 +157,7 @@
  "kapanis": {
   "ust": "SENCE",
   "buyuk": "KAÇ YÜZYIL?",
-  "metin": "Sence bu katedraller kaç yüzyıl daha ayakta kalır? Sayıyla yaz.",
+  "metin": "Sence bu katedraller kaç yüzyıl daha ayakta kalır?",
   "model": "kristal",
   "renk": "#2ec4b6"
  },

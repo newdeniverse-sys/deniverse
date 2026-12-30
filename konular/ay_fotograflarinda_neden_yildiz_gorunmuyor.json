@@ -8,7 +8,7 @@
  "kanca": {
   "ust": "AY FOTOĞRAFI",
   "buyuk": "YILDIZ YOK",
-  "metin": "Ay'da çekilen fotoğraflarda gökyüzü simsiyah ama tek bir yıldız bile görünmüyor.",
+  "metin": "Ay'da çekilen fotoğraflarda tek bir yıldız bile yok.",
   "model": "kristal",
   "renk": "#ff9f1c",
   "karusel": "Apollo astronotlarının Ay'da çektiği fotoğraflarda gökyüzü simsiyah ama yıldız görünmüyor."
@@ -26,7 +26,7 @@
    ],
    "ust": "PARLAK KONU",
    "buyuk": "GÜNEŞ ALTINDA",
-   "metin": "Astronotlar güneşte parlayan Ay yüzeyini ve beyaz giysileri çekiyordu.",
+   "metin": "Gökyüzü simsiyah ama bomboş. Bunu görüp bu işte bir gariplik var diyenler bile çıkıyor. Oysa cevap fotoğraf makinesinde.",
    "model": "kristal",
    "renk": "#ff9f1c",
    "karusel": {
@@ -54,7 +54,7 @@
    ],
    "ust": "KISA POZLAMA",
    "buyuk": "AZ IŞIK",
-   "metin": "Parlak konu için makine çok kısa süre ışık alacak şekilde ayarlandı.",
+   "metin": "Güneş altındaki Ay yüzeyi ve astronotların beyaz giysileri çok parlak. Makine de bu parlaklığa göre ayarlanmış.",
    "model": "kristal",
    "renk": "#2ec4b6",
    "karusel": {
@@ -82,7 +82,7 @@
    ],
    "ust": "SÖNÜK YILDIZ",
    "buyuk": "YETİŞEMEDİ",
-   "metin": "Bu kısa sürede yıldızların sönük ışığı fotoğrafa geçemedi. Uzayın Tuhaflıkları serisi için abone ol!",
+   "metin": "Yani ışığı yalnızca bir anlığına içeri almış. Yıldızların cılız ışığı da o kısacık sürede fotoğrafa geçememiş.",
    "model": "kristal",
    "renk": "#e76f51",
    "karusel": {
@@ -110,7 +110,7 @@
    ],
    "ust": "PENCERE ÖNÜ",
    "buyuk": "SİLÜET",
-   "metin": "Parlak bir pencerenin önünde çekilen birinin yüzünün karanlık çıkması gibi.",
+   "metin": "Aynısını evde de yaşarsın. Parlak bir pencerenin önünde birini çektiğinde yüzü karanlık çıkar ya, onun gibi.",
    "model": "kristal",
    "renk": "#4cc9f0",
    "karusel": {
@@ -138,7 +138,7 @@
    ],
    "ust": "UZUN POZLAMA",
    "buyuk": "YILDIZLAR ÇIKAR",
-   "metin": "Yıldızlı gece fotoğrafları ise dakikalarca süren uzun pozlamayla çekilir.",
+   "metin": "Yıldızlı gece fotoğraflarında ise makine çok daha uzun süre ışık topluyor.",
    "model": "kristal",
    "renk": "#ffd23f",
    "karusel": {
@@ -158,7 +158,7 @@
  "kapanis": {
   "ust": "SEN",
   "buyuk": "DENEDİN Mİ?",
-  "metin": "Telefonla yıldız fotoğrafı çekmeyi denedin mi? Evet mi, hayır mı?",
+  "metin": "Sen hiç telefonunla yıldızları çekmeyi denedin mi?",
   "model": "kristal",
   "renk": "#2ec4b6"
  },

@@ -8,7 +8,7 @@
  "kanca": {
   "ust": "BU IŞIK",
   "buyuk": "YILDIZ DEĞİL",
-  "metin": "Gökyüzünde hızla kayan, yanıp sönmeyen o parlak ışık Uluslararası Uzay İstasyonu olabilir.",
+  "metin": "Gökte hızla kayan o ışık yıldız olmayabilir.",
   "model": "kristal",
   "renk": "#ff9f1c",
   "karusel": "Gece gökyüzünde hızla kayan ve yanıp sönmeyen parlak ışık Uluslararası Uzay İstasyonu olabilir."
@@ -25,7 +25,7 @@
    ],
    "ust": "KENDİ IŞIĞI YOK",
    "buyuk": "YANSITIYOR",
-   "metin": "İstasyonun ışığı kendine ait değil; Ay gibi Güneş ışığını yansıtıyor.",
+   "metin": "Yanıp sönmeden, sessizce ilerliyorsa büyük ihtimalle Uluslararası Uzay İstasyonu'na bakıyorsun. İçinde de astronotlar var.",
    "model": "kristal",
    "renk": "#ff9f1c",
    "karusel": {
@@ -53,7 +53,7 @@
    ],
    "ust": "GÜNEŞ PANELLERİ",
    "buyuk": "AYNA GİBİ",
-   "metin": "Parlak metal yüzeyleri ve geniş güneş panelleri ışığı güçlü yansıtıyor.",
+   "metin": "Işığı kendine ait değil. Parlak gövdesi ve dev güneş panelleri, Güneş'in ışığını ayna gibi bize yansıtıyor.",
    "model": "kristal",
    "renk": "#2ec4b6",
    "karusel": {
@@ -81,7 +81,7 @@
    ],
    "ust": "EN İYİ SAAT",
    "buyuk": "ŞAFAK VE AKŞAM",
-   "metin": "En iyi şafakta ya da akşam karanlığında görünür; yer kararmışken istasyon güneş alır. Uzayın Tuhaflıkları serisi için abone ol!",
+   "metin": "En iyi gün doğmadan önce ya da akşam karanlığında görünüyor. Çünkü yer kararmışken o yukarıda hâlâ güneş alıyor.",
    "model": "kristal",
    "renk": "#e76f51",
    "karusel": {
@@ -109,7 +109,7 @@
    ],
    "ust": "ÇOK HIZLI",
    "buyuk": "90 DAKİKADA TUR",
-   "metin": "Saatte 27 bin kilometreden hızlı gider, Dünya'yı 90 dakikada bir dolanır.",
+   "metin": "Gözünü ayırma, çünkü çok hızlı. Dünya'nın çevresini yalnızca 90 dakikada dolanıyor.",
    "model": "kristal",
    "renk": "#4cc9f0",
    "karusel": {
@@ -137,7 +137,7 @@
    ],
    "ust": "PARLAKLIK",
    "buyuk": "AY'DAN SONRA",
-   "metin": "En parlak anında gece gökyüzünde yalnızca Ay'dan sönük kalabilir.",
+   "metin": "En parlak anında gece gökyüzünde onu geçebilen tek şey Ay olabiliyor.",
    "model": "kristal",
    "renk": "#ffd23f",
    "karusel": {
@@ -157,7 +157,7 @@
  "kapanis": {
   "ust": "SEN",
   "buyuk": "GÖRDÜN MÜ?",
-  "metin": "Uzay istasyonunu hiç gökyüzünde gördün mü? Evet mi, hayır mı?",
+  "metin": "Sen onu hiç gökyüzünde yakaladın mı?",
   "model": "kristal",
   "renk": "#2ec4b6"
  },

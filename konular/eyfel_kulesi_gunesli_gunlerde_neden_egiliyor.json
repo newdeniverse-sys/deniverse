@@ -8,7 +8,7 @@
  "kanca": {
   "ust": "GÜNEŞLİ GÜN",
   "buyuk": "KULE EĞİLİR",
-  "metin": "Eyfel Kulesi güneşli günlerde güneşten uzağa doğru hafifçe eğiliyor.",
+  "metin": "Eyfel Kulesi güneşli günlerde hafifçe eğiliyor.",
   "model": "kristal",
   "renk": "#ff9f1c",
   "karusel": "Eyfel Kulesi güneşli günlerde güneşin ters yönüne doğru hafifçe eğiliyor."
@@ -26,7 +26,7 @@
    ],
    "ust": "TEK MALZEME",
    "buyuk": "DEMİR KULE",
-   "metin": "Kule pudlaj demirinden yapıldı ve bu metal ısındıkça genleşir.",
+   "metin": "Merak etme, devrilmiyor. Kule baştan aşağı demir ve demir ısındıkça az da olsa uzuyor.",
    "model": "kristal",
    "renk": "#ff9f1c",
    "karusel": {
@@ -53,7 +53,7 @@
    ],
    "ust": "TEK YÜZ ISINIR",
    "buyuk": "GÜNEŞ TARAFI",
-   "metin": "Güneş kulenin dört yüzünden yalnızca birini ısıtır, o yüz daha çok uzar.",
+   "metin": "Ama güneş kulenin dört yüzünü aynı anda ısıtamıyor. Hangi yüzü görüyorsa orası ötekilerden biraz daha fazla uzuyor.",
    "model": "kristal",
    "renk": "#2ec4b6",
    "karusel": {
@@ -81,7 +81,7 @@
    ],
    "ust": "SONUÇ",
    "buyuk": "TERS YÖNE EĞİM",
-   "metin": "Uzayan yüz kuleyi güneşin tersine doğru iter. Nasıl Yapmışlar serisi için abone ol!",
+   "metin": "Bir tarafı uzayınca da kule öbür tarafa doğru yatıyor. Yani sanki güneşten kaçıyormuş gibi eğiliyor.",
    "model": "kristal",
    "renk": "#e76f51",
    "karusel": {
@@ -109,7 +109,7 @@
    ],
    "ust": "GÜN BOYU",
    "buyuk": "15 CM DAİRE",
-   "metin": "Gün boyunca kulenin tepesi yaklaşık 15 santimlik bir daire çizebiliyor.",
+   "metin": "Güneş gökyüzünde ilerledikçe kulenin tepesi de yer değiştiriyor ve gün boyunca 15 santimlik bir daire çizebiliyor.",
    "model": "kristal",
    "renk": "#4cc9f0",
    "karusel": {
@@ -137,7 +137,7 @@
    ],
    "ust": "MEVSİMLER",
    "buyuk": "BOY DEĞİŞİR",
-   "metin": "Yazın sıcakta birkaç milimetre uzar, kışın soğukta birkaç milimetre kısalır.",
+   "metin": "Mevsimler de boyunu etkiliyor. Yazın birkaç milimetre uzuyor, kışın yeniden kısalıyor.",
    "model": "kristal",
    "renk": "#ffd23f",
    "karusel": {
@@ -157,7 +157,7 @@
  "kapanis": {
   "ust": "SENCE",
   "buyuk": "KAÇ METRE?",
-  "metin": "Eyfel Kulesi antenleriyle kaç metre? Sayıyla yaz.",
+  "metin": "Peki sence bu kule antenleriyle birlikte kaç metre?",
   "model": "kristal",
   "renk": "#2ec4b6"
  },

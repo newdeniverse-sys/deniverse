@@ -6,18 +6,23 @@ from motor import ses, tts
 KOK=pathlib.Path(__file__).resolve().parent; FPS=30
 def hazirla(k,sessiz,onbellek):
     liste=[dict(k['kanca'])]+[dict(s) for s in k['sahneler']]+[dict(k['kapanis'])]
-    sesler=[]
+    sesler=[]; anlatim=None
+    if not sessiz and os.getenv('GEMINI_API_KEY') and os.getenv('ANLATIM','1')!='0':
+        try: anlatim=tts.anlat([s['metin'] for s in liste],onbellek)
+        except RuntimeError as e: print('::warning::Anlatıcı sesi alınamadı, yedek sesle devam ediliyor:',e,flush=True); (pathlib.Path(onbellek).parent/'yedek_ses.txt').write_text(str(e),encoding='utf-8')
     for s in liste:
         s.setdefault('etiket',k.get('etiket','ZEHİR')); s.setdefault('olcek',k.get('olcek','TEHLİKE SEVİYESİ'))
     for i,s in enumerate(liste):
         ws=s['metin'].split(); agirlik=[len(w)+2+(5 if w[-1] in '.!?' else 2 if w[-1] in ',;' else 0) for w in ws]
-        s['lead']=.15 if i==0 else .32
+        s['lead']=.15 if i==0 else .2 if not sessiz else .32
         if sessiz:
             v=None; konusma=sum(agirlik)*.045
         else:
-            v=tts.seslendir(s['metin'],onbellek); konusma=len(v)/ses.SR
-        s['dur']=round(round((s['lead']+konusma+.38)*FPS)/FPS,4)
+            v=anlatim[i] if anlatim else tts.seslendir(s['metin'],onbellek); konusma=len(v)/ses.SR
+        s['dur']=round(round((s['lead']+konusma+(.38 if sessiz or i==len(liste)-1 else .2))*FPS)/FPS,4)
         t=s['lead']; s['words']=[]
+        z=tts.sozcuk_zamanlari(s['metin'],v) if v is not None else None
+        if z: s['words']=[{'w':w,'s':t+a,'e':t+b} for w,a,b in z]; sesler.append(v); continue
         for w,a in zip(ws,agirlik):
             d=konusma*a/sum(agirlik); s['words'].append({'w':w,'s':t,'e':t+d}); t+=d
         sesler.append(v)

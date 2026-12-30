@@ -79,7 +79,7 @@ def kulak(k,video,rapor):
     if len(s)>len(rapor)/2: raise ValueError('döküm güvenilir değil')   # ses gerçekten yoksa teknik kontrol yakalar
     return s
 def kontrol(k,video,rapor):
-    s=teknik(video,rapor); u=[]
+    s=teknik(video,rapor); y=KOK/'cikti'/'yedek_ses.txt'; u=['anlatıcı sesi alınamadı, yedek ses kullanıldı'] if y.exists() else []; y.unlink(missing_ok=True)
     if any(x['tur']=='video' for x in s): return s,u       # görüntü dosyası bozuksa yapay zekâya sormanın anlamı yok
     for ad,f in (('göz',lambda: goz(k,video,rapor)),('kulak',lambda: (kulak(k,video,rapor),[]))):
         try: a,b=f(); s+=a; u+=b; print(f'{ad} kontrolü: {len(a)} sorun, {len(b)} uyarı',flush=True)
@@ -93,7 +93,9 @@ def duzelt(k,ad,sorunlar,rapor,yasak):
     if any(x['tur']=='video' for x in sorunlar):
         for f in is_.glob('*.mp4'): f.unlink()
     for x in sorunlar:
-        if x['tur']=='ses': tts.yol(liste[x['sahne']]['metin'],KOK/'cikti'/'_tts').unlink(missing_ok=True)
+        if x['tur']=='ses':
+            tts.yol(liste[x['sahne']]['metin'],KOK/'cikti'/'_tts').unlink(missing_ok=True)
+            tts.anlatim_yolu([s['metin'] for s in liste],KOK/'cikti'/'_tts').unlink(missing_ok=True)      # bütün anlatım yeniden okunur
     kotu={x['sahne'] for x in sorunlar if x['tur']=='gorsel'}
     if kotu:
         yasak|={liste[i]['kaynak']['sayfa'] for i in kotu if liste[i].get('kaynak')}

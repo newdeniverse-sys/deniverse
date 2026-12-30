@@ -8,7 +8,7 @@
  "kanca": {
   "ust": "6 TONLUK TAŞ",
   "buyuk": "700 KM ÖTEDEN",
-  "metin": "Stonehenge'in ortasındaki 6 tonluk taş en az 700 kilometre uzaktan, İskoçya'dan geldi.",
+  "metin": "Stonehenge'deki bu taş 700 kilometre yol gelmiş.",
   "model": "kristal",
   "renk": "#ff9f1c",
   "karusel": "Stonehenge'in ortasındaki 6 tonluk Sunak Taşı en az 700 kilometre uzaktaki İskoçya'dan getirildi."
@@ -26,7 +26,7 @@
    ],
    "ust": "MAVİ TAŞLAR",
    "buyuk": "GALLER'DEN",
-   "metin": "Mavi taşların çoğu yaklaşık 225 kilometre ötedeki Galler'den getirildi.",
+   "metin": "Stonehenge'in küçük taşlarının çoğunun, 225 kilometre kadar ötedeki Galler'den getirildiğini zaten biliyorduk.",
    "model": "kristal",
    "renk": "#ff9f1c",
    "karusel": {
@@ -54,7 +54,7 @@
    ],
    "ust": "SUNAK TAŞI",
    "buyuk": "GALLER Mİ?",
-   "metin": "Ortadaki Sunak Taşı'nın da uzun süre Galler'den geldiği sanılıyordu.",
+   "metin": "Ortadaki altı tonluk Sunak Taşı'nın da oradan geldiği sanılıyordu. Uzun yıllar kimse bundan pek şüphelenmedi.",
    "model": "kristal",
    "renk": "#2ec4b6",
    "karusel": {
@@ -82,7 +82,7 @@
    ],
    "ust": "MİNERAL İZİ",
    "buyuk": "KAYNAK İSKOÇYA",
-   "metin": "2024'te taşın içindeki minik minerallerin yaşı ölçüldü, kaynak İskoçya çıktı. Nasıl Yapmışlar serisi için abone ol!",
+   "metin": "Sonra 2024'te araştırmacılar taşın içindeki minicik minerallerin yaşını ölçtü ve bambaşka bir adres çıktı: İskoçya.",
    "model": "kristal",
    "renk": "#e76f51",
    "karusel": {
@@ -102,7 +102,7 @@
    ],
    "ust": "KUZEYDOĞU",
    "buyuk": "İSKOÇYA",
-   "metin": "Taş, kuzeydoğu İskoçya'daki Orkney havzasının kumtaşından geliyor.",
+   "metin": "Yani bu dev taş, İskoçya'nın kuzeydoğusundan ta İngiltere'nin güneyine kadar en az 700 kilometre taşınmış.",
    "model": "kristal",
    "renk": "#4cc9f0",
    "karusel": {
@@ -130,7 +130,7 @@
    ],
    "ust": "KARADAN MI?",
    "buyuk": "DENİZDEN Mİ?",
-   "metin": "Taşın nasıl taşındığı bilinmiyor; araştırmacılar deniz yolunu olası görüyor.",
+   "metin": "Peki nasıl? İşte bunu hâlâ kimse kesin bilmiyor. Araştırmacılar taşın deniz yoluyla gelmiş olabileceğini düşünüyor.",
    "model": "kristal",
    "renk": "#ffd23f",
    "karusel": {
@@ -150,7 +150,7 @@
  "kapanis": {
   "ust": "SENCE",
   "buyuk": "KARA MI DENİZ Mİ?",
-  "metin": "Sence bu taş karadan mı denizden mi taşındı? Tek kelimeyle yaz.",
+  "metin": "Sence karadan mı getirdiler, denizden mi?",
   "model": "kristal",
   "renk": "#2ec4b6"
  },

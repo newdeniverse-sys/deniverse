@@ -8,7 +8,7 @@
  "kanca": {
   "ust": "600 YILLIK SUR",
   "buyuk": "PİRİNÇLİ HARÇ",
-  "metin": "Çin'deki 600 yıllık bir sur duvarını bir arada tutan harçta pirinç lapası var.",
+  "metin": "Çin'de surları bir arada tutan şeylerden biri pirinç.",
   "model": "kristal",
   "renk": "#ff9f1c",
   "karusel": "Çin'deki 600 yıllık Nanjing surunun harcında yapışkan pirinç lapası bulunuyor."
@@ -26,7 +26,7 @@
    ],
    "ust": "1500 YIL ÖNCE",
    "buyuk": "KİREÇ VE PİRİNÇ",
-   "metin": "Çinli ustalar en az 1500 yıl önce kireç harcına yapışkan pirinç lapası katmaya başladı.",
+   "metin": "Evet, bildiğin pirinç. Çinli ustalar en az 1500 yıl önce, kireçle yaptıkları harca yapışkan pirinç lapası katmaya başlamış.",
    "model": "kristal",
    "renk": "#ff9f1c",
    "karusel": {
@@ -54,7 +54,7 @@
    ],
    "ust": "GİZLİ MADDE",
    "buyuk": "AMİLOPEKTİN",
-   "metin": "Pirinçteki amilopektin, harçtaki kalsiyum karbonat kristallerini küçük tuttu.",
+   "metin": "İşin sırrı pirinçteki nişastada. Harç sertleşirken içindeki kristallerin fazla büyümesini engelliyor.",
    "model": "kristal",
    "renk": "#2ec4b6",
    "karusel": {
@@ -82,7 +82,7 @@
    ],
    "ust": "SIKI DOKU",
    "buyuk": "SUYA DAYANIKLI",
-   "metin": "Küçük kristaller daha sıkı ve suya dayanıklı bir harç oluşturdu. Nasıl Yapmışlar serisi için abone ol!",
+   "metin": "Kristaller küçük kalınca araları da sıkı oluyor. Ortaya suya dayanan, çok daha sağlam bir harç çıkıyor.",
    "model": "kristal",
    "renk": "#e76f51",
    "karusel": {
@@ -110,7 +110,7 @@
    ],
    "ust": "MİNG DÖNEMİ",
    "buyuk": "SURLAR, MEZARLAR",
-   "metin": "Bu harç köprülerde, tapınaklarda, mezarlarda ve şehir surlarında kullanıldı.",
+   "metin": "Bu tarif öyle tutmuş ki mezarlarda, tapınaklarda, köprülerde, hatta 600 yıllık şehir surlarında bile kullanılmış.",
    "model": "kristal",
    "renk": "#4cc9f0",
    "karusel": {
@@ -138,7 +138,7 @@
    ],
    "ust": "BUGÜN DE",
    "buyuk": "ONARIMDA",
-   "metin": "Bugün bazı tarihi yapıların onarımında da bu tarif kullanılıyor.",
+   "metin": "Bugün bile bazı tarihi yapılar onarılırken aynı tarife başvuruluyor.",
    "model": "kristal",
    "renk": "#ffd23f",
    "karusel": {
@@ -150,7 +150,7 @@
  "kapanis": {
   "ust": "SENCE",
   "buyuk": "HANGİSİ GÜÇLÜ?",
-  "metin": "Pirinçli harç mı, modern çimento mu? Tek kelimeyle yaz.",
+  "metin": "Sence hangisi daha güçlü: pirinçli harç mı, modern çimento mu?",
   "model": "kristal",
   "renk": "#2ec4b6"
  },
