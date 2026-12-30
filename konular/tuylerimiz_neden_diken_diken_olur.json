@@ -6,12 +6,12 @@
  "etiket": "Vücudun Sırları",
  "olcek": "",
  "kanca": {
-  "ust": "HER TÜYÜN",
+  "ust": "ÇOĞU TÜYÜN",
   "buyuk": "KENDİ KASI VAR",
-  "metin": "Vücudundaki her tüyün dibinde onu dikleştiren minicik bir kas var.",
+  "metin": "Vücudundaki çoğu tüyün dibinde onu dikleştiren minicik bir kas var.",
   "model": "kristal",
   "renk": "#ff9f1c",
-  "karusel": "Vücudundaki kılların dibinde, onları dikleştiren minicik kaslar var."
+  "karusel": "Vücudundaki çoğu kılın dibinde, onları dikleştiren minicik kaslar var."
  },
  "sahneler": [
   {
@@ -55,7 +55,7 @@
    ],
    "ust": "HAYVANLARDA",
    "buyuk": "TÜY KABARIYOR",
-   "metin": "Tüylü hayvanlarda kabaran tüyler arasında hava tutuluyor ve bu onları ısıtıyor.",
+   "metin": "Kalın kürklü hayvanlarda kabaran tüyler onları sıcak tutmaya yardım ediyor.",
    "model": "kristal",
    "renk": "#e76f51",
    "secili": {
@@ -68,7 +68,7 @@
    },
    "karusel": {
     "baslik": "Hayvanları sıcak tutuyor",
-    "metin": "Kedi gibi tüylü hayvanlarda, kabaran tüylerin arasında hava kalır. Bu hava hayvanın ısınmasına yardım eder."
+    "metin": "Kedi gibi kalın kürklü hayvanlarda tüylerin kabarması, hayvanın sıcak kalmasına yardım eder."
    }
   },
   {
@@ -83,7 +83,7 @@
    ],
    "ust": "BİZDE İSE",
    "buyuk": "ISITMIYOR",
-   "metin": "Bizde tüy az olduğu için bu tepki bizi ısıtmıyor. Vücudun Sırları serisi için abone ol!",
+   "metin": "Bizde tüy seyrek olduğu için bu tepki bizi pek ısıtmıyor. Vücudun Sırları serisi için abone ol!",
    "model": "kristal",
    "renk": "#4cc9f0",
    "secili": {
@@ -96,7 +96,7 @@
    },
    "karusel": {
     "baslik": "Bizi neden ısıtmıyor?",
-    "metin": "İnsanların vücut tüyleri çok seyrek. Bu yüzden tüylerimiz dikleşse de aralarında bizi ısıtacak kadar hava tutamaz."
+    "metin": "İnsanların vücut tüyleri çok seyrek. Bu yüzden tüylerimiz dikleşse de bizi pek ısıtmaz."
    }
   },
   {

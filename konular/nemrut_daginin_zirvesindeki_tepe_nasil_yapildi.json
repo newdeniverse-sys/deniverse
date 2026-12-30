@@ -47,12 +47,12 @@
    ],
    "ust": "TAŞ TAŞ ÜSTÜNE",
    "buyuk": "50 METRE",
-   "metin": "Mezarın üstüne kırılmış kireçtaşı parçaları yığılarak dev bir tepe yapıldı.",
+   "metin": "Mezarın üstüne sayısız kireçtaşı parçası yığılarak dev bir tepe yapıldı.",
    "model": "kristal",
    "renk": "#2ec4b6",
    "karusel": {
     "baslik": "Tepe taşlardan yığıldı",
-    "metin": "Kralın mezarının üstüne kırılmış kireçtaşı parçaları yığıldı. Böylece yaklaşık 50 metre yüksekliğinde yapay bir tepe oluştu."
+    "metin": "Kralın mezarının üstüne sayısız kireçtaşı parçası yığıldı. Böylece yaklaşık 50 metre yüksekliğinde yapay bir tepe oluştu."
    }
   },
   {
@@ -87,12 +87,12 @@
    ],
    "ust": "MEZAR ODASI",
    "buyuk": "HÂLÂ KAYIP",
-   "metin": "Defalarca denense de kralın mezar odasına bugüne dek ulaşılamadı.",
+   "metin": "Tepeye tüneller açılsa da kralın mezar odası bugüne dek bulunamadı.",
    "model": "kristal",
    "renk": "#4cc9f0",
    "karusel": {
     "baslik": "Mezar odası hâlâ bulunamadı",
-    "metin": "Kralın tepenin altındaki bir odaya gömüldüğü düşünülüyor. Defalarca denenmesine rağmen bu mezar odasına bugüne dek ulaşılamadı."
+    "metin": "Kralın tepenin altına gömüldüğü düşünülüyor. Tepeye tüneller açılmasına rağmen mezar odası bugüne dek bulunamadı."
    }
   },
   {
@@ -125,7 +125,7 @@
  },
  "yt": {
   "baslik": "Nemrut Dağı'nın zirvesindeki tepe nasıl yapıldı?",
-  "aciklama": "Adıyaman'daki Nemrut Dağı'nın zirvesinde, Kommagene Kralı I. Antiokhos'un mezarının üstüne kırılmış kireçtaşı parçalarıyla yaklaşık 50 metrelik bir tepe yığıldı. Mezar odasına hâlâ ulaşılamadı.",
+  "aciklama": "Adıyaman'daki Nemrut Dağı'nın zirvesinde, Kommagene Kralı I. Antiokhos'un mezarının üstüne sayısız kireçtaşı parçasıyla yaklaşık 50 metrelik bir tepe yığıldı. Mezar odası hâlâ bulunamadı.",
   "etiketler": [
    "nemrut dağı",
    "kommagene",

@@ -7,11 +7,11 @@
  "olcek": "",
  "kanca": {
   "ust": "SOĞAN",
-  "buyuk": "GAZ SALAR",
-  "metin": "Soğanı kestiğin anda havaya göz yaşartan bir gaz yayılır.",
+  "buyuk": "MADDE SALAR",
+  "metin": "Soğanı kestiğin anda havaya göz yaşartan uçucu bir madde yayılır.",
   "model": "kristal",
   "renk": "#ff9f1c",
-  "karusel": "Soğanı kestiğin anda havaya gözlerini yaşartan bir gaz yayılır."
+  "karusel": "Soğanı kestiğin anda havaya gözlerini yaşartan uçucu bir madde yayılır."
  },
  "sahneler": [
   {
@@ -65,13 +65,13 @@
     "Onion"
    ],
    "ust": "SON ÜRÜN",
-   "buyuk": "UÇUCU GAZ",
-   "metin": "Sonunda propantial-S-oksit adlı uçucu bir gaz oluşur ve havaya karışır. Vücudun Sırları serisi için abone ol!",
+   "buyuk": "UÇUCU MADDE",
+   "metin": "Sonunda propantial-S-oksit adlı uçucu bir madde oluşur ve havaya karışır. Vücudun Sırları serisi için abone ol!",
    "model": "kristal",
    "renk": "#e76f51",
    "karusel": {
-    "baslik": "Göz yaşartan gaz oluşur",
-    "metin": "Zincirin sonunda propantial-S-oksit adlı uçucu bir gaz oluşur ve kesilen soğandan havaya karışır."
+    "baslik": "Göz yaşartan madde oluşur",
+    "metin": "Zincirin sonunda propantial-S-oksit adlı uçucu bir madde oluşur ve kesilen soğandan havaya karışır."
    }
   },
   {
@@ -86,12 +86,12 @@
    ],
    "ust": "GÖZE ULAŞIR",
    "buyuk": "SİNİRLER UYARILIR",
-   "metin": "Gaz gözlerine ulaşınca sinirleri uyarır ve gözyaşı bezleri çalışır.",
+   "metin": "Bu madde gözlerine ulaşınca sinirleri uyarır ve gözyaşı bezleri çalışır.",
    "model": "kristal",
    "renk": "#4cc9f0",
    "karusel": {
     "baslik": "Gözler kendini korur",
-    "metin": "Gaz gözlere ulaşınca oradaki sinirleri uyarır. Gözyaşı bezleri de bu maddeyi yıkamak için gözyaşı üretir."
+    "metin": "Bu madde gözlere ulaşınca oradaki sinirleri uyarır. Gözyaşı bezleri de bu maddeyi yıkamak için gözyaşı üretir."
    }
   },
   {
@@ -106,12 +106,12 @@
    ],
    "ust": "2002 KEŞFİ",
    "buyuk": "JAPON ARAŞTIRMA",
-   "metin": "Bu gazı üreten enzimi 2002'de Japon bilim insanları Nature dergisinde tanıttı.",
+   "metin": "Bu maddeyi üreten enzimi 2002'de Japon bilim insanları Nature dergisinde tanıttı.",
    "model": "kristal",
    "renk": "#ffd23f",
    "karusel": {
     "baslik": "Enzim 2002'de bulundu",
-    "metin": "Gazın oluşmasını sağlayan enzimi Japon bilim insanları 2002'de Nature dergisinde yayımladıkları çalışmada tanıttı."
+    "metin": "Bu maddenin oluşmasını sağlayan enzimi Japon bilim insanları 2002'de Nature dergisinde yayımladıkları çalışmada tanıttı."
    }
   }
  ],
@@ -124,7 +124,7 @@
  },
  "yt": {
   "baslik": "Soğan doğrarken neden ağlarız?",
-  "aciklama": "Soğan kesilince parçalanan hücrelerden çıkan enzimler, kükürtlü bileşikleri uçucu propantial-S-oksit gazına çevirir. Gaz göze ulaşınca gözyaşı bezlerini uyarır. Bu enzim 2002'de Japon araştırmacılar tarafından Nature'da tanıtıldı.",
+  "aciklama": "Soğan kesilince parçalanan hücrelerden çıkan enzimler, kükürtlü bileşikleri uçucu propantial-S-oksite çevirir. Bu madde göze ulaşınca gözyaşı bezlerini uyarır. Bu enzim 2002'de Japon araştırmacılar tarafından Nature'da tanıtıldı.",
   "etiketler": [
    "soğan",
    "gözyaşı",
@@ -139,7 +139,7 @@
    "rozet": "NEDEN?",
    "ust": "SOĞAN",
    "vurgu": "AĞLATIR",
-   "alt": "GİZLİ GAZ",
+   "alt": "UÇUCU MADDE",
    "serit": "HÜCRELER PARÇALANINCA"
   },
   "kaynaklar": "ABD Kongre Kütüphanesi (Everyday Mysteries), Royal Society of Chemistry, Imai ve ark., Nature (2002)"
