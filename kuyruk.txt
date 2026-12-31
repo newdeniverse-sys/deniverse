@@ -79,7 +79,7 @@
 # yapıldı: Uranüs neden yan yatmış dönüyor
 # yapıldı: Uçakta kulakların neden tıkanır
 # yapıldı: Yıldızlar neden göz kırpar
-Bebekler neden yetişkinlerden fazla kemikle doğar
+# yapıldı: Bebekler neden yetişkinlerden fazla kemikle doğar
 Uzayda neden ses duyulmaz
 Nemrut Dağının zirvesindeki tepe nasıl yapıldı
 Güneşi neden 8 dakika geçmişten görüyoruz

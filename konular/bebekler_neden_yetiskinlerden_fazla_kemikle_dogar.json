@@ -11,7 +11,14 @@
   "metin": "Doğduğunda şimdikinden daha çok kemiğin vardı.",
   "model": "kristal",
   "renk": "#ff9f1c",
-  "karusel": "Doğduğunda vücudunda 300'e yakın kemik vardı. Yetişkin bir insanda ise 206 kemik var."
+  "karusel": "Doğduğunda vücudunda 300'e yakın kemik vardı. Yetişkin bir insanda ise 206 kemik var.",
+  "gorsel": "cikti/_gorsel/bebekler_neden_yetiskinlerden_fazla_kemikle_dogar/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/bebekler_neden_yetiskinlerden_fazla_kemikle_dogar/01.jpg",
+   "cikti/_gorsel/bebekler_neden_yetiskinlerden_fazla_kemikle_dogar/02.jpg",
+   "cikti/_gorsel/bebekler_neden_yetiskinlerden_fazla_kemikle_dogar/03.jpg",
+   "cikti/_gorsel/bebekler_neden_yetiskinlerden_fazla_kemikle_dogar/04.jpg"
+  ]
  },
  "sahneler": [
   {
@@ -40,6 +47,14 @@
    "karusel": {
     "baslik": "Bebeğin kaç kemiği var?",
     "metin": "Yeni doğan bir bebeğin vücudunda yaklaşık 275 ile 300 arasında kemik bulunur."
+   },
+   "gorsel": "cikti/_gorsel/bebekler_neden_yetiskinlerden_fazla_kemikle_dogar/01.jpg",
+   "kaynak": {
+    "ad": "Newborn baby, Newborn infant, Moscow, Russia",
+    "yazar": "Vyacheslav Argenberg",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Newborn_baby,_Newborn_infant,_Moscow,_Russia.jpg"
    }
   },
   {
@@ -68,6 +83,14 @@
    "karusel": {
     "baslik": "Çoğu henüz sertleşmemiş",
     "metin": "Bebeğin kemiklerinin birçoğu, doğduğunda büyük ölçüde kıkırdaktan oluşur. Kıkırdak, kemikten daha yumuşak ve esnek bir dokudur."
+   },
+   "gorsel": "cikti/_gorsel/bebekler_neden_yetiskinlerden_fazla_kemikle_dogar/02.jpg",
+   "kaynak": {
+    "ad": "Cartilage polarised",
+    "yazar": "Emmanuelm at en.wikipedia",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Cartilage_polarised.jpg"
    }
   },
   {
@@ -96,6 +119,14 @@
    "karusel": {
     "baslik": "Kemikler nereye gidiyor?",
     "metin": "Aslında kaybolmuyorlar. Bebek büyüdükçe kıkırdak sertleşir, küçük kemikler de birleşerek daha büyük kemikleri oluşturur."
+   },
+   "gorsel": "cikti/_gorsel/bebekler_neden_yetiskinlerden_fazla_kemikle_dogar/03.jpg",
+   "kaynak": {
+    "ad": "Epiphyseal growth plate",
+    "yazar": "Veronika Šromová, Dinara Sobola, and Pavel Kaspar",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Epiphyseal_growth_plate.jpg"
    }
   },
   {
@@ -125,6 +156,14 @@
    "karusel": {
     "baslik": "En bilinen örnek: bıngıldak",
     "metin": "Bebeğin başındaki yumuşak bölgeye bıngıldak denir. Kafatası kemikleri birleştikçe bu bölge ilk yıllarda kapanır."
+   },
+   "gorsel": "cikti/_gorsel/bebekler_neden_yetiskinlerden_fazla_kemikle_dogar/04.jpg",
+   "kaynak": {
+    "ad": "Cranium - baby, fontanel",
+    "yazar": "MAKY.OREL",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Cranium_-_baby,_fontanel.jpg"
    }
   },
   {
@@ -153,15 +192,30 @@
    "karusel": {
     "baslik": "Sonunda 206 kemik kalıyor",
     "metin": "Kemiklerin birleşmesi ergenlik sonrasına kadar sürer. Bu süreç bittiğinde çoğu yetişkinde 206 kemik kalır."
+   },
+   "gorsel": "cikti/_gorsel/bebekler_neden_yetiskinlerden_fazla_kemikle_dogar/05.jpg",
+   "kaynak": {
+    "ad": "Human-Skeleton",
+    "yazar": "Sklmsta",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Human-Skeleton.jpg"
    }
   }
  ],
  "kapanis": {
   "ust": "SORU",
   "buyuk": "KAÇ KEMİK?",
-  "metin": "Peki bir yetişkinde kaç kemik vardı, hatırladın mı?",
+  "metin": "Peki bir yetişkinde kaç kemik vardı, hatırladın mı? Sıradaki soru: Uzayda neden ses duyulmaz? Merak ediyorsan abone ol, kaçırma.",
   "model": "kristal",
-  "renk": "#2ec4b6"
+  "renk": "#2ec4b6",
+  "gorsel": "cikti/_gorsel/bebekler_neden_yetiskinlerden_fazla_kemikle_dogar/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/bebekler_neden_yetiskinlerden_fazla_kemikle_dogar/01.jpg",
+   "cikti/_gorsel/bebekler_neden_yetiskinlerden_fazla_kemikle_dogar/02.jpg",
+   "cikti/_gorsel/bebekler_neden_yetiskinlerden_fazla_kemikle_dogar/03.jpg",
+   "cikti/_gorsel/bebekler_neden_yetiskinlerden_fazla_kemikle_dogar/04.jpg"
+  ]
  },
  "yt": {
   "baslik": "Bebekler neden daha fazla kemikle doğar?",
