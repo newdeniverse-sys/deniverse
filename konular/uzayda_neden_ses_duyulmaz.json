@@ -11,7 +11,14 @@
   "metin": "Uzayda bağırsan seni kimse duymaz.",
   "model": "kristal",
   "renk": "#ff9f1c",
-  "karusel": "Uzay yürüyüşü yapan iki astronot yan yana dursa bile birbirini ancak telsizle duyabilir."
+  "karusel": "Uzay yürüyüşü yapan iki astronot yan yana dursa bile birbirini ancak telsizle duyabilir.",
+  "gorsel": "cikti/_gorsel/uzayda_neden_ses_duyulmaz/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/uzayda_neden_ses_duyulmaz/01.jpg",
+   "cikti/_gorsel/uzayda_neden_ses_duyulmaz/02.jpg",
+   "cikti/_gorsel/uzayda_neden_ses_duyulmaz/03.jpg",
+   "cikti/_gorsel/uzayda_neden_ses_duyulmaz/04.jpg"
+  ]
  },
  "sahneler": [
   {
@@ -41,6 +48,14 @@
    "karusel": {
     "baslik": "Ses nasıl yayılıyor?",
     "metin": "Ses, havadaki taneciklerin birbirine çarpıp titreşimi aktarmasıyla yayılır. Yani sesin ilerlemesi için arada bir madde olması gerekir."
+   },
+   "gorsel": "cikti/_gorsel/uzayda_neden_ses_duyulmaz/01.jpg",
+   "kaynak": {
+    "ad": "FA-18 Hornet breaking sound barrier (7 July 1999)",
+    "yazar": "Ensign John Gay, U.S. Navy",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:FA-18_Hornet_breaking_sound_barrier_(7_July_1999).jpg"
    }
   },
   {
@@ -70,6 +85,14 @@
    "karusel": {
     "baslik": "Uzay neredeyse bomboş",
     "metin": "Uzayda titreşimi birbirine aktaracak yeterli tanecik yoktur. Bu yüzden ses yayılamaz."
+   },
+   "gorsel": "cikti/_gorsel/uzayda_neden_ses_duyulmaz/02.jpg",
+   "kaynak": {
+    "ad": "ISS-44 Milky Way",
+    "yazar": "NASA/Scott Kelly",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:ISS-44_Milky_Way.jpg"
    }
   },
   {
@@ -98,6 +121,14 @@
    "karusel": {
     "baslik": "Bağırsan da duyulmaz",
     "metin": "Uzay boşluğundaki bir astronot kaskının içinde bağırsa bile, dışarıdaki arkadaşı sesini duyamaz."
+   },
+   "gorsel": "cikti/_gorsel/uzayda_neden_ses_duyulmaz/03.jpg",
+   "kaynak": {
+    "ad": "STS-116 spacewalk 1",
+    "yazar": "NASA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:STS-116_spacewalk_1.jpg"
    }
   },
   {
@@ -126,6 +157,14 @@
    "karusel": {
     "baslik": "Peki nasıl konuşuyorlar?",
     "metin": "Uzay giysisinin sırt çantasında bir telsiz bulunur. Telsiz, konuşmayı radyo dalgalarıyla iletir. Radyo dalgaları boşlukta da ilerleyebilir."
+   },
+   "gorsel": "cikti/_gorsel/uzayda_neden_ses_duyulmaz/04.jpg",
+   "kaynak": {
+    "ad": "STS-118 EVA EMU Suit",
+    "yazar": "NASA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:STS-118_EVA_EMU_Suit.jpg"
    }
   },
   {
@@ -154,15 +193,30 @@
    "karusel": {
     "baslik": "Kaskın altındaki başlık",
     "metin": "Astronotlar kaskın altına, içinde kulaklık ve mikrofon olan bir başlık takar. Bu başlığın takma adı Snoopy başlığıdır."
+   },
+   "gorsel": "cikti/_gorsel/uzayda_neden_ses_duyulmaz/05.jpg",
+   "kaynak": {
+    "ad": "Astronaut Michael J. Massimino (27411574623)",
+    "yazar": "NASA Hubble Space Telescope",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Astronaut_Michael_J._Massimino_(27411574623).jpg"
    }
   }
  ],
  "kapanis": {
   "ust": "SORU",
   "buyuk": "EVET Mİ?",
-  "metin": "Peki uzayda bir patlama olsa sesini duyar mıydın?",
+  "metin": "Peki uzayda bir patlama olsa sesini duyar mıydın? Sıradaki soru: Nemrut Dağı'nın zirvesindeki tepe nasıl yapıldı? Merak ediyorsan abone ol, kaçırma.",
   "model": "kristal",
-  "renk": "#2ec4b6"
+  "renk": "#2ec4b6",
+  "gorsel": "cikti/_gorsel/uzayda_neden_ses_duyulmaz/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/uzayda_neden_ses_duyulmaz/01.jpg",
+   "cikti/_gorsel/uzayda_neden_ses_duyulmaz/02.jpg",
+   "cikti/_gorsel/uzayda_neden_ses_duyulmaz/03.jpg",
+   "cikti/_gorsel/uzayda_neden_ses_duyulmaz/04.jpg"
+  ]
  },
  "yt": {
   "baslik": "Uzayda neden ses duyulmaz?",

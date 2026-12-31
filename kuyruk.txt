@@ -80,7 +80,7 @@
 # yapıldı: Uçakta kulakların neden tıkanır
 # yapıldı: Yıldızlar neden göz kırpar
 # yapıldı: Bebekler neden yetişkinlerden fazla kemikle doğar
-Uzayda neden ses duyulmaz
+# yapıldı: Uzayda neden ses duyulmaz
 Nemrut Dağının zirvesindeki tepe nasıl yapıldı
 Güneşi neden 8 dakika geçmişten görüyoruz
 Soğan doğrarken neden ağlarız
