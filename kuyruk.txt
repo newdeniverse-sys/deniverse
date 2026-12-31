@@ -78,7 +78,7 @@
 # yapıldı: Tüylerimiz neden diken diken olur
 # yapıldı: Uranüs neden yan yatmış dönüyor
 # yapıldı: Uçakta kulakların neden tıkanır
-Yıldızlar neden göz kırpar
+# yapıldı: Yıldızlar neden göz kırpar
 Bebekler neden yetişkinlerden fazla kemikle doğar
 Uzayda neden ses duyulmaz
 Nemrut Dağının zirvesindeki tepe nasıl yapıldı

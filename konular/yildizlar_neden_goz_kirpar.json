@@ -11,7 +11,14 @@
   "metin": "Yıldızlar aslında hiç göz kırpmıyor.",
   "model": "kristal",
   "renk": "#ff9f1c",
-  "karusel": "Yıldızlar aslında göz kırpmıyor. Uzaydan bakıldığında ışıkları sabit görünüyor."
+  "karusel": "Yıldızlar aslında göz kırpmıyor. Uzaydan bakıldığında ışıkları sabit görünüyor.",
+  "gorsel": "cikti/_gorsel/yildizlar_neden_goz_kirpar/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/yildizlar_neden_goz_kirpar/01.jpg",
+   "cikti/_gorsel/yildizlar_neden_goz_kirpar/02.jpg",
+   "cikti/_gorsel/yildizlar_neden_goz_kirpar/03.jpg",
+   "cikti/_gorsel/yildizlar_neden_goz_kirpar/04.jpg"
+  ]
  },
  "sahneler": [
   {
@@ -40,6 +47,14 @@
    "karusel": {
     "baslik": "Işık önce havadan geçiyor",
     "metin": "Bir yıldızın ışığı gözüne ulaşmadan önce Dünya'yı saran kilometrelerce kalınlıktaki hava katmanından geçer."
+   },
+   "gorsel": "cikti/_gorsel/yildizlar_neden_goz_kirpar/01.jpg",
+   "kaynak": {
+    "ad": "Starry Night at La Silla",
+    "yazar": "ESO/H. Dahle",
+    "lisans": "CC BY 4.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Starry_Night_at_La_Silla.jpg"
    }
   },
   {
@@ -68,6 +83,14 @@
    "karusel": {
     "baslik": "Hava ışığı büküyor",
     "metin": "Atmosferde sıcaklığı farklı hava katmanları vardır. Işık bunlardan geçerken yönü her an biraz değişir."
+   },
+   "gorsel": "cikti/_gorsel/yildizlar_neden_goz_kirpar/02.jpg",
+   "kaynak": {
+    "ad": "Top of Atmosphere",
+    "yazar": "NASA Earth Observatory",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Top_of_Atmosphere.jpg"
    }
   },
   {
@@ -96,6 +119,14 @@
    "karusel": {
     "baslik": "Bu yüzden titriyor gibi görünüyor",
     "metin": "Yıldızlar çok uzakta olduğu için gözümüze tek bir nokta gibi görünür. Işığın yönü azıcık değişse bile yıldız titriyormuş gibi olur."
+   },
+   "gorsel": "cikti/_gorsel/yildizlar_neden_goz_kirpar/03.jpg",
+   "kaynak": {
+    "ad": "Close-up of Sirius",
+    "yazar": "Hubble European Space Agency Credit: Akira Fujii",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Close-up_of_Sirius.jpg"
    }
   },
   {
@@ -125,6 +156,14 @@
    "karusel": {
     "baslik": "Gezegenler neden kırpmıyor?",
     "metin": "Gezegenler bize daha yakın olduğu için küçük bir daire gibi görünür. Dairenin farklı yerlerinden gelen titreşimler birbirini dengeler."
+   },
+   "gorsel": "cikti/_gorsel/yildizlar_neden_goz_kirpar/04.jpg",
+   "kaynak": {
+    "ad": "Venus - December 23 2016",
+    "yazar": "Kevin M. Gill",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Venus_-_December_23_2016.png"
    }
   },
   {
@@ -153,15 +192,30 @@
    "karusel": {
     "baslik": "Hubble neden uzayda?",
     "metin": "Hubble teleskobu atmosferin üstünde dolanır. Arada ışığı büken hava olmadığı için yıldızları çok daha net görür."
+   },
+   "gorsel": "cikti/_gorsel/yildizlar_neden_goz_kirpar/05.jpg",
+   "kaynak": {
+    "ad": "1990 s31 IMAX view of HST release",
+    "yazar": "NASA/IMAX",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:1990_s31_IMAX_view_of_HST_release.jpg"
    }
   }
  ],
  "kapanis": {
   "ust": "SORU",
   "buyuk": "HANGİSİ?",
-  "metin": "Hiç kırpmadan parlayan bir nokta görürsen: yıldız mı, gezegen mi?",
+  "metin": "Hiç kırpmadan parlayan bir nokta görürsen: yıldız mı, gezegen mi? Sıradaki soru: Bebekler neden daha fazla kemikle doğar? Merak ediyorsan abone ol, kaçırma.",
   "model": "kristal",
-  "renk": "#2ec4b6"
+  "renk": "#2ec4b6",
+  "gorsel": "cikti/_gorsel/yildizlar_neden_goz_kirpar/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/yildizlar_neden_goz_kirpar/01.jpg",
+   "cikti/_gorsel/yildizlar_neden_goz_kirpar/02.jpg",
+   "cikti/_gorsel/yildizlar_neden_goz_kirpar/03.jpg",
+   "cikti/_gorsel/yildizlar_neden_goz_kirpar/04.jpg"
+  ]
  },
  "yt": {
   "baslik": "Yıldızlar neden göz kırpar?",
