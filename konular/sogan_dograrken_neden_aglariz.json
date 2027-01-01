@@ -11,7 +11,14 @@
   "metin": "Seni ağlatan soğan değil, onun havaya saldığı bir gaz.",
   "model": "kristal",
   "renk": "#ff9f1c",
-  "karusel": "Soğanı kestiğin anda havaya gözlerini yaşartan uçucu bir madde yayılır."
+  "karusel": "Soğanı kestiğin anda havaya gözlerini yaşartan uçucu bir madde yayılır.",
+  "gorsel": "cikti/_gorsel/sogan_dograrken_neden_aglariz/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/sogan_dograrken_neden_aglariz/01.jpg",
+   "cikti/_gorsel/sogan_dograrken_neden_aglariz/02.jpg",
+   "cikti/_gorsel/sogan_dograrken_neden_aglariz/03.jpg",
+   "cikti/_gorsel/sogan_dograrken_neden_aglariz/04.jpg"
+  ]
  },
  "sahneler": [
   {
@@ -35,6 +42,14 @@
    },
    "secili": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Cortando_cebolla.jpg/1280px-Cortando_cebolla.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Cortando cebolla",
+    "yazar": "Lali Masriera from Barcelona, Catalunya",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Cortando_cebolla.jpg"
+   },
+   "gorsel": "cikti/_gorsel/sogan_dograrken_neden_aglariz/01.jpg",
+   "kaynak": {
     "ad": "Cortando cebolla",
     "yazar": "Lali Masriera from Barcelona, Catalunya",
     "lisans": "CC BY 2.0",
@@ -68,6 +83,14 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Frying_onion.JPG"
+   },
+   "gorsel": "cikti/_gorsel/sogan_dograrken_neden_aglariz/02.jpg",
+   "kaynak": {
+    "ad": "Frying onion",
+    "yazar": "Dnor",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Frying_onion.JPG"
    }
   },
   {
@@ -91,6 +114,14 @@
    },
    "secili": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Syn-propanethial-S-oxide-3D-balls.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "ad": "Syn-propanethial-S-oxide-3D-balls",
+    "yazar": "Ben Mills",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Syn-propanethial-S-oxide-3D-balls.png"
+   },
+   "gorsel": "cikti/_gorsel/sogan_dograrken_neden_aglariz/03.jpg",
+   "kaynak": {
     "ad": "Syn-propanethial-S-oxide-3D-balls",
     "yazar": "Ben Mills",
     "lisans": "Public domain",
@@ -124,6 +155,14 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:USMC-04952.jpg"
+   },
+   "gorsel": "cikti/_gorsel/sogan_dograrken_neden_aglariz/04.jpg",
+   "kaynak": {
+    "ad": "USMC-04952",
+    "yazar": "bilinmiyor",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:USMC-04952.jpg"
    }
   },
   {
@@ -152,15 +191,30 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:ARS_red_onion.jpg"
+   },
+   "gorsel": "cikti/_gorsel/sogan_dograrken_neden_aglariz/05.jpg",
+   "kaynak": {
+    "ad": "ARS red onion",
+    "yazar": "Stephen Ausmus, USDA ARS",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:ARS_red_onion.jpg"
    }
   }
  ],
  "kapanis": {
   "ust": "SEN",
   "buyuk": "AĞLIYOR MUSUN?",
-  "metin": "Peki sen soğan doğrarken ağlıyor musun?",
+  "metin": "Peki sen soğan doğrarken ağlıyor musun? Sıradaki soru: Aspendos Tiyatrosu nasıl bu kadar sağlam kaldı? Merak ediyorsan abone ol, kaçırma.",
   "model": "kristal",
-  "renk": "#2ec4b6"
+  "renk": "#2ec4b6",
+  "gorsel": "cikti/_gorsel/sogan_dograrken_neden_aglariz/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/sogan_dograrken_neden_aglariz/01.jpg",
+   "cikti/_gorsel/sogan_dograrken_neden_aglariz/02.jpg",
+   "cikti/_gorsel/sogan_dograrken_neden_aglariz/03.jpg",
+   "cikti/_gorsel/sogan_dograrken_neden_aglariz/04.jpg"
+  ]
  },
  "yt": {
   "baslik": "Soğan doğrarken neden ağlarız?",
