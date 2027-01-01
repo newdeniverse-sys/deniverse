@@ -11,7 +11,14 @@
   "metin": "Nemrut Dağı'nın zirvesi aslında insan yapımı.",
   "model": "kristal",
   "renk": "#ff9f1c",
-  "karusel": "Nemrut Dağı'nın zirvesindeki yaklaşık 50 metrelik tepe doğal değil, insanlar tarafından yığıldı."
+  "karusel": "Nemrut Dağı'nın zirvesindeki yaklaşık 50 metrelik tepe doğal değil, insanlar tarafından yığıldı.",
+  "gorsel": "cikti/_gorsel/nemrut_daginin_zirvesindeki_tepe_nasil_yapildi/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/nemrut_daginin_zirvesindeki_tepe_nasil_yapildi/01.jpg",
+   "cikti/_gorsel/nemrut_daginin_zirvesindeki_tepe_nasil_yapildi/02.jpg",
+   "cikti/_gorsel/nemrut_daginin_zirvesindeki_tepe_nasil_yapildi/03.jpg",
+   "cikti/_gorsel/nemrut_daginin_zirvesindeki_tepe_nasil_yapildi/04.jpg"
+  ]
  },
  "sahneler": [
   {
@@ -36,6 +43,14 @@
    },
    "secili": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Mount_Nemrut_-_Antiochus_%284962117788%29.jpg/1280px-Mount_Nemrut_-_Antiochus_%284962117788%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Mount Nemrut - Antiochus (4962117788)",
+    "yazar": "Klearchos Kapoutsis from Santorini, Greece",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Mount_Nemrut_-_Antiochus_(4962117788).jpg"
+   },
+   "gorsel": "cikti/_gorsel/nemrut_daginin_zirvesindeki_tepe_nasil_yapildi/01.jpg",
+   "kaynak": {
     "ad": "Mount Nemrut - Antiochus (4962117788)",
     "yazar": "Klearchos Kapoutsis from Santorini, Greece",
     "lisans": "CC BY 2.0",
@@ -69,6 +84,14 @@
     "lisans": "CC BY 2.0",
     "lisans_url": "https://creativecommons.org/licenses/by/2.0",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Berg_Nemrut_Nemrut_Da%C4%9F%C4%B1_(1._Jhdt.v.Chr.)_(40413931692).jpg"
+   },
+   "gorsel": "cikti/_gorsel/nemrut_daginin_zirvesindeki_tepe_nasil_yapildi/02.jpg",
+   "kaynak": {
+    "ad": "Berg Nemrut Nemrut Dağı (1. Jhdt.v.Chr.) (40413931692)",
+    "yazar": "Herbert Frank from Wien (Vienna), AT",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Berg_Nemrut_Nemrut_Da%C4%9F%C4%B1_(1._Jhdt.v.Chr.)_(40413931692).jpg"
    }
   },
   {
@@ -92,6 +115,14 @@
    },
    "secili": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Berg_Nemrut_Nemrut_Da%C4%9F%C4%B1_%281._Jhdt.v.Chr.%29_%2839561879885%29.jpg/1280px-Berg_Nemrut_Nemrut_Da%C4%9F%C4%B1_%281._Jhdt.v.Chr.%29_%2839561879885%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Berg Nemrut Nemrut Dağı (1. Jhdt.v.Chr.) (39561879885)",
+    "yazar": "Herbert Frank from Wien (Vienna), AT",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Berg_Nemrut_Nemrut_Da%C4%9F%C4%B1_(1._Jhdt.v.Chr.)_(39561879885).jpg"
+   },
+   "gorsel": "cikti/_gorsel/nemrut_daginin_zirvesindeki_tepe_nasil_yapildi/03.jpg",
+   "kaynak": {
     "ad": "Berg Nemrut Nemrut Dağı (1. Jhdt.v.Chr.) (39561879885)",
     "yazar": "Herbert Frank from Wien (Vienna), AT",
     "lisans": "CC BY 2.0",
@@ -125,6 +156,14 @@
     "lisans": "CC0",
     "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Nemrut_Dag%C4%B1_Heykelleri.jpg"
+   },
+   "gorsel": "cikti/_gorsel/nemrut_daginin_zirvesindeki_tepe_nasil_yapildi/04.jpg",
+   "kaynak": {
+    "ad": "Nemrut Dagı Heykelleri",
+    "yazar": "Uğurgüler06",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Nemrut_Dag%C4%B1_Heykelleri.jpg"
    }
   },
   {
@@ -153,15 +192,30 @@
     "lisans": "CC BY 2.0",
     "lisans_url": "https://creativecommons.org/licenses/by/2.0",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Mount_Nemrut_-_East_Terrace_(4961323529).jpg"
+   },
+   "gorsel": "cikti/_gorsel/nemrut_daginin_zirvesindeki_tepe_nasil_yapildi/05.jpg",
+   "kaynak": {
+    "ad": "Mount Nemrut - East Terrace (4961323529)",
+    "yazar": "Klearchos Kapoutsis from Santorini, Greece",
+    "lisans": "CC BY 2.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Mount_Nemrut_-_East_Terrace_(4961323529).jpg"
    }
   }
  ],
  "kapanis": {
   "ust": "SENCE",
   "buyuk": "BULUNUR MU?",
-  "metin": "Sence o mezar odası bir gün bulunur mu?",
+  "metin": "Sence o mezar odası bir gün bulunur mu? Sıradaki soru: Güneş'i neden 8 dakika geçmişten görüyoruz? Merak ediyorsan abone ol, kaçırma.",
   "model": "kristal",
-  "renk": "#2ec4b6"
+  "renk": "#2ec4b6",
+  "gorsel": "cikti/_gorsel/nemrut_daginin_zirvesindeki_tepe_nasil_yapildi/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/nemrut_daginin_zirvesindeki_tepe_nasil_yapildi/01.jpg",
+   "cikti/_gorsel/nemrut_daginin_zirvesindeki_tepe_nasil_yapildi/02.jpg",
+   "cikti/_gorsel/nemrut_daginin_zirvesindeki_tepe_nasil_yapildi/03.jpg",
+   "cikti/_gorsel/nemrut_daginin_zirvesindeki_tepe_nasil_yapildi/04.jpg"
+  ]
  },
  "yt": {
   "baslik": "Nemrut Dağı'nın zirvesindeki tepe nasıl yapıldı?",

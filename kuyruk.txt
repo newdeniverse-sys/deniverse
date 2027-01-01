@@ -81,7 +81,7 @@
 # yapıldı: Yıldızlar neden göz kırpar
 # yapıldı: Bebekler neden yetişkinlerden fazla kemikle doğar
 # yapıldı: Uzayda neden ses duyulmaz
-Nemrut Dağının zirvesindeki tepe nasıl yapıldı
+# yapıldı: Nemrut Dağının zirvesindeki tepe nasıl yapıldı
 Güneşi neden 8 dakika geçmişten görüyoruz
 Soğan doğrarken neden ağlarız
 Aspendos Tiyatrosu nasıl bu kadar sağlam kaldı
