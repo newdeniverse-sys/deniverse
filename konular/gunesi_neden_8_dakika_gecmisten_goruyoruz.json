@@ -11,7 +11,14 @@
   "metin": "Güneş'e baktığında aslında geçmişi görüyorsun.",
   "model": "kristal",
   "renk": "#ff9f1c",
-  "karusel": "Güneş'e baktığında onu şimdiki hâliyle değil, yaklaşık 8 dakika önceki hâliyle görürsün."
+  "karusel": "Güneş'e baktığında onu şimdiki hâliyle değil, yaklaşık 8 dakika önceki hâliyle görürsün.",
+  "gorsel": "cikti/_gorsel/gunesi_neden_8_dakika_gecmisten_goruyoruz/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/gunesi_neden_8_dakika_gecmisten_goruyoruz/01.jpg",
+   "cikti/_gorsel/gunesi_neden_8_dakika_gecmisten_goruyoruz/02.jpg",
+   "cikti/_gorsel/gunesi_neden_8_dakika_gecmisten_goruyoruz/03.jpg",
+   "cikti/_gorsel/gunesi_neden_8_dakika_gecmisten_goruyoruz/04.jpg"
+  ]
  },
  "sahneler": [
   {
@@ -35,6 +42,14 @@
    },
    "secili": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/BBSO_full-disk_H-alpha_2002-07-26_153931_color.png/1280px-BBSO_full-disk_H-alpha_2002-07-26_153931_color.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "BBSO full-disk H-alpha 2002-07-26 153931 color",
+    "yazar": "BBSO/NJIT",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:BBSO_full-disk_H-alpha_2002-07-26_153931_color.png"
+   },
+   "gorsel": "cikti/_gorsel/gunesi_neden_8_dakika_gecmisten_goruyoruz/01.jpg",
+   "kaynak": {
     "ad": "BBSO full-disk H-alpha 2002-07-26 153931 color",
     "yazar": "BBSO/NJIT",
     "lisans": "Public domain",
@@ -68,6 +83,14 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Apollo_7_Florida.jpg"
+   },
+   "gorsel": "cikti/_gorsel/gunesi_neden_8_dakika_gecmisten_goruyoruz/02.jpg",
+   "kaynak": {
+    "ad": "Apollo 7 Florida",
+    "yazar": "NASA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Apollo_7_Florida.jpg"
    }
   },
   {
@@ -91,6 +114,14 @@
    },
    "secili": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Spring_Lake%2C_New_Jersey_Beach_at_Sunrise.jpg/1280px-Spring_Lake%2C_New_Jersey_Beach_at_Sunrise.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Spring Lake, New Jersey Beach at Sunrise",
+    "yazar": "Nick Harris",
+    "lisans": "CC BY 2.5",
+    "lisans_url": "https://creativecommons.org/licenses/by/2.5",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Spring_Lake,_New_Jersey_Beach_at_Sunrise.jpg"
+   },
+   "gorsel": "cikti/_gorsel/gunesi_neden_8_dakika_gecmisten_goruyoruz/03.jpg",
+   "kaynak": {
     "ad": "Spring Lake, New Jersey Beach at Sunrise",
     "yazar": "Nick Harris",
     "lisans": "CC BY 2.5",
@@ -124,6 +155,14 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:171879main_LimbFlareJan12_lg.jpg"
+   },
+   "gorsel": "cikti/_gorsel/gunesi_neden_8_dakika_gecmisten_goruyoruz/04.jpg",
+   "kaynak": {
+    "ad": "171879main LimbFlareJan12 lg",
+    "yazar": "Hinode JAXA/NASA",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:171879main_LimbFlareJan12_lg.jpg"
    }
   },
   {
@@ -152,15 +191,30 @@
     "lisans": "Public domain",
     "lisans_url": "",
     "sayfa": "https://commons.wikimedia.org/wiki/File:X_Class_Solar_Flare_Sends_%E2%80%98Shockwaves%E2%80%99_on_The_Sun_(6819094556).jpg"
+   },
+   "gorsel": "cikti/_gorsel/gunesi_neden_8_dakika_gecmisten_goruyoruz/05.jpg",
+   "kaynak": {
+    "ad": "X Class Solar Flare Sends ‘Shockwaves’ on The Sun (6819094556)",
+    "yazar": "NASA Goddard Space Flight Center from Greenbelt, M",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:X_Class_Solar_Flare_Sends_%E2%80%98Shockwaves%E2%80%99_on_The_Sun_(6819094556).jpg"
    }
   }
  ],
  "kapanis": {
   "ust": "SENCE",
   "buyuk": "KAÇ DAKİKA?",
-  "metin": "Peki hatırladın mı, Güneş'in ışığı bize kaç dakikada geliyordu?",
+  "metin": "Peki hatırladın mı, Güneş'in ışığı bize kaç dakikada geliyordu? Sıradaki soru: Soğan doğrarken neden ağlarız? Merak ediyorsan abone ol, kaçırma.",
   "model": "kristal",
-  "renk": "#2ec4b6"
+  "renk": "#2ec4b6",
+  "gorsel": "cikti/_gorsel/gunesi_neden_8_dakika_gecmisten_goruyoruz/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/gunesi_neden_8_dakika_gecmisten_goruyoruz/01.jpg",
+   "cikti/_gorsel/gunesi_neden_8_dakika_gecmisten_goruyoruz/02.jpg",
+   "cikti/_gorsel/gunesi_neden_8_dakika_gecmisten_goruyoruz/03.jpg",
+   "cikti/_gorsel/gunesi_neden_8_dakika_gecmisten_goruyoruz/04.jpg"
+  ]
  },
  "yt": {
   "baslik": "Güneş'i neden 8 dakika geçmişten görüyoruz?",

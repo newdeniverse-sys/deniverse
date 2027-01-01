@@ -82,7 +82,7 @@
 # yapıldı: Bebekler neden yetişkinlerden fazla kemikle doğar
 # yapıldı: Uzayda neden ses duyulmaz
 # yapıldı: Nemrut Dağının zirvesindeki tepe nasıl yapıldı
-Güneşi neden 8 dakika geçmişten görüyoruz
+# yapıldı: Güneşi neden 8 dakika geçmişten görüyoruz
 Soğan doğrarken neden ağlarız
 Aspendos Tiyatrosu nasıl bu kadar sağlam kaldı
 Kuyruklu yıldızın kuyruğu neden Güneşin tersine bakar
