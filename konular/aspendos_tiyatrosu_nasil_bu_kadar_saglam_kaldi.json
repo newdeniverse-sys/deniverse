@@ -11,7 +11,14 @@
   "metin": "Antalya'da 1850 yıllık bir tiyatro hâlâ ayakta.",
   "model": "kristal",
   "renk": "#ff9f1c",
-  "karusel": "Antalya'daki Aspendos Tiyatrosu yaklaşık 1850 yıllık ama bugün hâlâ gösterilere ev sahipliği yapıyor."
+  "karusel": "Antalya'daki Aspendos Tiyatrosu yaklaşık 1850 yıllık ama bugün hâlâ gösterilere ev sahipliği yapıyor.",
+  "gorsel": "cikti/_gorsel/aspendos_tiyatrosu_nasil_bu_kadar_saglam_kaldi/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/aspendos_tiyatrosu_nasil_bu_kadar_saglam_kaldi/01.jpg",
+   "cikti/_gorsel/aspendos_tiyatrosu_nasil_bu_kadar_saglam_kaldi/03.jpg",
+   "cikti/_gorsel/aspendos_tiyatrosu_nasil_bu_kadar_saglam_kaldi/04.jpg",
+   "cikti/_gorsel/aspendos_tiyatrosu_nasil_bu_kadar_saglam_kaldi/02.png"
+  ]
  },
  "sahneler": [
   {
@@ -40,6 +47,14 @@
     "lisans": "CC BY 3.0",
     "lisans_url": "https://creativecommons.org/licenses/by/3.0",
     "sayfa": "https://commons.wikimedia.org/wiki/File:ASPENDOS_THEATRE_-_panoramio.jpg"
+   },
+   "gorsel": "cikti/_gorsel/aspendos_tiyatrosu_nasil_bu_kadar_saglam_kaldi/01.jpg",
+   "kaynak": {
+    "ad": "ASPENDOS THEATRE - panoramio",
+    "yazar": "PRİVATE EPHESUS TRİP",
+    "lisans": "CC BY 3.0",
+    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:ASPENDOS_THEATRE_-_panoramio.jpg"
    }
   },
   {
@@ -60,7 +75,10 @@
    "karusel": {
     "baslik": "Basamaklar yamaca yaslandı",
     "metin": "Seyirci basamaklarının bir kısmı tepenin yamacına oturtuldu. Yamaç, yapıya doğal bir temel oldu."
-   }
+   },
+   "gorsel": "cikti/_gorsel/aspendos_tiyatrosu_nasil_bu_kadar_saglam_kaldi/02.png",
+   "hareket": false,
+   "cizim": true
   },
   {
    "sira": 0,
@@ -83,6 +101,14 @@
    },
    "secili": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Double-headed_eagle%2C_with_al-Sultan_inscription_on_the_chest._Kubadabad%2C_1220s.jpg/1280px-Double-headed_eagle%2C_with_al-Sultan_inscription_on_the_chest._Kubadabad%2C_1220s.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "ad": "Double-headed eagle, with al-Sultan inscription on the chest. Kubadabad, 1220s",
+    "yazar": "1220's artist",
+    "lisans": "Public domain",
+    "lisans_url": "",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Double-headed_eagle,_with_al-Sultan_inscription_on_the_chest._Kubadabad,_1220s.jpg"
+   },
+   "gorsel": "cikti/_gorsel/aspendos_tiyatrosu_nasil_bu_kadar_saglam_kaldi/03.jpg",
+   "kaynak": {
     "ad": "Double-headed eagle, with al-Sultan inscription on the chest. Kubadabad, 1220s",
     "yazar": "1220's artist",
     "lisans": "Public domain",
@@ -116,6 +142,14 @@
     "lisans": "CC0",
     "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "sayfa": "https://commons.wikimedia.org/wiki/File:Antalya%27daki_Aspendos_Antik_Tiyatrosu%27nun_i%C3%A7ten_foto%C4%9Fraf%C4%B1..jpg"
+   },
+   "gorsel": "cikti/_gorsel/aspendos_tiyatrosu_nasil_bu_kadar_saglam_kaldi/04.jpg",
+   "kaynak": {
+    "ad": "Antalya'daki Aspendos Antik Tiyatrosu'nun içten fotoğrafı.",
+    "yazar": "YusseleE",
+    "lisans": "CC0",
+    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Antalya%27daki_Aspendos_Antik_Tiyatrosu%27nun_i%C3%A7ten_foto%C4%9Fraf%C4%B1..jpg"
    }
   },
   {
@@ -136,15 +170,25 @@
    "karusel": {
     "baslik": "Tiyatro bugün de kullanılıyor",
     "metin": "Aspendos Tiyatrosu her yaz opera ve bale gösterilerine ev sahipliği yapıyor."
-   }
+   },
+   "gorsel": "cikti/_gorsel/aspendos_tiyatrosu_nasil_bu_kadar_saglam_kaldi/05.png",
+   "hareket": false,
+   "cizim": true
   }
  ],
  "kapanis": {
   "ust": "SENCE",
   "buyuk": "İZLER MİSİN?",
-  "metin": "Sen burada bir gösteri izlemek ister miydin?",
+  "metin": "Sen burada bir gösteri izlemek ister miydin? Sıradaki soru: Kuyruklu yıldızın kuyruğu neden Güneş'in tersine bakar? Merak ediyorsan abone ol, kaçırma.",
   "model": "kristal",
-  "renk": "#2ec4b6"
+  "renk": "#2ec4b6",
+  "gorsel": "cikti/_gorsel/aspendos_tiyatrosu_nasil_bu_kadar_saglam_kaldi/01.jpg",
+  "kolaj": [
+   "cikti/_gorsel/aspendos_tiyatrosu_nasil_bu_kadar_saglam_kaldi/01.jpg",
+   "cikti/_gorsel/aspendos_tiyatrosu_nasil_bu_kadar_saglam_kaldi/03.jpg",
+   "cikti/_gorsel/aspendos_tiyatrosu_nasil_bu_kadar_saglam_kaldi/04.jpg",
+   "cikti/_gorsel/aspendos_tiyatrosu_nasil_bu_kadar_saglam_kaldi/02.png"
+  ]
  },
  "yt": {
   "baslik": "Aspendos Tiyatrosu nasıl bu kadar sağlam kaldı?",

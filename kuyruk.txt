@@ -84,7 +84,7 @@
 # yapıldı: Nemrut Dağının zirvesindeki tepe nasıl yapıldı
 # yapıldı: Güneşi neden 8 dakika geçmişten görüyoruz
 # yapıldı: Soğan doğrarken neden ağlarız
-Aspendos Tiyatrosu nasıl bu kadar sağlam kaldı
+# yapıldı: Aspendos Tiyatrosu nasıl bu kadar sağlam kaldı
 Kuyruklu yıldızın kuyruğu neden Güneşin tersine bakar
 Mısırlılar dev taşları kumda nasıl kaydırdı
 Kayıtta kendi sesini neden tuhaf buluyorsun
